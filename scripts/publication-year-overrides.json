@@ -159,5 +159,1328 @@
     "author_details": "Frison-Roche, Roger|Colbus, Jean-Paul",
     "year": 1948,
     "source": "https://www.persee.fr/doc/ingeo_0020-0093_1948_num_12_5_5413_t1_0209_0000_3"
+  },
+  "50": {
+    "isbn": "9782226476364",
+    "title": "Le Livre des sœurs",
+    "author_details": "Nothomb, Amélie",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb471032853"
+  },
+  "79": {
+    "isbn": "9782702452769",
+    "title": "34 m2",
+    "author_details": "Mey, Louise",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47688793t"
+  },
+  "84": {
+    "isbn": "9782075236621",
+    "title": "Berlin 1989 : un mur s’écroule",
+    "author_details": "Humann, Sophie",
+    "year": 2019,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb45852434g"
+  },
+  "82": {
+    "isbn": "9782253248576",
+    "title": "Son odeur après la pluie",
+    "author_details": "Sapin-Defour, Cédric",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb472424455"
+  },
+  "81": {
+    "isbn": "9791034911714",
+    "title": "Méchante",
+    "author_details": "Sulpice, Karine",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48721193j"
+  },
+  "88": {
+    "isbn": "9782266351157",
+    "title": "La ballerine de Kiev",
+    "author_details": "Perez, Stéphanie",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47564127t"
+  },
+  "90": {
+    "isbn": "9782385295202",
+    "title": "Au train où va la vie",
+    "author_details": "Kafka, Cynthia",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47703415h"
+  },
+  "93": {
+    "isbn": "9782373058482",
+    "title": "Les Promesses orphelines",
+    "author_details": "Marchand, Gilles",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48591153d"
+  },
+  "97": {
+    "isbn": "9782226465740",
+    "title": "Entre toutes",
+    "author_details": "Bouysse, Franck",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb485901070"
+  },
+  "101": {
+    "isbn": "9782080160713",
+    "title": "Une unique lueur",
+    "author_details": "Vargas, Fred",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb487603225"
+  },
+  "106": {
+    "isbn": "9782258212299",
+    "title": "Les Ombres du monde",
+    "author_details": "Bussi, Michel",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48605140b"
+  },
+  "105": {
+    "isbn": "9782374489513",
+    "title": "Ruptures",
+    "author_details": "Minier, Bernard",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48741576g"
+  },
+  "112": {
+    "isbn": "9782211339889",
+    "title": "Les Wouf !",
+    "author_details": "Chan, Elodie|Martinez, Anthony",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47623138k"
+  },
+  "113": {
+    "isbn": "9782036072077",
+    "title": "Tu es le héros du jeu vidéo",
+    "author_details": "Balpe, Anne-Gae͏̈lle|Miss Paty,",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb486376028"
+  },
+  "115": {
+    "isbn": "9782036089341",
+    "title": "Hermès le Malicieux",
+    "author_details": "Prévot, Pascal|Méhée, Loïc",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48688133f"
+  },
+  "114": {
+    "isbn": "9782095053574",
+    "title": "Les petits tracas d’Eva",
+    "author_details": "Grynszpan, Eva",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb487238840"
+  },
+  "119": {
+    "isbn": "9782226499790",
+    "title": "La petite fille aux allumettes",
+    "author_details": "Andersen, Hans Christian|Lacombe, Benjamin",
+    "year": 1986,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb43441764t"
+  },
+  "121": {
+    "isbn": "9782708963511",
+    "title": "Maman, le cancer et nous",
+    "author_details": "Labbé, Brigitte|Gasté, Éric",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47562149n"
+  },
+  "123": {
+    "isbn": "9782494060050",
+    "title": "Mamoune, maman et moi au milieu",
+    "author_details": "Lacour, Nina|Juanita, Kaylani",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb473851394"
+  },
+  "132": {
+    "isbn": "9782244432168",
+    "title": "Aventuriers d’un jour",
+    "author_details": "Bertron-Martin, Agnès|Boos, André",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb486641301"
+  },
+  "133": {
+    "isbn": "9782492768958",
+    "title": "L’hiver de Volpiglio",
+    "author_details": "Hottois, Karen|Woignier, Julia",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48696176f"
+  },
+  "137": {
+    "isbn": "9782226483546",
+    "title": "Fauves",
+    "author_details": "Da Costa, Mélissa",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48707334m"
+  },
+  "138": {
+    "isbn": "9782258195301",
+    "title": "Rien ne t’efface",
+    "author_details": "Bussi, Michel",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb467086185"
+  },
+  "168": {
+    "isbn": "9782253244448",
+    "title": "Écoute la pluie tomber",
+    "author_details": "Ruiz, Olivia",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb470382596"
+  },
+  "173": {
+    "isbn": "9782226459046",
+    "title": "Elle rêvait d’autres cieux et d’autres matins",
+    "author_details": "Signol, Christian",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb476590193"
+  },
+  "209": {
+    "isbn": "9782810431953",
+    "title": "J’ai décidé que tout était possible !",
+    "author_details": "Sard, Audrey",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47191125b"
+  },
+  "210": {
+    "isbn": "9782845637269",
+    "title": "Un homme averti ne vaut rien",
+    "author_details": "Sardou, Romain",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46606947x"
+  },
+  "224": {
+    "isbn": "9782494894068",
+    "title": "La dame de la poste",
+    "author_details": "Siguret, Catherine",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48583919q"
+  },
+  "226": {
+    "isbn": "9782823619553",
+    "title": "Un perdant magnifique",
+    "author_details": "Seyvos, Florence",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47641755r"
+  },
+  "240": {
+    "isbn": "9782818058268",
+    "title": "Triste tigre",
+    "author_details": "Sinno, Neige",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47303977r"
+  },
+  "281": {
+    "isbn": "9782709668644",
+    "title": "Un tesson d’éternité",
+    "author_details": "Tong Cuong, Valérie",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb468596534"
+  },
+  "372": {
+    "isbn": "9782324036170",
+    "title": "Susie à l’école de la nature",
+    "author_details": "Morgenstern, Susie|Cordier, Séverine",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48539296n"
+  },
+  "375": {
+    "isbn": "9782352895077",
+    "title": "Une nuit au jardin",
+    "author_details": "Crausaz, Anne",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46926026d"
+  },
+  "377": {
+    "isbn": "9782366536744",
+    "title": "Le livre de la chauve-souris",
+    "author_details": "Milner, Charlotte",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46540354r"
+  },
+  "380": {
+    "isbn": "9782732491509",
+    "title": "Royaumes minuscules",
+    "author_details": "Jankéliowitch, Anne|Simler, Isabelle",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46909416h"
+  },
+  "381": {
+    "isbn": "9782035984142",
+    "title": "À la découverte des insectes",
+    "author_details": "Peyrot, Morgane",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb468034177"
+  },
+  "386": {
+    "isbn": "9791027610310",
+    "title": "Le livre animé des petites bêtes",
+    "author_details": "Bordet-Petillon, Sophie|Orzel, Marta",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47079432s"
+  },
+  "395": {
+    "isbn": "9782330144951",
+    "title": "Être un chêne",
+    "author_details": "Tillon, Laurent",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46710087m"
+  },
+  "419": {
+    "isbn": "101938039X",
+    "title": "La Joie de vivre",
+    "author_details": "Zola, Émile",
+    "year": 1884,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb316906780"
+  },
+  "450": {
+    "isbn": "9782258204492",
+    "title": "La fin de l’été",
+    "author_details": "Steel, Danielle",
+    "year": 1986,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb34876440j"
+  },
+  "452": {
+    "isbn": "9782258204485",
+    "title": "Au nom du cœur",
+    "author_details": "Steel, Danielle",
+    "year": 1987,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb349756432"
+  },
+  "459": {
+    "isbn": "9782095051440",
+    "title": "Les mecs parfaits se trouvent en altitude",
+    "author_details": "Ninay, Adèle",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb485771403"
+  },
+  "465": {
+    "isbn": "9782374484976",
+    "title": "Un œil dans la nuit",
+    "author_details": "Minier, Bernard",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47295777c"
+  },
+  "472": {
+    "isbn": "9782374484068",
+    "title": "Lucia",
+    "author_details": "Minier, Bernard",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb475246846"
+  },
+  "473": {
+    "isbn": "9782374481906",
+    "title": "La vallée",
+    "author_details": "Minier, Bernard",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb465603901"
+  },
+  "475": {
+    "isbn": "9782374483214",
+    "title": "La Chasse",
+    "author_details": "Minier, Bernard",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb468122107"
+  },
+  "477": {
+    "isbn": "9782374485454",
+    "title": "Les Effacées",
+    "author_details": "Minier, Bernard",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47460356t"
+  },
+  "497": {
+    "isbn": "9782351783221",
+    "title": "Le silence",
+    "author_details": "Lehane, Dennis",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb473238307"
+  },
+  "515": {
+    "isbn": "9782266337779",
+    "title": "L’aigle noir",
+    "author_details": "Saussey, Jacques",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47141665x"
+  },
+  "518": {
+    "isbn": "9791033912545",
+    "title": "J’aurais aimé te tuer",
+    "author_details": "Rostagnat, Pétronille",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46965908j"
+  },
+  "535": {
+    "isbn": "9782265155565",
+    "title": "La Faille",
+    "author_details": "Thilliez, Franck",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb472981256"
+  },
+  "572": {
+    "isbn": "9782221254394",
+    "title": "L’Espion français",
+    "author_details": "Bannel, Cédric",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb468321482"
+  },
+  "574": {
+    "isbn": "9782957406357",
+    "title": "Le bal des inutiles",
+    "author_details": "Bard, Patrick",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47246895s"
+  },
+  "583": {
+    "isbn": "9782258204737",
+    "title": "Trois vies par semaine",
+    "author_details": "Bussi, Michel",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47205519s"
+  },
+  "589": {
+    "isbn": "9782226319517",
+    "title": "La Constance du prédateur",
+    "author_details": "Chattam, Maxime",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb471968395"
+  },
+  "590": {
+    "isbn": "9782226319500",
+    "title": "L’Illusion",
+    "author_details": "Chattam, Maxime",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb466622269"
+  },
+  "606": {
+    "isbn": "9782889730001",
+    "title": "L’Affaire Alaska Sanders",
+    "author_details": "Dicker, Joël",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47028454t"
+  },
+  "661": {
+    "isbn": "9782253079361",
+    "title": "Résurrection",
+    "author_details": "Giacometti, Eric|Ravenne, Jacques",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46831628k"
+  },
+  "668": {
+    "isbn": "9782266322423",
+    "title": "La Chair de sa chair",
+    "author_details": "Favan, Claire",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb467209681"
+  },
+  "669": {
+    "isbn": "9791033912002",
+    "title": "De nulle part",
+    "author_details": "Favan, Claire",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47137637x"
+  },
+  "692": {
+    "isbn": "9782714495105",
+    "title": "Sur tes traces",
+    "author_details": "Coben, Harlan",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb472960301"
+  },
+  "835": {
+    "isbn": "9782702166215",
+    "title": "Après l’océan",
+    "author_details": "Peyrin, Laurence",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb470087171"
+  },
+  "857": {
+    "isbn": "9782381225036",
+    "title": "Le code rose",
+    "author_details": "Quinn, Kate",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb473178184"
+  },
+  "907": {
+    "isbn": "9782365698603",
+    "title": "La cuisinière des Kennedy",
+    "author_details": "Paturaud, Valérie",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47686929s"
+  },
+  "944": {
+    "isbn": "9782266297387",
+    "title": "L’Empathie",
+    "author_details": "Renand, Antoine",
+    "year": 2019,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb45848948s"
+  },
+  "959": {
+    "isbn": "9782265157811",
+    "title": "À retardement",
+    "author_details": "Thilliez, Franck",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb485469277"
+  },
+  "960": {
+    "isbn": "9791026908067",
+    "title": "J’emporterai le feu",
+    "author_details": "Slimani, Leïla",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb476215026"
+  },
+  "961": {
+    "isbn": "9782226504340",
+    "title": "Je suis né du diable",
+    "author_details": "Grangé, Jean-Christophe",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48647501v"
+  },
+  "962": {
+    "isbn": "9782381671703",
+    "title": "Myriam et le thé du juste moment",
+    "author_details": "Noël, Sophie",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47244565j"
+  },
+  "963": {
+    "isbn": "9782258210608",
+    "title": "Les Assassins de l’aube",
+    "author_details": "Bussi, Michel",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47652793r"
+  },
+  "986": {
+    "isbn": "9782253078531",
+    "title": "Sa majesté des chats",
+    "author_details": "Werber, Bernard",
+    "year": 2019,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb45813942w"
+  },
+  "1092": {
+    "isbn": "9782226483935",
+    "title": "À Dieu vat",
+    "author_details": "Guenassia, Jean-Michel",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47317190x"
+  },
+  "1116": {
+    "isbn": "9782073061041",
+    "title": "L’Ami du Prince",
+    "author_details": "Jaeglé, Marianne",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47447309k"
+  },
+  "1135": {
+    "isbn": "9782384820054",
+    "title": "Et, refleurir",
+    "author_details": "Kiyémis,",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47415484h"
+  },
+  "1149": {
+    "isbn": "9782072895098",
+    "title": "L’anomalie",
+    "author_details": "Le Tellier, Hervé",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46588438j"
+  },
+  "1241": {
+    "isbn": "9782072912238",
+    "title": "Ta promesse",
+    "author_details": "Laurens, Camille",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48534104p"
+  },
+  "1254": {
+    "isbn": "9782080258182",
+    "title": "Mon tour de manège",
+    "author_details": "Legardinier, Gilles",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47647228x"
+  },
+  "1256": {
+    "isbn": "9782266196338",
+    "title": "L’exil des anges",
+    "author_details": "Legardinier, Gilles",
+    "year": 2008,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb41411396f"
+  },
+  "1257": {
+    "isbn": "9782290227183",
+    "title": "Pour un instant d’éternité",
+    "author_details": "Legardinier, Gilles",
+    "year": 2019,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb45847774j"
+  },
+  "1282": {
+    "isbn": "9782234094116",
+    "title": "La Louisiane",
+    "author_details": "Malye, Julia",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb473996417"
+  },
+  "1284": {
+    "isbn": "9782749173313",
+    "title": "America[s]",
+    "author_details": "Manchette, Ludovic|Niemiec, Christian",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47135410v"
+  },
+  "1289": {
+    "isbn": "9782373056488",
+    "title": "Le Soldat désaccordé",
+    "author_details": "Marchand, Gilles",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47118589q"
+  },
+  "1290": {
+    "isbn": "9782258195752",
+    "title": "Villa Hestia",
+    "author_details": "Marny, Dominique",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47141029d"
+  },
+  "1397": {
+    "isbn": "9782384820894",
+    "title": "La vie infinie",
+    "author_details": "Richard, Jennifer D.",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47557180s"
+  },
+  "1465": {
+    "isbn": "9782363608383",
+    "title": "Jacaranda",
+    "author_details": "Faye, Gaël",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47544344j"
+  },
+  "1471": {
+    "isbn": "9782234089549",
+    "title": "S’adapter",
+    "author_details": "Dupont-Monod, Clara",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46863460m"
+  },
+  "1485": {
+    "isbn": "9782226478108",
+    "title": "Tsunami",
+    "author_details": "Dugain, Marc",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47245519m"
+  },
+  "1498": {
+    "isbn": "9782073025708",
+    "title": "Bientôt les vivants",
+    "author_details": "Damerdji, Amina",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47389544s"
+  },
+  "1500": {
+    "isbn": "9791026907848",
+    "title": "Houris",
+    "author_details": "Daoud, Kamel",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb475392715"
+  },
+  "1503": {
+    "isbn": "9782021576535",
+    "title": "Ann d’Angleterre",
+    "author_details": "Deck, Julia",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb475664096"
+  },
+  "1521": {
+    "isbn": "9782253241539",
+    "title": "Octobre",
+    "author_details": "Sveistrup, Søren",
+    "year": 2018,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb45821471t"
+  },
+  "1547": {
+    "isbn": "9782408008192",
+    "title": "La timidité",
+    "author_details": "Dussaussois, Sophie|Mory, Tristan",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb467044775"
+  },
+  "1560": {
+    "isbn": "9782823619515",
+    "title": "Le Château des Rentiers",
+    "author_details": "Desarthe, Agnès",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47343067s"
+  },
+  "1571": {
+    "isbn": "9782021538090",
+    "title": "Fantastique Histoire d’amour",
+    "author_details": "Divry, Sophie",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb474013157"
+  },
+  "1608": {
+    "isbn": "9782330139308",
+    "title": "L’intimité",
+    "author_details": "Ferney, Alice",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46607135z"
+  },
+  "1629": {
+    "isbn": "9782246836124",
+    "title": "Cézembre",
+    "author_details": "Gestern, Hélène",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb474624228"
+  },
+  "1640": {
+    "isbn": "9782259310123",
+    "title": "Le Spleen du pop-corn qui voulait exploser de joie",
+    "author_details": "Giordano, Raphaelle",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb471563703"
+  },
+  "1686": {
+    "isbn": "9782072057786",
+    "title": "L’ombre de Robespierre",
+    "author_details": "Gascar, Pierre",
+    "year": 1979,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb34624804x"
+  },
+  "1702": {
+    "isbn": "9782382743959",
+    "title": "Vie de Beethoven",
+    "author_details": "Rolland, Romain",
+    "year": 1907,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb312386649"
+  },
+  "1714": {
+    "isbn": "9782226461100",
+    "title": "Le parfum des poires anciennes",
+    "author_details": "Arenz, Ewald",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47322495g"
+  },
+  "1729": {
+    "isbn": "9782490155255",
+    "title": "Les impatientes",
+    "author_details": "Amadou Amal, Djaïli",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46630411q"
+  },
+  "1735": {
+    "isbn": "9782073080028",
+    "title": "La Nuit au cœur",
+    "author_details": "Appanah, Nathacha",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48550838c"
+  },
+  "1750": {
+    "isbn": "9782213725475",
+    "title": "Elle parlait aux fleurs",
+    "author_details": "Boissard, Janine",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47258561b"
+  },
+  "1763": {
+    "isbn": "9782383110293",
+    "title": "La Petite Bonne",
+    "author_details": "Pichat, Bérénice",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb475502090"
+  },
+  "1770": {
+    "isbn": "9782709672719",
+    "title": "Les influentes",
+    "author_details": "Bréau, Adèle",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47643209p"
+  },
+  "1773": {
+    "isbn": "9782073085153",
+    "title": "Fort Alamo",
+    "author_details": "Caro, Fabrice",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47571503d"
+  },
+  "1785": {
+    "isbn": "9782259320146",
+    "title": "La Dame du jeu d’échecs",
+    "author_details": "Charlier, Philippe",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb476437855"
+  },
+  "1807": {
+    "isbn": "9782072923920",
+    "title": "Billy Wilder et moi",
+    "author_details": "Coe, Jonathan",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46763972t"
+  },
+  "1839": {
+    "isbn": "9782365699174",
+    "title": "Almah",
+    "author_details": "Bardon, Catherine",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb476762169"
+  },
+  "1887": {
+    "isbn": "9782384820344",
+    "title": "Ce que je sais de toi",
+    "author_details": "Chacour, Éric",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb473239802"
+  },
+  "2141": {
+    "isbn": "9782215166092",
+    "title": "Le temple oublié",
+    "author_details": "Bouyssou, Laureen|Doigts, Mehdi",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47434379t"
+  },
+  "2249": {
+    "isbn": "9782352896104",
+    "title": "Tellement bien ensemble",
+    "author_details": "Vast, Emilie",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47597433x"
+  },
+  "2416": {
+    "isbn": "9791097284350",
+    "title": "Les secrets du grenier",
+    "author_details": "Taboni Misérazzi, Jeanne|Judy,",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb469266680"
+  },
+  "2452": {
+    "isbn": "9782092593844",
+    "title": "L’école de Tibi",
+    "author_details": "Zidrou, |Rébéna, Frédéric",
+    "year": 2013,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb436814734"
+  },
+  "2472": {
+    "isbn": "9791039548168",
+    "title": "Cherche et trouve Loup",
+    "author_details": "Lallemand, Orianne|Thuillier, Eléonore",
+    "year": 2018,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb456139358"
+  },
+  "2473": {
+    "isbn": "9782226471574",
+    "title": "Les Fantômes",
+    "author_details": "Perez, Sébastien|Mazzanti, Isabella",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb475583708"
+  },
+  "2574": {
+    "isbn": "9791036345067",
+    "title": "Amélie",
+    "author_details": "Desplat-Duc, Anne-Marie|Noël, Sophie",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb472545783"
+  },
+  "2610": {
+    "isbn": "9782749942667",
+    "title": "Le choix des bassins",
+    "author_details": "Manaudou, Florent|Dieuleveult, Olivia de|Colin, Fabrice|Villepreux, Olivier",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46570195d"
+  },
+  "2664": {
+    "isbn": "9782211341394",
+    "title": "Le jour où tout s’arrêta",
+    "author_details": "Tirilly, Vincent|Boutavant, Marc",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47656150s"
+  },
+  "2805": {
+    "isbn": "9782733877333",
+    "title": "Le château hanté",
+    "author_details": "Grousset, Alain|Heliot, Johan|Šumberac, Manuel",
+    "year": 2020,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb46573989d"
+  },
+  "2846": {
+    "isbn": "9782408017316",
+    "title": "Pressé, pressée",
+    "author_details": "Friot, Bernard",
+    "year": 2002,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb389024118"
+  },
+  "2854": {
+    "isbn": "9782700241914",
+    "title": "La sorcière de midi",
+    "author_details": "Honaker, Michel",
+    "year": 1991,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb35476391m"
+  },
+  "3108": {
+    "isbn": "9782818983300",
+    "title": "Cop’s modèles",
+    "author_details": "Cazenove, Christophe|Fenech, Philippe",
+    "year": 2014,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb43497314n"
+  },
+  "3141": {
+    "isbn": "9782014001334",
+    "title": "L’Iris blanc",
+    "author_details": "Fabcaro, |Conrad, Didier",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47407261k"
+  },
+  "3146": {
+    "isbn": "9782266332576",
+    "title": "Labyrinthes",
+    "author_details": "Thilliez, Franck",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb471422981"
+  },
+  "3158": {
+    "isbn": "9782253243939",
+    "title": "Les Ombres de Salem",
+    "author_details": "Galas, Stéphane",
+    "year": 2022,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47072188w"
+  },
+  "3174": {
+    "isbn": "9782755671193",
+    "title": "Un automne pour te pardonner",
+    "author_details": "Moncomble, Morgane",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb473400719"
+  },
+  "3188": {
+    "isbn": "9782253248385",
+    "title": "Une belle vie",
+    "author_details": "Grimaldi, Virginie",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47263910j"
+  },
+  "3205": {
+    "isbn": "9782487891067",
+    "title": "Où vont les larmes quand elles sèchent",
+    "author_details": "Beaulieu, Baptiste",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47395912h"
+  },
+  "3209": {
+    "isbn": "9782757894972",
+    "title": "Blizzard",
+    "author_details": "Vingtras, Marie",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb468806914"
+  },
+  "3403": {
+    "isbn": "9782215159094",
+    "title": "La Grèce antique",
+    "author_details": "Baussier, Sylvie|Costa, Giampietro",
+    "year": 2004,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb39190012n"
+  },
+  "3452": {
+    "isbn": "9782709675222",
+    "title": "La Rosa Perdida",
+    "author_details": "Laquieze, Christopher",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb487094242"
+  },
+  "148": {
+    "isbn": "9782757888124",
+    "title": "Normal People",
+    "author_details": "Rooney, Sally",
+    "year": 2018,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb45582407p"
+  },
+  "3457": {
+    "isbn": "9782368126349",
+    "title": "On s’est aimés comme on se quitte",
+    "author_details": "Wat, Charlie",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb468078922"
+  },
+  "3471": {
+    "isbn": "9782213717074",
+    "title": "Les possibles",
+    "author_details": "Grimaldi, Virginie",
+    "year": 2021,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb468360431"
+  },
+  "3485": {
+    "isbn": "9782246847069",
+    "title": "C’était ça ou mourir",
+    "author_details": "Orélien, Thélyson",
+    "year": 2026,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb48829412n"
+  },
+  "3497": {
+    "isbn": "9782234093904",
+    "title": "Hiromi",
+    "author_details": "Dabadie, Florent",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47711615s"
+  },
+  "3504": {
+    "isbn": "9782253934790",
+    "title": "Skidamarink",
+    "author_details": "Musso, Guillaume",
+    "year": 2001,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb376316613"
+  },
+  "3518": {
+    "isbn": "9782253245681",
+    "title": "L’Île de Yule",
+    "author_details": "Gustawsson, Johana",
+    "year": 2023,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47205570j"
+  },
+  "3522": {
+    "isbn": "2266354833",
+    "title": "Aller simple pour la joie",
+    "author_details": "Fouchet, Lorraine",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb485906030"
+  },
+  "3526": {
+    "isbn": "9782707356741",
+    "title": "La maison vide",
+    "author_details": "Mauvignier, Laurent",
+    "year": 2025,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb485850605"
+  },
+  "3529": {
+    "isbn": "9782889730476",
+    "title": "Un animal sauvage",
+    "author_details": "Dicker, Joël",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47443835j"
+  },
+  "3532": {
+    "isbn": "9782330149666",
+    "title": "Eldorado",
+    "author_details": "Gaudé, Laurent",
+    "year": 2006,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb402359035"
+  },
+  "3525": {
+    "isbn": "9782073096203",
+    "title": "La vie heureuse",
+    "author_details": "Foenkinos, David",
+    "year": 2024,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb47612843n"
+  },
+  "3503": {
+    "isbn": "9782290253991",
+    "title": "La bibliothécaire d’Auschwitz",
+    "author_details": "Iturbe, Antonio G.",
+    "year": 2012,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb466119577"
+  },
+  "83": {
+    "isbn": "9782211344197",
+    "title": "La fille de la bibliothèque",
+    "author_details": "Horvath, Polly|Faure, Antonin",
+    "year": 2024,
+    "source": "https://openlibrary.org/works/OL37715460W"
+  },
+  "85": {
+    "isbn": "9782408059026",
+    "title": "Il était une fois un monde sauvage",
+    "author_details": "Hawkins, Emily|Beech, Ella",
+    "year": 2024,
+    "source": "https://openlibrary.org/works/OL37572124W"
+  },
+  "87": {
+    "isbn": "9782330216139",
+    "title": "Les Fantômes de Shearwater",
+    "author_details": "McConaghy, Charlotte",
+    "year": 2025,
+    "source": "https://openlibrary.org/works/OL42424992W"
+  },
+  "96": {
+    "isbn": "9782330206406",
+    "title": "La clémence des dieux",
+    "author_details": "Corey, James S. A.",
+    "year": 2024,
+    "source": "https://openlibrary.org/works/OL37579227W"
+  },
+  "103": {
+    "isbn": "9782702189054",
+    "title": "Sans âme ni conscience",
+    "author_details": "Connelly, Michael",
+    "year": 2025,
+    "source": "https://openlibrary.org/works/OL44382119W"
+  },
+  "125": {
+    "isbn": "9782075226349",
+    "title": "Robot sauvage sur l’île",
+    "author_details": "Brown, Peter",
+    "year": 2025,
+    "source": "https://openlibrary.org/works/OL42424568W"
+  },
+  "370": {
+    "isbn": "9782381750019",
+    "title": "L’hôtel à insectes",
+    "author_details": "Walden, Libby|Robin, Clover",
+    "year": 2018,
+    "source": "https://openlibrary.org/works/OL22538808W"
+  },
+  "376": {
+    "isbn": "9782378880378",
+    "title": "Elle et moi",
+    "author_details": "Naylor-Ballesteros, Chris",
+    "year": 2020,
+    "source": "https://openlibrary.org/works/OL21683843W"
+  },
+  "460": {
+    "isbn": "9782365698580",
+    "title": "Les bien-aimés",
+    "author_details": "Napolitano, Ann",
+    "year": 2023,
+    "source": "https://openlibrary.org/works/OL28723763W"
+  },
+  "519": {
+    "isbn": "9782253244042",
+    "title": "Anna O",
+    "author_details": "Blake, Matthew",
+    "year": 2024,
+    "source": "https://openlibrary.org/works/OL37565958W"
+  },
+  "610": {
+    "isbn": "9782381221724",
+    "title": "Pas de secrets entre nous",
+    "author_details": "Downing, Samantha",
+    "year": 2019,
+    "source": "https://openlibrary.org/works/OL20150279W"
+  },
+  "693": {
+    "isbn": "9782714495099",
+    "title": "Identités croisées",
+    "author_details": "Coben, Harlan",
+    "year": 2022,
+    "source": "https://openlibrary.org/works/OL25455082W"
+  },
+  "941": {
+    "isbn": "9782380822205",
+    "title": "Liberata",
+    "author_details": "Reitano, Gail",
+    "year": 2021,
+    "source": "https://openlibrary.org/works/OL25914157W"
+  },
+  "1470": {
+    "isbn": "9782732492612",
+    "title": "La Pâqueline ou les mémoires d’une mère monstrueuse",
+    "author_details": "Duquesnoy, Isabelle",
+    "year": 2021,
+    "source": "https://openlibrary.org/works/OL24150753W"
+  },
+  "1767": {
+    "isbn": "9782709670630",
+    "title": "La vie en fuite",
+    "author_details": "Boyne, John",
+    "year": 2022,
+    "source": "https://openlibrary.org/works/OL27807442W"
+  },
+  "2137": {
+    "isbn": "9782290379547",
+    "title": "Un royaume de chair et de feu",
+    "author_details": "Armentrout, Jennifer L.",
+    "year": 2020,
+    "source": "https://openlibrary.org/works/OL21330193W"
+  },
+  "2392": {
+    "isbn": "9782203207417",
+    "title": "Cherub - Mission 17 : Commando Adams",
+    "author_details": "Muchamore, Robert",
+    "year": 2016,
+    "source": "https://openlibrary.org/works/OL21123870W"
+  },
+  "2393": {
+    "isbn": "9782203207400",
+    "title": "Hors-la-loi",
+    "author_details": "Muchamore, Robert",
+    "year": 2014,
+    "source": "https://openlibrary.org/works/OL20014945W"
+  },
+  "2394": {
+    "isbn": "9782203207363",
+    "title": "Le clan Aramov",
+    "author_details": "Muchamore, Robert",
+    "year": 2011,
+    "source": "https://openlibrary.org/works/OL16482899W"
+  },
+  "2447": {
+    "isbn": "9782324031298",
+    "title": "Coucou citrouille",
+    "author_details": "Reid, Camilla|Peterson Arrhenius, Ingela",
+    "year": 2022,
+    "source": "https://openlibrary.org/works/OL28345823W"
+  },
+  "3162": {
+    "isbn": "9782755662887",
+    "title": "Layla",
+    "author_details": "Hoover, Colleen",
+    "year": 2020,
+    "source": "https://openlibrary.org/works/OL20768985W"
+  },
+  "3171": {
+    "isbn": "9782755670356",
+    "title": "Twisted Love",
+    "author_details": "Huang, Ana",
+    "year": 2021,
+    "source": "https://openlibrary.org/works/OL24390422W"
+  },
+  "3185": {
+    "isbn": "9782253243755",
+    "title": "Le temps des sorcières",
+    "author_details": "Harrow, Alix E.",
+    "year": 2020,
+    "source": "https://openlibrary.org/works/OL20868274W"
+  },
+  "3192": {
+    "isbn": "9782290364321",
+    "title": "Nevernight : Les grands jeux",
+    "author_details": "Kristoff, Jay",
+    "year": 2017,
+    "source": "https://openlibrary.org/works/OL20913736W"
+  },
+  "3429": {
+    "isbn": "9782381222738",
+    "title": "The Love Hypothesis",
+    "author_details": "Hazelwood, Ali",
+    "year": 2021,
+    "source": "https://openlibrary.org/works/OL24178205W"
+  },
+  "3458": {
+    "isbn": "9782702194225",
+    "title": "La femme de chambre sauve Noël",
+    "author_details": "Prose, Nita",
+    "year": 2024,
+    "source": "https://openlibrary.org/works/OL38011100W"
+  },
+  "3498": {
+    "isbn": "9782253262343",
+    "title": "La Sœur de l’ombre",
+    "author_details": "Riley, Lucinda",
+    "year": 2016,
+    "source": "https://openlibrary.org/works/OL20472482W"
+  },
+  "71": {
+    "isbn": "9782226474247",
+    "title": "L’Été où je suis devenue jolie",
+    "author_details": "Han, Jenny",
+    "year": 2009,
+    "source": "https://www.simonandschuster.com/books/The-Summer-I-Turned-Pretty/Jenny-Han/The-Summer-I-Turned-Pretty/9781416968238"
+  },
+  "78": {
+    "isbn": "9791036366475",
+    "title": "Les Héritiers",
+    "author_details": "Goodman, Jessica",
+    "year": 2023,
+    "source": "https://www.penguinrandomhouse.com/books/721711/the-legacies-by-jessica-goodman/9780593619902/"
+  },
+  "80": {
+    "isbn": "9782749185705",
+    "title": "Clément",
+    "author_details": "Lemire, Romain",
+    "year": 2026,
+    "source": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001326481&titre_livre=Cl%C3%A9ment"
+  },
+  "135": {
+    "isbn": "9782260057314",
+    "title": "Où s’adosse le ciel",
+    "author_details": "Diop, David",
+    "year": 2025,
+    "source": "https://leclaireur.fnac.com/article/615566-ou-sadosse-le-ciel-cest-quoi-ce-nouveau-livre-de-david-diop/"
+  },
+  "1544": {
+    "isbn": "9780603574191",
+    "title": "Empire Strikes Back",
+    "author_details": "Smith, Geof|Kennett, Chris",
+    "year": 2015,
+    "source": "https://penguinrandomhouselibrary.com/book/?isbn=9780736435444"
+  },
+  "2133": {
+    "isbn": "9782290379523",
+    "title": "La Couronne d’os dorés",
+    "author_details": "Armentrout, Jennifer L.",
+    "year": 2021,
+    "source": "https://www.simonandschuster.net/books/The-Crown-of-Gilded-Bones/Jennifer-L-Armentrout/Blood-and-Ash/9781952457630"
+  },
+  "2134": {
+    "isbn": "9782755681444",
+    "title": "Fourth Wing",
+    "author_details": "Yarros, Rebecca",
+    "year": 2023,
+    "source": "https://entangledpublishing.com/books/fourth-wing"
+  },
+  "2135": {
+    "isbn": "9782290379530",
+    "title": "La Guerre des deux Reines",
+    "author_details": "Armentrout, Jennifer L.",
+    "year": 2022,
+    "source": "https://www.simonandschuster.com/books/The-War-of-Two-Queens/Jennifer-L-Armentrout/Blood-and-Ash/9781952457746"
+  },
+  "2396": {
+    "isbn": "9782203207387",
+    "title": "Black Friday",
+    "author_details": "Muchamore, Robert",
+    "year": 2013,
+    "source": "https://www.hachette.co.uk/titles/robert-muchamore/cherub-black-friday/9781444913880/"
+  },
+  "2863": {
+    "isbn": "9798457834002",
+    "title": "L’Appel de la Forêt",
+    "author_details": "London, Jack",
+    "year": 1903,
+    "source": "https://www.arts.gov/initiatives/nea-big-read/call-wild-white-fang-and-other-stories"
+  },
+  "3159": {
+    "isbn": "9782253262329",
+    "title": "Maia",
+    "author_details": "Riley, Lucinda",
+    "year": 2014,
+    "source": "https://www.panmacmillan.com/authors/lucinda-riley/the-seven-sisters/9781447219101"
+  },
+  "3195": {
+    "isbn": "9782290391174",
+    "title": "La Femme de ménage",
+    "author_details": "McFadden, Freida",
+    "year": 2022,
+    "source": "https://bookouture.com/books/2616/"
+  },
+  "3230": {
+    "isbn": "9782755508529",
+    "title": "Bartleby, le scribe",
+    "author_details": "Melville, Herman",
+    "year": 1853,
+    "source": "https://anthology.lib.virginia.edu/exist/apps/LiC/work/Melville/melville-bartleby"
+  },
+  "3421": {
+    "isbn": "9782253262374",
+    "title": "La Sœur du Soleil",
+    "author_details": "Riley, Lucinda",
+    "year": 2019,
+    "source": "https://books.google.com/books/about/The_sun_sister_Electra_s_story.html?id=kFdgwwEACAAJ"
+  },
+  "3499": {
+    "isbn": "9782253262336",
+    "title": "La Sœur de la tempête",
+    "author_details": "Riley, Lucinda",
+    "year": 2015,
+    "source": "https://www.panmacmillan.com/authors/lucinda-riley/the-storm-sister/9781447288596"
+  },
+  "3506": {
+    "isbn": "9782755674903",
+    "title": "The Deal",
+    "author_details": "Kennedy, Elle",
+    "year": 2015,
+    "source": "https://catalog.wake.gov/Record/763839"
+  },
+  "3512": {
+    "isbn": "9782075187541",
+    "title": "Harry Potter à l’école des sorciers",
+    "author_details": "Rowling, J. K.",
+    "year": 1997,
+    "source": "https://www.jkrowling.com/category/wizarding-world/"
   }
 }
