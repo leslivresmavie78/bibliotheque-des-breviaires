@@ -1,8 +1,8 @@
 {
   "imported_on": "2026-11-30",
-  "source_name": "Export1_CORRIGE_annees2000_30-11-2026.csv",
+  "source_name": "Export1_CORRIGE_series_auteurs_30-11-2026.csv",
   "count": 3445,
-  "source_sha256": "89e3f3f0f95bc5f66e52661cd6e14e13aec4781c0e6f3fbad97da47c47012c0f",
+  "source_sha256": "c532f69c4b60f8431f3def1e2014b1711a3a879ba2ed564bffd45c9b2972b409",
   "public_fields": [
     "_id",
     "title",
