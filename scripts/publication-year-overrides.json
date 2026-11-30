@@ -1350,13 +1350,6 @@
     "year": 2021,
     "source": "https://openlibrary.org/works/OL24178205W"
   },
-  "3458": {
-    "isbn": "9782702194225",
-    "title": "La femme de chambre sauve Noël",
-    "author_details": "Prose, Nita",
-    "year": 2024,
-    "source": "https://openlibrary.org/works/OL38011100W"
-  },
   "3498": {
     "isbn": "9782253262343",
     "title": "La Sœur de l’ombre",
@@ -1482,5 +1475,12 @@
     "author_details": "Rowling, J. K.",
     "year": 1997,
     "source": "https://www.jkrowling.com/category/wizarding-world/"
+  },
+  "3549": {
+    "isbn": "9782702434543",
+    "title": "Hush, Hush",
+    "author_details": "Fitzpatrick, Becca",
+    "year": 2009,
+    "source": "https://www.simonandschuster.com/books/Hush-Hush/Becca-Fitzpatrick/The-Hush-Hush-Saga/9781416989417"
   }
 }
