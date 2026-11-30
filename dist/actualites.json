@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "id": "radio-rve-aslb-bibliotheque-2026-11-30",
+      "type": "vie",
+      "title": "📻 ON PARLE DE NOUS SUR RADIO RVE !",
+      "summary": "Merci à RVE pour ce coup de projecteur sur l’ASLB et notre bibliothèque !",
+      "starts_at": "2026-11-30T19:40:00+01:00",
+      "ends_at": "2026-12-07T00:00:00+01:00",
+      "period": "Publié le 30 novembre 2026",
+      "body": "Merci à RVE pour ce coup de projecteur sur l'ASLB, sans oublier le petit aparté sur notre charmante petite bibliothèque !\n\nÀ écouter… et à faire circuler !\n\nÉcouter le podcast : https://www.radiorve.com/podcast/interview-de-remi-lannoy-a-propos-de-laslb-aux-breviaires",
+      "books": []
+    },
+    {
       "id": "coup-de-coeur-chere-mamie-2026-11-28",
       "type": "coeur",
       "title": "Chère mamie — Virginie Grimaldi",
