@@ -7673,6 +7673,475 @@
       "author_details": "Fitzpatrick, Becca",
       "year": 2009,
       "source": "https://www.simonandschuster.com/books/Hush-Hush/Becca-Fitzpatrick/The-Hush-Hush-Saga/9781416989417"
+    },
+    "286": {
+      "isbn": "9782259201933",
+      "title": "Le secret de l’abbé Saunière",
+      "author_details": "Thibaux, Jean-Michel",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb392817881"
+    },
+    "185": {
+      "isbn": "9782226126269",
+      "title": "Monsieur Ibrahim et les Fleurs du Coran",
+      "author_details": "Schmitt, Eric-Emmanuel",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb376369227"
+    },
+    "660": {
+      "isbn": "9782265085848",
+      "title": "Les Morsures de l’ombre",
+      "author_details": "Giebel, Karine",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41147371n"
+    },
+    "319": {
+      "isbn": "9782738212696",
+      "title": "Le Trésor de la Reine Cobra",
+      "author_details": "Vanoyeke, Violaine",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36975245x"
+    },
+    "302": {
+      "isbn": "9782757809402",
+      "title": "Ouest",
+      "author_details": "Vallejo, François",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40216199n"
+    },
+    "666": {
+      "isbn": "9782847640045",
+      "title": "La Seine est pleine de revolvers",
+      "author_details": "Ferrière, Jean-Pierre",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39111086s"
+    },
+    "673": {
+      "isbn": "9782286058951",
+      "title": "Zulu",
+      "author_details": "Férey, Caryl",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41239980q"
+    },
+    "928": {
+      "isbn": "9782733907818",
+      "title": "Drôles de bêtes et drôles d’histoires",
+      "author_details": "Ragueneau, Philippe",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38935913p"
+    },
+    "895": {
+      "isbn": "9782842721893",
+      "title": "Un jardin à La Marsa",
+      "author_details": "Oumhani, Cécile",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39084403c"
+    },
+    "913": {
+      "isbn": "9782070440672",
+      "title": "La Diagonale du vide",
+      "author_details": "Péju, Pierre",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb42014437c"
+    },
+    "937": {
+      "isbn": "9782226168245",
+      "title": "En canot sur les chemins d’eau du roi",
+      "author_details": "Raspail, Jean",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40077276d"
+    },
+    "953": {
+      "isbn": "9782253126188",
+      "title": "Cinquante ans passés",
+      "author_details": "Roberts, Jean-Marc",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb401998257"
+    },
+    "991": {
+      "isbn": "9782226127402",
+      "title": "L’Ultime Secret",
+      "author_details": "Werber, Bernard",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37694555v"
+    },
+    "1001": {
+      "isbn": "9782842590970",
+      "title": "La Garance",
+      "author_details": "Anglade, Jean",
+      "year": 1964,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb329038991"
+    },
+    "1038": {
+      "isbn": "9782266153225",
+      "title": "Les Grandes Falaises",
+      "author_details": "Peyramaure, Michel",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39065131m"
+    },
+    "1067": {
+      "isbn": "9782749301051",
+      "title": "Le guide du ras-le-bol",
+      "author_details": "Godard, Christian|Goupil, Jacky",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39099796f"
+    },
+    "992": {
+      "isbn": "9782226115263",
+      "title": "L’empire des anges",
+      "author_details": "Werber, Bernard",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37106239j"
+    },
+    "1188": {
+      "isbn": "9782221095867",
+      "title": "Sarah",
+      "author_details": "Halter, Marek",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38990768f"
+    },
+    "1047": {
+      "isbn": "9782253149514",
+      "title": "La Noisetière",
+      "author_details": "Malroux, Antonin",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36999829q"
+    },
+    "1058": {
+      "isbn": "9782800130576",
+      "title": "C’est moi !",
+      "author_details": "Bercovici, Philippe|Zidrou,",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37099380p"
+    },
+    "1265": {
+      "isbn": "9782226150813",
+      "title": "La promesse de l’Ange",
+      "author_details": "Lenoir, Frédéric|Cabesos, Violette",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39140078j"
+    },
+    "1299": {
+      "isbn": "9782845630048",
+      "title": "La place de vérité",
+      "author_details": "Jacq, Christian",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb372177893"
+    },
+    "1291": {
+      "isbn": "9782246625919",
+      "title": "J’abandonne aux chiens l’exploit de nous juger",
+      "author_details": "Marchand, Paul M.",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38942969s"
+    },
+    "1328": {
+      "isbn": "9782702852149",
+      "title": "La Charrette au clair de lune",
+      "author_details": "Jeury, Michel",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb371053387"
+    },
+    "1361": {
+      "isbn": "9782845632417",
+      "title": "L’Hiver du grand roi",
+      "author_details": "Gallo, Max",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb411360910"
+    },
+    "1298": {
+      "isbn": "9782845630024",
+      "title": "La Femme sage",
+      "author_details": "Jacq, Christian",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37190582x"
+    },
+    "1627": {
+      "isbn": "9782258068360",
+      "title": "L’école en héritage",
+      "author_details": "Georges, Gerard",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40069739v"
+    },
+    "1316": {
+      "isbn": "9782845631113",
+      "title": "L’arbre de vie",
+      "author_details": "Jacq, Christian",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39041412s"
+    },
+    "1656": {
+      "isbn": "9782253152729",
+      "title": "La maison de la source",
+      "author_details": "Frain, Irène",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37100725s"
+    },
+    "1822": {
+      "isbn": "9782020685634",
+      "title": "Un poisson hors de l’eau",
+      "author_details": "Comment, Bernard",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39253983q"
+    },
+    "1514": {
+      "isbn": "9782020478304",
+      "title": "Fragiles",
+      "author_details": "Delerm, Philippe",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37709250t"
+    },
+    "1863": {
+      "isbn": "9782298020205",
+      "title": "La Figuière en héritage",
+      "author_details": "Bourdon, Françoise",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41232539g"
+    },
+    "1849": {
+      "isbn": "9782246731818",
+      "title": "Le cœur en dehors",
+      "author_details": "Benchetrit, Samuel",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb42035575v"
+    },
+    "1864": {
+      "isbn": "9782258065444",
+      "title": "Les tisserands de la Licorne",
+      "author_details": "Bourdon, Françoise",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39945458m"
+    },
+    "1866": {
+      "isbn": "9782266150361",
+      "title": "Le maître ardoisier",
+      "author_details": "Bourdon, Françoise",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39173730t"
+    },
+    "1894": {
+      "isbn": "9782213612751",
+      "title": "Nos enfants si gâtés",
+      "author_details": "Chapsal, Madeleine",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38852986d"
+    },
+    "1967": {
+      "isbn": "9782700602739",
+      "title": "L’Art de ne rien faire",
+      "author_details": "Laroze, Catherine",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38921643m"
+    },
+    "1971": {
+      "isbn": "9782290071571",
+      "title": "N’y a-t-il pas d’amour heureux ?",
+      "author_details": "Corneau, Guy",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb361612817"
+    },
+    "1879": {
+      "isbn": "9782840117650",
+      "title": "L’inconnue de Peyrolles",
+      "author_details": "Bourdin, Françoise",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39978159g"
+    },
+    "1968": {
+      "isbn": "9782848990989",
+      "title": "Comment s’aimer toujours : les 7 piliers du bonheur à 2",
+      "author_details": "Delahaie, Patricia",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40165173k"
+    },
+    "1973": {
+      "isbn": "9782266153676",
+      "title": "Je ne suis pas un assassin",
+      "author_details": "Chaussoy, Frédéric|Péronnet, Valérie",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb392803384"
+    },
+    "2012": {
+      "isbn": "9782259195126",
+      "title": "Conversation",
+      "author_details": "Chirac, Bernadette|Carolis, Patrick de",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37709364s"
+    },
+    "2044": {
+      "isbn": "9782737241307",
+      "title": "Traiter le bois en extérieur",
+      "author_details": "Bierling, Philippe",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38867387h"
+    },
+    "2042": {
+      "isbn": "9782082402576",
+      "title": "Patines et effets décoratifs",
+      "author_details": "Hamot, Benoît",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40156653c"
+    },
+    "2045": {
+      "isbn": "9782737249303",
+      "title": "Idées de scrapbooking",
+      "author_details": "Koeniguer, Elsa",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39999824d"
+    },
+    "2059": {
+      "isbn": "9782830706239",
+      "title": "Les Crêpes de Sophie",
+      "author_details": "Dudemaine, Sophie",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb377099900"
+    },
+    "2052": {
+      "isbn": "9782021365740",
+      "title": "Le Changement climatique expliqué à ma fille",
+      "author_details": "Jancovici, Jean-Marc",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41426997v"
+    },
+    "2191": {
+      "isbn": "9782092508664",
+      "title": "L’aventure des Vikings",
+      "author_details": "Baussier, Sylvie",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40960960m"
+    },
+    "2266": {
+      "isbn": "9782877307451",
+      "title": "Akiko la curieuse",
+      "author_details": "Guilloppé, Antoine",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40011413c"
+    },
+    "2109": {
+      "isbn": "9782286006273",
+      "title": "Le fabuleux héritage de l’Égypte",
+      "author_details": "Desroches-Noblecourt, Christiane",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39295351r"
+    },
+    "2301": {
+      "isbn": "9782266174206",
+      "title": "La révolte des dragons",
+      "author_details": "Brussolo, Serge",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39933494s"
+    },
+    "2062": {
+      "isbn": "9782350352138",
+      "title": "Les agrumes",
+      "author_details": "Chegrani, Catherine",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41466720j"
+    },
+    "2384": {
+      "isbn": "9782092507117",
+      "title": "Le sang d’un prince",
+      "author_details": "Bazire, Laure|Talamon, Flore",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40055172v"
+    },
+    "2477": {
+      "isbn": "9782244411361",
+      "title": "L’imagier des animaux",
+      "author_details": "Boos, André",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb420664534"
+    },
+    "2199": {
+      "isbn": "9782070616381",
+      "title": "Le corps",
+      "author_details": "Peyrols, Sylvaine",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35765621b"
+    },
+    "2522": {
+      "isbn": "9782092506899",
+      "title": "Un cheval de rêve",
+      "author_details": "Brisou-Pellen, Évelyne",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb372016299"
+    },
+    "2552": {
+      "isbn": "9782081630567",
+      "title": "Les chiens en mission",
+      "author_details": "Desplat-Duc, Anne-Marie",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40024509b"
+    },
+    "2681": {
+      "isbn": "9782211064378",
+      "title": "Contes d’hiver",
+      "author_details": "Solotareff, Grégoire",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37691446w"
+    },
+    "2814": {
+      "isbn": "9782070536702",
+      "title": "Rocambole et le diable de Montrouge",
+      "author_details": "Honaker, Michel",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39919995j"
+    },
+    "2904": {
+      "isbn": "9782013221269",
+      "title": "Le chevalier de Jérusalem",
+      "author_details": "Weulersse, Odile",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb391353113"
+    },
+    "2840": {
+      "isbn": "9782747016780",
+      "title": "Le trésor des Barbares",
+      "author_details": "Gourévitch, Jean-Paul",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40965983g"
+    },
+    "3149": {
+      "isbn": "9782700229233",
+      "title": "La sorcière de midi",
+      "author_details": "Honaker, Michel",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35476391m"
+    },
+    "3379": {
+      "isbn": "9782215055860",
+      "title": "Il était une fois la forêt",
+      "author_details": "Grundmann, Emmanuelle|Ruoso, Cyril",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41460408d"
+    },
+    "3150": {
+      "isbn": "2744177601",
+      "title": "Ces gestes qui vous trahissent",
+      "author_details": "Messinger, Joseph",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37659054h"
+    },
+    "3249": {
+      "isbn": "9782745913685",
+      "title": "La pétoche du géant poilu",
+      "author_details": "Piquemal, Michel",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39959117c"
+    },
+    "723": {
+      "isbn": "9782080677396",
+      "title": "Pour l’amour de Mazarin",
+      "author_details": "Mauduit, Anne-Marie|Mauduit, Jean",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37100520h"
+    },
+    "201": {
+      "isbn": "9782859409623",
+      "title": "Laissez-moi",
+      "author_details": "Sauvageot, Marcelle",
+      "year": 1933,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb313043971"
     }
   }
 }
