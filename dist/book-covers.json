@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-29",
+  "checked_on": "2026-11-30",
   "books": {
     "2": {
       "_id": "2",
@@ -30048,22 +30048,6 @@
       "src": "book-covers/6f33a5d4e9a95d5decd186123dfff83fadefbdf3f42fa013514f510302470810.jpg",
       "checked_on": "2026-11-27"
     },
-    "3458": {
-      "_id": "3458",
-      "isbn": "9782702194225",
-      "title": "La femme de chambre sauve Noël",
-      "author_details": "Prose, Nita",
-      "series_details": "Molly the Maid (2.5)",
-      "width": 324,
-      "height": 500,
-      "sha256": "50c6c2b13770f8370ebaa9757dd04ed9bd64e58bea993e795e68be0275f71366",
-      "source": "https://www.calmann-levy.fr/livre/la-femme-de-chambre-sauve-noel-9782702194225/",
-      "image_source": "https://media.hachette.fr/fit-in/500x500/imgArticle/KERO/2025/9782702194225-001-X.jpeg?source=web&v=b2442203c0cdfd6c579169869193e321",
-      "src": "book-covers/50c6c2b13770f8370ebaa9757dd04ed9bd64e58bea993e795e68be0275f71366.jpg",
-      "source_type": "publisher",
-      "checked_on": "2026-11-27",
-      "research_year": 2025
-    },
     "3461": {
       "_id": "3461",
       "isbn": "9782290391198",
@@ -31153,7 +31137,43 @@
       "research_year": 2022,
       "alternate_edition": true,
       "cover_isbn": "9780736435444"
+    },
+    "3549": {
+      "_id": "3549",
+      "isbn": "9782702434543",
+      "title": "Hush, Hush",
+      "author_details": "Fitzpatrick, Becca",
+      "series_details": "Les Anges déchus (1)",
+      "src": "book-covers/db070c2e009e733b67ae8b79ce873e6d2d78072f322cc7df79921b8fa6acce05.jpg",
+      "width": 400,
+      "height": 572,
+      "sha256": "db070c2e009e733b67ae8b79ce873e6d2d78072f322cc7df79921b8fa6acce05",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a2805250/Becca-Fitzpatrick-Hush-Hush",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/3f/18/2a/2758719/1507-1/tsp20241101090515/Hush-Hush.jpg",
+      "checked_on": "2026-11-30",
+      "research_year": 2009
     }
   },
-  "schema_version": 2
+  "schema_version": 2,
+  "retired_books": {
+    "3458": {
+      "_id": "3458",
+      "isbn": "9782702194225",
+      "title": "La femme de chambre sauve Noël",
+      "author_details": "Prose, Nita",
+      "series_details": "Molly the Maid (2.5)",
+      "width": 324,
+      "height": 500,
+      "sha256": "50c6c2b13770f8370ebaa9757dd04ed9bd64e58bea993e795e68be0275f71366",
+      "source": "https://www.calmann-levy.fr/livre/la-femme-de-chambre-sauve-noel-9782702194225/",
+      "image_source": "https://media.hachette.fr/fit-in/500x500/imgArticle/KERO/2025/9782702194225-001-X.jpeg?source=web&v=b2442203c0cdfd6c579169869193e321",
+      "src": "book-covers/50c6c2b13770f8370ebaa9757dd04ed9bd64e58bea993e795e68be0275f71366.jpg",
+      "source_type": "publisher",
+      "checked_on": "2026-11-27",
+      "research_year": 2025,
+      "retired_on": "2026-11-30",
+      "reason": "Livre absent de la nouvelle source Export (1).csv ; référence historique conservée, sans fiche publique active."
+    }
+  }
 }
