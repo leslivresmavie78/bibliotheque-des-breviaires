@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recovered_books": 1447,
-  "unique_images": 2202,
+  "unique_images": 2209,
   "archives": [
     {
       "file": "book-covers-01.zip",
@@ -11506,6 +11506,55 @@
           "file": "book-covers-14-001.part",
           "bytes": 494127,
           "sha256": "04c254ed48bcfe776621d9b45e4338803ae73c6e1b7f1b1f437fbd5f2ae12a63"
+        }
+      ]
+    },
+    {
+      "file": "book-covers-15.zip",
+      "bytes": 302375,
+      "sha256": "c67c775ea3a8d9b8750db31ef88765d9797cd1f4fdcfb383dc5c045441368aa0",
+      "images": {
+        "878ad4671e8019078f8ad71d26a8e9f0924e70fb33069c3c04678b1d5529c483.jpg": {
+          "bytes": 69393,
+          "width": 500,
+          "height": 680
+        },
+        "07c34b9d660a8fe69a10985b675e5613db6b34c90558cfb737e6d653a09db892.jpg": {
+          "bytes": 24680,
+          "width": 400,
+          "height": 642
+        },
+        "690255f4f02a548915b5bebd4309d8b310d0761dfb64c8792a77023f68daba62.jpg": {
+          "bytes": 24921,
+          "width": 400,
+          "height": 574
+        },
+        "4c560a6195dab22050ce8d3bfcf6feedec3648e6b38af26fcd1c3afa815ea3ad.jpg": {
+          "bytes": 39484,
+          "width": 500,
+          "height": 499
+        },
+        "c51ff740796470d7980655fcc5402a7d9e181e0571eb7a84c94a516eb44a0d4e.jpg": {
+          "bytes": 61256,
+          "width": 500,
+          "height": 796
+        },
+        "8b45d76204e011cc43156227fac926a3975ad9e6fcc05d5556527b8b9b07d21d.jpg": {
+          "bytes": 58892,
+          "width": 500,
+          "height": 819
+        },
+        "f1d6b2a8039b7e5e841214b1259dc89c792f3997cfede8584d7060b788f423d5.jpg": {
+          "bytes": 29890,
+          "width": 400,
+          "height": 599
+        }
+      },
+      "parts": [
+        {
+          "file": "book-covers-15-001.part",
+          "bytes": 302375,
+          "sha256": "c67c775ea3a8d9b8750db31ef88765d9797cd1f4fdcfb383dc5c045441368aa0"
         }
       ]
     }
