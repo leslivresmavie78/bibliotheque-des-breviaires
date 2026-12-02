@@ -8162,6 +8162,42 @@
       "source": "https://www.fayard.fr/livre/bahamas-tome-3-9782213623764/",
       "checked_on": "2026-12-02",
       "evidence": "Première édition française originale Fayard recoupée avec les éditions BnF. La date de l’exemplaire conservé reste distincte."
+    },
+    "3530": {
+      "isbn": "9782070612758",
+      "title": "Le Petit Prince",
+      "author_details": "de Saint-Exupéry, Antoine",
+      "year": 1943,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb11962706k",
+      "checked_on": "2026-12-02",
+      "evidence": "Date de l’œuvre et première édition explicitement décrites par la BnF : New York, 1943 ; publication en France en 1946."
+    },
+    "3491": {
+      "isbn": "9782264078414",
+      "title": "La Fracture",
+      "author_details": "Allan, Nina",
+      "year": 2017,
+      "source": "https://titanbooks.com/8618-the-rift/",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition originale anglaise The Rift, Nina Allan : Titan Books, 11 juillet 2017 ; confirmée comme First edition par la BnF cb45797428d. L’édition française conservée est de 2021."
+    },
+    "3533": {
+      "isbn": "9782070722051",
+      "title": "L’Enfant Méduse",
+      "author_details": "Germain, Sylvie",
+      "year": 1991,
+      "source": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Blanche/L-Enfant-Meduse",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition originale Gallimard, collection Blanche, 1er mars 1991, ISBN 2070722058 ; texte original français."
+    },
+    "3535": {
+      "isbn": "9782818925324",
+      "title": "Tout pour lui plaire !",
+      "author_details": "Cazenove, Christophe|Maury, William",
+      "year": 2013,
+      "source": "https://www.bamboo.fr/bd/fille/les_sisters/les_sisters_-_tome_08/9782818925324",
+      "checked_on": "2026-12-02",
+      "evidence": "Première parution du tome 8 des Sisters le 30 octobre 2013 selon l’éditeur ; lancement annoncé dans Bamboo Mag n°30 de 2013."
     }
   }
 }
