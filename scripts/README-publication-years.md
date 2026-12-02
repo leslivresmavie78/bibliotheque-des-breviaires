@@ -4,6 +4,8 @@ Le CSV public reste inchangé. Le site charge aussi `dist/publication-years.json
 
 Une entrée n’est utilisée que si l’identifiant, l’ISBN, le titre et les auteurs correspondent exactement à la fiche actuelle. Après une correction de ces champs, une ancienne entrée ne sera donc pas appliquée à un autre livre. Une année absente reste absente et peut être retrouvée par le filtre « Année non renseignée ».
 
+Les œuvres anciennes dont la composition se situe dans une période documentée sont conservées séparément dans `periods`, avec une plage chronologique et un libellé. Le site affiche « Datation de l’œuvre » et la source, sans transformer cette période en année précise. Ces fiches ne figurent pas dans le filtre des parutions non renseignées. Les compléments sont conservés dans `scripts/publication-period-overrides.json` et repris lors de la régénération.
+
 ## Actualisation facultative
 
 Après la préparation normale du catalogue public :

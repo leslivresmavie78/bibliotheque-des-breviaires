@@ -138,7 +138,7 @@ function makeCard(book) {
   article.append(heading);
   const information = book.cover ? element('div', 'book-info-text') : article;
   information.append(element('p', 'book-author', book.authors.join(' · ')));
-  if (book.publicationYear !== null) information.append(element('p', 'book-publication', `Première parution connue : ${book.publicationYear}`));
+  if (book.publicationLabel) information.append(element('p', 'book-publication', `${book.publicationYear === null ? 'Datation de l’œuvre' : 'Première parution connue'} : ${book.publicationLabel}`));
   if (book.cover) {
     const coverRow = element('div', 'book-card-info has-cover'); coverRow.append(information);
     appendBookCover(coverRow, book); article.append(coverRow);
@@ -278,10 +278,10 @@ function openBook(id) {
   const title = element('h2', '', book.title); title.id = 'detail-title'; header.append(title);
   const information = book.cover ? element('div', 'book-info-text') : header;
   information.append(element('p', 'detail-authors', book.authors.join(' · ')));
-  if (book.publicationYear !== null) {
-    const publication = element('p', 'detail-publication', 'Première parution connue : ');
-    const year = element('a', '', String(book.publicationYear)); year.href = book.publicationSource;
-    year.target = '_blank'; year.rel = 'noopener noreferrer'; year.setAttribute('aria-label', `Source de l’année de première parution ${book.publicationYear} (nouvel onglet)`);
+  if (book.publicationLabel) {
+    const publication = element('p', 'detail-publication', book.publicationYear === null ? 'Datation de l’œuvre : ' : 'Première parution connue : ');
+    const year = element('a', '', book.publicationLabel); year.href = book.publicationSource;
+    year.target = '_blank'; year.rel = 'noopener noreferrer'; year.setAttribute('aria-label', `Source de la première parution ${book.publicationLabel} (nouvel onglet)`);
     publication.append(year); information.append(publication);
   }
   if (book.awards.length) information.append(awardBadge());

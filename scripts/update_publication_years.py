@@ -119,6 +119,11 @@ def update(catalogue, source, output, cache):
                 if not isinstance(entry.get('year'), int) or not 1450 <= entry['year'] <= today.year or not str(entry.get('source', '')).startswith('https://'):
                     raise ValueError('Complément bibliographique invalide : ' + row['_id'])
                 books[row['_id']] = entry
+    period_path = Path(__file__).with_name('publication-period-overrides.json')
+    if period_path.exists():
+        periods = json.loads(period_path.read_text())
+        data['periods'] = {row['_id']: periods[row['_id']] for row in rows
+                           if row['_id'] in periods and all(periods[row['_id']].get(key) == row.get(key) for key in ['isbn', 'title', 'author_details'])}
     output.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({'books_with_year': len(books), 'books_without_year': len(rows) - len(books), 'errors': errors}, ensure_ascii=False), flush=True)
 

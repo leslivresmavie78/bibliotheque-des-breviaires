@@ -15,6 +15,9 @@ const coverResearch = fs.readdirSync(new URL('.', import.meta.url))
   .map(name => JSON.parse(fs.readFileSync(new URL(`./${name}`, import.meta.url), 'utf8')));
 const researchedCovers = coverResearch.flatMap(research => research.books);
 const recoveredCount = JSON.parse(fs.readFileSync(new URL('./cover-archives.json', import.meta.url), 'utf8')).recovered_books;
+const coverRecoveries = fs.readdirSync(new URL('.', import.meta.url))
+  .filter(name => /^cover-recovery-\d{4}-\d{2}-\d{2}\.json$/.test(name))
+  .flatMap(name => JSON.parse(fs.readFileSync(new URL(`./${name}`, import.meta.url), 'utf8')).books);
 
 test('Les couvertures récupérées et recherchées restent liées aux bonnes fiches et aux bons tomes', () => {
   const publications = JSON.parse(fs.readFileSync(new URL('../dist/publication-years.json', import.meta.url), 'utf8'));
@@ -27,7 +30,7 @@ test('Les couvertures récupérées et recherchées restent liées aux bonnes fi
   assert.equal(Object.keys(covers.books).length, 4 + recoveredCount + researchedCount - retired.length);
   assert.equal(illustrated.filter(book => book.cover).length, 4 + recoveredCount + researchedCount - retired.length);
   assert.equal(illustrated.filter(book => book.cover?.source_type === 'bookcatalogue').length, recoveredCount - retiredRecovered.length);
-  assert.equal(illustrated.filter(book => book.cover?.source_type === 'bookcatalogue' && book.cover.width >= book.cover.height).length, 28 - retiredRecovered.filter(entry => entry.width >= entry.height).length);
+  assert.equal(illustrated.filter(book => book.cover?.source_type === 'bookcatalogue' && book.cover.width >= book.cover.height).length, 28 + coverRecoveries.filter(entry => entry.width >= entry.height).length - retiredRecovered.filter(entry => entry.width >= entry.height).length);
   for (const [id, entry] of Object.entries(covers.books)) {
     const row = rows.find(row => row._id === id);
     assert.ok(row);
@@ -41,7 +44,7 @@ test('Les couvertures récupérées et recherchées restent liées aux bonnes fi
       assert.match(entry.src, new RegExp(`^book-covers/${entry.sha256}\\.(jpg|png|webp)$`));
       assert.equal(entry.series_details, row.series_details);
       if (entry.source_type !== 'bookcatalogue') {
-        assert.ok(['publisher', 'bookseller', 'institution'].includes(entry.source_type));
+        assert.ok(['publisher', 'bookseller', 'institution', 'reader'].includes(entry.source_type));
         assert.equal(new URL(entry.source).protocol, 'https:');
         assert.equal(new URL(entry.image_source).protocol, 'https:');
         assert.ok(researchedCovers.some(researched => researched._id === id && researched.research_year === entry.research_year && researched.sha256 === entry.sha256));
@@ -84,7 +87,7 @@ test('Une couverture ambiguë, mal identifiée ou extérieure au site ne remplac
 test('Les couvertures avec ISBN à dix chiffres ou sans ISBN ne dépendent pas de l’année de parution', () => {
   const data = JSON.parse(fs.readFileSync(new URL('../dist/book-covers.json', import.meta.url), 'utf8'));
   const unusual = Object.entries(data.books).filter(([, entry]) => entry.source_type === 'bookcatalogue' && !/^\d{13}$/.test(entry.isbn));
-  assert.equal(unusual.length, 23);
+  assert.equal(unusual.length, 23 + coverRecoveries.filter(entry => !/^\d{13}$/.test(entry.isbn)).length);
   for (const [id, entry] of unusual) {
     const row = rows.find(row => row._id === id);
     assert.equal(coverFor(row, null, data), entry);
@@ -123,7 +126,7 @@ test('Chaque lot annuel conserve ses sources et refuse les identités incomplèt
   for (const batch of coverResearch) {
     assert.equal(batch.added_books, batch.books.length);
     for (const entry of batch.deferred) {
-      if (data.books[entry._id]) assert.ok(coverResearch.some(later => later !== batch && later.books.some(added => added._id === entry._id)));
+      if (data.books[entry._id]) assert.ok(coverResearch.some(later => later !== batch && later.books.some(added => added._id === entry._id)) || coverRecoveries.some(added => added._id === entry._id));
     }
   }
 });
@@ -234,6 +237,24 @@ test('Les années publiées ont une source et correspondent encore exactement au
   assert.equal(dated.find(book => book.id === '3152').publicationYear, 2024);
   assert.equal(dated.find(book => book.id === '3523').publicationYear, 2026);
   assert.equal(dated.find(book => book.id === '1106').publicationYear, 1986);
+});
+
+test('Les datations anciennes conservent leur incertitude et leur identité', () => {
+  const data = JSON.parse(fs.readFileSync(new URL('../dist/publication-years.json', import.meta.url), 'utf8'));
+  const dated = prepareBooks(rows, data);
+  for (const id of ['3534', '3315']) {
+    const row = rows.find(row => row._id === id), book = dated.find(book => book.id === id), entry = data.periods[id];
+    assert.equal(publicationFor(row, data), entry);
+    assert.equal(book.publicationYear, null);
+    assert.equal(book.publicationLabel, entry.period_label);
+    assert.equal(filterBooks([book], { ...state, year: 'unknown' }, new Set()).length, 0);
+    for (const change of [{ title: 'Autre œuvre' }, { isbn: 'autre' }, { author_details: 'Autre auteur' }]) assert.equal(publicationFor({ ...row, ...change }, data), null);
+    for (const change of [{ year_range: [1181, 1177] }, { year_range: ['1177', 1181] }, { period_label: '' }, { source: 'javascript:alert(1)' }, { year: 1970 }]) {
+      assert.equal(publicationFor(row, { periods: { [id]: { ...entry, ...change } } }), null);
+    }
+  }
+  assert.equal(dated.find(book => book.id === '3534').publicationLabel, 'vers 1177–1181');
+  assert.equal(dated.find(book => book.id === '3315').publicationLabel, 'VIIIe siècle av. J.-C.');
 });
 
 test('Le CSV gère les virgules, guillemets, CRLF et champs multilignes', () => {
