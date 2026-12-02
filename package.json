@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "build:covers": "python3 scripts/build_covers.py",
-    "test": "python3 scripts/build_covers.py && node --test scripts/catalogue.test.mjs",
+    "test": "python3 scripts/build_covers.py && node --test scripts/catalogue.test.mjs && python3 scripts/test_catalogue_quality.py",
     "test:covers": "python3 scripts/test_build_covers.py",
-    "test:import": "python3 scripts/test_import_catalogue.py"
+    "test:import": "python3 scripts/test_import_catalogue.py",
+    "test:quality": "python3 scripts/test_catalogue_quality.py"
   }
 }
