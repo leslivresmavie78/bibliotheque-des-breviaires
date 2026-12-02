@@ -1,6 +1,49 @@
 {
   "publications": [
     {
+      "id": "selection-noel-2026-12-01",
+      "type": "theme",
+      "label": "Sélection de Noël",
+      "title": "🎄📚 1er DÉCEMBRE : ON SORT LES LIVRES DE NOËL !",
+      "summary": "De la magie, des lutins, des fantômes et même un Père Noël assassiné…",
+      "starts_at": "2026-12-01T00:00:00+01:00",
+      "ends_at": "2026-12-04T00:00:00+01:00",
+      "period": "Sélection du 1er décembre 2026",
+      "body": "Et voilà décembre ! On déclare officiellement ouverte la saison des lectures de Noël !\n\nAu programme : de la magie, des lutins, des fantômes et même un Père Noël assassiné… Il en faut pour tous les goûts !\n\n🎅 UNE SECONDE AVANT NOËL — Romain Sardou\nEn 1851, Harold, un jeune orphelin ramoneur, découvre un monde peuplé de lutins et de rennes volants. Et si on découvrait enfin comment est né le Père Noël ?\n👉 https://booknode.com/une_seconde_avant_noel_014590\n\n👻 CHANT DE NOËL — Charles Dickens\nScrooge déteste Noël. Trois fantômes vont tenter de lui faire changer d'avis. Un grand classique qui traverse les générations !\n👉 https://booknode.com/un_chant_de_noel_050\n\n🔎 L'ASSASSINAT DU PÈRE NOËL — Pierre Véry\nDes diamants disparaissent, le Père Noël est assassiné… Pour ceux qui préfèrent les enquêtes policières aux romances sous le sapin !\n👉 https://booknode.com/lassassinat_du_pere_noel_034587\n\n🎄 NOËL CHEZ LES SCHTROUMPFS — Peyo\nParce qu'il n'y a pas d'âge pour schtroumpfer Noël !\n👉 https://booknode.com/lunivers_des_schtroumpfs_tome_2_noel_chez_les_schtroumpfs_0668352\n\n🎁 LES MONSIEUR MADAME ET LE MARCHÉ DE NOËL — Roger Hargreaves\nUne petite histoire à partager avec les plus jeunes pour les aider à patienter jusqu'au grand jour.\n👉 https://booknode.com/les_monsieur_madame_et_le_marche_de_noel_03155225\n\nAlors, sortez les plaids, préparez le chocolat chaud… Pour les livres, on s'en occupe !\n\nÀ samedi, de 10 h à 12 h ! 🎄",
+      "books": [
+        {
+          "id": "206",
+          "title": "Une seconde avant Noël",
+          "author": "Romain Sardou",
+          "booknode": "https://booknode.com/une_seconde_avant_noel_014590"
+        },
+        {
+          "id": "2556",
+          "title": "Chant de Noël",
+          "author": "Charles Dickens",
+          "booknode": "https://booknode.com/un_chant_de_noel_050"
+        },
+        {
+          "id": "2657",
+          "title": "L’Assassinat du père Noël",
+          "author": "Pierre Véry",
+          "booknode": "https://booknode.com/lassassinat_du_pere_noel_034587"
+        },
+        {
+          "id": "3305",
+          "title": "Noël chez les Schtroumpfs",
+          "author": "Peyo",
+          "booknode": "https://booknode.com/lunivers_des_schtroumpfs_tome_2_noel_chez_les_schtroumpfs_0668352"
+        },
+        {
+          "id": "2160",
+          "title": "Les Monsieur Madame et le marché de Noël",
+          "author": "Roger Hargreaves",
+          "booknode": "https://booknode.com/les_monsieur_madame_et_le_marche_de_noel_03155225"
+        }
+      ]
+    },
+    {
       "id": "radio-rve-aslb-bibliotheque-2026-11-30",
       "type": "vie",
       "title": "📻 ON PARLE DE NOUS SUR RADIO RVE !",
