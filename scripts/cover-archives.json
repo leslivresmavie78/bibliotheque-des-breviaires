@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recovered_books": 1447,
-  "unique_images": 2209,
+  "unique_images": 2212,
   "archives": [
     {
       "file": "book-covers-01.zip",
@@ -11555,6 +11555,35 @@
           "file": "book-covers-15-001.part",
           "bytes": 302375,
           "sha256": "c67c775ea3a8d9b8750db31ef88765d9797cd1f4fdcfb383dc5c045441368aa0"
+        }
+      ]
+    },
+    {
+      "file": "book-covers-16.zip",
+      "bytes": 167467,
+      "sha256": "7e40d58c72ee6fcb99565b98ff3eea0f8c8cdec6738398f72f5bd850b59961ca",
+      "images": {
+        "f0420fe689df705887b71914164c35345faa5d3e18fe554f028aa6f2dc528092.jpg": {
+          "bytes": 55566,
+          "width": 400,
+          "height": 646
+        },
+        "7d2bd8648615904f3a556c90d6a1b85d386c0648d20af8d51d7117fcd435ee9d.jpg": {
+          "bytes": 80697,
+          "width": 400,
+          "height": 655
+        },
+        "deb8a5c8c728f3afd37e105d1f52b66540fde14bbb8ad528fd3a72113cf73940.jpg": {
+          "bytes": 34979,
+          "width": 500,
+          "height": 623
+        }
+      },
+      "parts": [
+        {
+          "file": "book-covers-16-001.part",
+          "bytes": 167467,
+          "sha256": "7e40d58c72ee6fcb99565b98ff3eea0f8c8cdec6738398f72f5bd850b59961ca"
         }
       ]
     }
