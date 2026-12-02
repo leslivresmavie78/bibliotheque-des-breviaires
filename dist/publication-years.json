@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-30",
+  "checked_on": "2026-12-02",
   "description": "Première année connue de l’œuvre, langue originale comprise. Rapprochement exact ISBN, titre et auteur. Les ambiguïtés, dates anciennes et grands écarts non revus restent sans année ; les compléments éditoriaux sont prioritaires.",
   "books": {
     "3": {
@@ -487,7 +487,7 @@
     },
     "237": {
       "isbn": "9782081219113",
-      "title": "Inch’ Allah",
+      "title": "Le cri des pierres",
       "author_details": "Sinoué, Gilbert",
       "year": 2010,
       "source": "https://openlibrary.org/works/OL22416645W"
@@ -2965,14 +2965,14 @@
     },
     "1293": {
       "isbn": "9782845631977",
-      "title": "Orfenor",
+      "title": "Natalène",
       "author_details": "Marc, Myrielle",
       "year": 2004,
       "source": "https://openlibrary.org/works/OL24694978W"
     },
     "1294": {
       "isbn": "9782845631984",
-      "title": "Orfenor",
+      "title": "Tristan",
       "author_details": "Marc, Myrielle",
       "year": 2004,
       "source": "https://openlibrary.org/works/OL24694978W"
@@ -3343,7 +3343,7 @@
     },
     "1426": {
       "isbn": "9782845630079",
-      "title": "Bleu blanc rouge",
+      "title": "Sarah",
       "author_details": "Gallo, Max",
       "year": 2000,
       "source": "https://openlibrary.org/works/OL701902W"
@@ -3714,10 +3714,12 @@
     },
     "1555": {
       "isbn": "9782213623627",
-      "title": "Bahamas",
+      "title": "Retour à Soledad",
       "author_details": "Denuzière, Maurice",
-      "year": 2003,
-      "source": "https://openlibrary.org/works/OL604809W"
+      "year": 2005,
+      "source": "https://www.fayard.fr/livre/bahamas-tome-2-9782213623627/",
+      "checked_on": "2026-12-02",
+      "evidence": "Première édition française originale Fayard recoupée avec les éditions BnF. La date de l’exemplaire conservé reste distincte."
     },
     "1557": {
       "isbn": "9782259184694",
@@ -8142,6 +8144,24 @@
       "author_details": "Sauvageot, Marcelle",
       "year": 1933,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb313043971"
+    },
+    "1556": {
+      "isbn": "9782213614755",
+      "title": "Le pont de Buena Vista",
+      "author_details": "Denuzière, Maurice",
+      "year": 2003,
+      "source": "https://www.fayard.fr/livre/bahamas-tome-1-9782213614755/",
+      "checked_on": "2026-12-02",
+      "evidence": "Première édition française originale Fayard recoupée avec les éditions BnF. La date de l’exemplaire conservé reste distincte."
+    },
+    "1554": {
+      "isbn": "9782253124061",
+      "title": "Un Paradis Perdu",
+      "author_details": "Denuzière, Maurice",
+      "year": 2007,
+      "source": "https://www.fayard.fr/livre/bahamas-tome-3-9782213623764/",
+      "checked_on": "2026-12-02",
+      "evidence": "Première édition française originale Fayard recoupée avec les éditions BnF. La date de l’exemplaire conservé reste distincte."
     }
   }
 }
