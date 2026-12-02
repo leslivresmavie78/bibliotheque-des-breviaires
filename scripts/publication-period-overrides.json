@@ -1,0 +1,28 @@
+{
+  "3534": {
+    "isbn": "9782080722942",
+    "title": "Lancelot ou Le chevalier de la charrette",
+    "author_details": "de Troyes, Chrétien",
+    "period_label": "vers 1177–1181",
+    "year_range": [
+      1177,
+      1181
+    ],
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb12033486f",
+    "checked_on": "2026-12-02",
+    "evidence": "Notice d’autorité BnF du Chevalier de la charrette : écrit vers 1177-1181, achevé par Godefroy de Lagny. Datation de composition, non date de l’édition de 2006."
+  },
+  "3315": {
+    "isbn": "9782211041225",
+    "title": "L’Odyssée",
+    "author_details": "Homère,",
+    "period_label": "VIIIe siècle av. J.-C.",
+    "year_range": [
+      -800,
+      -701
+    ],
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb40197064f",
+    "checked_on": "2026-12-02",
+    "evidence": "Notice BnF : l’Odyssée est un poème attribué à Homère daté du VIIIe siècle avant J.-C. Pas d’année ponctuelle inventée."
+  }
+}
