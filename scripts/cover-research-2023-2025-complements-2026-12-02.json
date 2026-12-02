@@ -1,0 +1,66 @@
+{
+  "checked_on": "2026-12-02",
+  "added_books": 3,
+  "books": [
+    {
+      "_id": "3466",
+      "isbn": "9782824629421",
+      "title": "La Femme de ménage se marie",
+      "author_details": "McFadden, Freida",
+      "series_details": "La Femme de ménage (2.5)",
+      "src": "book-covers/f0420fe689df705887b71914164c35345faa5d3e18fe554f028aa6f2dc528092.jpg",
+      "width": 400,
+      "height": 646,
+      "sha256": "f0420fe689df705887b71914164c35345faa5d3e18fe554f028aa6f2dc528092",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a21344902/La-Femme-De-Menage-La-femme-de-menage-se-marie-Freida-McFadden",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/77/f1/1d/18739575/1507-1/tsp20260728082808/La-femme-de-menage-se-marie.jpg",
+      "cover_isbn": "9782824629421",
+      "alternate_edition": false,
+      "research_year": 2025,
+      "checked_on": "2026-12-02"
+    },
+    {
+      "_id": "3476",
+      "isbn": "9782755663792",
+      "title": "Une fois trois",
+      "author_details": "Auclair, Axelle",
+      "series_details": "Une fois trois (1)",
+      "src": "book-covers/7d2bd8648615904f3a556c90d6a1b85d386c0648d20af8d51d7117fcd435ee9d.jpg",
+      "width": 400,
+      "height": 655,
+      "sha256": "7d2bd8648615904f3a556c90d6a1b85d386c0648d20af8d51d7117fcd435ee9d",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a17402028/Une-fois-trois-Tome-01-Une-fois-trois-Axelle-Auclair",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/54/12/e1/14750292/1507-1/tsp20260323073347/Une-fois-trois-T01.jpg",
+      "cover_isbn": "9782755663792",
+      "alternate_edition": false,
+      "research_year": 2023,
+      "checked_on": "2026-12-02"
+    },
+    {
+      "_id": "3477",
+      "isbn": "9782262086954",
+      "title": "Simone Veil - Les combats d’une immortelle",
+      "author_details": "Vernet, Laurène",
+      "series_details": "",
+      "src": "book-covers/deb8a5c8c728f3afd37e105d1f52b66540fde14bbb8ad528fd3a72113cf73940.jpg",
+      "width": 500,
+      "height": 623,
+      "sha256": "deb8a5c8c728f3afd37e105d1f52b66540fde14bbb8ad528fd3a72113cf73940",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a18294354/Laurene-Vernet-Simone-Veil-Les-combats-d-une-immortelle",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/f9/2a/ef/15674105/1507-1/tsp20261014074821/Simone-Veil-Les-combats-d-une-immortelle.jpg",
+      "cover_isbn": "9782262086954",
+      "alternate_edition": false,
+      "research_year": 2023,
+      "checked_on": "2026-12-02"
+    }
+  ],
+  "deferred": [],
+  "added_by_research_year": {
+    "2025": 1,
+    "2023": 2
+  },
+  "scope": "Couvertures manquantes d’éditions de 2023 et 2025, ISBN exacts, titres, auteurs et tomes contrôlés ; inspection visuelle des trois images."
+}
