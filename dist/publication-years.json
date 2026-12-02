@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-02",
-  "description": "Première année connue de l’œuvre, langue originale comprise. Rapprochement exact ISBN, titre et auteur. Les ambiguïtés, dates anciennes et grands écarts non revus restent sans année ; les compléments éditoriaux sont prioritaires.",
+  "description": "Première année connue de l’œuvre, langue originale comprise. Rapprochement exact ISBN, titre et auteur. Les ambiguïtés, dates anciennes et grands écarts non revus restent sans année ; les compléments éditoriaux sont prioritaires. Les datations anciennes exprimées par une période restent distinctes des années exactes.",
   "books": {
     "3": {
       "isbn": "9782264035165",
@@ -6092,7 +6092,9 @@
       "title": "Au temps de Napoléon 1795-1815",
       "author_details": "Miquel, Pierre|Plantain, Paul-Henry",
       "year": 1979,
-      "source": "https://openlibrary.org/works/OL525113W"
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgReneGoscinny/index.php?id=166&lvl=indexint_see",
+      "checked_on": "2026-12-02",
+      "evidence": "Même œuvre de Miquel/Plantain/Poirier que la fiche 3398, attestée chez Hachette en 1979 ; exemplaires et identifiants conservés séparément."
     },
     "3394": {
       "isbn": "9782010000928",
@@ -8306,6 +8308,907 @@
       "source": "https://catalogue.bnf.fr/ark:/12148/cb474378192",
       "checked_on": "2026-12-02",
       "evidence": "Biographie originale française de Laurène Vernet : édition Perrin avec dépôt légal 2023, rapprochée de la sortie du 26 octobre 2023 pour l’ISBN exact."
+    },
+    "3531": {
+      "isbn": "9782012008335",
+      "title": "Ah ouais, d’accord…",
+      "author_details": "Zep, |Anguerrand, Shirley",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb390991943",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3527": {
+      "isbn": "9782221216149",
+      "title": "Malgré nous…",
+      "author_details": "Norton, Claire",
+      "year": 2019,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb457016964",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3524": {
+      "isbn": "9782253100799",
+      "title": "Chère Mamie",
+      "author_details": "Grimaldi, Virginie",
+      "year": 2018,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb45611064w",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3513": {
+      "isbn": "9791090962149",
+      "title": "Les wonderwomen aussi mettent une culotte gainante",
+      "author_details": "Mathou,",
+      "year": 2016,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb45034295t",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3507": {
+      "isbn": "9782253074328",
+      "title": "La Chambre des merveilles",
+      "author_details": "Sandrel, Julien",
+      "year": 2018,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb45468780f",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3496": {
+      "isbn": "9782211348355",
+      "title": "Dans le ventre de Cornebidouille",
+      "author_details": "Bertrand, Pierre|Bonniol, Magali",
+      "year": 2026,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb48757030f",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3493": {
+      "isbn": "",
+      "title": "Villa Taylor",
+      "author_details": "Canesi, Michel|Rahmani, Jamil",
+      "year": 2017,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb45286998n",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3482": {
+      "isbn": "9782298134421",
+      "title": "En ton âme et conscience",
+      "author_details": "Norton, Claire",
+      "year": 2015,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb44321836d",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3476": {
+      "isbn": "9782755663792",
+      "title": "Une fois trois",
+      "author_details": "Auclair, Axelle",
+      "year": 2022,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb47061071f",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3474": {
+      "isbn": "9782709659567",
+      "title": "Danser au bord de l’abîme",
+      "author_details": "Delacourt, Grégoire",
+      "year": 2017,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb452469050",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3451": {
+      "isbn": "9791026905585",
+      "title": "Code 612 : qui a tué le Petit Prince ?",
+      "author_details": "Bussi, Michel",
+      "year": 2021,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb469411215",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3440": {
+      "isbn": "9782013982252",
+      "title": "Champion de foot",
+      "author_details": "Matter, Philippe",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb367058731",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3412": {
+      "isbn": "9782344009963",
+      "title": "La cabane",
+      "author_details": "Neel, Julien",
+      "year": 2016,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb451403736",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3408": {
+      "isbn": "9782010090752",
+      "title": "Aux premiers siècles de l’Islam",
+      "author_details": "Moktefi, Mokhtar",
+      "year": 1985,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34872951m",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3407": {
+      "isbn": "9782010009273",
+      "title": "Au temps des chevaliers et des châteaux forts, 1250-1350",
+      "author_details": "Miquel, Pierre",
+      "year": 1976,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb347002449",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3405": {
+      "isbn": "2010045114",
+      "title": "Au temps de la conquête de l’Ouest",
+      "author_details": "Rieupeyrout, Jean-Louis|Plantain, Paul-Henry",
+      "year": 1979,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34659244b",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3402": {
+      "isbn": "9782010194283",
+      "title": "Histoire des Français",
+      "author_details": "Miquel, Pierre",
+      "year": 1983,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb348729492",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3401": {
+      "isbn": "9782010047503",
+      "title": "À l’abri des châteaux du Moyen Âge",
+      "author_details": "Brochard, Philippe",
+      "year": 1980,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34663651g",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3400": {
+      "isbn": "9782010200632",
+      "title": "Au temps de la seconde guerre mondiale",
+      "author_details": "Miquel, Pierre",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb350459984",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3396": {
+      "isbn": "9782010060953",
+      "title": "Napoléon",
+      "author_details": "Drouet, Augustin",
+      "year": 1980,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34717246w",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3395": {
+      "isbn": "9782070612352",
+      "title": "À Pompéi sous l’Empire romain : Flavia, Pompéi, an 79",
+      "author_details": "Mirza, Sandrine|Ronzon, Antoine|Desplanche, Vincent",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41064270j",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3393": {
+      "isbn": "9782010172496",
+      "title": "Au temps de la Grèce ancienne",
+      "author_details": "Miquel, Pierre",
+      "year": 1981,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb347270812",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3392": {
+      "isbn": "9782010027857",
+      "title": "Au temps des premières automobiles... 1900",
+      "author_details": "Miquel, Pierre|Plantain, Paul-Henry",
+      "year": 1977,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34589219k",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3390": {
+      "isbn": "9782010172502",
+      "title": "Au temps des Mayas, des Aztèques et des Incas",
+      "author_details": "Nougier, Louis-René",
+      "year": 1981,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34727080q",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3388": {
+      "isbn": "9782010157998",
+      "title": "Au temps des Indiens d’Amérique : à l’époque de la conquête",
+      "author_details": "Jacquin, Philippe",
+      "year": 1990,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35288011n",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3381": {
+      "isbn": "9782846070683",
+      "title": "Les trouillards",
+      "author_details": "Doinet, Mymi",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb376850189",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3380": {
+      "isbn": "9782244424095",
+      "title": "Je lis avec les animaux de la forêt",
+      "author_details": "Barbetti, Yvette",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb357936355",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3377": {
+      "isbn": "9782848012070",
+      "title": "D’où vient l’eau du robinet ?",
+      "author_details": "Harel, Karine",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40971111n",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3375": {
+      "isbn": "9782747012812",
+      "title": "Les secrets de l’eau",
+      "author_details": "Chanut, Emmanuel",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39172309n",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3374": {
+      "isbn": "9782070616596",
+      "title": "L’eau",
+      "author_details": "Valat, Pierre-Marie",
+      "year": 1990,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35361701b",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3370": {
+      "isbn": "9782070395262",
+      "title": "Le livre de tous les Français",
+      "author_details": "Tissot, Olivier de",
+      "year": 1985,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34839906n",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3369": {
+      "isbn": "9782070395316",
+      "title": "Le livre des costumes : La mode à travers les siècles",
+      "author_details": "Besson, Jean-Louis",
+      "year": 1986,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34901444f",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3368": {
+      "isbn": "9782070397532",
+      "title": "Comment vivaient les Romains",
+      "author_details": "Moatti, Claudia|Bombarde, Odile",
+      "year": 1986,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34880724w",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3367": {
+      "isbn": "9782092047859",
+      "title": "Histoire des rois de France",
+      "author_details": "Thibaut, Danièle",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34958055q",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3365": {
+      "isbn": "2827000059",
+      "title": "L’origine de l’homme",
+      "author_details": "Biberson, Pierre",
+      "year": 1975,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34571021f",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3363": {
+      "isbn": "2724241568",
+      "title": "La Révolution française",
+      "author_details": "Du Bouchet, Paule",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35002383w",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3357": {
+      "isbn": "9782070558773",
+      "title": "La vie quotidienne au Moyen Âge",
+      "author_details": "Joly, Dominique",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39239669c",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3354": {
+      "isbn": "9782218025686",
+      "title": "Histoire de France",
+      "author_details": "Restellini, Patrick|Yannakakis, Ilios",
+      "year": 1982,
+      "source": "https://www.documentation.obsarm.info/opac_css/index.php?id=4713&lvl=author_see",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition originale Hatier 1982, auteurs Restellini/Yannakakis et contenu identifiés par la bibliothèque ; réédition numérique FeniXX concordante. La BnF 1990 est une édition remise à jour."
+    },
+    "3353": {
+      "isbn": "9782732462110",
+      "title": "La guerre de 14-18 racontée aux enfants",
+      "author_details": "Godard, Philippe",
+      "year": 2014,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43746170t",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3352": {
+      "isbn": "9782203152250",
+      "title": "Les Indiens",
+      "author_details": "Jacquin, Philippe",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37696354f",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3351": {
+      "isbn": "9782070314096",
+      "title": "L’Arménie à l’épreuve des siècles",
+      "author_details": "Mahé, Annie|Mahé, Jean-Pierre",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39903860z",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3349": {
+      "isbn": "9782745907066",
+      "title": "Pourquoi la guerre ? Les Conflits d’hier et d’aujourd’hui",
+      "author_details": "Bernard, Frédéric",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38978269x",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3348": {
+      "isbn": "9782092770481",
+      "title": "Méga histoire",
+      "author_details": "Dupré, Jean-Paul",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355676355",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3347": {
+      "isbn": "9782732036991",
+      "title": "Les Indiens des plaines d’Amérique",
+      "author_details": "Piquemal, Michel",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb377087968",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3344": {
+      "isbn": "9782215088837",
+      "title": "Au temps des chevaliers",
+      "author_details": "Hublet, Christophe|Beaumont, Emilie|Renout, Florence",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41268732p",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3343": {
+      "isbn": "9782215087373",
+      "title": "Au temps des Gaulois",
+      "author_details": "Hublet, Christophe|Beaumont, Emilie|Grimault, Hélène",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41104612d",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3341": {
+      "isbn": "9782215062264",
+      "title": "L’imagerie des métiers",
+      "author_details": "Beaumont, Emilie|Gaudin, Catherine",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37039500h",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3338": {
+      "isbn": "9782215060628",
+      "title": "L’imagerie des sorcières et des fées",
+      "author_details": "Beaumont, Emilie",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36183223z",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3337": {
+      "isbn": "9782215106494",
+      "title": "L’imagerie de la mer",
+      "author_details": "Beaumont, Emilie|Grimault, Hélène|Guilloret, Marie-Renée",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35706706q",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3335": {
+      "isbn": "2227701218",
+      "title": "60 chansons, 60 musiques et 6 noëls",
+      "author_details": "d’Api, Pomme",
+      "year": 1978,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37749519b",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3333": {
+      "isbn": "2950965806",
+      "title": "Trio désencadré",
+      "author_details": "Fromont, Grégoire",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb358457999",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3332": {
+      "isbn": "9782092503249",
+      "title": "Le cirque",
+      "author_details": "Ciboul, Adèle",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43415639p",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3329": {
+      "isbn": "9782882580047",
+      "title": "Mozart",
+      "author_details": "Lemoine, Georges|Gallaz, Christophe",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb376782787",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3326": {
+      "isbn": "9782800684291",
+      "title": "Vive le cirque !",
+      "author_details": "Walter, Nadine|Vanenis, Marc",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39157860k",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3325": {
+      "isbn": "9782215063407",
+      "title": "L’imagerie du cirque",
+      "author_details": "Redoulès, Stéphanie",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39272168s",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3323": {
+      "isbn": "9782841139439",
+      "title": "Le cirque",
+      "author_details": "Laurendon, Laurence|Laurendon, Gilles",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37116991s",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3322": {
+      "isbn": "9782215031796",
+      "title": "L’Imagerie de la musique",
+      "author_details": "Beaumont, Emilie|Pimont, Marie-Renée",
+      "year": 1996,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36155821s",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3320": {
+      "isbn": "9782070613120",
+      "title": "Les rêves de Petit Cheval",
+      "author_details": "Sauerwein, Leigh|Fronty, Aurélia|Destours, Christine",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43396438h",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3319": {
+      "isbn": "9782092553879",
+      "title": "La musique",
+      "author_details": "Billioud, Jean-Michel",
+      "year": 2015,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb44291286k",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3317": {
+      "isbn": "9782070568321",
+      "title": "La musique des instruments",
+      "author_details": "Fontanel, Béatrice|Harcourt, Claire d'",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355796335",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3313": {
+      "isbn": "OCLC:837991996",
+      "title": "Contes du vieux vieux temps",
+      "author_details": "Pourrat, Henri",
+      "year": 1970,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43441426f",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3312": {
+      "isbn": "2090319259",
+      "title": "La guerre des boutons",
+      "author_details": "Pergaud, Louis",
+      "year": 1912,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb31081280f",
+      "checked_on": "2026-12-02",
+      "evidence": "Édition française la plus ancienne attestée du même ouvrage ; titre, noms complets et, pour les titres génériques, collection et illustrations vérifiés. Les homonymes, traductions et livres distincts ont été écartés."
+    },
+    "3516": {
+      "isbn": "9782253086512",
+      "title": "L’insoumis",
+      "author_details": "Grisham, John",
+      "year": 2015,
+      "source": "https://www.penguinrandomhouse.com/books/241089/rogue-lawyer-by-john-grisham/",
+      "checked_on": "2026-12-02",
+      "evidence": "Rogue Lawyer : édition originale du 20 octobre 2015 ; titre original confirmé par la BnF."
+    },
+    "3515": {
+      "isbn": "9782266143059",
+      "title": "Rupture de contrat",
+      "author_details": "Coben, Harlan",
+      "year": 1995,
+      "source": "https://books.google.com/books/about/Deal_Breaker.html?id=jSJWb01t70MC",
+      "checked_on": "2026-12-02",
+      "evidence": "Deal Breaker, Dell, 1995 ; traduction française de Rupture de contrat confirmée BnF."
+    },
+    "3514": {
+      "isbn": "9782266152679",
+      "title": "Balle de match",
+      "author_details": "Coben, Harlan",
+      "year": 1996,
+      "source": "https://openlibrary.org/books/OL7519598M/Drop_Shot_%28Myron_Bolitar_Mysteries%29",
+      "checked_on": "2026-12-02",
+      "evidence": "Drop Shot, Dell, 1996 ; titre original confirmé BnF."
+    },
+    "3508": {
+      "isbn": "9782226444714",
+      "title": "Cher monstre",
+      "author_details": "Yarlett, Emma",
+      "year": 2019,
+      "source": "https://search.worldcat.org/title/1124727015",
+      "checked_on": "2026-12-02",
+      "evidence": "Beast Feast, Emma Yarlett, Walker Books 2019 ; correspondance du titre original BnF."
+    },
+    "3502": {
+      "isbn": "9782253262350",
+      "title": "La Sœur à la perle",
+      "author_details": "Riley, Lucinda",
+      "year": 2017,
+      "source": "https://lucindariley.co.uk/seven-sisters-series/the-pearl-sister/",
+      "checked_on": "2026-12-02",
+      "evidence": "The Pearl Sister : 2 novembre 2017, site officiel de l’autrice."
+    },
+    "3501": {
+      "isbn": "9782253262381",
+      "title": "La Sœur disparue",
+      "author_details": "Riley, Lucinda",
+      "year": 2021,
+      "source": "https://lucindariley.co.uk/seven-sisters-series/the-story-of-the-missing-sister/",
+      "checked_on": "2026-12-02",
+      "evidence": "The Missing Sister : 27 mai 2021, site officiel de l’autrice."
+    },
+    "3500": {
+      "isbn": "9782253262367",
+      "title": "La Sœur de la Lune",
+      "author_details": "Riley, Lucinda",
+      "year": 2018,
+      "source": "https://lucindariley.co.uk/seven-sisters-series/the-moon-sister/",
+      "checked_on": "2026-12-02",
+      "evidence": "The Moon Sister : 1er novembre 2018, site officiel de l’autrice."
+    },
+    "3495": {
+      "isbn": "9782017234555",
+      "title": "Mon fils est Jeffrey Dahmer : La confession déchirante d’un père face à l’horreur",
+      "author_details": "Dahmer, Lionel",
+      "year": 1994,
+      "source": "https://books.google.com/books/about/A_Father_s_Story.html?id=Ivp2QgAACAAJ",
+      "checked_on": "2026-12-02",
+      "evidence": "A Father’s Story, William Morrow, 1994 ; correspondance du titre BnF."
+    },
+    "3494": {
+      "isbn": "2070445313",
+      "title": "Gatsby le magnifique",
+      "author_details": "Fitzgerald, Francis Scott",
+      "year": 1925,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb119466792",
+      "checked_on": "2026-12-02",
+      "evidence": "Autorité de l’œuvre The Great Gatsby, 1925."
+    },
+    "3489": {
+      "isbn": "9782070438037",
+      "title": "Au pied du sapin",
+      "author_details": "Pirandello, Luigi|Andersen, Hans Christian|Maupassant, Guy de|Kessel, Joseph|Daudet, Alphonse|Gautier, Théophile|Giono, Jean|Dostoïevski, Fedor Mikhailovitch|Dickens, Charles|Balzac, Honoré de|Tournier, Michel|Allais, Alphonse",
+      "year": 2010,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb42315734x",
+      "checked_on": "2026-12-02",
+      "evidence": "Première édition attestée de cette anthologie Gallimard, non les dates des nouvelles qui la composent."
+    },
+    "3488": {
+      "isbn": "9782264069962",
+      "title": "Les vies de papier",
+      "author_details": "Alameddine, Rabih",
+      "year": 2014,
+      "source": "https://groveatlantic.com/book/an-unnecessary-woman/",
+      "checked_on": "2026-12-02",
+      "evidence": "An Unnecessary Woman, Grove Hardcover, 4 février 2014."
+    },
+    "3486": {
+      "isbn": "9782811210946",
+      "title": "Farlander",
+      "author_details": "Buchanan, Col",
+      "year": 2010,
+      "source": "https://static.macmillan.com/static/tor/files/AuthorVoicesVol3.pdf",
+      "checked_on": "2026-12-02",
+      "evidence": "Extrait officiel Tor/Macmillan : copyright 2010 ; première édition britannique Tor 2010 corroborée. Ne pas confondre avec l’édition américaine de 2011."
+    },
+    "3484": {
+      "isbn": "9782253092704",
+      "title": "Un cri sous la glace",
+      "author_details": "Grebe, Camilla",
+      "year": 2015,
+      "source": "https://www.goodreads.com/book/show/50798194-un-cri-sous-la-glace",
+      "checked_on": "2026-12-02",
+      "evidence": "Titre original suédois Älskaren från huvudkontoret, première publication 20 août 2015 ; biographie éditoriale française concordante."
+    },
+    "3483": {
+      "isbn": "9782266262309",
+      "title": "À toute épreuve",
+      "author_details": "Coben, Harlan",
+      "year": 2014,
+      "source": "https://www.penguinrandomhouse.com/books/308926/found-by-harlan-coben/9780698139411/",
+      "checked_on": "2026-12-02",
+      "evidence": "Found : 9 septembre 2014 ; correspondance de la traduction BnF."
+    },
+    "3473": {
+      "isbn": "9782221125489",
+      "title": "La confession",
+      "author_details": "Grisham, John",
+      "year": 2010,
+      "source": "https://www.penguinrandomhouse.com/books/72186/the-confession-by-john-grisham/",
+      "checked_on": "2026-12-02",
+      "evidence": "The Confession : 26 octobre 2010."
+    },
+    "3472": {
+      "isbn": "9782258195219",
+      "title": "La Mémoire de l’eau",
+      "author_details": "Cowley Heller, Miranda",
+      "year": 2021,
+      "source": "https://catalog.slcpl.org/search/title.aspx?cn=915110&pos=1",
+      "checked_on": "2026-12-02",
+      "evidence": "The Paper Palace, Riverhead Books, 2021, copyright 2021 ; traduction BnF."
+    },
+    "3459": {
+      "isbn": "9782253157113",
+      "title": "Les anonymes",
+      "author_details": "Ellory, Roger Jon",
+      "year": 2008,
+      "source": "https://books.google.com/books?id=t8MLAQAAMAAJ",
+      "checked_on": "2026-12-02",
+      "evidence": "A Simple Act of Violence, Orion, 2008 ; traduction BnF."
+    },
+    "3450": {
+      "isbn": "9782226157355",
+      "title": "L’attente et la perte du bébé à naître",
+      "author_details": "Garel, Micheline|Legrand, Hélène",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35849614s",
+      "checked_on": "2026-12-02",
+      "evidence": "Première édition sous le titre Une fausse couche et après ?, 1995 ; BnF de l’édition 2005 indique explicitement l’ancien titre."
+    },
+    "3445": {
+      "isbn": "9782362316784",
+      "title": "The Corpse Queen",
+      "author_details": "Herrman, Heather M.",
+      "year": 2021,
+      "source": "https://www.penguinrandomhouse.com/books/617306/the-corpse-queen-by-heather-m-herrman/9781984816719/",
+      "checked_on": "2026-12-02",
+      "evidence": "The Corpse Queen, publication originale du 14 septembre 2021."
+    },
+    "3330": {
+      "isbn": "9782882580504",
+      "title": "Schubert",
+      "author_details": "Salem, Gemma",
+      "year": 1994,
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgAnatoleFrance/index.php?id=8298&lvl=notice_display",
+      "checked_on": "2026-12-02",
+      "evidence": "Schubert, Gemma Salem et Jean-Marc Locatelli, La Joie de lire 1994 ; ne pas confondre avec Franz Schubert illustré par Sempé en 2014."
+    },
+    "3328": {
+      "isbn": "9782070527373",
+      "title": "J’observe le cirque",
+      "author_details": "Delafosse, Claude",
+      "year": 1999,
+      "source": "https://www.cercle-enseignement.com/Ouvrages/Gallimard-Jeunesse/Mes-premieres-decouvertes2/Lampe-magique/Le-cirque",
+      "checked_on": "2026-12-02",
+      "evidence": "L’éditeur précise que l’ouvrage est initialement paru en 1999 sous J’observe le cirque ; la BnF 2004 décrit une réimpression."
+    },
+    "3382": {
+      "isbn": "9782745965059",
+      "title": "Copain des bois",
+      "author_details": "Kayser, Renée|Scheidhauer-Fradin, Natacha",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb361482836",
+      "checked_on": "2026-12-02",
+      "evidence": "Copain des bois de Renée Kayser, Milan 1987. Les notices suivantes signalent de nouvelles éditions et présentations ; la date ne désigne pas la révision 2013."
+    },
+    "3478": {
+      "isbn": "9782290018385",
+      "title": "Voyage au-delà de mon cerveau",
+      "author_details": "Taylor, Jill Bolte",
+      "year": 2006,
+      "source": "https://www.publishersweekly.com/pw/by-topic/industry-news/book-deals/article/3710-viking-wins-self-published-stroke-memoir.html",
+      "checked_on": "2026-12-02",
+      "evidence": "Article professionnel annonçant la reprise Viking de My Stroke of Insight, précédemment autoédité chez Lulu en 2006."
+    },
+    "3528": {
+      "isbn": "9782011801531",
+      "title": "Le Noël de Peppa",
+      "author_details": "Jeunesse, Hachette",
+      "year": 2015,
+      "source": "https://obnb.uk/p17469135-peppas-christmas",
+      "checked_on": "2026-12-02",
+      "evidence": "Peppa’s Christmas, Ladybird 2015, bibliographie nationale britannique ; titre original confirmé dans la notice BnF française 2016."
+    },
+    "3511": {
+      "isbn": "9782266317672",
+      "title": "Lettre à ce prof qui a changé ma vie",
+      "author_details": "Malik, Abd al|Afanoukoe, Aline|Algoud, Albert|F., Anouk|Attal, Jérôme|Berling, Charles|Beuglet, Nicolas|Blandinières, Sophie|Bondoux, Anne-Laure|Bourdin, Françoise|Cali, |Darrieussecq, Marie|Diallo, Rokhaya|Frain, Irène|Giordano, Raphaelle|Guay de Bellissen, Héloïse|Giuliano, Serena|Jauffret, Marius|Jul, |Laurent, Caroline|Lévy, Marc|Lœvenbruck, Henri|Malzieu, Mathias|Martin-Lugand, Agnès|Mathieu, Nicolas|Midal, Fabrice|Minier, Bernard|Montaigu, Thibault de|Plantu, |Schovanec, Josef|Slocombe, Romain|Rosnay, Tatiana de|Pascal, Camille|Taubira, Christiane|Testud, Sylvie|Thilliez, Franck|Torreton, Philippe|Vidal, Séverine|Weber, Jacques|Werber, Bernard",
+      "year": 2020,
+      "source": "https://books.google.com/books/about/Lettre_%C3%A0_ce_prof_qui_a_chang%C3%A9_ma_vie.html?id=vsUbzgEACAAJ",
+      "checked_on": "2026-12-02",
+      "evidence": "Recueil collectif Enseigner la liberté, Robert Laffont/Pocket 2020, même ISBN 9782266317672 ; hommage préparé après la mort de Samuel Paty en octobre 2020."
+    },
+    "3479": {
+      "isbn": "9782280366199",
+      "title": "L’amour en danger - Un troublant équipier - L’innocence d’une fugitive (VMP)",
+      "author_details": "Douglas, Charlotte|Cowan, Debra|Sorenson, Jill",
+      "year": 2017,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb452075686",
+      "checked_on": "2026-12-02",
+      "evidence": "Date de première édition attestée de cette anthologie de trois romans réunis. Les dates originales des trois romans individuels ne sont pas assimilées à celle de ce recueil."
+    },
+    "3447": {
+      "isbn": "9782368550007",
+      "title": "Monstres Academy",
+      "author_details": "Company, Walt Disney",
+      "year": 2013,
+      "source": "https://www.coleka.com/en/books/mickey-book-club/monstres-academy_i125569",
+      "checked_on": "2026-12-02",
+      "evidence": "Adaptation illustrée Monstres Academy, Mickey Book Club, ISBN exact, sortie du livre 2013 ; aucune date de film substituée à une édition."
+    },
+    "3442": {
+      "isbn": "9782012256231",
+      "title": "Un héritier pour le trône",
+      "author_details": "Hapka, Catherine|Gordon, Steven E.",
+      "year": 2007,
+      "source": "https://www.mollat.com/livres/1004049/cathy-hapka-shrek-le-troisieme-vol-2007-un-heritier-pour-le-trone",
+      "checked_on": "2026-12-02",
+      "evidence": "Album Un héritier pour le trône, Cathy Hapka/Steven Gordon, Hachette jeunesse 2007 ; adaptation spécifique de Shrek le troisième et non date du Shrek de William Steig."
+    },
+    "3398": {
+      "isbn": "9782010174582",
+      "title": "Au temps de Napoléon 1795-1815",
+      "author_details": "Miquel, Pierre|Plantain, Paul-Henry",
+      "year": 1979,
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgReneGoscinny/index.php?id=166&lvl=indexint_see",
+      "checked_on": "2026-12-02",
+      "evidence": "Au temps de Napoléon, Miquel/Plantain/Poirier, Hachette 1979 ; notice de bibliothèque identifiant le même ouvrage, antérieure à la réédition 1991."
+    },
+    "3386": {
+      "isbn": "2731016310",
+      "title": "L’eau",
+      "author_details": "Gunston, Bill",
+      "year": 1980,
+      "source": "https://www.encyclopedia.com/arts/culture-magazines/gunston-bill",
+      "checked_on": "2026-12-02",
+      "evidence": "Bibliographie de Bill Gunston : Water, 1980 ; traduction française L’Eau en 1981 identifiée par la BnF. Notice bibliographique de référence, non rapprochement avec un autre auteur."
+    },
+    "3356": {
+      "isbn": "9782700050233",
+      "title": "Les Grandes créations de l’homme",
+      "author_details": "Cooke, Jean",
+      "year": 1980,
+      "source": "https://www.abebooks.com/first-edition/Man-Made-Wonders-World-Jean-Cooke-Octopus/258949184/bd",
+      "checked_on": "2026-12-02",
+      "evidence": "Exemplaire de première édition anglaise Man-Made Wonders of the World, Jean Cooke, Octopus 1980 ; titre original explicitement rattaché par la BnF à la traduction française 1981."
+    },
+    "3355": {
+      "isbn": "9782713009174",
+      "title": "Droits de l’homme",
+      "author_details": "Bradley, John",
+      "year": 1987,
+      "source": "https://www.abebooks.com/9780531170557/Human-Rights-Bradley-Dr-John-0531170551/plp",
+      "checked_on": "2026-12-02",
+      "evidence": "Human Rights, John Bradley, Franklin Watts, 1987 ; le titre original et la traduction française 1988 sont confirmés BnF. Auteur John Bradley, non Michael Freeman ni John R. Bradley."
+    },
+    "3345": {
+      "isbn": "9780746074305",
+      "title": "La vie au château",
+      "author_details": "Milbourne, Anna|Davies, Benji",
+      "year": 2006,
+      "source": "https://natlib.govt.nz/records/20873572",
+      "checked_on": "2026-12-02",
+      "evidence": "In the Castle, Anna Milbourne, illustrations Benji Davies, Usborne 2006 ; notice de la Bibliothèque nationale de Nouvelle-Zélande."
+    },
+    "3327": {
+      "isbn": "9782880400033",
+      "title": "Amadeus",
+      "author_details": "Lepsky, Ibi",
+      "year": 1982,
+      "source": "https://dgegovpa.it/Carmignano/albo/dati/20240132G.PDF",
+      "checked_on": "2026-12-02",
+      "evidence": "Inventaire de la bibliothèque municipale de Carmignano : Amadeus, Ibi Lepsky, Emme, Milan 1982 ; traduction de l’italien confirmée BnF pour l’édition française 1985."
+    },
+    "3316": {
+      "isbn": "2211043917",
+      "title": "Robinson Crusoé",
+      "author_details": "Defoe, Daniel",
+      "year": 1719,
+      "source": "https://www.penguin.co.uk/books/183688/robinson-crusoe-by-daniel-defoe/9780141199061",
+      "checked_on": "2026-12-02",
+      "evidence": "Première publication du roman Robinson Crusoe en 1719, explicitement indiquée par l’éditeur. L’exemplaire est une édition abrégée ultérieure ; sa date propre n’est pas changée."
+    }
+  },
+  "periods": {
+    "3534": {
+      "isbn": "9782080722942",
+      "title": "Lancelot ou Le chevalier de la charrette",
+      "author_details": "de Troyes, Chrétien",
+      "period_label": "vers 1177–1181",
+      "year_range": [
+        1177,
+        1181
+      ],
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb12033486f",
+      "checked_on": "2026-12-02",
+      "evidence": "Notice d’autorité BnF du Chevalier de la charrette : écrit vers 1177-1181, achevé par Godefroy de Lagny. Datation de composition, non date de l’édition de 2006."
+    },
+    "3315": {
+      "isbn": "9782211041225",
+      "title": "L’Odyssée",
+      "author_details": "Homère,",
+      "period_label": "VIIIe siècle av. J.-C.",
+      "year_range": [
+        -800,
+        -701
+      ],
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40197064f",
+      "checked_on": "2026-12-02",
+      "evidence": "Notice BnF : l’Odyssée est un poème attribué à Homère daté du VIIIe siècle avant J.-C. Pas d’année ponctuelle inventée."
     }
   }
 }

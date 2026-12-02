@@ -216,8 +216,11 @@ export function awardOptions(books) {
 }
 
 export function publicationFor(row, data) {
-  const entry = data?.books?.[row._id];
-  if (!entry || entry.isbn !== row.isbn || entry.title !== row.title || entry.author_details !== row.author_details || !Number.isInteger(entry.year) || entry.year < 1450 || entry.year > new Date().getFullYear()) return null;
+  const entry = data?.books?.[row._id] ?? data?.periods?.[row._id];
+  if (!entry || entry.isbn !== row.isbn || entry.title !== row.title || entry.author_details !== row.author_details) return null;
+  const exact = entry.period_label === undefined && entry.year_range === undefined && Number.isInteger(entry.year) && entry.year >= 1450 && entry.year <= new Date().getFullYear();
+  const period = entry.year === undefined && typeof entry.period_label === 'string' && entry.period_label.length > 0 && entry.period_label.length <= 80 && Array.isArray(entry.year_range) && entry.year_range.length === 2 && entry.year_range.every(value => Number.isInteger(value) && value >= -4000 && value <= new Date().getFullYear()) && entry.year_range[0] <= entry.year_range[1];
+  if (!exact && !period) return null;
   try { if (new URL(entry.source).protocol !== 'https:') return null; } catch { return null; }
   return entry;
 }
@@ -230,7 +233,7 @@ export function coverFor(row, publicationYear, data) {
   const recovered = localImage && entry.source_type === 'bookcatalogue';
   let researched = false;
   const identifiedEdition = /^(?:\d{13}|\d{9}[\dXx])$/.test(row.isbn) || (row.isbn === '' || /^OCLC:\d+$/.test(row.isbn)) && /^\d{13}$/.test(entry.cover_isbn);
-  if (localImage && ['publisher', 'bookseller', 'institution'].includes(entry.source_type) && entry._id === row._id && entry.series_details === row.series_details && identifiedEdition && Math.min(entry.width, entry.height) >= 180 && Math.max(entry.width, entry.height) >= 280) {
+  if (localImage && ['publisher', 'bookseller', 'institution', 'reader'].includes(entry.source_type) && entry._id === row._id && entry.series_details === row.series_details && identifiedEdition && Math.min(entry.width, entry.height) >= 180 && Math.max(entry.width, entry.height) >= 280) {
     try { researched = [entry.source, entry.image_source].every(source => new URL(source).protocol === 'https:'); } catch { /* An incomplete source does not provide a cover. */ }
   }
   const trial = (data.schema_version === 2 || data.cohort_year === 2026) && entry.source_type === undefined && publicationYear === 2026 && /^\d{13}$/.test(row.isbn) && entry.src === `book-cover-${row.isbn}.jpg` && entry.height > entry.width;
@@ -257,6 +260,7 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}) {
     book.awardKeys = awardKeys(book.awards);
     const publication = publicationFor(row, publicationData);
     book.publicationYear = publication?.year ?? null;
+    book.publicationLabel = publication ? publication.period_label ?? String(publication.year) : '';
     book.publicationSource = publication?.source || '';
     book.cover = coverFor(row, book.publicationYear, coverData);
     book.families = familiesFor(category);
@@ -273,7 +277,7 @@ export function filterBooks(books, state, selected) {
   for (const book of books) {
     if (state.genre && !book.families.includes(state.genre) || state.audience && book.audience !== state.audience || !ageMatches(book, state.age) || state.rating && (book.rating === null || book.rating < Number(state.rating)) || state.reviews && !book.reviews || state.selection && !selected.has(book.id)) continue;
     if (state.award && (state.award === 'any' ? !book.awards.length : !book.awardKeys.includes(state.award))) continue;
-    if (state.year && (state.year === 'unknown' ? book.publicationYear !== null : book.publicationYear !== Number(state.year))) continue;
+    if (state.year && (state.year === 'unknown' ? book.publicationYear !== null || Boolean(book.publicationLabel) : book.publicationYear !== Number(state.year))) continue;
     if (!Number.isFinite(queryScore(book, authorQuery, true))) continue;
     const score = queryScore(book, query);
     if (Number.isFinite(score)) filtered.push({ book, score });
