@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-12-04",
+  "added_books": 1,
+  "added_by_research_year": {
+    "2017": 1
+  },
+  "books": [
+    {
+      "_id": "3550",
+      "isbn": "9782072709890",
+      "title": "Quand les ténèbres viendront",
+      "author_details": "Asimov, Isaac",
+      "series_details": "",
+      "src": "book-covers/5415a1fc21d0e88b36a5e6db6c3ac3d1a044d8df9be328105cea8d5207eae0aa.jpg",
+      "width": 400,
+      "height": 659,
+      "sha256": "5415a1fc21d0e88b36a5e6db6c3ac3d1a044d8df9be328105cea8d5207eae0aa",
+      "checked_on": "2026-12-04",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a10240653/Isaac-Asimov-Quand-les-tenebres-viendront",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/0d/6a/81/8481293/1507-1/tsp20260102100126/Quand-les-tenebres-viendront.jpg",
+      "identity_evidence": "ISBN exact de la fiche libraire ; couverture réelle contrôlée visuellement.",
+      "research_year": 2017
+    }
+  ],
+  "deferred": []
+}
