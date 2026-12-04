@@ -40,6 +40,8 @@ jobs:
         run: node --test scripts/catalogue.test.mjs
       - name: Vérifier l’extraction des prix littéraires
         run: python3 scripts/test_import_catalogue.py
+      - name: Vérifier les contrôles de qualité du catalogue
+        run: python3 scripts/test_catalogue_quality.py
       - name: Préparer uniquement le dossier public
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4
