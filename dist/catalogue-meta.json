@@ -1,8 +1,8 @@
 {
   "imported_on": "2026-12-04",
-  "source_name": "Catalogue_CORRIGE_04-12-2026_lot2.csv",
+  "source_name": "Catalogue_CORRIGE_04-12-2026_lot3.csv",
   "count": 3447,
-  "source_sha256": "b359addd9bca4976f4a25ffd5258b72281e19f46d7cd43f91e011cee48721573",
+  "source_sha256": "46aa0ec0060a62c0610166d1c412cc90f32f910b9e68393f65b19da33e5bad39",
   "public_fields": [
     "_id",
     "title",
