@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-02",
+  "checked_on": "2026-12-04",
   "books": {
     "2": {
       "_id": "2",
@@ -33351,6 +33351,39 @@
       "checked_on": "2026-12-02",
       "backup_sha256": "375555b132d52ae1706cdcc1df1e0198e9cb482bd3e0dad21406919e497c848f",
       "identity_evidence": "Fichier de couverture identifié par le book_uuid inchangé de l’exemplaire dans la sauvegarde ; couverture réelle contrôlée visuellement. Image générique commune exclue."
+    },
+    "3550": {
+      "_id": "3550",
+      "isbn": "9782072709890",
+      "title": "Quand les ténèbres viendront",
+      "author_details": "Asimov, Isaac",
+      "series_details": "",
+      "src": "book-covers/5415a1fc21d0e88b36a5e6db6c3ac3d1a044d8df9be328105cea8d5207eae0aa.jpg",
+      "width": 400,
+      "height": 659,
+      "sha256": "5415a1fc21d0e88b36a5e6db6c3ac3d1a044d8df9be328105cea8d5207eae0aa",
+      "checked_on": "2026-12-04",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a10240653/Isaac-Asimov-Quand-les-tenebres-viendront",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/0d/6a/81/8481293/1507-1/tsp20260102100126/Quand-les-tenebres-viendront.jpg",
+      "identity_evidence": "ISBN exact de la fiche libraire ; couverture réelle contrôlée visuellement.",
+      "research_year": 2017
+    },
+    "3551": {
+      "_id": "3551",
+      "isbn": "9782221124314",
+      "title": "La Marque de Windfield",
+      "author_details": "Follett, Ken",
+      "series_details": "",
+      "src": "book-covers/d48aac0208f3a98a2e9b378e0172eed5c9616d900772b14101cbdd0b90d8e366.jpg",
+      "width": 128,
+      "height": 201,
+      "sha256": "d48aac0208f3a98a2e9b378e0172eed5c9616d900772b14101cbdd0b90d8e366",
+      "checked_on": "2026-12-04",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 04-12-2026",
+      "backup_sha256": "451becf3717e0bf26504aa927d1937dbb006a21f41e0d866bef4539dc9b3fa41",
+      "identity_evidence": "Fichier lié au book_uuid courant ; couverture réelle contrôlée visuellement. L’ISBN de l’édition papier reste à confirmer."
     }
   },
   "schema_version": 2,

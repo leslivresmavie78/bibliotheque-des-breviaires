@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-04",
+  "backup_name": "BookCatalogue-2026-12-04.bcbk",
+  "recovered_books": 1,
+  "books": [
+    {
+      "_id": "3551",
+      "isbn": "9782221124314",
+      "title": "La Marque de Windfield",
+      "author_details": "Follett, Ken",
+      "series_details": "",
+      "src": "book-covers/d48aac0208f3a98a2e9b378e0172eed5c9616d900772b14101cbdd0b90d8e366.jpg",
+      "width": 128,
+      "height": 201,
+      "sha256": "d48aac0208f3a98a2e9b378e0172eed5c9616d900772b14101cbdd0b90d8e366",
+      "checked_on": "2026-12-04",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 04-12-2026",
+      "backup_sha256": "451becf3717e0bf26504aa927d1937dbb006a21f41e0d866bef4539dc9b3fa41",
+      "identity_evidence": "Fichier lié au book_uuid courant ; couverture réelle contrôlée visuellement. L’ISBN de l’édition papier reste à confirmer."
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "imported_on": "2026-12-02",
-  "source_name": "Export1_CORRIGE_200_dernieres_entrees_02-12-2026.csv",
-  "count": 3445,
-  "source_sha256": "aea30946249ded50e3fb84708e90307e59d1629651842166a9dea3765e5ba212",
+  "imported_on": "2026-12-04",
+  "source_name": "Catalogue_CORRIGE_agent_04-12-2026.csv",
+  "count": 3447,
+  "source_sha256": "ba57b42b2dabc6045b089c0fd9c7ab1cd2b47f6c1423036237cc12f99d5e8000",
   "public_fields": [
     "_id",
     "title",
