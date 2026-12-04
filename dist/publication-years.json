@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-02",
+  "checked_on": "2026-12-04",
   "description": "Première année connue de l’œuvre, langue originale comprise. Rapprochement exact ISBN, titre et auteur. Les ambiguïtés, dates anciennes et grands écarts non revus restent sans année ; les compléments éditoriaux sont prioritaires. Les datations anciennes exprimées par une période restent distinctes des années exactes.",
   "books": {
     "3": {
@@ -9181,6 +9181,24 @@
       "source": "https://www.penguin.co.uk/books/183688/robinson-crusoe-by-daniel-defoe/9780141199061",
       "checked_on": "2026-12-02",
       "evidence": "Première publication du roman Robinson Crusoe en 1719, explicitement indiquée par l’éditeur. L’exemplaire est une édition abrégée ultérieure ; sa date propre n’est pas changée."
+    },
+    "3550": {
+      "isbn": "9782072709890",
+      "title": "Quand les ténèbres viendront",
+      "author_details": "Asimov, Isaac",
+      "year": 1969,
+      "source": "https://openlibrary.org/books/OL4564476M/Nightfall",
+      "checked_on": "2026-12-04",
+      "evidence": "Première édition Doubleday 1969 du recueil Nightfall and Other Stories ; titre original relié par la notice BnF cb45356458k. Ni la nouvelle de 1941 ni le roman développé de 1990."
+    },
+    "3551": {
+      "isbn": "9782221124314",
+      "title": "La Marque de Windfield",
+      "author_details": "Follett, Ken",
+      "year": 1993,
+      "source": "https://ken-follett.com/books/a-dangerous-fortune/",
+      "checked_on": "2026-12-04",
+      "evidence": "Année 1993 indiquée par l’auteur pour A Dangerous Fortune / La Marque de Windfield ; donnée de l’œuvre, indépendante de l’ISBN numérique ambigu."
     }
   },
   "periods": {
