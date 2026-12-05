@@ -170,6 +170,23 @@ test('Naissance, mois et singulier gardent leur libellé et rejoignent le filtre
   }
 });
 
+test('À partir de garde le libellé et filtre les années, mois et intervalles', () => {
+  for (const [label, expected, range] of [
+    ['À partir de 6 ans', 6, '6-8'],
+    ['A partir de 1 an', 1, '0-5'],
+    ['À partir de 18 mois', 1.5, '0-5'],
+    ['À partir de 9–11 ans', 9, '9-11'],
+    ['À partir de la naissance', 0, '0-5'],
+  ]) {
+    const [book] = prepareBooks([{ ...rows[0], genre: `Album jeunesse | ${label} | Famille • Découverte • Animaux` }]);
+    assert.equal(book.age, label);
+    assert.equal(book.minAge, expected);
+    assert.deepEqual(book.themes, ['Famille', 'Découverte', 'Animaux']);
+    assert.equal(filterBooks([book], { ...state, age: range }, new Set()).length, 1);
+    assert.equal(filterBooks([book], { ...state, age: 'unknown' }, new Set()).length, 0);
+  }
+});
+
 test('Un âge exprimé par un intervalle garde son libellé et filtre sur son minimum', () => {
   const [book] = prepareBooks([{ ...rows[0], genre: 'Roman ado historique | Dès 12–13 ans | Enquête • Histoire • Amitié' }]);
   assert.equal(book.age, 'Dès 12–13 ans');
