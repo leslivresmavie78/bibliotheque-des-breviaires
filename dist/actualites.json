@@ -1,6 +1,25 @@
 {
   "publications": [
     {
+      "id": "coup-de-projecteur-ile-de-yule-2026-12-04",
+      "type": "coeur",
+      "label": "Coup de projecteur",
+      "title": "L’Île de Yule — Johana Gustawsson",
+      "summary": "Direction la Suède, sur une île où il ne fait visiblement pas bon passer ses vacances…",
+      "starts_at": "2026-12-04T00:00:00+01:00",
+      "ends_at": "2026-12-07T00:00:00+01:00",
+      "period": "Coup de projecteur du 4 décembre 2026",
+      "body": "📚❤️ LE COUP DE PROJECTEUR DE LA BIBLIOTHÈQUE !\n\n❄️ L'ÎLE DE YULE — Johana Gustawsson\n\nDirection la Suède, sur une île où il ne fait visiblement pas bon passer ses vacances…\n\nEmma, experte en art, est chargée d'inventorier les biens d'une riche famille suédoise installée dans un mystérieux manoir. Neuf ans plus tôt, une adolescente a été retrouvée assassinée sur cette même île. La découverte d'un nouveau corps vient réveiller cette sombre affaire…\n\nJohana Gustawsson mêle enquête policière, secrets de famille et anciennes croyances vikings. Elle multiplie les fausses pistes et les rebondissements, de quoi mettre à rude épreuve nos talents d'enquêteurs !\n\nUn thriller nordique qui a d'ailleurs séduit les jurys et les lecteurs :\n\n🏆 Prix de la Ligue de l'Imaginaire 2023\n🏆 Prix des Lecteurs du Livre de Poche – Polar 2024\n\nAlors, pensez-vous pouvoir démasquer le coupable avant les dernières pages ?\n\n👉 https://booknode.com/lile_de_yule_03477606\n\nÀ demain !",
+      "books": [
+        {
+          "id": "3518",
+          "title": "L’Île de Yule",
+          "author": "Johana Gustawsson",
+          "booknode": "https://booknode.com/lile_de_yule_03477606"
+        }
+      ]
+    },
+    {
       "id": "selection-noel-2026-12-01",
       "type": "theme",
       "label": "Sélection de Noël",
