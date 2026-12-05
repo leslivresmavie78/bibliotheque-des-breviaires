@@ -1626,7 +1626,7 @@
   "1265": {
     "isbn": "9782226150813",
     "title": "La promesse de l’Ange",
-    "author_details": "Lenoir, Frédéric|Cabesos, Violette",
+    "author_details": "Lenoir, Frédéric|Cabesos, Violette",
     "year": 2004,
     "source": "https://catalogue.bnf.fr/ark:/12148/cb39140078j"
   },
@@ -2594,7 +2594,7 @@
   "3489": {
     "isbn": "9782070438037",
     "title": "Au pied du sapin",
-    "author_details": "Pirandello, Luigi|Andersen, Hans Christian|Maupassant, Guy de|Kessel, Joseph|Daudet, Alphonse|Gautier, Théophile|Giono, Jean|Dostoïevski, Fedor Mikhailovitch|Dickens, Charles|Balzac, Honoré de|Tournier, Michel|Allais, Alphonse",
+    "author_details": "Pirandello, Luigi|Andersen, Hans Christian|Maupassant, Guy de|Kessel, Joseph|Daudet, Alphonse|Gautier, Théophile|Giono, Jean|Dostoïevski, Fedor Mikhailovitch|DICKENS, CHARLES|Balzac, Honoré de|Tournier, Michel|Allais, Alphonse",
     "year": 2010,
     "source": "https://catalogue.bnf.fr/ark:/12148/cb42315734x",
     "checked_on": "2026-12-02",
@@ -2845,11 +2845,33 @@
   },
   "3551": {
     "isbn": "9782221124314",
-    "title": "La Marque de Windfield",
+    "title": "La marque de Windfield - NE",
     "author_details": "Follett, Ken",
     "year": 1993,
     "source": "https://ken-follett.com/books/a-dangerous-fortune/",
     "checked_on": "2026-12-04",
     "evidence": "Année 1993 indiquée par l’auteur pour A Dangerous Fortune / La Marque de Windfield ; donnée de l’œuvre, indépendante de l’ISBN numérique ambigu."
+  },
+  "131": {
+    "isbn": "9782818934029",
+    "title": "Photocop’s",
+    "author_details": "Cazenove, Christophe|Fenech, Philippe",
+    "year": 2015,
+    "source": "https://www.bamboo.fr/customers/medias/www.bamboo.fr/albums/9782818933145/enrichissements/bamboomag39.pdf#page=45",
+    "checked_on": "2026-12-05",
+    "evidence": "Annonce contemporaine de la sortie du tome 4 par Bamboo et notice exacte du libraire datée de septembre 2015.",
+    "additional_sources": [
+      "https://www.mollat.com/livres/1162256/christophe-cazenove-mes-cop-s-vol-4-photocop-s"
+    ]
+  },
+  "3552": {
+    "isbn": "9782253262398",
+    "title": "Atlas: L'Histoire de Pa Salt",
+    "author_details": "Riley, Lucinda|Whittaker, Harry",
+    "year": 2023,
+    "source": "https://www.panmacmillan.com/authors/lucinda-riley/atlas-the-story-of-pa-salt/9781529043525",
+    "checked_on": "2026-12-05",
+    "evidence": "Parution originale du 11 mai 2023 attestée par Macmillan. Le lien avec l’édition française est explicite dans le champ BnF 454, Atlas, the story of Pa Salt. La date de l’exemplaire français 2024 est conservée.",
+    "corroborating_source": "https://catalogue.bnf.fr/ark:/12148/cb47500538c"
   }
 }

@@ -14,7 +14,8 @@ const coverResearch = fs.readdirSync(new URL('.', import.meta.url))
   .filter(name => /^cover-research-(?:\d{4}(?:-\d{4})?|homepage)(?:-complements-\d{4}-\d{2}-\d{2})?\.json$/.test(name))
   .map(name => JSON.parse(fs.readFileSync(new URL(`./${name}`, import.meta.url), 'utf8')));
 const researchedCovers = coverResearch.flatMap(research => research.books);
-const recoveredCount = JSON.parse(fs.readFileSync(new URL('./cover-archives.json', import.meta.url), 'utf8')).recovered_books;
+const coverArchives = JSON.parse(fs.readFileSync(new URL('./cover-archives.json', import.meta.url), 'utf8'));
+const recoveredCount = coverArchives.recovered_books;
 const coverRecoveries = fs.readdirSync(new URL('.', import.meta.url))
   .filter(name => /^cover-recovery-\d{4}-\d{2}-\d{2}\.json$/.test(name))
   .flatMap(name => JSON.parse(fs.readFileSync(new URL(`./${name}`, import.meta.url), 'utf8')).books);
@@ -67,7 +68,14 @@ test('Les livres retirés conservent leur provenance historique sans fiche, couv
     assert.equal(publications.books[id], undefined);
     assert.equal(coverFor(entry, null, data), null);
     assert.equal(publicationFor(entry, publications), null);
-    assert.ok(researchedCovers.some(researched => researched._id === id && researched.sha256 === entry.sha256));
+    if (entry.source_type === 'bookcatalogue') {
+      assert.ok(coverArchives.archives.some(archive => {
+        const image = archive.images[entry.src.split('/').pop()];
+        return image && image.width === entry.width && image.height === entry.height;
+      }), `Couverture retirée absente des archives vérifiées : ${id}`);
+    } else {
+      assert.ok(researchedCovers.some(researched => researched._id === id && researched.sha256 === entry.sha256));
+    }
     const bytes = fs.readFileSync(new URL(`../dist/${entry.src}`, import.meta.url));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), entry.sha256);
   }
