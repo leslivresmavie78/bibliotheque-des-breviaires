@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-05",
   "description": "Première année connue de l’œuvre, langue originale comprise. Rapprochement exact ISBN, titre et auteur. Les ambiguïtés, dates anciennes et grands écarts non revus restent sans année ; les compléments éditoriaux sont prioritaires. Les datations anciennes exprimées par une période restent distinctes des années exactes.",
   "books": {
     "3": {
@@ -1573,7 +1573,7 @@
     "792": {
       "isbn": "9782213601267",
       "title": "Le jardin de Badalpour",
-      "author_details": "Mourad, Kenizé",
+      "author_details": "Mourad, Kenizé",
       "year": 1998,
       "source": "https://openlibrary.org/works/OL2246138W"
     },
@@ -3246,7 +3246,7 @@
     "1388": {
       "isbn": "9782877061063",
       "title": "La nuit singulière",
-      "author_details": "Hélias, Pierre Jakez",
+      "author_details": "Hélias, Pierre Jakez",
       "year": 1990,
       "source": "https://openlibrary.org/works/OL2594921W"
     },
@@ -3417,20 +3417,6 @@
       "author_details": "Faugérolas, Marie-Ange",
       "year": 2000,
       "source": "https://openlibrary.org/works/OL24026334W"
-    },
-    "1468": {
-      "isbn": "9782234070134",
-      "title": "Ce genre de choses",
-      "author_details": "Rochefort, Jean",
-      "year": 2013,
-      "source": "https://openlibrary.org/works/OL20329235W"
-    },
-    "1469": {
-      "isbn": "9782845632271",
-      "title": "Moi, Bouddha",
-      "author_details": "Frèches, José",
-      "year": 2004,
-      "source": "https://openlibrary.org/works/OL23933353W"
     },
     "1472": {
       "isbn": "9782246615712",
@@ -3628,13 +3614,6 @@
       "year": 1989,
       "source": "https://openlibrary.org/works/OL8551822W"
     },
-    "1520": {
-      "isbn": "9782259202473",
-      "title": "Apprendre à vivre",
-      "author_details": "Ferry, Luc",
-      "year": 2006,
-      "source": "https://openlibrary.org/works/OL136665W"
-    },
     "1522": {
       "isbn": "9782070376599",
       "title": "La Maison assassinée",
@@ -3648,13 +3627,6 @@
       "author_details": "Larsson, Åsa",
       "year": 2015,
       "source": "https://openlibrary.org/works/OL32000798W"
-    },
-    "1526": {
-      "isbn": "9782869599147",
-      "title": "Passion classique",
-      "author_details": "Bellamy, Olivier",
-      "year": 2010,
-      "source": "https://openlibrary.org/works/OL15935262W"
     },
     "1527": {
       "isbn": "9782226167255",
@@ -4025,14 +3997,14 @@
     "1708": {
       "isbn": "9782226125729",
       "title": "Le trésor du Temple",
-      "author_details": "Abécassis, Eliette",
+      "author_details": "Abécassis, Eliette",
       "year": 2001,
       "source": "https://openlibrary.org/works/OL735995W"
     },
     "1709": {
       "isbn": "9782226134486",
       "title": "Mon père",
-      "author_details": "Abécassis, Eliette",
+      "author_details": "Abécassis, Eliette",
       "year": 2002,
       "source": "https://openlibrary.org/works/OL8995164W"
     },
@@ -4053,7 +4025,7 @@
     "1715": {
       "isbn": "9782226215147",
       "title": "Une affaire conjugale",
-      "author_details": "Abécassis, Eliette",
+      "author_details": "Abécassis, Eliette",
       "year": 2010,
       "source": "https://openlibrary.org/works/OL22416531W"
     },
@@ -4844,7 +4816,7 @@
     "2001": {
       "isbn": "9782213636726",
       "title": "Socrate, Jésus, Bouddha",
-      "author_details": "Lenoir, Frédéric",
+      "author_details": "Lenoir, Frédéric",
       "year": 2009,
       "source": "https://openlibrary.org/works/OL18544502W"
     },
@@ -4984,7 +4956,7 @@
     "2091": {
       "isbn": "9782259195560",
       "title": "Dictionnaire amoureux de la justice",
-      "author_details": "Vergès, Jacques",
+      "author_details": "Vergès, Jacques",
       "year": 2002,
       "source": "https://openlibrary.org/works/OL621671W"
     },
@@ -7821,7 +7793,7 @@
     "1265": {
       "isbn": "9782226150813",
       "title": "La promesse de l’Ange",
-      "author_details": "Lenoir, Frédéric|Cabesos, Violette",
+      "author_details": "Lenoir, Frédéric|Cabesos, Violette",
       "year": 2004,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb39140078j"
     },
@@ -8951,7 +8923,7 @@
     "3489": {
       "isbn": "9782070438037",
       "title": "Au pied du sapin",
-      "author_details": "Pirandello, Luigi|Andersen, Hans Christian|Maupassant, Guy de|Kessel, Joseph|Daudet, Alphonse|Gautier, Théophile|Giono, Jean|Dostoïevski, Fedor Mikhailovitch|Dickens, Charles|Balzac, Honoré de|Tournier, Michel|Allais, Alphonse",
+      "author_details": "Pirandello, Luigi|Andersen, Hans Christian|Maupassant, Guy de|Kessel, Joseph|Daudet, Alphonse|Gautier, Théophile|Giono, Jean|Dostoïevski, Fedor Mikhailovitch|DICKENS, CHARLES|Balzac, Honoré de|Tournier, Michel|Allais, Alphonse",
       "year": 2010,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb42315734x",
       "checked_on": "2026-12-02",
@@ -9193,12 +9165,34 @@
     },
     "3551": {
       "isbn": "9782221124314",
-      "title": "La Marque de Windfield",
+      "title": "La marque de Windfield - NE",
       "author_details": "Follett, Ken",
       "year": 1993,
       "source": "https://ken-follett.com/books/a-dangerous-fortune/",
       "checked_on": "2026-12-04",
       "evidence": "Année 1993 indiquée par l’auteur pour A Dangerous Fortune / La Marque de Windfield ; donnée de l’œuvre, indépendante de l’ISBN numérique ambigu."
+    },
+    "131": {
+      "isbn": "9782818934029",
+      "title": "Photocop’s",
+      "author_details": "Cazenove, Christophe|Fenech, Philippe",
+      "year": 2015,
+      "source": "https://www.bamboo.fr/customers/medias/www.bamboo.fr/albums/9782818933145/enrichissements/bamboomag39.pdf#page=45",
+      "checked_on": "2026-12-05",
+      "evidence": "Annonce contemporaine de la sortie du tome 4 par Bamboo et notice exacte du libraire datée de septembre 2015.",
+      "additional_sources": [
+        "https://www.mollat.com/livres/1162256/christophe-cazenove-mes-cop-s-vol-4-photocop-s"
+      ]
+    },
+    "3552": {
+      "isbn": "9782253262398",
+      "title": "Atlas: L'Histoire de Pa Salt",
+      "author_details": "Riley, Lucinda|Whittaker, Harry",
+      "year": 2023,
+      "source": "https://www.panmacmillan.com/authors/lucinda-riley/atlas-the-story-of-pa-salt/9781529043525",
+      "checked_on": "2026-12-05",
+      "evidence": "Parution originale du 11 mai 2023 attestée par Macmillan. Le lien avec l’édition française est explicite dans le champ BnF 454, Atlas, the story of Pa Salt. La date de l’exemplaire français 2024 est conservée.",
+      "corroborating_source": "https://catalogue.bnf.fr/ark:/12148/cb47500538c"
     }
   },
   "periods": {
@@ -9227,6 +9221,36 @@
       "source": "https://catalogue.bnf.fr/ark:/12148/cb40197064f",
       "checked_on": "2026-12-02",
       "evidence": "Notice BnF : l’Odyssée est un poème attribué à Homère daté du VIIIe siècle avant J.-C. Pas d’année ponctuelle inventée."
+    }
+  },
+  "retired_books": {
+    "1468": {
+      "isbn": "9782234070134",
+      "title": "Ce genre de choses",
+      "author_details": "Rochefort, Jean",
+      "year": 2013,
+      "source": "https://openlibrary.org/works/OL20329235W"
+    },
+    "1469": {
+      "isbn": "9782845632271",
+      "title": "Moi, Bouddha",
+      "author_details": "Frèches, José",
+      "year": 2004,
+      "source": "https://openlibrary.org/works/OL23933353W"
+    },
+    "1520": {
+      "isbn": "9782259202473",
+      "title": "Apprendre à vivre",
+      "author_details": "Ferry, Luc",
+      "year": 2006,
+      "source": "https://openlibrary.org/works/OL136665W"
+    },
+    "1526": {
+      "isbn": "9782869599147",
+      "title": "Passion classique",
+      "author_details": "Bellamy, Olivier",
+      "year": 2010,
+      "source": "https://openlibrary.org/works/OL15935262W"
     }
   }
 }
