@@ -9193,6 +9193,357 @@
       "checked_on": "2026-12-05",
       "evidence": "Parution originale du 11 mai 2023 attestée par Macmillan. Le lien avec l’édition française est explicite dans le champ BnF 454, Atlas, the story of Pa Salt. La date de l’exemplaire français 2024 est conservée.",
       "corroborating_source": "https://catalogue.bnf.fr/ark:/12148/cb47500538c"
+    },
+    "709": {
+      "isbn": "9782266159722",
+      "title": "Juste un regard",
+      "author_details": "Coben, Harlan",
+      "year": 2004,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "696": {
+      "isbn": "9782714447203",
+      "title": "Remède mortel",
+      "author_details": "Coben, Harlan",
+      "year": 1991,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "697": {
+      "isbn": "9782265075030",
+      "title": "Faux rebond",
+      "author_details": "Coben, Harlan",
+      "year": 1996,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "677": {
+      "isbn": "9782702422625",
+      "title": "La Maison du péril",
+      "author_details": "Christie, Agatha",
+      "year": 1932,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "694": {
+      "isbn": "9782298014303",
+      "title": "Sans un mot",
+      "author_details": "Coben, Harlan",
+      "year": 2008,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "415": {
+      "isbn": "9782702413739",
+      "title": "Le Chat et les pigeons",
+      "author_details": "Christie, Agatha",
+      "year": 1959,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "708": {
+      "isbn": "9782744165894",
+      "title": "Une chance de trop",
+      "author_details": "Coben, Harlan",
+      "year": 2003,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "679": {
+      "isbn": "2702421695",
+      "title": "Les Enquêtes d’Hercule Poirot",
+      "author_details": "Christie, Agatha",
+      "year": 1924,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "2543": {
+      "isbn": "9782253028802",
+      "title": "A.B.C. contre Poirot",
+      "author_details": "Christie, Agatha",
+      "year": 1936,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "705": {
+      "isbn": "9782266238038",
+      "title": "À quelques secondes près",
+      "author_details": "Coben, Harlan",
+      "year": 2012,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "703": {
+      "isbn": "9782714441911",
+      "title": "Promets-moi",
+      "author_details": "Coben, Harlan",
+      "year": 2006,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "689": {
+      "isbn": "9782253003960",
+      "title": "Dix petits nègres",
+      "author_details": "Christie, Agatha",
+      "year": 1939,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "690": {
+      "isbn": "9782702400739",
+      "title": "Les travaux d’Hercule",
+      "author_details": "Christie, Agatha",
+      "year": 1947,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "701": {
+      "isbn": "9782265076723",
+      "title": "Peur noire",
+      "author_details": "Coben, Harlan",
+      "year": 2000,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "700": {
+      "isbn": "9782298024371",
+      "title": "Sans laisser d’adresse",
+      "author_details": "Coben, Harlan",
+      "year": 2009,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "702": {
+      "isbn": "9782265076730",
+      "title": "Mauvaise base",
+      "author_details": "Coben, Harlan",
+      "year": 1999,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "691": {
+      "isbn": "9782010151552",
+      "title": "ABC contre Poirot",
+      "author_details": "Christie, Agatha",
+      "year": 1936,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "706": {
+      "isbn": "9782265076747",
+      "title": "Temps mort",
+      "author_details": "Coben, Harlan",
+      "year": 1998,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "707": {
+      "isbn": "9782265092501",
+      "title": "À découvert",
+      "author_details": "Coben, Harlan",
+      "year": 2011,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "682": {
+      "isbn": "9782253038214",
+      "title": "Les pendules",
+      "author_details": "Christie, Agatha",
+      "year": 1963,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "699": {
+      "isbn": "9782266125154",
+      "title": "Ne le dis à personne...",
+      "author_details": "Coben, Harlan",
+      "year": 2001,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "680": {
+      "isbn": "9782702400555",
+      "title": "Mr. Parker Pyne, professeur de bonheur : douze nouvelles",
+      "author_details": "Christie, Agatha",
+      "year": 1934,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "684": {
+      "isbn": "9782253029342",
+      "title": "Mort sur le Nil",
+      "author_details": "Christie, Agatha",
+      "year": 1937,
+      "source": "https://agathachristie.imgix.net/image-store/Read-Christie-2024/ACL_CompleteList_2024.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "695": {
+      "isbn": "9782266207638",
+      "title": "Dans les bois",
+      "author_details": "Coben, Harlan",
+      "year": 2007,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "704": {
+      "isbn": "9782714439345",
+      "title": "Disparu à jamais",
+      "author_details": "Coben, Harlan",
+      "year": 2002,
+      "source": "https://www.harlancoben.com/HarlanCobenReadingList5.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "773": {
+      "isbn": "9782070378111",
+      "title": "De si braves garçons",
+      "author_details": "Modiano, Patrick",
+      "year": 1982,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "774": {
+      "isbn": "9782070456963",
+      "title": "L’herbe des nuits",
+      "author_details": "Modiano, Patrick",
+      "year": 2012,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "776": {
+      "isbn": "9782070146932",
+      "title": "Pour que tu ne te perdes pas dans le quartier",
+      "author_details": "Modiano, Patrick",
+      "year": 2014,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "777": {
+      "isbn": "9782070786060",
+      "title": "Dans le café de la jeunesse perdue",
+      "author_details": "Modiano, Patrick",
+      "year": 2007,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "779": {
+      "isbn": "9782070321025",
+      "title": "Pedigree",
+      "author_details": "Modiano, Patrick",
+      "year": 2005,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "781": {
+      "isbn": "9782070128471",
+      "title": "L’horizon",
+      "author_details": "Modiano, Patrick",
+      "year": 2010,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "805": {
+      "isbn": "",
+      "title": "De si braves garçons",
+      "author_details": "Modiano, Patrick",
+      "year": 1982,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "806": {
+      "isbn": "9782072476983",
+      "title": "L’herbe des nuits",
+      "author_details": "Modiano, Patrick",
+      "year": 2012,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "809": {
+      "isbn": "2724233549",
+      "title": "Dimanches d’août",
+      "author_details": "Modiano, Patrick",
+      "year": 1986,
+      "source": "https://www.nobelprize.org/uploads/2018/06/bio-bibl_fr-8.pdf",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "2408": {
+      "isbn": "9782203020641",
+      "title": "100 jours en enfer",
+      "author_details": "Muchamore, Robert",
+      "year": 2004,
+      "source": "https://www.muchamore.com/biography/",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "2407": {
+      "isbn": "9782203020658",
+      "title": "Trafic",
+      "author_details": "Muchamore, Robert",
+      "year": 2004,
+      "source": "https://www.muchamore.com/biography/",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "2406": {
+      "isbn": "9782203020665",
+      "title": "Arizona Max",
+      "author_details": "Muchamore, Robert",
+      "year": 2005,
+      "source": "https://www.muchamore.com/biography/",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "2359": {
+      "isbn": "9782203024298",
+      "title": "L’évasion",
+      "author_details": "Muchamore, Robert",
+      "year": 2009,
+      "source": "https://www.muchamore.com/biography/",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
+    },
+    "2358": {
+      "isbn": "9782203024304",
+      "title": "Le jour de l’aigle",
+      "author_details": "Muchamore, Robert",
+      "year": 2009,
+      "source": "https://www.muchamore.com/biography/",
+      "checked_on": "2026-12-05",
+      "evidence": "Première parution vérifiée ; date de l’exemplaire conservée."
     }
   },
   "periods": {
