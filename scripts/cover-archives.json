@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "recovered_books": 1925,
-  "unique_images": 2744,
+  "recovered_books": 1931,
+  "unique_images": 2750,
   "archives": [
     {
       "file": "book-covers-01.zip",
@@ -14844,6 +14844,49 @@
           "sha256": "799a311344f455d3c8689e89b1a362c5377197d3e4a1fbc9a45098f29a625353",
           "width": 98,
           "height": 158
+        }
+      }
+    },
+    {
+      "file": "book-covers-25.zip",
+      "sha256": "5db5e04ff18fe6845d7a351d297a2a885c7194b44ace247e71cd36494a3a7512",
+      "bytes": 61296,
+      "images": {
+        "ea62ded7ec0cbbb087a6dfebc209517690da9c4f32b3421713141ee3f7cd8d3f.jpg": {
+          "bytes": 10136,
+          "sha256": "ea62ded7ec0cbbb087a6dfebc209517690da9c4f32b3421713141ee3f7cd8d3f",
+          "width": 128,
+          "height": 213
+        },
+        "25028ff85eb86e0872da6ab6771388e67e5b12d8a0a5ee98683a542fd38fe1b2.jpg": {
+          "bytes": 4488,
+          "sha256": "25028ff85eb86e0872da6ab6771388e67e5b12d8a0a5ee98683a542fd38fe1b2",
+          "width": 98,
+          "height": 146
+        },
+        "3e22d9275c43490d38a692f664e91cbe2f7624bea7c6ef882f6aac5b8980ad45.jpg": {
+          "bytes": 4728,
+          "sha256": "3e22d9275c43490d38a692f664e91cbe2f7624bea7c6ef882f6aac5b8980ad45",
+          "width": 98,
+          "height": 145
+        },
+        "2bd7c4c3c8aac4047beb9f385572a79de8b340d82a5516af0b95d5a2ef1b1937.jpg": {
+          "bytes": 5327,
+          "sha256": "2bd7c4c3c8aac4047beb9f385572a79de8b340d82a5516af0b95d5a2ef1b1937",
+          "width": 98,
+          "height": 148
+        },
+        "fc733292355f3c08eafe50f02ac4b1b8e3e96f7679cee391af1bb3a04ad82be4.jpg": {
+          "bytes": 32321,
+          "sha256": "fc733292355f3c08eafe50f02ac4b1b8e3e96f7679cee391af1bb3a04ad82be4",
+          "width": 314,
+          "height": 500
+        },
+        "e32240f1d78f77646e7ab2c7832764d010f1733d22ed8a14367102ce13b1be35.jpg": {
+          "bytes": 3287,
+          "sha256": "e32240f1d78f77646e7ab2c7832764d010f1733d22ed8a14367102ce13b1be35",
+          "width": 98,
+          "height": 157
         }
       }
     }
