@@ -9640,6 +9640,15 @@
       "year": 1991,
       "source": "https://applications.ac-normandie.fr/pmb/opac_clgReneGoscinny/index.php?id=77&lvl=publisher_see",
       "checked_on": "2026-12-06"
+    },
+    "3560": {
+      "isbn": "9782215203742",
+      "title": "La coupe du monde de football",
+      "author_details": "Billioud, Jean-Michel",
+      "year": 2026,
+      "source": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001395879",
+      "checked_on": "2026-12-06",
+      "evidence": "Ouvrage documentaire de Jean-Michel Billioud conçu pour la Coupe du monde 2026 ; ISBN exact et sommaire centré sur cette édition sportive."
     }
   },
   "periods": {
