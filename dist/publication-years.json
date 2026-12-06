@@ -9608,6 +9608,38 @@
       "year": 2017,
       "source": "https://www.hina.hr/news/10780476",
       "checked_on": "2026-12-06"
+    },
+    "3455": {
+      "isbn": "9782811616076",
+      "title": "Before the Fall",
+      "author_details": "Isayama, Hajime|Suzukaze, Ryo|Shiki, Satoshi",
+      "year": 2013,
+      "source": "https://www.manga-news.com/index.php/manga/Attaque-Des-Titans-l-Before-the-Fall/vol-1",
+      "checked_on": "2026-12-06"
+    },
+    "3454": {
+      "isbn": "9782811616472",
+      "title": "L’attaque des titans - Before the fall",
+      "author_details": "Isayama, Hajime|Suzukaze, Ryo|Shiki, Satoshi",
+      "year": 2014,
+      "source": "https://store-tsutaya.tsite.jp/search/result/select?itemType=book&saleType=sell&sort=old&workId=42517918",
+      "checked_on": "2026-12-06"
+    },
+    "3346": {
+      "isbn": "9782070614233",
+      "title": "Mon voyage dans la préhistoire",
+      "author_details": "Kitamura, Satoshi",
+      "year": 2007,
+      "source": "https://obnb.uk/p13795588-stone-age-boy",
+      "checked_on": "2026-12-06"
+    },
+    "3360": {
+      "isbn": "9782070549108",
+      "title": "La monarchie triomphante",
+      "author_details": "Biet, Christian|Brighelli, Jean-Paul|Desroches, Jean-Paul",
+      "year": 1991,
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgReneGoscinny/index.php?id=77&lvl=publisher_see",
+      "checked_on": "2026-12-06"
     }
   },
   "periods": {
