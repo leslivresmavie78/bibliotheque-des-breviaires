@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recovered_books": 1473,
-  "unique_images": 2281,
+  "unique_images": 2287,
   "archives": [
     {
       "file": "book-covers-01.zip",
@@ -12033,7 +12033,50 @@
           "height": 149
         }
       }
+    },
+    {
+      "file": "book-covers-20.zip",
+      "sha256": "1b376c99c3c47a4babbf28a03c5d0db773efe7fb30bd89e955154e8678d9d511",
+      "bytes": 1159469,
+      "images": {
+        "7f41053b1cbf3f51a43f2a9279c0a2e0fc776b52af35a9e283e77a8f193e3ab1.jpg": {
+          "bytes": 40733,
+          "sha256": "7f41053b1cbf3f51a43f2a9279c0a2e0fc776b52af35a9e283e77a8f193e3ab1",
+          "width": 400,
+          "height": 494
+        },
+        "90486fec5cd00b41a53ddbf2eb4121eeac482212c8ab60a3c9d7393207f9e979.jpg": {
+          "bytes": 288315,
+          "sha256": "90486fec5cd00b41a53ddbf2eb4121eeac482212c8ab60a3c9d7393207f9e979",
+          "width": 600,
+          "height": 921
+        },
+        "94aff199dd7cc9aef7acb6603645d912cf16a6d75f92d9034d2961e411dfc6cf.jpg": {
+          "bytes": 252291,
+          "sha256": "94aff199dd7cc9aef7acb6603645d912cf16a6d75f92d9034d2961e411dfc6cf",
+          "width": 600,
+          "height": 882
+        },
+        "2f6ea13aa49feecbccc9ab634751e185a0f44b05a34f83e58005ca5ce314c070.jpg": {
+          "bytes": 23225,
+          "sha256": "2f6ea13aa49feecbccc9ab634751e185a0f44b05a34f83e58005ca5ce314c070",
+          "width": 350,
+          "height": 500
+        },
+        "6c1cc5e2b67e9d654323d4e79693b658db4ab314c6bb4b02d42d3b8d237e01a3.jpg": {
+          "bytes": 271540,
+          "sha256": "6c1cc5e2b67e9d654323d4e79693b658db4ab314c6bb4b02d42d3b8d237e01a3",
+          "width": 1000,
+          "height": 1446
+        },
+        "3c38bde705dc4820aa24abad829a84a14973714114bfb169cc81e5a0817be9ff.jpg": {
+          "bytes": 283665,
+          "sha256": "3c38bde705dc4820aa24abad829a84a14973714114bfb169cc81e5a0817be9ff",
+          "width": 600,
+          "height": 971
+        }
+      }
     }
   ],
-  "researched_books": 744
+  "researched_books": 750
 }
