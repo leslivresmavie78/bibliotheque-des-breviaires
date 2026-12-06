@@ -1,0 +1,28 @@
+{
+  "checked_on": "2026-12-06",
+  "added_books": 1,
+  "added_by_research_year": {
+    "2026": 1
+  },
+  "books": [
+    {
+      "_id": "2172",
+      "isbn": "9782075076234",
+      "title": "Buck",
+      "author_details": "Revenson, Jody",
+      "series_details": "",
+      "src": "book-covers/9d7fe694494b99923007fe6970e257d9d4e54fcf7a19fe9b153f8eca15533180.jpg",
+      "width": 393,
+      "height": 500,
+      "sha256": "9d7fe694494b99923007fe6970e257d9d4e54fcf7a19fe9b153f8eca15533180",
+      "checked_on": "2026-12-06",
+      "source_type": "library",
+      "source": "https://covers.openlibrary.org/b/isbn/9782075076234-L.jpg?default=false",
+      "image_source": "https://covers.openlibrary.org/b/isbn/9782075076234-L.jpg?default=false",
+      "cover_isbn": "9782075076234",
+      "research_year": 2026,
+      "identity_evidence": "Visuel du kit Buck, confirmé par le titre, Jody Revenson et l’ISBN de la fiche Fnac : https://www.fnac.com/a9861206/Harry-Potter-Dans-les-coulisses-des-films-Harry-Potter-Kit-Collector-4-Buck-Jody-Revenson"
+    }
+  ],
+  "deferred": []
+}
