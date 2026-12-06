@@ -9552,6 +9552,62 @@
       "year": 2026,
       "source": "https://www.editions-iconoclaste.fr/livre/un-jour-sans-femme/",
       "checked_on": "2026-12-06"
+    },
+    "3559": {
+      "isbn": "9791070160275",
+      "title": "Danger au royaume !",
+      "author_details": "Blanchut, Fabienne",
+      "year": 2026,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb48760438t",
+      "checked_on": "2026-12-06"
+    },
+    "3558": {
+      "isbn": "9782211352260",
+      "title": "Chien Pourri à la préhistoire",
+      "author_details": "Gutman, Colas",
+      "year": 2026,
+      "source": "https://bibliotheque.sceaux.fr/doc/SYRACUSE/12799266",
+      "checked_on": "2026-12-06"
+    },
+    "3556": {
+      "isbn": "9791022615426",
+      "title": "Le mystère du dernier Stradivarius",
+      "author_details": "Roemmers, Alejandro Guillermo",
+      "year": 2025,
+      "source": "https://proapi.planetadelibros.com/descargas/sala-prensa-libro/sinopsis-y-biografia/419727/el-misterio-del-ultimo-stradivarius.pdf",
+      "checked_on": "2026-12-06"
+    },
+    "3555": {
+      "isbn": "9791036385797",
+      "title": "Panique à Versailles",
+      "author_details": "Bataillon, Christophe|Clermont, Arnaud",
+      "year": 2026,
+      "source": "https://tout.bayard-jeunesse.com/livres/98745-panique-a-versailles/",
+      "checked_on": "2026-12-06"
+    },
+    "3554": {
+      "isbn": "",
+      "title": "l'attaque Boule et Biln, A",
+      "author_details": "Roba, Jean",
+      "year": 2017,
+      "source": "https://www.mollat.com/livres/2126388/arnaud-huber-boule-et-bill-vol-6-a-l-attaque",
+      "checked_on": "2026-12-06"
+    },
+    "3553": {
+      "isbn": "9782226403551",
+      "title": "Anniversaire surprise à New York",
+      "author_details": "Marin, Charlotte|Michau, Marion",
+      "year": 2018,
+      "source": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/2631783",
+      "checked_on": "2026-12-06"
+    },
+    "3456": {
+      "isbn": "9782757891278",
+      "title": "L’eau rouge",
+      "author_details": "Pavičić, Jurica",
+      "year": 2017,
+      "source": "https://www.hina.hr/news/10780476",
+      "checked_on": "2026-12-06"
     }
   },
   "periods": {
