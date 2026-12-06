@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recovered_books": 1931,
-  "unique_images": 2750,
+  "unique_images": 2847,
   "archives": [
     {
       "file": "book-covers-01.zip",
@@ -14889,7 +14889,596 @@
           "height": 157
         }
       }
+    },
+    {
+      "file": "book-covers-26.zip",
+      "sha256": "0cd511b3ae942da4f638ebbd8e9e5c3557e5bda43c22b6f2e96643886ea0dcb9",
+      "bytes": 11402331,
+      "images": {
+        "9cf5c3647f3ec72cf9b87bd02692aab4934690434fb727e9e369341695aa1218.jpg": {
+          "bytes": 30643,
+          "sha256": "9cf5c3647f3ec72cf9b87bd02692aab4934690434fb727e9e369341695aa1218",
+          "width": 310,
+          "height": 481
+        },
+        "6e9df084d98463976fa6724cd8875d5d679acd96d9aaf0e76de19fb8b2f8729c.jpg": {
+          "bytes": 231834,
+          "sha256": "6e9df084d98463976fa6724cd8875d5d679acd96d9aaf0e76de19fb8b2f8729c",
+          "width": 600,
+          "height": 863
+        },
+        "3f2b0a382688a9b3b962043f6ea69b5e7061642e0ffd51c76277195a5f1a7b2a.jpg": {
+          "bytes": 92999,
+          "sha256": "3f2b0a382688a9b3b962043f6ea69b5e7061642e0ffd51c76277195a5f1a7b2a",
+          "width": 600,
+          "height": 859
+        },
+        "f64bcdc0aa5532bab848f8a925bcaefd7bfefb19424428884f7f3c6d5ed19979.jpg": {
+          "bytes": 227340,
+          "sha256": "f64bcdc0aa5532bab848f8a925bcaefd7bfefb19424428884f7f3c6d5ed19979",
+          "width": 600,
+          "height": 876
+        },
+        "0dc06808cbc22154a9b6e099150b5b69179d8f768a8d98a68d927086f081a14e.jpg": {
+          "bytes": 256092,
+          "sha256": "0dc06808cbc22154a9b6e099150b5b69179d8f768a8d98a68d927086f081a14e",
+          "width": 779,
+          "height": 1056
+        },
+        "633b2655dcd94e2232f08d9e0fc9d0b96c237396ffac3d2da9d8e9af9e1af4eb.jpg": {
+          "bytes": 126053,
+          "sha256": "633b2655dcd94e2232f08d9e0fc9d0b96c237396ffac3d2da9d8e9af9e1af4eb",
+          "width": 600,
+          "height": 802
+        },
+        "239640c9c474a1d262d48ca50e7dbc644388c9a9d1c3883cb579efbc1ba515b2.jpg": {
+          "bytes": 48806,
+          "sha256": "239640c9c474a1d262d48ca50e7dbc644388c9a9d1c3883cb579efbc1ba515b2",
+          "width": 600,
+          "height": 789
+        },
+        "9a81bdbc6ddaf8e4d59eaa1574f03c40bc68adad188ee53b0c44dd876bd669ec.jpg": {
+          "bytes": 83948,
+          "sha256": "9a81bdbc6ddaf8e4d59eaa1574f03c40bc68adad188ee53b0c44dd876bd669ec",
+          "width": 403,
+          "height": 533
+        },
+        "62e61e4303bac355f711aa01b60f8dbc32a57d89614b0e2935f1a3f84b2e5ddd.jpg": {
+          "bytes": 329193,
+          "sha256": "62e61e4303bac355f711aa01b60f8dbc32a57d89614b0e2935f1a3f84b2e5ddd",
+          "width": 786,
+          "height": 1086
+        },
+        "22bbab080cd089d626a85d2d6f105223adce128b6db23c7632149885f68d33d8.jpg": {
+          "bytes": 239893,
+          "sha256": "22bbab080cd089d626a85d2d6f105223adce128b6db23c7632149885f68d33d8",
+          "width": 1000,
+          "height": 1399
+        },
+        "aeec50de64a273281268bed2e855f7553d4ded1adb6720f90890a76c56868115.jpg": {
+          "bytes": 68558,
+          "sha256": "aeec50de64a273281268bed2e855f7553d4ded1adb6720f90890a76c56868115",
+          "width": 398,
+          "height": 528
+        },
+        "ac5a0a87165a0e078990b32d759b805b1ba044a5a383d2adefabaf7609cd6367.jpg": {
+          "bytes": 76298,
+          "sha256": "ac5a0a87165a0e078990b32d759b805b1ba044a5a383d2adefabaf7609cd6367",
+          "width": 430,
+          "height": 548
+        },
+        "aecc9cf2b8ebbd88baea41c34c64ce75f830d5c82b62e86ad96260bbb5996d40.jpg": {
+          "bytes": 51614,
+          "sha256": "aecc9cf2b8ebbd88baea41c34c64ce75f830d5c82b62e86ad96260bbb5996d40",
+          "width": 334,
+          "height": 504
+        },
+        "da3ea68f77e6af7775e42ff66aae0d082095bb86ea11c8525bbb91f639518777.jpg": {
+          "bytes": 207746,
+          "sha256": "da3ea68f77e6af7775e42ff66aae0d082095bb86ea11c8525bbb91f639518777",
+          "width": 600,
+          "height": 817
+        },
+        "67afe5e5b9de44308480161bb729e35ae314bb7f032352d151d6986b94828a52.jpg": {
+          "bytes": 114923,
+          "sha256": "67afe5e5b9de44308480161bb729e35ae314bb7f032352d151d6986b94828a52",
+          "width": 600,
+          "height": 864
+        },
+        "346dbb849b5eb491335749280285d27eb1011149d755883e1d25737c222611d8.jpg": {
+          "bytes": 122641,
+          "sha256": "346dbb849b5eb491335749280285d27eb1011149d755883e1d25737c222611d8",
+          "width": 600,
+          "height": 867
+        },
+        "f68bb4f1908e311f1b0270fb4dbd2dfc22dfea179292d9f45521bb48fce95355.jpg": {
+          "bytes": 116078,
+          "sha256": "f68bb4f1908e311f1b0270fb4dbd2dfc22dfea179292d9f45521bb48fce95355",
+          "width": 600,
+          "height": 864
+        },
+        "7c8c1e654206daccbac981ffa16db4be8df1bc08aebad088095d92b8e0a02dd6.jpg": {
+          "bytes": 125169,
+          "sha256": "7c8c1e654206daccbac981ffa16db4be8df1bc08aebad088095d92b8e0a02dd6",
+          "width": 600,
+          "height": 868
+        },
+        "f087b465d2d74256dd1beb9b7cdc2e3457a3071b7f092507b4917e8ebadd9fba.jpg": {
+          "bytes": 107260,
+          "sha256": "f087b465d2d74256dd1beb9b7cdc2e3457a3071b7f092507b4917e8ebadd9fba",
+          "width": 600,
+          "height": 868
+        },
+        "d1b93518b1f1c8672c3e190c86255d2de51463a53fdddca2d7e1228a14be699f.jpg": {
+          "bytes": 127593,
+          "sha256": "d1b93518b1f1c8672c3e190c86255d2de51463a53fdddca2d7e1228a14be699f",
+          "width": 600,
+          "height": 863
+        },
+        "457d8bd9ec16b1ce0f28e7ba92ac996ed82b0b06227920702ad054dfaeccbcc4.jpg": {
+          "bytes": 117887,
+          "sha256": "457d8bd9ec16b1ce0f28e7ba92ac996ed82b0b06227920702ad054dfaeccbcc4",
+          "width": 600,
+          "height": 864
+        },
+        "dea4abfe056f5ae62664cd3d80afae526a569ea4f6bf112c765a51c3b51eef23.jpg": {
+          "bytes": 148002,
+          "sha256": "dea4abfe056f5ae62664cd3d80afae526a569ea4f6bf112c765a51c3b51eef23",
+          "width": 600,
+          "height": 864
+        },
+        "36dabfe69b63867fe503c1076ddbd6c9570d788cbf3de3956663bca4d93d040d.jpg": {
+          "bytes": 139762,
+          "sha256": "36dabfe69b63867fe503c1076ddbd6c9570d788cbf3de3956663bca4d93d040d",
+          "width": 600,
+          "height": 862
+        },
+        "1aebd8c214760e4522d1c11dbd3befe7a1d0ffdf2714ff223b3c009729ebbe4a.jpg": {
+          "bytes": 91900,
+          "sha256": "1aebd8c214760e4522d1c11dbd3befe7a1d0ffdf2714ff223b3c009729ebbe4a",
+          "width": 600,
+          "height": 970
+        },
+        "31dfb4c4bb99d5348a75faecfb80aef785d686cb5323c98b94648f0b6b8bde6c.jpg": {
+          "bytes": 108071,
+          "sha256": "31dfb4c4bb99d5348a75faecfb80aef785d686cb5323c98b94648f0b6b8bde6c",
+          "width": 600,
+          "height": 818
+        },
+        "00ea418f1a949e1b8edf2467fece6faa998ee4e0e0816010981ac9ad495127e3.jpg": {
+          "bytes": 280723,
+          "sha256": "00ea418f1a949e1b8edf2467fece6faa998ee4e0e0816010981ac9ad495127e3",
+          "width": 600,
+          "height": 832
+        },
+        "09f9874f292b79a79a24d2a063527115af3876d418d83e8d37545d6c394fb937.jpg": {
+          "bytes": 311207,
+          "sha256": "09f9874f292b79a79a24d2a063527115af3876d418d83e8d37545d6c394fb937",
+          "width": 600,
+          "height": 825
+        },
+        "490032784951d12fbe9a021b0d56a183aaf8fee34ce027fed5464f6f9664dccf.jpg": {
+          "bytes": 117087,
+          "sha256": "490032784951d12fbe9a021b0d56a183aaf8fee34ce027fed5464f6f9664dccf",
+          "width": 623,
+          "height": 687
+        },
+        "29f760de8184cdb35c2ff67a6260f16e2695deb5be6a17ed81e457dfeace1ec4.jpg": {
+          "bytes": 196357,
+          "sha256": "29f760de8184cdb35c2ff67a6260f16e2695deb5be6a17ed81e457dfeace1ec4",
+          "width": 600,
+          "height": 854
+        },
+        "8355b2cf653de72df60d8b85e7b63c4400a72abdcacfcc4e44ae7d1f50b6bb31.jpg": {
+          "bytes": 162362,
+          "sha256": "8355b2cf653de72df60d8b85e7b63c4400a72abdcacfcc4e44ae7d1f50b6bb31",
+          "width": 1000,
+          "height": 1427
+        },
+        "4b44c5c09f840fc95913eee75472cf61e8ef23744c4b87e8b204301d085f6d56.jpg": {
+          "bytes": 99401,
+          "sha256": "4b44c5c09f840fc95913eee75472cf61e8ef23744c4b87e8b204301d085f6d56",
+          "width": 600,
+          "height": 837
+        },
+        "ae0b50796040fbe3a3c537771cf21899b6b0ad46c0dbeb1f73ab2560fd69e4f9.jpg": {
+          "bytes": 169461,
+          "sha256": "ae0b50796040fbe3a3c537771cf21899b6b0ad46c0dbeb1f73ab2560fd69e4f9",
+          "width": 600,
+          "height": 854
+        },
+        "f5e82b46828ce14d84874d69e23ec78c8712503b9832b37a01bc61df57037881.jpg": {
+          "bytes": 229105,
+          "sha256": "f5e82b46828ce14d84874d69e23ec78c8712503b9832b37a01bc61df57037881",
+          "width": 600,
+          "height": 828
+        },
+        "31916d2e247c2655f18e7339af4bc79e0f82c6edd559da526de4f6e19b5fd10d.jpg": {
+          "bytes": 334805,
+          "sha256": "31916d2e247c2655f18e7339af4bc79e0f82c6edd559da526de4f6e19b5fd10d",
+          "width": 600,
+          "height": 931
+        },
+        "cffca3f6dc6d6f20d236cedb0a67218007fd6a7e19eca015ecd8d3303bcc51aa.jpg": {
+          "bytes": 236203,
+          "sha256": "cffca3f6dc6d6f20d236cedb0a67218007fd6a7e19eca015ecd8d3303bcc51aa",
+          "width": 1000,
+          "height": 1422
+        },
+        "139cd85fcd89eb07be56f80cfc68d793ff5c4e6a76821c7d5ed6de0e732e6783.jpg": {
+          "bytes": 96829,
+          "sha256": "139cd85fcd89eb07be56f80cfc68d793ff5c4e6a76821c7d5ed6de0e732e6783",
+          "width": 553,
+          "height": 800
+        },
+        "0d8459ce8d3b43484c5f90a42a505f988e5256324eb60454740838409c5b7a8c.jpg": {
+          "bytes": 94604,
+          "sha256": "0d8459ce8d3b43484c5f90a42a505f988e5256324eb60454740838409c5b7a8c",
+          "width": 553,
+          "height": 800
+        },
+        "db046150d92d0746033bd68067c3fcbef8a6e31a838fc1fbc10d64ccbc6aef0d.jpg": {
+          "bytes": 39562,
+          "sha256": "db046150d92d0746033bd68067c3fcbef8a6e31a838fc1fbc10d64ccbc6aef0d",
+          "width": 356,
+          "height": 520
+        },
+        "5b792b992a4c2a4813d259753360c7c48b0ab1dfe39e4135abfad56e3cf8cfa7.jpg": {
+          "bytes": 38003,
+          "sha256": "5b792b992a4c2a4813d259753360c7c48b0ab1dfe39e4135abfad56e3cf8cfa7",
+          "width": 335,
+          "height": 523
+        },
+        "0dda725da7eae265feafcd3959ded1b525346e343ae6c748e3a42c9f2fa64298.jpg": {
+          "bytes": 30122,
+          "sha256": "0dda725da7eae265feafcd3959ded1b525346e343ae6c748e3a42c9f2fa64298",
+          "width": 345,
+          "height": 508
+        },
+        "33b32c0603d5c550ef7a29ecc2338c5679847f085db2b2ad0a63edaaa1d5a9e7.jpg": {
+          "bytes": 139015,
+          "sha256": "33b32c0603d5c550ef7a29ecc2338c5679847f085db2b2ad0a63edaaa1d5a9e7",
+          "width": 600,
+          "height": 867
+        },
+        "cd3761315e96c25696245abfc112dbc0befa5d72f19220b460de4b49bb40e4bb.jpg": {
+          "bytes": 31725,
+          "sha256": "cd3761315e96c25696245abfc112dbc0befa5d72f19220b460de4b49bb40e4bb",
+          "width": 357,
+          "height": 518
+        },
+        "c183c0b6732e33c367c944913e9e7b7a41ef45726bb3b233549e8464a8eb2d46.jpg": {
+          "bytes": 36081,
+          "sha256": "c183c0b6732e33c367c944913e9e7b7a41ef45726bb3b233549e8464a8eb2d46",
+          "width": 359,
+          "height": 527
+        },
+        "11166a42ef772d90a5d9fc2dd8ecdb925b1c980219e0d42bf44d6fe67f4a476b.jpg": {
+          "bytes": 207657,
+          "sha256": "11166a42ef772d90a5d9fc2dd8ecdb925b1c980219e0d42bf44d6fe67f4a476b",
+          "width": 1000,
+          "height": 1443
+        },
+        "9788158a92ca9c1a244765be2c6ce7feb76de5ce86be24984ce1c7b70dc30330.jpg": {
+          "bytes": 139904,
+          "sha256": "9788158a92ca9c1a244765be2c6ce7feb76de5ce86be24984ce1c7b70dc30330",
+          "width": 338,
+          "height": 490
+        },
+        "da447fee86139229aca1df5a09bdcac829fc1edda1db49564b8d882b7d2d99b8.jpg": {
+          "bytes": 95043,
+          "sha256": "da447fee86139229aca1df5a09bdcac829fc1edda1db49564b8d882b7d2d99b8",
+          "width": 600,
+          "height": 839
+        },
+        "b6f275f58c44085cc023668bc0ff604d4b3ea26c7bd4f7e3697c26fe778c2002.jpg": {
+          "bytes": 92889,
+          "sha256": "b6f275f58c44085cc023668bc0ff604d4b3ea26c7bd4f7e3697c26fe778c2002",
+          "width": 600,
+          "height": 839
+        },
+        "a99090951e741ab84bd50a93279c05bb4aa96cb4bb5d28069d9d11bedeae878a.jpg": {
+          "bytes": 213654,
+          "sha256": "a99090951e741ab84bd50a93279c05bb4aa96cb4bb5d28069d9d11bedeae878a",
+          "width": 1000,
+          "height": 1395
+        },
+        "5574dea2a335f027fc96bae695c23e9ed97b9290852e9430248e220d1f504eca.jpg": {
+          "bytes": 253285,
+          "sha256": "5574dea2a335f027fc96bae695c23e9ed97b9290852e9430248e220d1f504eca",
+          "width": 1000,
+          "height": 1446
+        },
+        "0f82a143542d6ed370d611c31d8925c26ef6903bfd4159785d03766645a9bec6.jpg": {
+          "bytes": 231731,
+          "sha256": "0f82a143542d6ed370d611c31d8925c26ef6903bfd4159785d03766645a9bec6",
+          "width": 1000,
+          "height": 1441
+        },
+        "e9a264ee7bdbe6d83650e46f868576c372038e54939930d5322de8bde0672f32.jpg": {
+          "bytes": 234215,
+          "sha256": "e9a264ee7bdbe6d83650e46f868576c372038e54939930d5322de8bde0672f32",
+          "width": 1000,
+          "height": 1465
+        },
+        "d86151dfc09c51ae26c8d5e2932751f3a127160d085692238873f069b1b16c96.jpg": {
+          "bytes": 84606,
+          "sha256": "d86151dfc09c51ae26c8d5e2932751f3a127160d085692238873f069b1b16c96",
+          "width": 600,
+          "height": 837
+        },
+        "791e8a77a3057c075ab2d54b7f6ae1e74735c28624f287f3113b0c928fa24a1e.jpg": {
+          "bytes": 200248,
+          "sha256": "791e8a77a3057c075ab2d54b7f6ae1e74735c28624f287f3113b0c928fa24a1e",
+          "width": 1000,
+          "height": 1437
+        },
+        "29b00aabf0f992c518d314caf01b89dba09bb9beac578159768b8d61a2227e6c.jpg": {
+          "bytes": 215641,
+          "sha256": "29b00aabf0f992c518d314caf01b89dba09bb9beac578159768b8d61a2227e6c",
+          "width": 1000,
+          "height": 1432
+        },
+        "d5a360c3ffc62039d08086c98b6450241006c3e49d07fe196512284480ad7206.jpg": {
+          "bytes": 90692,
+          "sha256": "d5a360c3ffc62039d08086c98b6450241006c3e49d07fe196512284480ad7206",
+          "width": 600,
+          "height": 839
+        },
+        "779b52965d42430a9d63f27b6053a4d005e93dffbce8b349fdf5cf910f205568.jpg": {
+          "bytes": 85869,
+          "sha256": "779b52965d42430a9d63f27b6053a4d005e93dffbce8b349fdf5cf910f205568",
+          "width": 600,
+          "height": 839
+        },
+        "e92d6dedb76b46bd302b5fcb2aca3a9ed72c19b243738b8ceff271ee220310a8.jpg": {
+          "bytes": 88803,
+          "sha256": "e92d6dedb76b46bd302b5fcb2aca3a9ed72c19b243738b8ceff271ee220310a8",
+          "width": 600,
+          "height": 838
+        },
+        "efbb938a881a66db355530a3d3f07dc1ce62d0d6f6439ba3d852ebbe2f29fb54.jpg": {
+          "bytes": 90866,
+          "sha256": "efbb938a881a66db355530a3d3f07dc1ce62d0d6f6439ba3d852ebbe2f29fb54",
+          "width": 600,
+          "height": 838
+        },
+        "fd679e2b26514f941a88fc78501b40068f25ef7e552d6cb77f72bca54f1bb139.jpg": {
+          "bytes": 223009,
+          "sha256": "fd679e2b26514f941a88fc78501b40068f25ef7e552d6cb77f72bca54f1bb139",
+          "width": 1000,
+          "height": 1473
+        },
+        "a73894299bae0e4635d24fdef99f323edc2876682ba4ad5a637210d78a63583a.jpg": {
+          "bytes": 95425,
+          "sha256": "a73894299bae0e4635d24fdef99f323edc2876682ba4ad5a637210d78a63583a",
+          "width": 600,
+          "height": 839
+        },
+        "efda4510442e3ce99110e895e743258dc35f233bce9f1058ca08faac4ac7997b.jpg": {
+          "bytes": 92143,
+          "sha256": "efda4510442e3ce99110e895e743258dc35f233bce9f1058ca08faac4ac7997b",
+          "width": 600,
+          "height": 838
+        },
+        "f5100276b173565e0300bdf6d89d5364c12c1445afecfbfdcae85ad7cd155c02.jpg": {
+          "bytes": 260193,
+          "sha256": "f5100276b173565e0300bdf6d89d5364c12c1445afecfbfdcae85ad7cd155c02",
+          "width": 1000,
+          "height": 1442
+        },
+        "789553c2e3ab3e558a3b2481c0271854ce70900ae9240f8458641705696d941e.jpg": {
+          "bytes": 99123,
+          "sha256": "789553c2e3ab3e558a3b2481c0271854ce70900ae9240f8458641705696d941e",
+          "width": 600,
+          "height": 842
+        },
+        "bb4a31b8be58f38913dace859963044db0b895cc2e5509a3b727c45f834a7d17.jpg": {
+          "bytes": 65582,
+          "sha256": "bb4a31b8be58f38913dace859963044db0b895cc2e5509a3b727c45f834a7d17",
+          "width": 338,
+          "height": 497
+        },
+        "f6f246f647eb3d591940b981ecebc63fb595a93572abc408bb8a61cfa6098055.jpg": {
+          "bytes": 53180,
+          "sha256": "f6f246f647eb3d591940b981ecebc63fb595a93572abc408bb8a61cfa6098055",
+          "width": 336,
+          "height": 492
+        },
+        "8b2748104f67fbabf542a2e9a1260d01ff68ac6cbbf258a36ea0ba15004e2839.jpg": {
+          "bytes": 53515,
+          "sha256": "8b2748104f67fbabf542a2e9a1260d01ff68ac6cbbf258a36ea0ba15004e2839",
+          "width": 334,
+          "height": 497
+        },
+        "070aa416f17319359f50cfb2839e65e98ad69097581a06d06e62a514a41dfbbb.jpg": {
+          "bytes": 48338,
+          "sha256": "070aa416f17319359f50cfb2839e65e98ad69097581a06d06e62a514a41dfbbb",
+          "width": 336,
+          "height": 492
+        },
+        "ebd2f99ddbac4bb7fea24b17fd9153070b65bf66f048a0e022b626f99cfc56c3.jpg": {
+          "bytes": 44923,
+          "sha256": "ebd2f99ddbac4bb7fea24b17fd9153070b65bf66f048a0e022b626f99cfc56c3",
+          "width": 336,
+          "height": 492
+        },
+        "d810bd53c63b85ec115cc98c3214da9a1c99ad295c46d536608b6adb78a0ad1b.jpg": {
+          "bytes": 53904,
+          "sha256": "d810bd53c63b85ec115cc98c3214da9a1c99ad295c46d536608b6adb78a0ad1b",
+          "width": 600,
+          "height": 850
+        },
+        "649315f3989550980031d239b6ea9f3430ab625eb38e4baaad65d83830e42f24.jpg": {
+          "bytes": 44628,
+          "sha256": "649315f3989550980031d239b6ea9f3430ab625eb38e4baaad65d83830e42f24",
+          "width": 336,
+          "height": 494
+        },
+        "e939fe930f29712ef2d955de56a4830ee4829113c3987f9e0bc7e5c1416e9831.jpg": {
+          "bytes": 48813,
+          "sha256": "e939fe930f29712ef2d955de56a4830ee4829113c3987f9e0bc7e5c1416e9831",
+          "width": 341,
+          "height": 490
+        },
+        "84e4fea91f5272de8da34450c519a136fee7e54a7df1bba3edd250bfef03d1cf.jpg": {
+          "bytes": 54133,
+          "sha256": "84e4fea91f5272de8da34450c519a136fee7e54a7df1bba3edd250bfef03d1cf",
+          "width": 336,
+          "height": 497
+        },
+        "fea86cdcdc82c15e26ad6c84bbea1fe74feb0e0a47e1ec13bb530c3df670b96f.jpg": {
+          "bytes": 399165,
+          "sha256": "fea86cdcdc82c15e26ad6c84bbea1fe74feb0e0a47e1ec13bb530c3df670b96f",
+          "width": 922,
+          "height": 1203
+        },
+        "a7926ea4fcb3f46ae17347e069d9a1f0d5bfb02de40bb1b95e7050ff0b155894.jpg": {
+          "bytes": 33210,
+          "sha256": "a7926ea4fcb3f46ae17347e069d9a1f0d5bfb02de40bb1b95e7050ff0b155894",
+          "width": 317,
+          "height": 500
+        },
+        "547b18d5e7e1b001161cf3f2a55c248af68796ab32e97f8634e4af5a4567bac3.jpg": {
+          "bytes": 32744,
+          "sha256": "547b18d5e7e1b001161cf3f2a55c248af68796ab32e97f8634e4af5a4567bac3",
+          "width": 318,
+          "height": 508
+        },
+        "df3b4d50061965d7d4de99fdaa79168759cf61e855770f93e689480a485bdd07.jpg": {
+          "bytes": 44102,
+          "sha256": "df3b4d50061965d7d4de99fdaa79168759cf61e855770f93e689480a485bdd07",
+          "width": 364,
+          "height": 527
+        },
+        "6cd8ee3a855d1a33c45d93abcc2cf330443bd1f3f6cdb908209bc021e5b6ab02.jpg": {
+          "bytes": 28189,
+          "sha256": "6cd8ee3a855d1a33c45d93abcc2cf330443bd1f3f6cdb908209bc021e5b6ab02",
+          "width": 306,
+          "height": 515
+        },
+        "e05965d031c3370b971c8fff7cc5b3ba7231ada600987b9c3efc274329aea550.jpg": {
+          "bytes": 34733,
+          "sha256": "e05965d031c3370b971c8fff7cc5b3ba7231ada600987b9c3efc274329aea550",
+          "width": 366,
+          "height": 518
+        },
+        "3aba6ea56d626a141b5a5232b114615b5cb32c39753f66a029c509c03ce3e723.jpg": {
+          "bytes": 29215,
+          "sha256": "3aba6ea56d626a141b5a5232b114615b5cb32c39753f66a029c509c03ce3e723",
+          "width": 322,
+          "height": 513
+        },
+        "8e6c3bd8db22a4fef91ecf9daa4d6994df019627008746f45f5a4a4af464896f.jpg": {
+          "bytes": 32020,
+          "sha256": "8e6c3bd8db22a4fef91ecf9daa4d6994df019627008746f45f5a4a4af464896f",
+          "width": 324,
+          "height": 514
+        },
+        "d15c14c44c335ae8654bb6e280d12c58a1f081c4513a188d6371e992321325d9.jpg": {
+          "bytes": 207910,
+          "sha256": "d15c14c44c335ae8654bb6e280d12c58a1f081c4513a188d6371e992321325d9",
+          "width": 600,
+          "height": 866
+        },
+        "196e559ef8649dc76f1d3759dcf2c41342d2a00a6775cc801cffcbb935475fe3.jpg": {
+          "bytes": 170011,
+          "sha256": "196e559ef8649dc76f1d3759dcf2c41342d2a00a6775cc801cffcbb935475fe3",
+          "width": 600,
+          "height": 863
+        },
+        "ca4edb2b1f22fa4fc424b71cb62e2b454bbadee5de08ce9028bac1779d958c6c.jpg": {
+          "bytes": 59965,
+          "sha256": "ca4edb2b1f22fa4fc424b71cb62e2b454bbadee5de08ce9028bac1779d958c6c",
+          "width": 228,
+          "height": 332
+        },
+        "91bf49c01535a575d1f61658e761d55f4af378fd40210a40c89df04bae40fbc3.jpg": {
+          "bytes": 32985,
+          "sha256": "91bf49c01535a575d1f61658e761d55f4af378fd40210a40c89df04bae40fbc3",
+          "width": 349,
+          "height": 551
+        },
+        "538fec4c31eaf275219e81e1fb72b94e26533704fbfdcab4008c73d99a1e2a38.jpg": {
+          "bytes": 45190,
+          "sha256": "538fec4c31eaf275219e81e1fb72b94e26533704fbfdcab4008c73d99a1e2a38",
+          "width": 335,
+          "height": 493
+        },
+        "c4a303838f3562a9760b0b48baf2bd289d5ecefbabf09a50b65c195af9cfd1be.jpg": {
+          "bytes": 22857,
+          "sha256": "c4a303838f3562a9760b0b48baf2bd289d5ecefbabf09a50b65c195af9cfd1be",
+          "width": 347,
+          "height": 555
+        },
+        "8c6b555b5acd79655c8d5dad5fbf2acbd7ba7e12e93cc462f6c4630c39a658bc.jpg": {
+          "bytes": 142876,
+          "sha256": "8c6b555b5acd79655c8d5dad5fbf2acbd7ba7e12e93cc462f6c4630c39a658bc",
+          "width": 600,
+          "height": 870
+        },
+        "fbbd939850f61b6c54dac05bb45115cc635c0a273f12257457a92c205fa2e3bb.jpg": {
+          "bytes": 33089,
+          "sha256": "fbbd939850f61b6c54dac05bb45115cc635c0a273f12257457a92c205fa2e3bb",
+          "width": 292,
+          "height": 455
+        },
+        "ac501bcd7806bf371c54748d4b1d7e4c30a598f285e8eb46efecb51cf14b01b6.jpg": {
+          "bytes": 37007,
+          "sha256": "ac501bcd7806bf371c54748d4b1d7e4c30a598f285e8eb46efecb51cf14b01b6",
+          "width": 348,
+          "height": 496
+        },
+        "165e388ed97236e10273b2ca7533b9d3602b886b558fed28053d58ae82b410a7.jpg": {
+          "bytes": 170599,
+          "sha256": "165e388ed97236e10273b2ca7533b9d3602b886b558fed28053d58ae82b410a7",
+          "width": 346,
+          "height": 494
+        },
+        "d80549f6474e34b2cd45ae3e4a1f0bd534414aeaf19a09f00d6dd75ebcb98fec.jpg": {
+          "bytes": 22295,
+          "sha256": "d80549f6474e34b2cd45ae3e4a1f0bd534414aeaf19a09f00d6dd75ebcb98fec",
+          "width": 309,
+          "height": 481
+        },
+        "7402b37fd14680c16261c1e940fafb585d06438ab6b4acf95270a410db7ef20d.jpg": {
+          "bytes": 27012,
+          "sha256": "7402b37fd14680c16261c1e940fafb585d06438ab6b4acf95270a410db7ef20d",
+          "width": 323,
+          "height": 478
+        },
+        "b79382b1a98ae328132944887e9aab59f7f74b81f4187737591536325000ecc5.jpg": {
+          "bytes": 42984,
+          "sha256": "b79382b1a98ae328132944887e9aab59f7f74b81f4187737591536325000ecc5",
+          "width": 320,
+          "height": 515
+        },
+        "31f471eccfb83d1562cc7a27e26aeefc5b80f32f61db59c4573e7587cbf7bcba.jpg": {
+          "bytes": 23271,
+          "sha256": "31f471eccfb83d1562cc7a27e26aeefc5b80f32f61db59c4573e7587cbf7bcba",
+          "width": 359,
+          "height": 523
+        },
+        "282b08b39fe4ead86ec2242e97b97ffa9bfe4f354283753e7aaa9a2a14e1b1e7.jpg": {
+          "bytes": 159585,
+          "sha256": "282b08b39fe4ead86ec2242e97b97ffa9bfe4f354283753e7aaa9a2a14e1b1e7",
+          "width": 600,
+          "height": 861
+        },
+        "6452db6a0b3bdacc3e90ec32ca10b6ad6457784ee598e79eb079160e528190e7.jpg": {
+          "bytes": 33972,
+          "sha256": "6452db6a0b3bdacc3e90ec32ca10b6ad6457784ee598e79eb079160e528190e7",
+          "width": 400,
+          "height": 569
+        },
+        "432f03cf0c407901566a2e517c8f4075317b1286b6ee302b95c1218747871b36.jpg": {
+          "bytes": 34456,
+          "sha256": "432f03cf0c407901566a2e517c8f4075317b1286b6ee302b95c1218747871b36",
+          "width": 324,
+          "height": 486
+        }
+      }
     }
   ],
-  "researched_books": 755
+  "researched_books": 852
 }
