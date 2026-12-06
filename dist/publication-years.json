@@ -1378,8 +1378,9 @@
       "isbn": "9780451215772",
       "title": "The Innocent",
       "author_details": "Coben, Harlan",
-      "year": 2004,
-      "source": "https://openlibrary.org/works/OL14963222W"
+      "year": 2005,
+      "source": "https://www.bookbrowse.com/more_info/index.cfm?book_number=1575",
+      "checked_on": "2026-12-06"
     },
     "710": {
       "isbn": "9782205001341",
@@ -9649,6 +9650,14 @@
       "source": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001395879",
       "checked_on": "2026-12-06",
       "evidence": "Ouvrage documentaire de Jean-Michel Billioud conçu pour la Coupe du monde 2026 ; ISBN exact et sommaire centré sur cette édition sportive."
+    },
+    "3288": {
+      "isbn": "9782070334544",
+      "title": "Tartarin de Tarascon",
+      "author_details": "Daudet, Alphonse",
+      "year": 1872,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34755187j",
+      "checked_on": "2026-12-06"
     }
   },
   "periods": {
