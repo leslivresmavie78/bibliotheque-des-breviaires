@@ -1,0 +1,44 @@
+{
+  "checked_on": "2026-12-06",
+  "added_books": 2,
+  "added_by_research_year": {
+    "2026": 2
+  },
+  "books": [
+    {
+      "_id": "3559",
+      "isbn": "9791070160275",
+      "title": "Danger au royaume !",
+      "author_details": "Blanchut, Fabienne",
+      "series_details": "",
+      "src": "book-covers/78cb184f488421408ef97e3f1c5cc23df3d76c12596aeec499f043eb5fa8bd79.jpg",
+      "width": 600,
+      "height": 600,
+      "sha256": "78cb184f488421408ef97e3f1c5cc23df3d76c12596aeec499f043eb5fa8bd79",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://www.lemile.fr/product/show/9791070160275/123-dragons-un-deux-trois-dragons-danger-au-royaume-tome-1",
+      "image_source": "https://bddi.2dcom.fr/libriweb.php?ean=9791070160275&gencod=3025591925805&key=27iVblAh7caR7BCX",
+      "research_year": 2026,
+      "identity_evidence": "ISBN exact du libraire. Couverture et tome contrôlés visuellement."
+    },
+    {
+      "_id": "3558",
+      "isbn": "9782211352260",
+      "title": "Chien Pourri à la préhistoire",
+      "author_details": "Gutman, Colas",
+      "series_details": "",
+      "src": "book-covers/7139c3cf1ad9e098d37042ca0ea2e24d3520c0d5b2e0b54a211ef211fa177b54.webp",
+      "width": 444,
+      "height": 600,
+      "sha256": "7139c3cf1ad9e098d37042ca0ea2e24d3520c0d5b2e0b54a211ef211fa177b54",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://www.lemile.fr/product/show/9782211352260/chien-pourri-t19-chien-pourri-a-la-prehistoire-le-grand-pourrinosaure",
+      "image_source": "https://bddi.2dcom.fr/libriweb.php?ean=9782211352260&gencod=3025591925805&key=27iVblAh7caR7BCX",
+      "research_year": 2026,
+      "identity_evidence": "ISBN exact du libraire. Couverture et tome contrôlés visuellement."
+    }
+  ],
+  "deferred": []
+}
