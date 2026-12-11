@@ -9716,6 +9716,141 @@
       "source": "https://www.livredepoche.com/livre/le-pire-des-noels-9782253253075/",
       "checked_on": "2026-12-11",
       "context": "édition originale française"
+    },
+    "3444": {
+      "isbn": "9782245008003",
+      "title": "Notre-Dame de Paris",
+      "author_details": "Hugo, Victor",
+      "year": 1831,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb119675961",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF : première édition française Paris 1831, distinguée de l’édition définitive 1832."
+    },
+    "3301": {
+      "isbn": "9782211029469",
+      "title": "Notre-Dame de Paris",
+      "author_details": "Hugo, Victor",
+      "year": 1831,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb119675961",
+      "checked_on": "2026-12-11",
+      "context": "Année de l’œuvre Notre-Dame de Paris de Victor Hugo : première édition 1831. L’exemplaire jeunesse est un texte abrégé de cette œuvre, sans changement de la date de son édition."
+    },
+    "3296": {
+      "isbn": "9782253096337",
+      "title": "Les Misérables",
+      "author_details": "Hugo, Victor",
+      "year": 1862,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb13516296h",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF : Les Misérables de Victor Hugo, première publication en dix volumes avril–juin 1862. Année de l’œuvre, pas du poche."
+    },
+    "3294": {
+      "isbn": "9782253010418",
+      "title": "Les Misérables 3",
+      "author_details": "Hugo, Victor",
+      "year": 1862,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb13516296h",
+      "checked_on": "2026-12-11",
+      "context": "Même œuvre Les Misérables de Victor Hugo, tome 3 d’un découpage de poche. Première publication de l’œuvre en 1862 (notice d’œuvre BnF réutilisée)."
+    },
+    "3300": {
+      "isbn": "9782253005865",
+      "title": "Michel Strogoff",
+      "author_details": "Verne, Jules",
+      "year": 1876,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb17993854d",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF : Michel Strogoff de Jules Verne, prépublication et première édition en volume la même année 1876."
+    },
+    "3307": {
+      "isbn": "9782266066211",
+      "title": "Fortune carrée",
+      "author_details": "Kessel, Joseph",
+      "year": 1932,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb18081200q",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF : Fortune carrée de Joseph Kessel, première édition Paris 1932. ISBN de l’exemplaire Pocket 9782266066211 confirmé par BnF cb35778228k ; 1995 est l’édition détenue."
+    },
+    "3293": {
+      "isbn": "9782253024446",
+      "title": "Le grand Meaulnes",
+      "author_details": "Alain-Fournier,",
+      "year": 1913,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb12047766t",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF : Le Grand Meaulnes d’Alain-Fournier, première publication en 1913 ; feuilleton et volume la même année."
+    },
+    "2599": {
+      "isbn": "9782211028219",
+      "title": "Un cœur simple",
+      "author_details": "Flaubert, Gustave",
+      "year": 1877,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb121405929",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF : Un cœur simple de Gustave Flaubert, prépublication avril 1877 puis Trois contes la même année."
+    },
+    "2609": {
+      "isbn": "9782013218313",
+      "title": "Le dernier jour d’un condamné",
+      "author_details": "Hugo, Victor",
+      "year": 1829,
+      "source": "https://www.maisonsvictorhugo.paris.fr/sites/default/files/files/2025-09/VH%20et%20la%20peine%20de%20mort%20dossier.pdf#page=9",
+      "checked_on": "2026-12-11",
+      "context": "Dossier des Maisons de Victor Hugo : première publication anonyme le 3 février 1829, distincte de l’édition préfacée signée de 1832. Confirmé également par la BnF, Victor Hugo et la peine de mort."
+    },
+    "1950": {
+      "isbn": "UIUC:30112025144483",
+      "title": "La chute",
+      "author_details": "Camus, Albert",
+      "year": 1956,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb119350580",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF consultée : La chute, Camus, Albert, première édition originale française 1956. Les dates des rééditions et traductions ne sont pas reprises."
+    },
+    "2092": {
+      "isbn": "9781354918937",
+      "title": "Notre Cœur",
+      "author_details": "Maupassant, Guy de",
+      "year": 1890,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb18014634d",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF consultée : Notre Cœur, Maupassant, Guy de, première édition originale française 1890. Les dates des rééditions et traductions ne sont pas reprises."
+    },
+    "1651": {
+      "isbn": "",
+      "title": "Que ma joie demeure",
+      "author_details": "Giono, Jean",
+      "year": 1935,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb119657278",
+      "checked_on": "2026-12-11",
+      "context": "Notice d’œuvre BnF consultée : Que ma joie demeure, Giono, Jean, première édition originale française 1935. Les dates des rééditions et traductions ne sont pas reprises."
+    },
+    "2019": {
+      "isbn": "9782038714005",
+      "title": "Andromaque",
+      "author_details": "Racine, Jean",
+      "year": 1668,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb11968426t",
+      "checked_on": "2026-12-11",
+      "context": "Andromaque de Jean Racine : la BnF distingue première représentation au Louvre le 17 novembre 1667 et première édition à Paris en 1668. Année retenue pour la publication imprimée : 1668."
+    },
+    "2020": {
+      "isbn": "9782038714081",
+      "title": "Phèdre",
+      "author_details": "Racine, Jean",
+      "year": 1677,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb11940749z",
+      "checked_on": "2026-12-11",
+      "context": "Phèdre de Jean Racine : première édition Paris 1677 sous le titre Phèdre et Hippolyte, le titre abrégé adopté en 1687 ne change pas la première publication de l’œuvre."
+    },
+    "2016": {
+      "isbn": "9782038713138",
+      "title": "Le misanthrope",
+      "author_details": "Molière,",
+      "year": 1667,
+      "source": "https://www.comedie-francaise.fr/sites/default/files/2025-10/pei-misanthrope1314.pdf#page=2",
+      "checked_on": "2026-12-11",
+      "context": "Comédie-Française, collections : édition originale du Misanthrope de Molière chez Jean Ribou en 1667, distinguée de la création théâtrale du 4 juin 1666 et des Œuvres de 1682."
     }
   },
   "periods": {
