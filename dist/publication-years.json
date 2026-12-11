@@ -5236,7 +5236,7 @@
     },
     "2263": {
       "isbn": "9782226118530",
-      "title": "Les fantômes",
+      "title": "Les Fantômes — La Farce de Nessie",
       "author_details": "Duquennoy, Jacques",
       "year": 2002,
       "source": "https://openlibrary.org/works/OL1975410W"
@@ -5857,13 +5857,6 @@
       "year": 1998,
       "source": "https://openlibrary.org/works/OL24674849W"
     },
-    "3013": {
-      "isbn": "9782747004169",
-      "title": "Chair de poule, numéro 72",
-      "author_details": "Stine, R. L.",
-      "year": 2001,
-      "source": "https://openlibrary.org/works/OL9021213W"
-    },
     "3036": {
       "isbn": "9782700238006",
       "title": "La pire meilleure journée de ma vie",
@@ -5928,11 +5921,13 @@
       "source": "https://openlibrary.org/works/OL24142067W"
     },
     "3178": {
+      "title": "Les Fiancés de l’hiver",
       "isbn": "9782070582617",
-      "title": "La Passe-miroir, 1",
       "author_details": "Dabos, Christelle",
-      "year": 2016,
-      "source": "https://openlibrary.org/works/OL20896994W"
+      "year": 2013,
+      "source": "https://www.cercle-enseignement.com/Ouvrages/Gallimard-Jeunesse/Grand-format-litterature/Romans-Ado/La-Passe-miroir/(onglet)/2",
+      "checked_on": "2026-12-11",
+      "context": "édition originale française"
     },
     "3248": {
       "isbn": "9782745955920",
@@ -9556,7 +9551,7 @@
     },
     "3559": {
       "isbn": "9791070160275",
-      "title": "Danger au royaume !",
+      "title": "Danger au royaume ! (Un, deux, trois Dragons, tome 1)",
       "author_details": "Blanchut, Fabienne",
       "year": 2026,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb48760438t",
