@@ -1,0 +1,43 @@
+{
+  "checked_on": "2026-12-11",
+  "added_books": 2,
+  "books": [
+    {
+      "_id": "3561",
+      "isbn": "9782368125519",
+      "title": "Les étoiles brillent plus fort en hiver",
+      "author_details": "Jomain, Sophie",
+      "series_details": "",
+      "src": "book-covers/b0f664c4cebdd87761ffb9df1d3a8941b99b1b520364c4e48e044cb016b7a23a.jpg",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "b0f664c4cebdd87761ffb9df1d3a8941b99b1b520364c4e48e044cb016b7a23a",
+      "checked_on": "2026-12-11",
+      "source_type": "publisher",
+      "source": "https://editionscharleston.fr/collections/livres/products/sophie-jomain-les-etoiles-brillent-plus-fort-en-hiver-grand-format",
+      "image_source": "https://editionscharleston.fr/cdn/shop/products/9782368125519_3D.jpg?v=1652453258&width=1080",
+      "cover_isbn": "9782368125519",
+      "research_year": 2020,
+      "identity_evidence": "ISBN exact de la source ; couverture, titre et auteur contrôlés visuellement le 11-12-2026."
+    },
+    {
+      "_id": "3562",
+      "isbn": "9782253253075",
+      "title": "Le Pire des Noëls",
+      "author_details": "Collectif, |de l'imaginaire, La ligue",
+      "series_details": "",
+      "src": "book-covers/b0d2b747ab1db64e39820e7eb8e0c0efb39e760bac141cadd718ad78002c22d5.jpg",
+      "width": 340,
+      "height": 340,
+      "sha256": "b0d2b747ab1db64e39820e7eb8e0c0efb39e760bac141cadd718ad78002c22d5",
+      "checked_on": "2026-12-11",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a20692227/La-Ligue-De-L-Imaginaire-Le-Pire-des-Noels",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/5a/a8/14/18131034/1540-1/tsp20251231084425/Le-Pire-des-Noels.jpg",
+      "cover_isbn": "9782253253075",
+      "research_year": 2024,
+      "identity_evidence": "ISBN exact de la source ; couverture, titre et auteur contrôlés visuellement le 11-12-2026."
+    }
+  ],
+  "deferred": []
+}
