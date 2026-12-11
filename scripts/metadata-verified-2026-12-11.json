@@ -1,0 +1,1547 @@
+{
+  "checked_on": "2026-12-11",
+  "base_commit": "55c9f1cd4807f0d5a0fc8ec3371048c9b30848fb",
+  "scope": "site_metadata_only",
+  "changes": {
+    "covers": [
+      {
+        "id": "3396",
+        "candidate_file": "image_candidates_02.json",
+        "candidate_index": 2,
+        "source": "https://www.abebooks.fr/9782010060953/Napol%C3%A9on-Histoire-Juniors-Unknown-Author-2010060954/plp",
+        "cover_isbn": "9782010060953",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN 9782010060953 : Napoléon, texte Augustin Drouet, Hachette, Histoire Juniors (1980), identité BnF cb34717246w réutilisée. Couverture Histoire Juniors Napoléon contrôlée visuellement, source AbeBooks de cet ISBN."
+      },
+      {
+        "id": "3366",
+        "candidate_file": "image_candidates_02.json",
+        "candidate_index": 7,
+        "source": "https://www.abebooks.com/9782910201951/seconde-guerre-mondiale-Andr%C3%A9-Castelot-2910201953/plp",
+        "cover_isbn": "9782910201951",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782910201951, titre et auteurs André Castelot et Alain Decaux concordants. Couverture bleue Histoire de la France et des Français au jour le jour, La Seconde Guerre mondiale 1939–1958 contrôlée visuellement."
+      },
+      {
+        "id": "3363",
+        "candidate_file": "image_candidates_02.json",
+        "candidate_index": 8,
+        "source": "https://www.ammareal.fr/livre/195649-la-revolution-francaise-27-avril-1789-27juillet-1794",
+        "cover_isbn": "9782724241563",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN 2724241568, équivalent 9782724241563 : Paule Du Bouchet, La Révolution française, France Loisirs 1989. Titre, auteure et édition confirmés sur la fiche et couverture contrôlée visuellement ; pas la couverture de l’édition Centurion."
+      },
+      {
+        "id": "3356",
+        "candidate_file": "image_candidates_03.json",
+        "candidate_index": 0,
+        "source": "https://www.abebooks.fr/9782700050233/GRANDES-CREATIONS-LHOMME-JEAN-COOKE-2700050231/plp",
+        "cover_isbn": "9782700050233",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782700050233, Jean Cooke, Gründ 1980. Visuel réel de l’édition contrôlé : Les Grandes Créations de l’homme, tours jumelles en couverture."
+      },
+      {
+        "id": "3335",
+        "candidate_file": "image_candidates_03.json",
+        "candidate_index": 1,
+        "source": "https://www.ammareal.fr/livre/1911821-60-chansons-60-musiques-et-6-noels",
+        "cover_isbn": "9782227701212",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN 2227701218 équivalent 9782227701212, Agnès Rosenstiehl et Pomme d’api, Centurion jeunesse 1988. Visuel réel du recueil 60 chansons 60 musiques contrôlé ; édition et couverture concordantes."
+      },
+      {
+        "id": "3449",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 0,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782846346528",
+        "cover_isbn": "9782846346528",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782846346528 sur la fiche consultée ; visuel réel du titre « The Wild » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 210×300. Collection Mickey Club du livre, Disney, exemplaire français 2007 corroboré par la fiche spécialisée Jouetopia ; le visuel générique Ammareal a été écarté."
+      },
+      {
+        "id": "3355",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 7,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782713009174",
+        "cover_isbn": "9782713009174",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782713009174 sur la fiche consultée ; visuel réel du titre « Droits de l’homme » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 217×300."
+      },
+      {
+        "id": "3330",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 10,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782882580504",
+        "cover_isbn": "9782882580504",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782882580504 sur la fiche consultée ; visuel réel du titre « Schubert » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 205×300."
+      },
+      {
+        "id": "3329",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 11,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782882580047",
+        "cover_isbn": "9782882580047",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782882580047 sur la fiche consultée ; visuel réel du titre « Mozart » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 218×300."
+      },
+      {
+        "id": "3311",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 13,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782205016406",
+        "cover_isbn": "9782205016406",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782205016406 sur la fiche consultée ; visuel réel du titre « Le Capitaine Fracasse » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 212×300."
+      },
+      {
+        "id": "3307",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 14,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782266066211",
+        "cover_isbn": "9782266066211",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782266066211 sur la fiche consultée ; visuel réel du titre « Fortune carrée » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 181×300."
+      },
+      {
+        "id": "3298",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 16,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782871290360",
+        "cover_isbn": "9782871290360",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782871290360 sur la fiche consultée ; visuel réel du titre « Cinq semaines en ballon » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 229×300."
+      },
+      {
+        "id": "3295",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 17,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782253010609",
+        "cover_isbn": "9782253010609",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782253010609 sur la fiche consultée ; visuel réel du titre « Les Misérables II » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 200×300."
+      },
+      {
+        "id": "3288",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 18,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782070334544",
+        "cover_isbn": "9782070334544",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782070334544 sur la fiche consultée ; visuel réel du titre « Tartarin de Tarascon » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 225×300."
+      },
+      {
+        "id": "3150",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 19,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782744177606",
+        "cover_isbn": "9782744177606",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782744177606 sur la fiche consultée ; visuel réel du titre « Ces gestes qui vous trahissent » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 184×300."
+      },
+      {
+        "id": "3095",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 20,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782010019951",
+        "cover_isbn": "9782010019951",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782010019951 sur la fiche consultée ; visuel réel du titre « Le trombone du diable » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 200×300."
+      },
+      {
+        "id": "3089",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 21,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782010161766",
+        "cover_isbn": "9782010161766",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782010161766 sur la fiche consultée ; visuel réel du titre « Le testament énigmatique » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 197×300."
+      },
+      {
+        "id": "3085",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 22,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782012093560",
+        "cover_isbn": "9782012093560",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782012093560 sur la fiche consultée ; visuel réel du titre « Treize bustes pour Auguste » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 187×300."
+      },
+      {
+        "id": "2948",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 24,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782747038294",
+        "cover_isbn": "9782747038294",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782747038294 sur la fiche consultée ; visuel réel du titre « Le fantôme de la plage » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 300×225."
+      },
+      {
+        "id": "2908",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 25,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782253035329",
+        "cover_isbn": "9782253035329",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782253035329 sur la fiche consultée ; visuel réel du titre « Les Pilleurs de sarcophages » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 188×300."
+      },
+      {
+        "id": "2880",
+        "candidate_file": "image_candidates_abe04.json",
+        "candidate_index": 27,
+        "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782211034265",
+        "cover_isbn": "9782211034265",
+        "visually_verified": true,
+        "edition_verified": true,
+        "evidence": "ISBN exact 9782211034265 sur la fiche consultée ; visuel réel du titre « Olga au ski » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 204×300."
+      }
+    ],
+    "ages": [
+      {
+        "id": "3105",
+        "minimum_age": 9,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb402046442",
+        "evidence": "Notice BnF ISBN 9782723452526 : Public destinataire Bons lecteurs – À partir de 9 ans."
+      },
+      {
+        "id": "3104",
+        "minimum_age": 9,
+        "source": "https://mediatheque.ville-port.re/Default/doc/SYRACUSE/317594/lou-1-journal-infime-julien-neel?_lg=fr-FR",
+        "evidence": "Notice Médiathèques du Port ISBN 9782723442756, Public visé 9–12 ans, borne minimale explicite 9 ans, indépendante du prix jeunesse cité dans le résumé."
+      },
+      {
+        "id": "3106",
+        "minimum_age": 9,
+        "source": "https://mediatheque.ville-port.re/Default/doc/SYRACUSE/415849/lou-5-laser-ninja-julien-neel",
+        "evidence": "Notice Médiathèques du Port ISBN 9782723467889, Public visé 9–12 ans. Borne minimale explicite 9 ans ; pas l’âge du personnage (14 ans)."
+      },
+      {
+        "id": "3378",
+        "minimum_age": 3,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb39105693g",
+        "evidence": "Public destinataire : Apprentissage - À partir de 3 ans ; ISBN identifié dans le cache bibliographique réutilisé puis notice HTML contrôlée."
+      },
+      {
+        "id": "2425",
+        "minimum_age": 2,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb42805702z",
+        "evidence": "Public destinataire : Éveil - À partir de 2 ans ; ISBN identifié dans le cache bibliographique réutilisé puis notice HTML contrôlée."
+      },
+      {
+        "id": "3531",
+        "minimum_age": 6,
+        "source": "https://www.librairieclub.be/p/ah-ouais-daccord-9782012008335",
+        "evidence": "ISBN exact 9782012008335, roman Titeuf no 9 Hachette 2003, catégorie d’âge explicite 6 à 9 ans, borne minimale 6. Identité confirmée par notice BnF cb390991943 (adaptation Shirley Anguerrand), sans transposition depuis la BD originale."
+      },
+      {
+        "id": "2979",
+        "minimum_age": 9,
+        "source": "https://www.fnac.com/a1205715/Grand-galop-Tome-2-Il-faut-sauver-le-club-relookage-Bonnie-Bryant",
+        "evidence": "Champ bibliographique explicite Age minimum : 9 ans, Bonnie Bryant, Grand Galop tome 2 Il faut sauver le club. Nouvelle présentation Bayard 2001 de la même œuvre, même numéro 602 et même récit que l’ISBN détenu 9782227729704 (notice BnF réutilisée), sans déduction de genre."
+      },
+      {
+        "id": "2858",
+        "minimum_age": 11,
+        "source": "https://mediatheque-ifm.org/index.php?lvl=notice_display&id=6853",
+        "evidence": "Institut français de Mauritanie : notice exacte ISBN 9782700211498, Paul Thiès, Signé Vendredi 13, Rageot Cascade Policier 1991, indication explicite Pour les 11–12 ans. Borne minimale 11 ans ; pas une déduction du genre policier."
+      }
+    ],
+    "years": [
+      {
+        "id": "3444",
+        "year": 1831,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb119675961",
+        "evidence": "Notice d’œuvre BnF : première édition française Paris 1831, distinguée de l’édition définitive 1832.",
+        "original_work_verified": true
+      },
+      {
+        "id": "3301",
+        "year": 1831,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb119675961",
+        "evidence": "Année de l’œuvre Notre-Dame de Paris de Victor Hugo : première édition 1831. L’exemplaire jeunesse est un texte abrégé de cette œuvre, sans changement de la date de son édition.",
+        "original_work_verified": true
+      },
+      {
+        "id": "3296",
+        "year": 1862,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb13516296h",
+        "evidence": "Notice d’œuvre BnF : Les Misérables de Victor Hugo, première publication en dix volumes avril–juin 1862. Année de l’œuvre, pas du poche.",
+        "original_work_verified": true
+      },
+      {
+        "id": "3294",
+        "year": 1862,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb13516296h",
+        "evidence": "Même œuvre Les Misérables de Victor Hugo, tome 3 d’un découpage de poche. Première publication de l’œuvre en 1862 (notice d’œuvre BnF réutilisée).",
+        "original_work_verified": true
+      },
+      {
+        "id": "3300",
+        "year": 1876,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb17993854d",
+        "evidence": "Notice d’œuvre BnF : Michel Strogoff de Jules Verne, prépublication et première édition en volume la même année 1876.",
+        "original_work_verified": true
+      },
+      {
+        "id": "3307",
+        "year": 1932,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb18081200q",
+        "evidence": "Notice d’œuvre BnF : Fortune carrée de Joseph Kessel, première édition Paris 1932. ISBN de l’exemplaire Pocket 9782266066211 confirmé par BnF cb35778228k ; 1995 est l’édition détenue.",
+        "original_work_verified": true
+      },
+      {
+        "id": "3293",
+        "year": 1913,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb12047766t",
+        "evidence": "Notice d’œuvre BnF : Le Grand Meaulnes d’Alain-Fournier, première publication en 1913 ; feuilleton et volume la même année.",
+        "original_work_verified": true
+      },
+      {
+        "id": "2599",
+        "year": 1877,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb121405929",
+        "evidence": "Notice d’œuvre BnF : Un cœur simple de Gustave Flaubert, prépublication avril 1877 puis Trois contes la même année.",
+        "original_work_verified": true
+      },
+      {
+        "id": "2609",
+        "year": 1829,
+        "source": "https://www.maisonsvictorhugo.paris.fr/sites/default/files/files/2025-09/VH%20et%20la%20peine%20de%20mort%20dossier.pdf#page=9",
+        "evidence": "Dossier des Maisons de Victor Hugo : première publication anonyme le 3 février 1829, distincte de l’édition préfacée signée de 1832. Confirmé également par la BnF, Victor Hugo et la peine de mort.",
+        "original_work_verified": true
+      },
+      {
+        "id": "1950",
+        "year": 1956,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb119350580",
+        "evidence": "Notice d’œuvre BnF consultée : La chute, Camus, Albert, première édition originale française 1956. Les dates des rééditions et traductions ne sont pas reprises.",
+        "original_work_verified": true
+      },
+      {
+        "id": "2092",
+        "year": 1890,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb18014634d",
+        "evidence": "Notice d’œuvre BnF consultée : Notre Cœur, Maupassant, Guy de, première édition originale française 1890. Les dates des rééditions et traductions ne sont pas reprises.",
+        "original_work_verified": true
+      },
+      {
+        "id": "1651",
+        "year": 1935,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb119657278",
+        "evidence": "Notice d’œuvre BnF consultée : Que ma joie demeure, Giono, Jean, première édition originale française 1935. Les dates des rééditions et traductions ne sont pas reprises.",
+        "original_work_verified": true
+      },
+      {
+        "id": "2019",
+        "year": 1668,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb11968426t",
+        "evidence": "Andromaque de Jean Racine : la BnF distingue première représentation au Louvre le 17 novembre 1667 et première édition à Paris en 1668. Année retenue pour la publication imprimée : 1668.",
+        "original_work_verified": true
+      },
+      {
+        "id": "2020",
+        "year": 1677,
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb11940749z",
+        "evidence": "Phèdre de Jean Racine : première édition Paris 1677 sous le titre Phèdre et Hippolyte, le titre abrégé adopté en 1687 ne change pas la première publication de l’œuvre.",
+        "original_work_verified": true
+      },
+      {
+        "id": "2016",
+        "year": 1667,
+        "source": "https://www.comedie-francaise.fr/sites/default/files/2025-10/pei-misanthrope1314.pdf#page=2",
+        "evidence": "Comédie-Française, collections : édition originale du Misanthrope de Molière chez Jean Ribou en 1667, distinguée de la création théâtrale du 4 juin 1666 et des Œuvres de 1682.",
+        "original_work_verified": true
+      }
+    ]
+  },
+  "blocked": {
+    "covers": [
+      {
+        "id": "3444",
+        "reason": "Visuel Hercule de Disney, ne correspond pas au roman Notre-Dame de Paris. ISBN de fiche insuffisant pour valider cette image.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782245008003"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3443",
+        "reason": "Deux sources associent cet ISBN à une couverture du Bossu de Notre-Dame. ISBN réutilisé : aucune substitution par une autre édition de Peter Pan.",
+        "sources_checked": [
+          "https://mediatheque-labroque.fr/index.php/nouveautes?adv_Search=1&id=5025&task=hit&view=Book",
+          "https://livres.volepapillondamour.fr/livres/peter-pan-et-le-capitaine-crochet-walt-disney-company-9782245005262"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3441",
+        "reason": "Photo du bon livre mais hauteur 169 pixels, résolution insuffisante.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782245030677"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3384",
+        "reason": "Visuel DINOSAURY dans une autre langue, identité d’édition néerlandaise non démontrée malgré l’ISBN de la fiche.",
+        "sources_checked": [
+          "https://www.fnac.com/mp53252527/Dinosaury-Brigitte-Hoffmann"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3334",
+        "reason": "Visuel réel correspondant, mais seulement 216×216 pixels, résolution insuffisante.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782731227703"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3367",
+        "reason": "L’image annoncée sous ISBN renvoie HTTP 404. Le précédent candidat était un visuel de remplacement générique.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782092047859"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3327",
+        "reason": "Photo de la bonne édition Amadeus, mais largeur 160 pixels insuffisante ; aucune image agrandie documentée.",
+        "sources_checked": [
+          "https://www.abebooks.com/first-edition/AMADEUS-LEnfance-Mozart-Ibi-Lepsky-Paolo/20147913127/bd"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3368",
+        "reason": "Photo du bon livre, mais 131×160 pixels, insuffisante.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782070397532"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3365",
+        "reason": "L’image porte L’origine de l’homme mais le même ISBN est réutilisé pour La libération de la femme ; auteur de l’exemplaire illustré non confirmé.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782827000050"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3314",
+        "reason": "Image d’une chouette sans titre du manuel des Castors Juniors : pas une couverture identifiable de ce livre.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782733301043"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3083",
+        "reason": "Fichier JPEG entièrement blanc ; pas de couverture.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782010188404"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2883",
+        "reason": "Photo éloignée du bon livre, couverture trop petite dans l’image pour être exploitable.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782081620339"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3302",
+        "reason": "Visuel réel correspondant, mais largeur 176 pixels, résolution insuffisante.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782070330539"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3084",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782010188459"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2933",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782226394866"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2917",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782010187957"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2902",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782010177224"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2900",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782081622036"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2882",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782253037910"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2879",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782266307741"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2876",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9781980391579"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2874",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782261005314"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2871",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782040105464"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2869",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782740404010"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2867",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782870530139"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2865",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782700200461"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2858",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782700211498"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2856",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782211037136"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2850",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782092831793"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2849",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782867385896"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2847",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782010168796"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2843",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782010136603"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2831",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782012095717"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2829",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782070564026"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2828",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782070330119"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2818",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782012098329"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2816",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782070332298"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2806",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782070564453"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2804",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782070582655"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2803",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782012095700"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2797",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782010204852"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2787",
+        "reason": "Source consultée sans fiche accessible (HTTP 202 / page vide). Aucun visuel attribué ; ne pas relancer cette même source dans le prochain lot.",
+        "sources_checked": [
+          "https://www.abebooks.com/servlet/SearchResults?isbn=9782211032285"
+        ],
+        "retry_only_with_new_source": true
+      }
+    ],
+    "ages": [
+      {
+        "id": "3548",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35582272g"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3449",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb41218615s"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3448",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb427298400"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3443",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34590270c"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3425",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb349926114"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3406",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb347270812"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3401",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34663651g"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3399",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb354739817"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3397",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34902826v"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3396",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34717246w"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3394",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34700245n"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3393",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35474909r"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3388",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35288011n"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3384",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb451210887"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3370",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34839906n"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3361",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb350876033"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3360",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb355458334"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3358",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35181492q"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3356",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34657884r"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3355",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb43444930s"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3354",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb355635697"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3349",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb38978269x"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3348",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb355676355"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3331",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35808103p"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3329",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb376782787"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3327",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb434250246"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3326",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb39157860k"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3325",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb39272168s"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3318",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb349925602"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3317",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb355796335"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3310",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb361753376"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3142",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb357744494"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3109",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb43873509x"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3108",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb43497314n"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3099",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb39095432d"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3098",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb38898306j"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3092",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb345493478"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3087",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35529327c"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3086",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35693577n"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3085",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb357790822"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3084",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35514898v"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3083",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35540000r"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3011",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb36995280v"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2916",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb367114526"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2902",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35507623x"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2897",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb36202141w"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2896",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb36708053x"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2895",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb370083154"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2884",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb37006910k"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2865",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35143705f"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2827",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb367030840"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2826",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb355196913"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2823",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35520134x"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2817",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb349697464"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2807",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35470040f"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2803",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb43422156c"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2797",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35572544v"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2778",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb357704375"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2774",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35022969d"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2768",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35462126f"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2746",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb37048861h"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2743",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35008308k"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2735",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35742721g"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2714",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb349340300"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2706",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35824095b"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2705",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb36153855m"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2698",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35473296b"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2694",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb36200382j"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2674",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34668510t"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2662",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb358310547"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2641",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35568434h"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2633",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb355741625"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2624",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34605044s"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2615",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb347312921"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2602",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb362004041"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2564",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34988600q"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2562",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34926266t"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2545",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb350094757"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2537",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34744527b"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2533",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb444924303"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2463",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb435775290"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2446",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb422335642"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2444",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb45603811s"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2432",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb392095355"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2267",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb376719414"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2254",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb347173314"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2250",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb392745838"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2247",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb410680521"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2236",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb349912720"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2218",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb36181810s"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2173",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34961835t"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2038",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb36654379b"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "1004",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb43819029c"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "717",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb35107954b"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "711",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34715919f"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "43",
+        "reason": "Notice bibliographique liée à cet ISBN réutilisée ; aucune borne d’âge explicite dans la notice HTML consultée. Age laissé vide, sans déduction du genre ou du public jeunesse. Autre source nécessaire.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb41079184c"
+        ],
+        "retry_only_with_new_source": true
+      }
+    ],
+    "years": [
+      {
+        "id": "3443",
+        "reason": "ISBN réutilisé pour Le Bossu de Notre-Dame et Peter Pan ; adaptation Disney, impossible de transposer une date du roman de Barrie.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb34590270c"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3298",
+        "reason": "Édition avec adaptateur C. Lombard ; année du roman de Verne non transposable sans vérifier la date de cette adaptation.",
+        "sources_checked": [
+          "https://www.abebooks.com/9782871290360/Cinq-semaine-ballon-n%C2%B0-8-2871290369/plp"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3299",
+        "reason": "Sources distinguent prépublication 1872 et édition originale en volume 1873 ; année laissée vide pour conserver cette nuance.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb315626044"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3311",
+        "reason": "Prépublication 1861–1863, édition en volume 1863 ; vérifier aussi que la version illustrée Jean-Claude Forest conserve le texte du roman et ne constitue pas une adaptation.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb180186660"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "2365",
+        "reason": "Notice distingue prépublication 1861–1863 et premier volume 1863 ; pas de réduction arbitraire à une année sans qualifier le type de publication.",
+        "sources_checked": [
+          "https://catalogue.bnf.fr/ark:/12148/cb180186660"
+        ],
+        "retry_only_with_new_source": true
+      },
+      {
+        "id": "3309",
+        "reason": "Prépublication en 1899 et première édition en volume 1900, distinction à conserver avant d’attribuer une année unique.",
+        "sources_checked": [
+          "https://www.gazette-drouot.com/ventes-aux-encheres/103826-livres-anciens-et-modernes-bibliotheque-georges-pompidou?modeDiapo=false&page=4"
+        ],
+        "retry_only_with_new_source": true
+      }
+    ]
+  },
+  "counts_added": {
+    "covers": 21,
+    "ages": 8,
+    "years": 15
+  },
+  "remaining_missing": {
+    "covers": 373,
+    "ages": 142,
+    "years": 2100
+  }
+}
