@@ -1,0 +1,260 @@
+{
+  "verified_on": "2026-12-11",
+  "field": "notes",
+  "added_reviews": 36,
+  "books": 3454,
+  "changes": [
+    {
+      "id": "3560",
+      "isbn": "9782215203742",
+      "title": "La coupe du monde de football",
+      "review": "Conseil libraire Fnac — David, Reims Thillois : « Parfaitement adapté aux enfants et toujours richement illustré, vous saurez tout sur cette compétition mondiale. »",
+      "source": "https://www.fnac.com/a22724352/Jean-Michel-Billioud-La-coupe-du-monde-de-football"
+    },
+    {
+      "id": "2844",
+      "isbn": "9782070591664",
+      "title": "Callaghan prend les commandes",
+      "review": "Avis critique — La Revue des livres pour enfants : « Du rythme et un climat assez sympathique, mais l’ensemble reste très classique et sans aucun inattendu. »",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3972.pdf"
+    },
+    {
+      "id": "2842",
+      "isbn": "9782081621275",
+      "title": "Julie, mon amie gorille",
+      "review": "Avis de lecture — CNLJ, dossier Le roman et l’Afrique (sur le même roman en édition Castor poche) : un plaidoyer pour la protection des animaux et leur liberté, qui fait comprendre la nécessité de rendre un gorille à la vie sauvage.",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_5590.pdf"
+    },
+    {
+      "id": "2623",
+      "isbn": "9782013226332",
+      "title": "Les mille et une farces d’Emil",
+      "review": "Avis critique — La Revue des livres pour enfants, n° 246, A. E. : « Un ton plus direct, plus incisif et moqueur ». La critique apprécie aussi les illustrations originales, qui s’accordent mieux au texte.",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_7795.pdf"
+    },
+    {
+      "id": "2276",
+      "isbn": "2211028047",
+      "title": "Le Retour du boa",
+      "review": "Avis critique — La Revue des livres pour enfants, n° 105-106 (hiver 1985, synthèse) : une suite toujours loufoque, mais jugée moins réussie qu’Un boa à la ferme ; la critique regrette les changements de ton qui faisaient la force du premier épisode.",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2936.pdf"
+    },
+    {
+      "id": "3385",
+      "isbn": "2709805847",
+      "title": "Secrets des grands fonds",
+      "review": "Avis lecteur Rakuten — fred2523 (08/01/2012) : « superbes images » ; « un voyage fascinant au fond des mers et des océans ! »",
+      "source": "https://fr.shopping.rakuten.com/offer/buy/1375805/Collectif-Secrets-Des-Grands-Fonds-Livre.html?np=true"
+    },
+    {
+      "id": "3294",
+      "isbn": "9782253010418",
+      "title": "Les Misérables 3",
+      "review": "Avis lecteurs Livraddict sur le tome 3 (synthèse) : MarieNo (16/02/2025) trouve ce dernier volume aussi passionnant que les précédents. JMG (09/12/2023) regrette les longues digressions qui interrompent le récit et diminuent son plaisir de lecture.",
+      "source": "https://www.livraddict.com/biblio/book.php?id=8702"
+    },
+    {
+      "id": "2847",
+      "isbn": "9782010168796",
+      "title": "Mozart",
+      "review": "Avis critique — La Revue des livres pour enfants (synthèse) : une révision réussie, allégée des lourdeurs historiques et plus attentive à la création des œuvres de Mozart. La critique apprécie les illustrations renouvelées et la mise en page aérée.",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6374.pdf"
+    },
+    {
+      "id": "2633",
+      "isbn": "9782010194191",
+      "title": "Thibault et Nicolette ou La première commune",
+      "review": "Avis critique — La Revue des livres pour enfants, sélection 1993 : « Beaucoup de rebondissements et de couleur locale pour un roman historique plutôt plaisant. »",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3527.pdf"
+    },
+    {
+      "id": "2621",
+      "isbn": "9782253036050",
+      "title": "Les Nouvelles farces de Zozo la tornade",
+      "review": "Avis critique — La Revue des livres pour enfants : « Trois nouvelles histoires de Zozo la tornade : catastrophes et bonnes intentions en cascade. Le fou-rire assuré. »",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2928.pdf"
+    },
+    {
+      "id": "2600",
+      "isbn": "9782013214377",
+      "title": "Les aventures très douces de Timothée le rêveur",
+      "review": "Avis critique — La Revue des livres pour enfants, sur le récit dans une réédition antérieure : la revue salue la douceur de cette histoire et le caractère attachant de Timothée, partagé entre quotidien et rêveries.",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2928.pdf"
+    },
+    {
+      "id": "2511",
+      "isbn": "9782266019224",
+      "title": "Les Sept voyages de Sindbad",
+      "review": "Avis de lecture — Gagadoth, La Taverne des Aventuriers (08/08/2011, synthèse) : le rôle de marin marchand paraît original, mais les destinations sont jugées sous-exploitées, les péripéties répétitives et les illustrations décevantes.",
+      "source": "https://www.la-taverne-des-aventuriers.com/t2860-lrt-10-les-sept-voyages-de-sindbad"
+    },
+    {
+      "id": "2504",
+      "isbn": "9782081621565",
+      "title": "Une grand-mère d’occasion",
+      "review": "Avis d’élèves — CDI du collège Pierre Stephan, Briec (synthèse) : certains lecteurs trouvent le début lent, puis l’histoire devient amusante grâce à la grand-mère. D’autres apprécient son humour tout en la jugeant trop facile pour la sixième.",
+      "source": "https://tulisoutulispas.fr/index.php/category/defi-lecture/"
+    },
+    {
+      "id": "2247",
+      "isbn": "9782226173850",
+      "title": "Mille Mimi !",
+      "review": "Avis de lecture — lili, SuperChouette (27/10/2009) : « les idées de Lucy Cousins pour illustrer certains couples de mots sont particulièrement bien trouvées. »",
+      "source": "https://www.super-chouette.net/2009/10/mille-mimi.html"
+    },
+    {
+      "id": "2108",
+      "isbn": "9782221048290",
+      "title": "Dossiers secrets de la France contemporaine : La guerre éclair, 10 mai-24 juin 1940",
+      "review": "Avis critique — Jean Delmas, Revue historique des Armées (1986, synthèse) : une documentation solide et un récit vivant, servi par des photographies intéressantes et des cartes précises. Le critique réserve son jugement sur une indignation parfois trop facile à distance des événements.",
+      "source": "https://www.persee.fr/doc/rharm_0035-3299_1986_num_162_1_6503_t1_0134_0000_10"
+    },
+    {
+      "id": "2000",
+      "isbn": "9782204047838",
+      "title": "Le Cas Drewermann",
+      "review": "Avis critique — Albert Gaillard, Études théologiques et religieuses (1993, synthèse) : les documents permettent de juger le conflit sur pièces, mais le recueil comporte de nombreuses redites et une présentation systématique assez brève.",
+      "source": "https://www.persee.fr/doc/ether_0014-2239_1993_num_68_4_4452_t1_0611_0000_2"
+    },
+    {
+      "id": "1992",
+      "isbn": "9782213619132",
+      "title": "La femme dans l’histoire et les mythes",
+      "review": "Avis critique — Elisabeth van Houts, The English Historical Review (01/12/2008, synthèse traduite) : une comparaison ambitieuse et stimulante, nourrie de sources très variées. La critique admire l’ampleur du regard, tout en relevant que certains détails perdent en précision.",
+      "source": "https://academic.oup.com/ehr/article-abstract/CXXIII/505/1504/475059"
+    },
+    {
+      "id": "1793",
+      "isbn": "9782258093669",
+      "title": "Étranges vérités",
+      "review": "Avis de lecture — argoul (17/09/2018, synthèse) : le recueil intéresse par ses portraits et ses intrigues fondés sur les apparences trompeuses. Bedelia est son roman préféré des cinq, malgré quelques longueurs ; il apprécie aussi la subtilité du Manteau neuf d’Anita.",
+      "source": "https://argoul.com/2018/09/17/vera-caspary-etranges-verites/"
+    },
+    {
+      "id": "2182",
+      "isbn": "9782092553978",
+      "title": "Les animaux de la savane",
+      "review": "Avis de lecture — Emmanuelle Pelot, Ricochet : « Cette lecture interactive amuse et incite aussi à se creuser davantage les méninges. » La critique juge les sujets bien adaptés aux jeunes lecteurs.",
+      "source": "https://www.ricochet-jeunes.org/index.php/livres/les-animaux-de-la-savane"
+    },
+    {
+      "id": "2118",
+      "isbn": "9782211024068",
+      "title": "Quatre comédies à lire et à jouer",
+      "review": "Avis de lecture — Jade Leroy, Institut International Charles Perrault (21/03/2022, sur la réédition du même recueil) : elle apprécie l’humour, les dialogues absurdes et le rythme de ces quatre farces, dont la lecture lui fait imaginer les représentations.",
+      "source": "https://institutperrault.fr/2022/03/21/quatre-comedies-a-lire-et-a-jouer-la-jalousie-du-barbouille-le-medecin-volant-le-mariage-force-la-comtesse-descarbagnas/"
+    },
+    {
+      "id": "1693",
+      "isbn": "9781557048400",
+      "title": "Gandhi",
+      "review": "Avis sur la biographie initiale — Kirkus Reviews (01/02/1982, synthèse traduite) : les photographies donnent de la force à un récit sobre. La revue juge cependant le traitement historique sommaire et regrette le peu de place accordée à la vie quotidienne de Gandhi.",
+      "source": "https://www.kirkusreviews.com/book-reviews/a/gerald-gold/gandhi-a-pictorial-biography/"
+    },
+    {
+      "id": "1185",
+      "isbn": "9782843045271",
+      "title": "Nouvelles du jour et de la nuit : La nuit",
+      "review": "Avis de presse — Thierry Guinhut, Le Matricule des Anges, n° 121 (mars 2011), sur les coffrets Le Jour et La Nuit : il apprécie une écriture vive, précise et évocatrice, ainsi que l’art de raconter des histoires où le réel rejoint l’étrange et le fantastique.",
+      "source": "https://www.lmda.net/2011-03-mat12122-nouvelles_du_jour_et_de_la_nuit_-_le_jour?debut_articles=%4010574"
+    },
+    {
+      "id": "1067",
+      "isbn": "9782749301051",
+      "title": "Le guide du ras-le-bol",
+      "review": "Avis lecteur Bubble BD — Merylax (25/11/2023) : « Faiblard mal dessiné et peu inspiré. De la BD pour ceux qui n’aiment pas ça. »",
+      "source": "https://www.bubblebd.com/le-guide-en-bd-tome-24-le-guide-du-ras-le-bol/album/Xw6Zg5LPBp/hhRapIWJuD"
+    },
+    {
+      "id": "949",
+      "isbn": "9782213681214",
+      "title": "Le mariage des enfants",
+      "review": "Avis de presse — Psychologies (synthèse) : une comédie à la fois cynique et drôle, qui égratigne le mariage, les rivalités entre pères et le besoin de paraître. La critique y trouve de nombreux passages plaisants.",
+      "source": "https://www.psychologies.com/Couple/Vie-de-couple/Mariage/Livres/Le-Mariage-des-enfants"
+    },
+    {
+      "id": "755",
+      "isbn": "9782226155085",
+      "title": "Le roman de Marie Bashkirtseff",
+      "review": "Avis critique — Christian Jannone, L’Ampoule n° 3 (2012, synthèse) : le roman restitue avec justesse un milieu et une quête de reconnaissance dans une langue simple, sans emphase. Le critique regrette toutefois que la sculpture, pratiquée par Marie Bashkirtseff, soit laissée de côté.",
+      "source": "https://www.ebooksgratuits.org/pdf/l_ampoule_3.pdf"
+    },
+    {
+      "id": "56",
+      "isbn": "9782700251067",
+      "title": "Vive la 5e !",
+      "review": "Avis lecteur Booknode — dinahh (08/11/2017, synthèse) : un recueil adapté à l’âge des collégiens et qui se lit vite, même si les situations ne lui paraissent pas toujours réalistes. Elle conseille de lire Vive la 6e ! avant cette intégrale.",
+      "source": "https://booknode.com/vive_la_5eme_02384203"
+    },
+    {
+      "id": "3389",
+      "isbn": "9782010194306",
+      "title": "Au temps des mousquetaires : 1610-1690 : [les puissances européennes au siècle de Richelieu]",
+      "review": "Avis sur l’édition de poche du même ouvrage — vador59220, eBay (03/09/2017, synthèse) : il apprécie les informations et les illustrations, utiles pour initier les jeunes à l’histoire. Il rappelle aussi que le contenu date des années 1980, même s’il le juge encore valable.",
+      "source": "https://www.ebay.fr/itm/147629141835"
+    },
+    {
+      "id": "2273",
+      "isbn": "2227701196",
+      "title": "Mon bébé",
+      "review": "Avis critique — La Revue des livres pour enfants : la revue apprécie les images en couleur et la représentation harmonieuse des relations entre le frère aîné et le nouveau-né.",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2477.pdf"
+    },
+    {
+      "id": "2270",
+      "isbn": "2211053696",
+      "title": "Histoire d’Édouard",
+      "review": "Avis critique — La Revue des livres pour enfants, n° 186 (avril 1999, synthèse) : la revue salue le charme des dessins à la plume et à l’aquarelle, ainsi que la profondeur et la simplicité du récit, qui ont fait de cet album un classique.",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4169.pdf"
+    },
+    {
+      "id": "1683",
+      "isbn": "9782709605274",
+      "title": "Madame Récamier",
+      "review": "Avis de presse — Perle Bugnion-Secrétan, Femmes suisses (février 1987) : « Le livre de Françoise Wagener lui redonne sa dimension humaine. »",
+      "source": "https://www.e-periodica.ch/cntmng?pid=emi-002%3A1987%3A75%3A%3A115"
+    },
+    {
+      "id": "969",
+      "isbn": "9782843370861",
+      "title": "Avant l’apocalypse",
+      "review": "Note critique reproduite par Fallout Génération (19/05/2016, synthèse) : les descriptions de la catastrophe sont jugées réalistes et convaincantes. La relation amoureuse et les explications bibliques du comportement du héros convainquent moins ; l’ensemble reste une œuvre tragique appréciée.",
+      "source": "https://fallout-generation.com/base-de-donn%C3%A9es/livres/avant-lapocalypse-r116/"
+    },
+    {
+      "id": "745",
+      "isbn": "9782877061384",
+      "title": "Paris ma bonne ville • Le Prince que voilà",
+      "review": "Avis lecteurs Goodreads sur le volume réunissant Paris ma bonne ville et Le Prince que voilà (synthèse) : Margot (22/09/2020) apprécie les scènes d’action, malgré quelques épisodes trop longs. Marianne Girard (21/07/2024) salue la précision historique et l’immersion dans cet univers.",
+      "source": "https://www.goodreads.com/book/show/94501.Paris_Ma_Bonne_Ville_Le_Prince_Que_Voil_"
+    },
+    {
+      "id": "3238",
+      "isbn": "9782344007198",
+      "title": "Les escapades de Chi",
+      "review": "Avis lecteur — Lucie C., Fnac (29/11/2026, synthèse) : elle juge cette suite intéressante, fidèle à l’esprit des épisodes précédents et toujours réussie.",
+      "source": "https://www.fnac.com/a7965765/Chi-Une-Vie-De-Chat-Les-escapades-de-Chi-Tome-11-Chi-Poche-Konami-Kanata"
+    },
+    {
+      "id": "2195",
+      "isbn": "9782070623709",
+      "title": "La préhistoire",
+      "review": "Avis critique sur l’édition 2004 du même ouvrage — Ph. D., Spelunca n° 102 (2006, p. 49, synthèse) : la revue salue une très belle initiation à la préhistoire, avec des images précises et réalistes et des pages transparentes qui encouragent l’observation.",
+      "source": "https://spelunca.ffspeleo.fr/200606_Spelunca_102.pdf"
+    },
+    {
+      "id": "1355",
+      "isbn": "9782246446811",
+      "title": "Flaubert, ou, Le désert en abîme",
+      "review": "Avis critique — Ivan Farron, Le Persil n° 212-216 (p. 11, synthèse) : il juge cet essai excellent et riche en aperçus critiques. Il y voit une lecture de Flaubert qui éclaire aussi le rapport de Chessex à l’écriture et au sacré.",
+      "source": "https://www.lepersil.ch/wp-content/uploads/2024/11/Persil_212-216_Chessex.pdf"
+    },
+    {
+      "id": "1347",
+      "isbn": "9782221074220",
+      "title": "Seul",
+      "review": "Avis lecteur — Louloucheval, Booknode (24/05/2014) : « Super livre. On se croit vraiment dans l’action. »",
+      "source": "https://booknode.com/auteur/gerard-d-aboville/commentaires-sur-ses-livres"
+    }
+  ]
+}
