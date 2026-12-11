@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-11",
   "description": "Première année connue de l’œuvre, langue originale comprise. Rapprochement exact ISBN, titre et auteur. Les ambiguïtés, dates anciennes et grands écarts non revus restent sans année ; les compléments éditoriaux sont prioritaires. Les datations anciennes exprimées par une période restent distinctes des années exactes.",
   "books": {
     "3": {
@@ -1574,7 +1574,7 @@
     "792": {
       "isbn": "9782213601267",
       "title": "Le jardin de Badalpour",
-      "author_details": "Mourad, Kenizé",
+      "author_details": "Mourad, Kenizé",
       "year": 1998,
       "source": "https://openlibrary.org/works/OL2246138W"
     },
@@ -3247,7 +3247,7 @@
     "1388": {
       "isbn": "9782877061063",
       "title": "La nuit singulière",
-      "author_details": "Hélias, Pierre Jakez",
+      "author_details": "Hélias, Pierre Jakez",
       "year": 1990,
       "source": "https://openlibrary.org/works/OL2594921W"
     },
@@ -3998,14 +3998,14 @@
     "1708": {
       "isbn": "9782226125729",
       "title": "Le trésor du Temple",
-      "author_details": "Abécassis, Eliette",
+      "author_details": "Abécassis, Eliette",
       "year": 2001,
       "source": "https://openlibrary.org/works/OL735995W"
     },
     "1709": {
       "isbn": "9782226134486",
       "title": "Mon père",
-      "author_details": "Abécassis, Eliette",
+      "author_details": "Abécassis, Eliette",
       "year": 2002,
       "source": "https://openlibrary.org/works/OL8995164W"
     },
@@ -4026,7 +4026,7 @@
     "1715": {
       "isbn": "9782226215147",
       "title": "Une affaire conjugale",
-      "author_details": "Abécassis, Eliette",
+      "author_details": "Abécassis, Eliette",
       "year": 2010,
       "source": "https://openlibrary.org/works/OL22416531W"
     },
@@ -4817,7 +4817,7 @@
     "2001": {
       "isbn": "9782213636726",
       "title": "Socrate, Jésus, Bouddha",
-      "author_details": "Lenoir, Frédéric",
+      "author_details": "Lenoir, Frédéric",
       "year": 2009,
       "source": "https://openlibrary.org/works/OL18544502W"
     },
@@ -4957,7 +4957,7 @@
     "2091": {
       "isbn": "9782259195560",
       "title": "Dictionnaire amoureux de la justice",
-      "author_details": "Vergès, Jacques",
+      "author_details": "Vergès, Jacques",
       "year": 2002,
       "source": "https://openlibrary.org/works/OL621671W"
     },
@@ -6071,7 +6071,7 @@
     },
     "3394": {
       "isbn": "9782010000928",
-      "title": "\"Au temps des premiers chemins de fer...\" ; 1830-1860",
+      "title": "Au temps des premiers chemins de fer : 1830-1860",
       "author_details": "Miquel, Pierre",
       "year": 1976,
       "source": "https://openlibrary.org/works/OL525120W"
@@ -6085,14 +6085,14 @@
     },
     "3406": {
       "isbn": "9782010047565",
-      "title": "\"Au temps de la Grèce ancienne...\"",
+      "title": "Au temps de la Grèce ancienne…",
       "author_details": "Miquel, Pierre|Plantain, Paul-Henry",
       "year": 1991,
       "source": "https://openlibrary.org/works/OL19829108W"
     },
     "3409": {
       "isbn": "2010023412",
-      "title": "\"Au temps des guerres en dentelle...\" : 1715-1785",
+      "title": "Au temps des guerres en dentelle : 1715-1785",
       "author_details": "Miquel, Pierre",
       "year": 1977,
       "source": "https://openlibrary.org/works/OL525202W"
@@ -7794,7 +7794,7 @@
     "1265": {
       "isbn": "9782226150813",
       "title": "La promesse de l’Ange",
-      "author_details": "Lenoir, Frédéric|Cabesos, Violette",
+      "author_details": "Lenoir, Frédéric|Cabesos, Violette",
       "year": 2004,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb39140078j"
     },
@@ -8509,7 +8509,7 @@
     },
     "3381": {
       "isbn": "9782846070683",
-      "title": "Les trouillards",
+      "title": "Les Trouillards : la vie des animaux les plus peureux",
       "author_details": "Doinet, Mymi",
       "year": 2001,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb376850189",
@@ -8924,7 +8924,7 @@
     "3489": {
       "isbn": "9782070438037",
       "title": "Au pied du sapin",
-      "author_details": "Pirandello, Luigi|Andersen, Hans Christian|Maupassant, Guy de|Kessel, Joseph|Daudet, Alphonse|Gautier, Théophile|Giono, Jean|Dostoïevski, Fedor Mikhailovitch|DICKENS, CHARLES|Balzac, Honoré de|Tournier, Michel|Allais, Alphonse",
+      "author_details": "Pirandello, Luigi|Andersen, Hans Christian|Maupassant, Guy de|Kessel, Joseph|Daudet, Alphonse|Gautier, Théophile|Giono, Jean|Dostoïevski, Fedor Mikhailovitch|Dickens, Charles|Balzac, Honoré de|Tournier, Michel|Allais, Alphonse",
       "year": 2010,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb42315734x",
       "checked_on": "2026-12-02",
@@ -9139,7 +9139,7 @@
     },
     "3327": {
       "isbn": "9782880400033",
-      "title": "Amadeus",
+      "title": "Amadeus : l’enfance de Mozart",
       "author_details": "Lepsky, Ibi",
       "year": 1982,
       "source": "https://dgegovpa.it/Carmignano/albo/dati/20240132G.PDF",
@@ -9564,7 +9564,7 @@
     },
     "3558": {
       "isbn": "9782211352260",
-      "title": "Chien Pourri à la préhistoire",
+      "title": "Chien Pourri à la préhistoire : Le Grand Pourrinosaure",
       "author_details": "Gutman, Colas",
       "year": 2026,
       "source": "https://bibliotheque.sceaux.fr/doc/SYRACUSE/12799266",
@@ -9587,8 +9587,8 @@
       "checked_on": "2026-12-06"
     },
     "3554": {
-      "isbn": "",
-      "title": "l'attaque Boule et Biln, A",
+      "isbn": "9782011801029",
+      "title": "À l’attaque ! (Boule et Bill, tome 6)",
       "author_details": "Roba, Jean",
       "year": 2017,
       "source": "https://www.mollat.com/livres/2126388/arnaud-huber-boule-et-bill-vol-6-a-l-attaque",
@@ -9658,6 +9658,69 @@
       "year": 1872,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb34755187j",
       "checked_on": "2026-12-06"
+    },
+    "2366": {
+      "isbn": "KBR:KBR0000208067",
+      "title": "Han d’Islande",
+      "author_details": "Hugo, Victor",
+      "year": 1823,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb18013139h",
+      "checked_on": "2026-12-06",
+      "evidence": "première publication en volume du roman français"
+    },
+    "3270": {
+      "isbn": "9782350007939",
+      "title": "Grégoire le froussard",
+      "author_details": "Kuperman, Nathalie",
+      "year": 2011,
+      "source": "https://www.ricochet-jeunes.org/livres/gregoire-le-froussard",
+      "checked_on": "2026-12-06",
+      "evidence": "édition originale française"
+    },
+    "1843": {
+      "isbn": "9782702132074",
+      "title": "Entre parenthèses",
+      "author_details": "Béchet, Claire",
+      "year": 2001,
+      "source": "https://www.calmann-levy.fr/livre/entre-parentheses-9782702132074/",
+      "checked_on": "2026-12-06",
+      "evidence": "édition originale française"
+    },
+    "2513": {
+      "isbn": "9782070564941",
+      "title": "Le Muet du roi Salomon",
+      "author_details": "Beaude, Pierre-Marie",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35068978n",
+      "checked_on": "2026-12-06",
+      "evidence": "édition originale française"
+    },
+    "1917": {
+      "isbn": "9782738100429",
+      "title": "Romans d’amour",
+      "author_details": "Coquillat, Michelle",
+      "year": 1988,
+      "source": "https://mediadix.parisnanterre.fr/medias/fichier/bibliographie-etude_1654591469658-pdf#page=1",
+      "checked_on": "2026-12-06",
+      "evidence": "édition originale française"
+    },
+    "3561": {
+      "isbn": "9782368125519",
+      "title": "Les étoiles brillent plus fort en hiver",
+      "author_details": "Jomain, Sophie",
+      "year": 2020,
+      "source": "https://editionscharleston.fr/collections/livres/products/sophie-jomain-les-etoiles-brillent-plus-fort-en-hiver-grand-format",
+      "checked_on": "2026-12-11",
+      "context": "édition originale française"
+    },
+    "3562": {
+      "isbn": "9782253253075",
+      "title": "Le Pire des Noëls",
+      "author_details": "Collectif, |de l'imaginaire, La ligue",
+      "year": 2024,
+      "source": "https://www.livredepoche.com/livre/le-pire-des-noels-9782253253075/",
+      "checked_on": "2026-12-11",
+      "context": "édition originale française"
     }
   },
   "periods": {
