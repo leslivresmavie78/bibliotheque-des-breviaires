@@ -95,7 +95,9 @@ test('Une couverture ambiguë, mal identifiée ou extérieure au site ne remplac
 test('Les couvertures avec ISBN à dix chiffres ou sans ISBN ne dépendent pas de l’année de parution', () => {
   const data = JSON.parse(fs.readFileSync(new URL('../dist/book-covers.json', import.meta.url), 'utf8'));
   const unusual = Object.entries(data.books).filter(([, entry]) => entry.source_type === 'bookcatalogue' && !/^\d{13}$/.test(entry.isbn));
-  assert.equal(unusual.length, 23 + coverRecoveries.filter(entry => !/^\d{13}$/.test(entry.isbn)).length);
+  // La fiche 1843 possède désormais son ISBN exact, vérifié auprès de l’éditeur.
+  assert.equal(data.books['1843'].isbn, '9782702132074');
+  assert.equal(unusual.length, 22 + coverRecoveries.filter(entry => !/^\d{13}$/.test(entry.isbn)).length);
   for (const [id, entry] of unusual) {
     const row = rows.find(row => row._id === id);
     assert.equal(coverFor(row, null, data), entry);

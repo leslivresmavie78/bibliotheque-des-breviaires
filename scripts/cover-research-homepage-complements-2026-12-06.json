@@ -1,8 +1,8 @@
 {
   "checked_on": "2026-12-06",
-  "added_books": 97,
+  "added_books": 100,
   "added_by_research_year": {
-    "2026": 97
+    "2026": 100
   },
   "books": [
     {
@@ -1750,7 +1750,62 @@
       "cover_isbn": "9782010139208",
       "research_year": 2026,
       "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    {
+      "_id": "3071",
+      "isbn": "2752201621",
+      "title": "Little queen",
+      "author_details": "Kim, Yeon-Joo",
+      "series_details": "June the Little Queen (1)",
+      "src": "book-covers/6a084be1356f8e35e545c97184f69bc9f6caa10fd1be342a96e8c726565e6361.jpg",
+      "width": 358,
+      "height": 528,
+      "sha256": "6a084be1356f8e35e545c97184f69bc9f6caa10fd1be342a96e8c726565e6361",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/621/9782752201621_1_75.jpg",
+      "image_source": "https://images.epagine.fr/621/9782752201621_1_75.jpg",
+      "cover_isbn": "9782752201621",
+      "research_year": 2026,
+      "identity_evidence": "ISBN13 de la couverture équivalent à l’ISBN de la fiche ; titre, auteur et tome lus sur le visuel. Pour 3033, le titre de la fiche a été corrigé conformément au visuel et au résumé."
+    },
+    {
+      "_id": "3070",
+      "isbn": "284055948X",
+      "title": "Fruits basket : une corbeille de fruits",
+      "author_details": "Takaya, Natsuki",
+      "series_details": "",
+      "src": "book-covers/a73fb7042246906552aeb8e0b5be3cbe50aaf7514b4682ad2ce3149b9ca39ecb.jpg",
+      "width": 310,
+      "height": 483,
+      "sha256": "a73fb7042246906552aeb8e0b5be3cbe50aaf7514b4682ad2ce3149b9ca39ecb",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/481/9782840559481_1_75.jpg",
+      "image_source": "https://images.epagine.fr/481/9782840559481_1_75.jpg",
+      "cover_isbn": "9782840559481",
+      "research_year": 2026,
+      "identity_evidence": "ISBN13 de la couverture équivalent à l’ISBN de la fiche ; titre, auteur et tome lus sur le visuel. Pour 3033, le titre de la fiche a été corrigé conformément au visuel et au résumé."
+    },
+    {
+      "_id": "3033",
+      "isbn": "9782227745025",
+      "title": "Le petit livre pour dire non à la violence",
+      "author_details": "Saint-Mars, Dominique de|Bloch, Serge",
+      "series_details": "",
+      "src": "book-covers/87942d325cbae102470fb5e991906c0836d89eb9fce8740e8ee263b7bdab3551.jpg",
+      "width": 363,
+      "height": 525,
+      "sha256": "87942d325cbae102470fb5e991906c0836d89eb9fce8740e8ee263b7bdab3551",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/025/9782227745025_1_75.jpg",
+      "image_source": "https://images.epagine.fr/025/9782227745025_1_75.jpg",
+      "cover_isbn": "9782227745025",
+      "research_year": 2026,
+      "identity_evidence": "ISBN13 de la couverture équivalent à l’ISBN de la fiche ; titre, auteur et tome lus sur le visuel. Pour 3033, le titre de la fiche a été corrigé conformément au visuel et au résumé."
     }
   ],
-  "deferred": []
+  "deferred": [],
+  "illustrated_books": 3058
 }
