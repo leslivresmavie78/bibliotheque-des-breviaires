@@ -1,0 +1,735 @@
+{
+  "checked_on": "2026-12-11",
+  "changes": [
+    {
+      "_id": "3178",
+      "field": "title",
+      "value": "Les Fiancés de l’hiver",
+      "isbn": "9782070582617",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb450426600"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3138",
+      "field": "title",
+      "value": "La Galère d’Obélix",
+      "isbn": "9782864970965",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb35849855x"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3126",
+      "field": "title",
+      "value": "Qui a éteint la lumière ?",
+      "isbn": "9782800132624",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb389260466"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3121",
+      "field": "title",
+      "value": "Le Mont Rapace",
+      "isbn": "9782302036758",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb442121726"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3107",
+      "field": "title",
+      "value": "Idylles",
+      "isbn": "9782723458696",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb411715972"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3106",
+      "field": "title",
+      "value": "Laser ninja",
+      "isbn": "9782723467889",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb42178665j"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3105",
+      "field": "title",
+      "value": "Le Cimetière des autobus",
+      "isbn": "9782723452526",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb402046442"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3104",
+      "field": "title",
+      "value": "Journal infime",
+      "isbn": "9782723442756",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb43489140x",
+        "https://catalogue.bnf.fr/ark:/12148/cb39301659p"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3103",
+      "field": "title",
+      "value": "L’Âge de cristal",
+      "isbn": "9782723484268",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb43594466m"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3097",
+      "field": "title",
+      "value": "L’Ours Barnabé — Ça baigne !",
+      "isbn": "9782740416327",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb390272050"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3082",
+      "field": "title",
+      "value": "Docteur Orchidée mène l’enquête (Cluedo, tome 14)",
+      "isbn": "9782011801401",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb453442481"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3037",
+      "field": "title",
+      "value": "Romance dawn",
+      "isbn": "9782723488525",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb43636708p"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "3013",
+      "field": "title",
+      "value": "Les Vacances de l’angoisse (Chair de poule, n° 72)",
+      "isbn": "9782747004169",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb376818234"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "2884",
+      "field": "title",
+      "value": "Le Noël du chien de berger",
+      "isbn": "9782070523320",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb37006910k"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "2749",
+      "field": "title",
+      "value": "Le Ranch de la Pleine Lune — Rodéo Rocky",
+      "isbn": "9782843042560",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb39152457c"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "2404",
+      "field": "title",
+      "value": "Les Survivants",
+      "isbn": "9782203030022",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb42136159x"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "2381",
+      "field": "title",
+      "value": "Les Neiges de l’exil",
+      "isbn": "9782070300310",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb392273226"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "2380",
+      "field": "title",
+      "value": "La Clarté de la lune",
+      "isbn": "9782070426553",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb40040485m"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "2176",
+      "field": "title",
+      "value": "C’est pô croyab’",
+      "isbn": "9782012005228",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb37185410s"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "743",
+      "field": "title",
+      "value": "La Violente Amour / La Pique du jour",
+      "isbn": "9782877061391",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb37484018q",
+        "https://catalogue.bnf.fr/ark:/12148/cb35505976v"
+      ],
+      "reason": "Le titre du tome est explicitement rattaché au même ISBN et au même auteur dans la notice conservée. Le titre de série reste conservé dans la série ou dans le titre."
+    },
+    {
+      "_id": "2884",
+      "field": "series_details",
+      "value": "SOS animaux (12)",
+      "isbn": "9782070523320",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb37006910k"
+      ],
+      "reason": "Numérotation française 12 explicite dans la notice ISBN ; remplace la numérotation originale anglaise 1, UUID conservé."
+    },
+    {
+      "_id": "3261",
+      "field": "notes",
+      "value": "Avis de lecture — Lutin Bazar : « Une bien jolie histoire, permettant d’aborder le thème du handicap, de la moquerie, du regard des autres… »",
+      "isbn": "9782747007412",
+      "sources": [
+        "https://lutinbazar.fr/escale-en-amerique-du-nord/"
+      ],
+      "reason": "Avis personnel de lecture d’une enseignante sur ce récit précis."
+    },
+    {
+      "_id": "3013",
+      "field": "notes",
+      "value": "Avis de lecture — Antoine Lepage (10/11/2014, synthèse) : un recueil inégal, avec des nouvelles réussies et d’autres trop prévisibles. Une lecture distrayante, mais peu approfondie.",
+      "isbn": "9782747004169",
+      "sources": [
+        "https://antoinelepage.fr/les-vacances-de-langoisse/"
+      ],
+      "reason": "Le titre du recueil rétabli permet d’identifier une critique argumentée distincte des avis génériques de série."
+    },
+    {
+      "_id": "142",
+      "field": "notes",
+      "value": "Avis lecteur Booknode — siegrid (08/09/2010) : « Un superbe livre à partager avec ses enfants pendants les beaux jours: plantations, activités, jeux d’extérieurs... »",
+      "isbn": "9782841675678",
+      "sources": [
+        "https://booknode.com/au_jardin_avec_les_enfants_plantations_et_activites_070818"
+      ],
+      "reason": "Avis de lecture conservé, ISBN exact et deux auteurs concordants. Seule l’apostrophe est harmonisée."
+    },
+    {
+      "_id": "2165",
+      "field": "notes",
+      "value": "Conseil libraire Fnac — Frédérique, Avignon - Le Pontet : « pour réviser tout en s’amusant. Sept époques à découvrir, de quoi faire voyager dans le temps vos enfants. »",
+      "isbn": "9782091931760",
+      "sources": [
+        "https://www.fnac.com/a10452663/Sophie-Adriansen-L-enigme-des-vacances-Du-CM1-au-CM2-Droles-d-epoques?oref=9d463553-a1b9-3e7b-3e40-5893994e7faa"
+      ],
+      "reason": "Conseil de libraire conservé ; ISBN exact et deux autrices concordantes, même roman-jeu CM1-CM2. Extrait de 21 mots."
+    },
+    {
+      "_id": "2178",
+      "field": "title",
+      "value": "Pourquoi moi ?",
+      "isbn": "9782012006553",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb37683375g"
+      ],
+      "reason": "Titre du volume explicite sur la notice ISBN conservée ; auteur ou univers, résumé et série concordants. Aucun autre champ modifié."
+    },
+    {
+      "_id": "2263",
+      "field": "title",
+      "value": "Les Fantômes — La Farce de Nessie",
+      "isbn": "9782226118530",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb38806573w"
+      ],
+      "reason": "Titre du volume explicite sur la notice ISBN conservée ; auteur ou univers, résumé et série concordants. Aucun autre champ modifié."
+    },
+    {
+      "_id": "2283",
+      "field": "title",
+      "value": "Le Sommeil du démon",
+      "isbn": "9782259194310",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb37688672g"
+      ],
+      "reason": "Titre du volume explicite sur la notice ISBN conservée ; auteur ou univers, résumé et série concordants. Aucun autre champ modifié."
+    },
+    {
+      "_id": "2285",
+      "field": "title",
+      "value": "Ellana",
+      "isbn": "9782700232707",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb40957724p"
+      ],
+      "reason": "Titre du volume explicite sur la notice ISBN conservée ; auteur ou univers, résumé et série concordants. Aucun autre champ modifié."
+    },
+    {
+      "_id": "2296",
+      "field": "title",
+      "value": "Le Château de la Dame blanche",
+      "isbn": "9782203020832",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb42016442f"
+      ],
+      "reason": "Titre du volume explicite sur la notice ISBN conservée ; auteur ou univers, résumé et série concordants. Aucun autre champ modifié."
+    },
+    {
+      "_id": "2439",
+      "field": "title",
+      "value": "Oui-Oui — La Maison",
+      "isbn": "9782012274419",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb427321292"
+      ],
+      "reason": "Titre du volume explicite sur la notice ISBN conservée ; auteur ou univers, résumé et série concordants. Aucun autre champ modifié."
+    },
+    {
+      "_id": "2263",
+      "field": "notes",
+      "value": "Avis de Ricochet sur Sacrés fantômes, recueil contenant La Farce de Nessie : « Très peu de texte, pour cette bande dessinée pour jeunes lecteurs, où l’humour est partout présent. »",
+      "isbn": "9782226118530",
+      "sources": [
+        "https://www.ricochet-jeunes.org/livres/sacres-fantomes"
+      ],
+      "reason": "Critique éditoriale réelle, périmètre du recueil visible et conservé, sans attribuer une opinion aux lecteurs de cette édition."
+    },
+    {
+      "_id": "3559",
+      "field": "title",
+      "value": "Danger au royaume ! (Un, deux, trois Dragons, tome 1)",
+      "isbn": "9791070160275",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb48760438t"
+      ],
+      "reason": "Le sous-titre de série et le tome 1 sont explicites dans UNIMARC 200i. Information ajoutée au titre sans créer ni modifier aucun identifiant de série."
+    },
+    {
+      "_id": "864",
+      "field": "description",
+      "value": "« Sans femme, je ne suis rien du tout », avoue Alexis Dorgel, gynécologue parisien de renom qui se laisse happer, à l'approche de la quarantaine, par le vertige d'une vie professionnelle surfaite et trouve dans d'innombrables aventures un exutoire qui le renvoie très vite à sa propre image, celle d'un vide absolu.\n\nDes circonstances dramatiques le poussent à « traverser le miroir » et à s'engager, aux confins du territoire cambodgien, auprès de Médecins sans Frontières. Capturé par les Khmers rouges, tenu pour mort, il s'évade trois ans plus tard et revient, méconnaissable, sous une autre identité, rôder autour de sa première vie. Ce roman mêle aventure, quête d'identité et réflexion sur la nature humaine.",
+      "isbn": "9782213652900",
+      "sources": [
+        "internal:csv-version-11-exact-byte-audit"
+      ],
+      "reason": "Suppression de balises internes non imprimables, sans modification du texte bibliographique validé."
+    },
+    {
+      "_id": "872",
+      "field": "description",
+      "value": "Dans ce livre – est-ce un roman ? est-ce un essai ? – Jean d'Ormesson dresse, avec humour et malice, le bilan de sa propre vie. Il évoque la mémoire de son père, ambassadeur de France, puis s'interroge sur la frontière entre vérité et imagination à travers des personnages et des épisodes où se mêlent souvenirs, histoire et fiction.\n\nEntre confidences, évocations historiques et réflexion spirituelle, l'écrivain livre un récit lumineux qui se conclut sur une profession de foi empreinte d'émotion et d'espérance.",
+      "isbn": "OCLC:55546773",
+      "sources": [
+        "internal:csv-version-11-exact-byte-audit"
+      ],
+      "reason": "Suppression de balises internes non imprimables, sans modification du texte bibliographique validé."
+    },
+    {
+      "_id": "1038",
+      "field": "description",
+      "value": "Il y a dix mille ans avant J.-C. vivait la tribu des Grandes Falaises... Une plongée grandiose au cœur de la mythique préhistoire, celle des derniers mammouths et des premiers peuples.\n\nC'était dix mille ans avant J.-C. sur la « Terre des Hommes », au cœur de ce qui deviendra, bien plus tard, le Périgord... Perchée au-dessus de la rivière Noire, la paisible tribu des Grandes Falaises ne s'attendait pas à un tel choc : une flèche ennemie dans ses territoires et une adolescente inconnue trouvée non loin. La jeune captive, baptisée Aweïda, va semer la discorde. Confiée au vieux chasseur Marah, elle est convoitée par un autre, Hankô. C'est le début d'un âpre conflit.",
+      "isbn": "9782266153225",
+      "sources": [
+        "internal:csv-version-11-exact-byte-audit"
+      ],
+      "reason": "Suppression de balises internes non imprimables, sans modification du texte bibliographique validé."
+    },
+    {
+      "_id": "1478",
+      "field": "description",
+      "value": "« Ophélie, ma petite fille, mon coup de tonnerre, ma catastrophe, mon innocente... Je t'en supplie, calme-toi ! Il y a quatre-vingt-dix minutes que tu es réveillée ! Quatre-vingt-dix minutes que ton corps de grenouille émet des rugissements de lionne ! Quatre-vingt-dix minutes que [...] je m'évertue à te plaire. »\n\nQuand Paule apprend que sa fille, évaporée depuis cinq ans, est mère depuis six mois et qu'elle lui envoie son beau-frère en guise de cigogne pour lui léguer la petite, c'est toute une vie qui bascule. C'est d'abord Barth, le compagnon, frivole et viril à souhait, qui ne supporte pas cette nouvelle donne et abandonne la jeune grand-mère avec cette mouflette bien braillarde ! C'est aussi le passé, qui resurgit sous la forme d'un prince charmant...\n\nMais bientôt, minuit sonne et la réalité reprend ses droits. À un détail près : la réalité, c'est la vie, et la vie a souvent beaucoup plus d'imagination que nous...",
+      "isbn": "9782738213006",
+      "sources": [
+        "internal:csv-version-11-exact-byte-audit"
+      ],
+      "reason": "Suppression de balises internes non imprimables, sans modification du texte bibliographique validé."
+    },
+    {
+      "_id": "1698",
+      "field": "description",
+      "value": "De Chopin, presque rien ne subsiste. Sa nature le préservait des vaines expériences et le destin a voulu qu'un grand nombre de ses lettres et de ses reliques fussent détruits. Guy de Pourtalès reconstitue avec une grande sensibilité la vie de Frédéric Chopin, depuis son enfance en Pologne jusqu'à ses dernières années à Paris. Il évoque son génie musical, son exil, ses relations avec George Sand et montre comment la souffrance, l'amour et la nostalgie ont nourri l'une des œuvres les plus marquantes de la musique romantique.",
+      "isbn": "",
+      "sources": [
+        "internal:csv-version-11-exact-byte-audit"
+      ],
+      "reason": "Suppression de balises internes non imprimables, sans modification du texte bibliographique validé."
+    },
+    {
+      "_id": "1813",
+      "field": "notes",
+      "value": "❤️ Avis libraire Fnac\n« Un merveilleux conte philosophique qui invite chacun à écouter son cœur et à poursuivre ses rêves. »",
+      "isbn": "9781159853372",
+      "sources": [
+        "internal:csv-version-11-exact-byte-audit"
+      ],
+      "reason": "Suppression de balises internes non imprimables, sans modification du texte bibliographique validé."
+    },
+    {
+      "_id": "2159",
+      "field": "description",
+      "value": "Les super-légumes deviennent les héros du potager et réconcilient les enfants avec le bien manger !\n\nLes légumes deviennent des super-héros avec Chefclub Kids ! Avec Les Super Légumes, les enfants découvrent 25 recettes ludiques pour cuisiner en autonomie tout en s'amusant. Chaque légume révèle ses super-pouvoirs, avec des informations complémentaires sur leur saisonnalité, leurs bienfaits et leur mode de récolte. Une aventure gourmande et éducative pour apprendre à les aimer autrement !\n\nPourquoi les enfants (et les parents) l'adorent :\n\n- Les légumes prennent le pouvoir : transformés en héros du quotidien, ils deviennent les stars de recettes ludiques et savoureuses pour réconcilier les enfants avec les légumes.\n\n- Cuisiner comme un chef, dès 4 ans : des recettes simples, illustrées étape par étape comme une BD, pour cuisiner en autonomie.\n\n- Des recettes en vidéo : chaque plat est accompagné d'un QR code à scanner pour suivre la recette en image.\n\n- Un format pensé pour les petits chefs : pages plastifiées, lavables d'un coup d'éponge, parfait pour cuisiner sans stress.\n\n- Un livre qui fait grandir : en plus de cuisiner, les enfants découvrent les légumes autrement – leurs bienfaits, leur saisonnalité et leurs super-pouvoirs.",
+      "isbn": "9782490129508",
+      "sources": [
+        "internal:csv-version-11-exact-byte-audit"
+      ],
+      "reason": "Suppression de balises internes non imprimables, sans modification du texte bibliographique validé."
+    },
+    {
+      "_id": "1698",
+      "field": "notes",
+      "value": "Avis de lecture — Bibliothèque numérique romande (14/01/2013) : « Une belle biographie qui allie précision historique et approche amoureuse de l’œuvre. »",
+      "isbn": "",
+      "sources": [
+        "https://ebooks-bnr.com/pourtales-guy-de-chopin-ou-le-poete/"
+      ],
+      "reason": "Avis critique propre à l’œuvre identifiée par son titre, son auteur et son contenu ; aucun commentaire d’achat ou de livraison."
+    },
+    {
+      "_id": "860",
+      "field": "notes",
+      "value": "Avis lecteur SensCritique — Tim-Flyn (15/06/2026) : « Les personnages sont charismatiques, les descriptions riches et évocatrices, et l’intrigue parfaitement menée. »",
+      "isbn": "9782710303657",
+      "sources": [
+        "https://www.senscritique.com/livre/le_soleil_de_la_perse/critique/340481026"
+      ],
+      "reason": "Avis critique propre à l’œuvre identifiée par son titre, son auteur et son contenu ; aucun commentaire d’achat ou de livraison."
+    },
+    {
+      "_id": "2480",
+      "field": "author_details",
+      "value": "Elbhar, Thierry",
+      "isbn": "",
+      "sources": [
+        "https://www.coollibri.com/bibliotheque-en-ligne/thierry-elbhar/maeyel-copie-copie_136448"
+      ],
+      "reason": "Casse du nom confirmée par la page de l’auteur ; identité, ordre Nom/Prénom et UUID conservés."
+    }
+  ],
+  "first_publication_changes": {
+    "checked_on": "2026-12-11",
+    "changes": [
+      {
+        "id": "3178",
+        "field": "first_publication_year",
+        "before": 2016,
+        "after": 2013,
+        "source": "https://www.cercle-enseignement.com/Ouvrages/Gallimard-Jeunesse/Grand-format-litterature/Romans-Ado/La-Passe-miroir/(onglet)/2",
+        "evidence": {
+          "edition_original_isbn": "9782070653768",
+          "title": "Les Fiancés de l’hiver",
+          "author": "Christelle Dabos",
+          "date": "2013-06-06",
+          "corroborating_first_edition": "https://www.psh.ibi.uw.edu.pl/myth-survey/item/1473"
+        },
+        "reason": "Le site utilisait la date du poche 2016 ; l’édition originale française de ce premier roman est documentée en 2013. Date d’édition du CSV inchangée."
+      }
+    ],
+    "deferred": [
+      {
+        "id": "3013",
+        "field": "first_publication_year",
+        "previous_value": 2001,
+        "previous_source": "https://openlibrary.org/works/OL9021213W",
+        "reason": "2001 est la date de cette édition française dans la notice BnF. La datation des nouvelles originales regroupées et la première parution du recueil ne sont pas établies avec assez de certitude ; ne pas présenter cette date d’édition comme première parution.",
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb376818234"
+      }
+    ]
+  },
+  "identity_rebindings": [
+    {
+      "id": "2380",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Le Clan des Otori, III",
+      "after": "La Clarté de la lune"
+    },
+    {
+      "id": "2381",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Le Clan des Otori, II",
+      "after": "Les Neiges de l’exil"
+    },
+    {
+      "id": "3106",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Lou !",
+      "after": "Laser ninja"
+    },
+    {
+      "id": "2404",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Cherub",
+      "after": "Les Survivants"
+    },
+    {
+      "id": "3037",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "One Piece - Édition originale",
+      "after": "Romance dawn"
+    },
+    {
+      "id": "2296",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Le grimoire au rubis",
+      "after": "Le Château de la Dame blanche"
+    },
+    {
+      "id": "2263",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Les fantômes",
+      "after": "Les Fantômes — La Farce de Nessie"
+    },
+    {
+      "id": "3178",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "La Passe-miroir, 1",
+      "after": "Les Fiancés de l’hiver"
+    },
+    {
+      "id": "2285",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Le pacte des marchombres",
+      "after": "Ellana"
+    },
+    {
+      "id": "3121",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Les Conquérants de Troy",
+      "after": "Le Mont Rapace"
+    },
+    {
+      "id": "3013",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Chair de poule, numéro 72",
+      "after": "Les Vacances de l’angoisse (Chair de poule, n° 72)"
+    },
+    {
+      "id": "3103",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Lou !",
+      "after": "L’Âge de cristal"
+    },
+    {
+      "id": "3126",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Cédric",
+      "after": "Qui a éteint la lumière ?"
+    },
+    {
+      "id": "3107",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Lou !",
+      "after": "Idylles"
+    },
+    {
+      "id": "2439",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Oui-Oui",
+      "after": "Oui-Oui — La Maison"
+    },
+    {
+      "id": "743",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Fortune de France",
+      "after": "La Violente Amour / La Pique du jour"
+    },
+    {
+      "id": "3559",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Danger au royaume !",
+      "after": "Danger au royaume ! (Un, deux, trois Dragons, tome 1)"
+    },
+    {
+      "id": "2884",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "S.O.S. Animaux, 12",
+      "after": "Le Noël du chien de berger"
+    },
+    {
+      "id": "2884",
+      "file": "book-covers.json",
+      "field": "series_details",
+      "before": "Animal Ark Holiday Special (1)",
+      "after": "SOS animaux (12)"
+    },
+    {
+      "id": "2178",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Titeuf",
+      "after": "Pourquoi moi ?"
+    },
+    {
+      "id": "3082",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Aventures sur mesure Cluedo 14 - Docteur Orchidée",
+      "after": "Docteur Orchidée mène l’enquête (Cluedo, tome 14)"
+    },
+    {
+      "id": "3138",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Astérix",
+      "after": "La Galère d’Obélix"
+    },
+    {
+      "id": "3104",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Lou !",
+      "after": "Journal infime"
+    },
+    {
+      "id": "3097",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "L’Ours Barnabé",
+      "after": "L’Ours Barnabé — Ça baigne !"
+    },
+    {
+      "id": "3105",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Lou !",
+      "after": "Le Cimetière des autobus"
+    },
+    {
+      "id": "2749",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Le ranch de la Pleine Lune",
+      "after": "Le Ranch de la Pleine Lune — Rodéo Rocky"
+    },
+    {
+      "id": "2283",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Peggy Sue et les fantômes",
+      "after": "Le Sommeil du démon"
+    },
+    {
+      "id": "2176",
+      "file": "book-covers.json",
+      "field": "title",
+      "before": "Titeuf",
+      "after": "C’est pô croyab’"
+    },
+    {
+      "id": "2263",
+      "file": "publication-years.json",
+      "field": "title",
+      "before": "Les fantômes",
+      "after": "Les Fantômes — La Farce de Nessie"
+    },
+    {
+      "id": "3178",
+      "file": "publication-years.json",
+      "field": "title",
+      "before": "La Passe-miroir, 1",
+      "after": "Les Fiancés de l’hiver"
+    },
+    {
+      "id": "3013",
+      "file": "publication-years.json",
+      "field": "title",
+      "before": "Chair de poule, numéro 72",
+      "after": "Les Vacances de l’angoisse (Chair de poule, n° 72)"
+    },
+    {
+      "id": "3559",
+      "file": "publication-years.json",
+      "field": "title",
+      "before": "Danger au royaume !",
+      "after": "Danger au royaume ! (Un, deux, trois Dragons, tome 1)"
+    },
+    {
+      "id": "2439",
+      "file": "scripts/cover-research-1901-2026-complements-2026-12-06.json",
+      "field": "title",
+      "before": "Oui-Oui",
+      "after": "Oui-Oui — La Maison"
+    },
+    {
+      "id": "2749",
+      "file": "scripts/cover-research-2000-2009-complements-2026-11-30.json",
+      "field": "title",
+      "before": "Le ranch de la Pleine Lune",
+      "after": "Le Ranch de la Pleine Lune — Rodéo Rocky"
+    },
+    {
+      "id": "743",
+      "file": "scripts/cover-research-1903-2026-complements-2026-12-06.json",
+      "field": "title",
+      "before": "Fortune de France",
+      "after": "La Violente Amour / La Pique du jour"
+    },
+    {
+      "id": "2296",
+      "file": "scripts/cover-research-2000-2009.json",
+      "field": "title",
+      "before": "Le grimoire au rubis",
+      "after": "Le Château de la Dame blanche"
+    },
+    {
+      "id": "3559",
+      "file": "scripts/cover-research-2026-complements-2026-12-06.json",
+      "field": "title",
+      "before": "Danger au royaume !",
+      "after": "Danger au royaume ! (Un, deux, trois Dragons, tome 1)"
+    },
+    {
+      "id": "3082",
+      "file": "scripts/cover-research-homepage-complements-2026-12-06.json",
+      "field": "title",
+      "before": "Aventures sur mesure Cluedo 14 - Docteur Orchidée",
+      "after": "Docteur Orchidée mène l’enquête (Cluedo, tome 14)"
+    }
+  ]
+}

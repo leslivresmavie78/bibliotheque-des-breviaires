@@ -2873,5 +2873,14 @@
     "checked_on": "2026-12-05",
     "evidence": "Parution originale du 11 mai 2023 attestée par Macmillan. Le lien avec l’édition française est explicite dans le champ BnF 454, Atlas, the story of Pa Salt. La date de l’exemplaire français 2024 est conservée.",
     "corroborating_source": "https://catalogue.bnf.fr/ark:/12148/cb47500538c"
+  },
+  "3178": {
+    "title": "Les Fiancés de l’hiver",
+    "isbn": "9782070582617",
+    "author_details": "Dabos, Christelle",
+    "year": 2013,
+    "source": "https://www.cercle-enseignement.com/Ouvrages/Gallimard-Jeunesse/Grand-format-litterature/Romans-Ado/La-Passe-miroir/(onglet)/2",
+    "checked_on": "2026-12-11",
+    "context": "édition originale française"
   }
 }
