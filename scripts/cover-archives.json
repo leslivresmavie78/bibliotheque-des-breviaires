@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recovered_books": 1931,
-  "unique_images": 3059,
+  "unique_images": 3080,
   "archives": [
     {
       "file": "book-covers-01.zip",
@@ -16788,6 +16788,118 @@
           "width": 340,
           "height": 340,
           "bytes": 26449
+        }
+      }
+    },
+    {
+      "file": "book-covers-33.zip",
+      "bytes": 374875,
+      "sha256": "716ea7ded1ea294037a09cc05a42c91f5fd39f39a4e5343258038a7e4e04a267",
+      "images": {
+        "210000e01135628a51db5a71607362196bee75be8389c6a961d7bf0ec81f2dae.jpg": {
+          "width": 340,
+          "height": 500,
+          "bytes": 42176
+        },
+        "18094af1c2b66d39ef191a618da83436e4ef4d63dae778537bbdab44312edaf9.jpg": {
+          "width": 375,
+          "height": 500,
+          "bytes": 33932
+        },
+        "11bce33d474e3d73cf3d8d26e297a1c269fa167c96cefcccf7f6f90ae79579b8.webp": {
+          "width": 280,
+          "height": 374,
+          "bytes": 10994
+        },
+        "3d073bdd34672c7da8a00146ad1d1cb34641b671a02dd3b8bab7331d30d0bf83.jpg": {
+          "width": 365,
+          "height": 500,
+          "bytes": 40844
+        },
+        "24d4121e2173aa067c79cf4c5392071d8e7a13cd2cf754bb6d921ff7b0c7fb3a.webp": {
+          "width": 280,
+          "height": 450,
+          "bytes": 11320
+        },
+        "ffc485bd51e5bfce81de07657797586be72c57c0ae69e83d3382ec574806c6c5.jpg": {
+          "width": 210,
+          "height": 300,
+          "bytes": 14676
+        },
+        "09fde1d7bbcd60e1d1bba095076b51bdf62778aaa7c80d1f7b2a8f00ee66c226.jpg": {
+          "width": 217,
+          "height": 300,
+          "bytes": 15119
+        },
+        "82a814d0d11f8e839d5682651d1a7b509d768f857360ce206b147f778e523cd7.jpg": {
+          "width": 205,
+          "height": 300,
+          "bytes": 9803
+        },
+        "c61ef746a3b3b649e3aff931f6290d3529ad5bf61299f776614a23edf096f3a6.jpg": {
+          "width": 218,
+          "height": 300,
+          "bytes": 13860
+        },
+        "eb280341f6c4c3c4ff1e8c9c63f8e82bf7c9d47a7653bd94b6cefb640f1094f5.jpg": {
+          "width": 212,
+          "height": 300,
+          "bytes": 19781
+        },
+        "517017214846a14f8539966a5f9fa91de0958c4588fd4e57b5611cca52a963df.jpg": {
+          "width": 181,
+          "height": 300,
+          "bytes": 12657
+        },
+        "dffdcf75f2709b63e5b141a0fca0cddaad34593b7bf2daccc2bc7854ce030451.jpg": {
+          "width": 229,
+          "height": 300,
+          "bytes": 17381
+        },
+        "1ae8b98d974352e16cd992e82db513807f647a630a4cc9751eebcecf4c0c1213.jpg": {
+          "width": 200,
+          "height": 300,
+          "bytes": 16584
+        },
+        "abdb56e8c5e4c8dd9e6618d786143a62098676d5a585cc0f6341f454c18826a2.jpg": {
+          "width": 225,
+          "height": 300,
+          "bytes": 12272
+        },
+        "eeae4a340d3a236f09920bbdcc8dd6172c5ca8126e457f918386a828da3794f8.jpg": {
+          "width": 184,
+          "height": 300,
+          "bytes": 12264
+        },
+        "25460d40d82220fe1585a85f34e4f3b9f36ea7fe99c20ff6fb713aa3af85e200.jpg": {
+          "width": 200,
+          "height": 300,
+          "bytes": 19317
+        },
+        "f24b72cfa8fd70f82c348013012a7256160ecb786c003a60cb82f6ea83711099.jpg": {
+          "width": 197,
+          "height": 300,
+          "bytes": 20480
+        },
+        "ea10a1735d2ab5a7d0c0e71186a03edd54cdf504257d771d9d86addb784114e2.jpg": {
+          "width": 187,
+          "height": 300,
+          "bytes": 16411
+        },
+        "7da061fe8dd349094a6148074992ceec6c222a1b6f20b1f1fae2df85403922a9.jpg": {
+          "width": 300,
+          "height": 225,
+          "bytes": 9902
+        },
+        "0d1debc1920575ce1941cab93e65344631173b76001f7560cab57efa9f5db9c8.jpg": {
+          "width": 188,
+          "height": 300,
+          "bytes": 13098
+        },
+        "17aa72eb83a1371b86cca182defca3ad0958d25915c883ef75123a852dbcfa3f.jpg": {
+          "width": 204,
+          "height": 300,
+          "bytes": 8334
         }
       }
     }
