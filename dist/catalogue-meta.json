@@ -1,8 +1,8 @@
 {
-  "imported_on": "2026-12-06",
-  "source_name": "Catalogue_Breviaires_06-12-2026_depuis_Export29_a_importer.csv",
-  "count": 3452,
-  "source_sha256": "73ebaf05c85437d1a6fa92006f14b7be92b2fefd97bce2c79fc26fb28adced90",
+  "imported_on": "2026-12-11",
+  "source_name": "Export (31).csv",
+  "count": 3454,
+  "source_sha256": "b08a5e5dbdce5800050c82c581695a57abc988e4b25873a122cedb1e49994ffc",
   "public_fields": [
     "_id",
     "title",
