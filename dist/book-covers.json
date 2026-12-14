@@ -32357,7 +32357,7 @@
     },
     "3493": {
       "_id": "3493",
-      "isbn": "",
+      "isbn": "9782843378492",
       "title": "Villa Taylor",
       "author_details": "Canesi, Michel|Rahmani, Jamil",
       "series_details": "",
@@ -32369,10 +32369,10 @@
       "source": "https://www.fnac.com/a10170835/Michel-Canesi-Villa-Taylor",
       "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/fe/87/80/8423422/1507-1/tsp20260417100936/Villa-Taylor.jpg",
       "cover_isbn": "9782843378492",
-      "alternate_edition": true,
+      "alternate_edition": false,
       "research_year": 2017,
       "checked_on": "2026-12-02",
-      "edition_note": "ISBN absent de la fiche ; couverture du même titre et des mêmes auteurs, édition Anne Carrière 2017."
+      "edition_note": "Couverture de l’édition Anne Carrière 2017 ; ISBN vérifié."
     },
     "3466": {
       "_id": "3466",
@@ -32811,7 +32811,7 @@
     "3442": {
       "_id": "3442",
       "isbn": "9782012256231",
-      "title": "Un héritier pour le trône",
+      "title": "Shrek le troisième : un héritier pour le trône",
       "author_details": "Hapka, Catherine|Gordon, Steven E.",
       "series_details": "",
       "src": "book-covers/17872004d24abb21a00ca14fdc59005fddcaad853d8636b28a3886e96e84d99c.jpg",
@@ -33188,7 +33188,7 @@
     "3409": {
       "_id": "3409",
       "isbn": "2010023412",
-      "title": "Au temps des guerres en dentelle : 1715-1785",
+      "title": "Au temps des guerres en dentelles : 1715-1785",
       "author_details": "Miquel, Pierre",
       "series_details": "La vie privée des Hommes (24)",
       "src": "book-covers/7a306dc723cdcc1fbcbdba1e44c248d3937c061254fd7df98d2d8356383d5523.jpg",
@@ -33220,7 +33220,7 @@
     "3392": {
       "_id": "3392",
       "isbn": "9782010027857",
-      "title": "Au temps des premières automobiles... 1900",
+      "title": "Au temps de la Belle époque et des premières automobiles : 1900…",
       "author_details": "Miquel, Pierre|Plantain, Paul-Henry",
       "series_details": "La vie privée des Hommes (31)",
       "src": "book-covers/b2ea7006afc2878bd6dcd3c1c79527d8e86922e7f7edee5d8740cdd160aa3165.jpg",
@@ -33694,7 +33694,7 @@
       "_id": "3554",
       "isbn": "9782011801029",
       "title": "À l’attaque ! (Boule et Bill, tome 6)",
-      "author_details": "Roba, Jean",
+      "author_details": "Roba, Jean|Huber, Arnaud",
       "series_details": "",
       "src": "book-covers/2f6ea13aa49feecbccc9ab634751e185a0f44b05a34f83e58005ca5ce314c070.jpg",
       "width": 350,
@@ -46800,7 +46800,7 @@
       "_id": "3335",
       "isbn": "2227701218",
       "title": "60 chansons, 60 musiques et 6 noëls",
-      "author_details": "d’Api, Pomme",
+      "author_details": "Pomme d’Api,",
       "series_details": "",
       "src": "book-covers/24d4121e2173aa067c79cf4c5392071d8e7a13cd2cf754bb6d921ff7b0c7fb3a.webp",
       "width": 280,
@@ -46818,7 +46818,7 @@
       "_id": "3449",
       "isbn": "9782846346528",
       "title": "The Wild",
-      "author_details": "Emmons, Katherine",
+      "author_details": "Company, Walt Disney",
       "series_details": "",
       "src": "book-covers/ffc485bd51e5bfce81de07657797586be72c57c0ae69e83d3382ec574806c6c5.jpg",
       "width": 210,
