@@ -254,9 +254,12 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}) {
     const ageMonths = age.match(/^(?:d[eè]s|[aà]\s+partir\s+de)\s+(\d+)\s*mois\b/i);
     const minAge = ageNumber ? Number(ageNumber[1]) : ageMonths ? Number(ageMonths[1]) / 12 : /^(?:d[eè]s|[aà]\s+partir\s+de)\s+la\s+naissance\b/i.test(age) ? 0 : null;
     const themes = genreParts.filter(x => x !== age).flatMap(x => x.split('•')).map(x => x.trim()).filter(Boolean);
+    // A suggested reading age does not change the audience of an adult book.
+    const editorialAge = age.endsWith(' (conseil de lecture)');
+    const audience = editorialAge ? audienceFor(category, null) : audienceFor(category, minAge);
     const ratingNumber = Number((row.rating || '').replace(',', '.'));
     const rating = Number.isFinite(ratingNumber) && ratingNumber > 0 && ratingNumber <= 5 ? ratingNumber : null;
-    const book = { id: row._id, title: row.title, authors, sortAuthor: row.author_details.split('|')[0], category, age, minAge, audience: audienceFor(category, minAge), themes, rating, series: row.series_details || '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
+    const book = { id: row._id, title: row.title, authors, sortAuthor: row.author_details.split('|')[0], category, age, minAge, audience, themes, rating, series: row.series_details || '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
     book.awardKeys = awardKeys(book.awards);
     const publication = publicationFor(row, publicationData);
     book.publicationYear = publication?.year ?? null;
