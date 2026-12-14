@@ -1,6 +1,96 @@
 {
   "publications": [
     {
+      "id": "coup-de-coeur-sophie-jomain-2026-12-11",
+      "type": "coeur",
+      "label": "Coup de cœur",
+      "title": "Les étoiles brillent plus fort en hiver — Sophie Jomain",
+      "summary": "Une comédie romantique de Noël, avec un chat magique et une bonne dose de réparties.",
+      "starts_at": "2026-12-11T00:00:00+01:00",
+      "ends_at": "2026-12-14T00:00:00+01:00",
+      "archive_only": true,
+      "period": "Coup de cœur du 11 décembre 2026",
+      "body": "📚❤️ LE COUP DE CŒUR DE LA BIBLIOTHÈQUE !\n\n❄️ LES ÉTOILES BRILLENT PLUS FORT EN HIVER — Sophie Jomain\n\nAh, Noël… La paix, l'amour, la bienveillance… Enfin, ça, c'est en théorie !\n\nÀ sept jours du lancement des festivités de Noël aux Galeries Hartmann, Alexandre, le nouveau directeur, décide de revoir entièrement les décorations.\n\nAgathe, qui a consacré des semaines à tout préparer, est RAVIE… enfin, vous imaginez !\n\nEntre ces deux-là, l'esprit de Noël va avoir du boulot…\n\nAjoutez un Père Noël, un chat aux pouvoirs magiques et une bonne dose de réparties, et vous obtenez une comédie romantique comme on les aime : drôle, rythmée et sans excès de guimauve !\n\nUn roman qui a d'ailleurs conquis les lecteurs :\n\n🏆 Prix Babelio 2021 — Roman d'amour\n\nBref, une lecture de saison qui devrait vous mettre de bonne humeur…\n\n👉 https://booknode.com/les_etoiles_brillent_plus_fort_en_hiver_03356762\n\nÀ samedi !",
+      "books": [
+        {
+          "id": "3561",
+          "title": "Les étoiles brillent plus fort en hiver",
+          "author": "Sophie Jomain",
+          "booknode": "https://booknode.com/les_etoiles_brillent_plus_fort_en_hiver_03356762"
+        }
+      ]
+    },
+    {
+      "id": "focus-marie-vareille-2026-12-09",
+      "type": "auteur",
+      "label": "Focus auteur",
+      "title": "📚❤️ CETTE SEMAINE, FOCUS SUR MARIE VAREILLE !",
+      "summary": "De la comédie au suspense, trois romans de Marie Vareille à découvrir.",
+      "starts_at": "2026-12-09T00:00:00+01:00",
+      "ends_at": "2026-12-12T00:00:00+01:00",
+      "archive_only": true,
+      "period": "Focus auteur du 09 décembre 2026",
+      "body": "Bon, autant vous l'avouer tout de suite… Marie Vareille fait partie de nos autrices préférées ! On n'est donc pas tout à fait objectifs, mais on assume !\n\nCe qu'on aime chez elle ? Sa capacité à passer de la comédie au suspense, à aborder des sujets difficiles sans alourdir ses récits et à nous surprendre là où on ne l'attend pas.\n\nEt promis, ce n'est pas gnangnan !\n\n🌊 DÉSENCHANTÉES\n\nÀ 15 ans, Sarah Leroy disparaît mystérieusement. Vingt ans plus tard, une journaliste revient sur cette affaire. Mais que cachent encore les anciennes amies de Sarah ?\n\nDes secrets, des amitiés féminines et une intrigue particulièrement bien ficelée.\n\nLe genre de roman avec lequel le fameux « encore un chapitre et je dors » prend fin à 2 heures du matin !\n\n👉 https://booknode.com/desenchantees_03428113\n\n❤️ LÀ OÙ TU IRAS J'IRAI\n\nIsabelle rêve de devenir comédienne… certainement pas nounou !\n\nEntre un petit garçon qui ne parle plus, des situations improbables et une mission de séduction qui se complique, autant dire que sa carrière ne prend pas tout à fait la tournure espérée !\n\nOn adore l'humour de Marie Vareille dans ce roman !\n\n👉 https://booknode.com/la_ou_tu_iras_jirai_02180703\n\n🍝 LE SYNDROME DU SPAGHETTI\n\nNon, ce n'est pas un livre de cuisine !\n\nLéa vit pour le basket et rêve d'en faire son métier. Mais un événement vient bouleverser tous ses projets. Comment avancer lorsqu'il faut renoncer à ce qu'on avait toujours imaginé pour son avenir ?\n\nUn excellent roman jeunesse qu'on recommande aussi aux adultes !\n\n👉 https://booknode.com/le_syndrome_du_spaghetti_03355647\n\nÀ samedi !",
+      "books": [
+        {
+          "id": "3430",
+          "title": "Désenchantées",
+          "author": "Marie Vareille",
+          "booknode": "https://booknode.com/desenchantees_03428113"
+        },
+        {
+          "id": "3211",
+          "title": "Là où tu iras j’irai",
+          "author": "Marie Vareille",
+          "booknode": "https://booknode.com/la_ou_tu_iras_jirai_02180703"
+        },
+        {
+          "id": "3509",
+          "title": "Le Syndrome du spaghetti",
+          "author": "Marie Vareille",
+          "booknode": "https://booknode.com/le_syndrome_du_spaghetti_03355647"
+        }
+      ]
+    },
+    {
+      "id": "selection-grand-froid-2026-12-07",
+      "type": "theme",
+      "label": "Sélection de la semaine",
+      "title": "❄️📚 CETTE SEMAINE, ON VOUS EMMÈNE AU FRAIS !",
+      "summary": "Vous trouvez qu’il fait froid aux Bréviaires ? Attendez de voir où on vous emmène cette semaine !",
+      "starts_at": "2026-12-07T00:00:00+01:00",
+      "ends_at": "2026-12-14T00:00:00+01:00",
+      "archive_only": true,
+      "period": "Sélection du lundi 7 décembre 2026",
+      "body": "Vous trouvez qu'il fait froid aux Bréviaires ? Attendez de voir où on vous emmène cette semaine !\n\nDirection la Suède, l'Alaska et même l'Arctique ! Bonne nouvelle : pas besoin de passeport, de doudoune ni de pneus neige. Un bon plaid devrait suffire !\n\n🔎 LA PRINCESSE DES GLACES — Camilla Läckberg\nUne femme retrouvée morte dans une baignoire d'eau gelée, une petite ville suédoise et des secrets bien enfouis… De quoi vous donner des frissons, même avec le chauffage à fond !\n👉 https://booknode.com/la_princesse_des_glaces_03688\n\n🏔️ L'OR SOUS LA NEIGE — Nicolas Vanier\nDirection la ruée vers l'or de 1897 ! Matt part chercher fortune dans le Grand Nord. Mais avant de devenir riche, encore faut-il survivre au froid et aux terres sauvages…\n👉 https://booknode.com/lor_sous_la_neige_022920\n\n🧊 SMILLA ET L'AMOUR DE LA NEIGE — Peter Høeg\nUn petit garçon tombe d'un toit. La police conclut à un accident, mais Smilla sait décrypter les traces dans la neige… et elles racontent une tout autre histoire !\n👉 https://booknode.com/smilla-et-lamour-de-la-neige_036194\n\n🐻 CONTES D'HIVER — Grégoire Solotareff\nParce qu'on ne va quand même pas proposer des cadavres congelés à nos petits lecteurs ! Place à de jolies histoires illustrées, à partager bien au chaud.\n👉 https://booknode.com/contes_dhiver_0659873\n\nAlors, prêts pour une petite expédition polaire depuis votre canapé ?\n\nÀ samedi, de 10 h à 12 h ! Promis, la bibliothèque est chauffée !",
+      "books": [
+        {
+          "id": "27",
+          "title": "La Princesse des glaces",
+          "author": "Camilla Läckberg",
+          "booknode": "https://booknode.com/la_princesse_des_glaces_03688"
+        },
+        {
+          "id": "311",
+          "title": "L’Or sous la neige",
+          "author": "Nicolas Vanier",
+          "booknode": "https://booknode.com/lor_sous_la_neige_022920"
+        },
+        {
+          "id": "1101",
+          "title": "Smilla et l’amour de la neige",
+          "author": "Peter Høeg",
+          "booknode": "https://booknode.com/smilla-et-lamour-de-la-neige_036194"
+        },
+        {
+          "id": "2681",
+          "title": "Contes d’hiver",
+          "author": "Grégoire Solotareff",
+          "booknode": "https://booknode.com/contes_dhiver_0659873"
+        }
+      ]
+    },
+    {
       "id": "coup-de-projecteur-ile-de-yule-2026-12-04",
       "type": "coeur",
       "label": "Coup de projecteur",
