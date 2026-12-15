@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-11",
+  "checked_on": "2026-12-15",
   "description": "Première année connue de l’œuvre, langue originale comprise. Rapprochement exact ISBN, titre et auteur. Les ambiguïtés, dates anciennes et grands écarts non revus restent sans année ; les compléments éditoriaux sont prioritaires. Les datations anciennes exprimées par une période restent distinctes des années exactes.",
   "books": {
     "3": {
@@ -5686,8 +5686,8 @@
       "isbn": "9782266126021",
       "title": "Le faucon déniché",
       "author_details": "Noguès, Jean-Côme",
-      "year": 2003,
-      "source": "https://openlibrary.org/works/OL8985856W"
+      "year": 1972,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41102229j"
     },
     "2754": {
       "isbn": "9782700211436",
@@ -9851,6 +9851,41 @@
       "source": "https://www.comedie-francaise.fr/sites/default/files/2025-10/pei-misanthrope1314.pdf#page=2",
       "checked_on": "2026-12-11",
       "context": "Comédie-Française, collections : édition originale du Misanthrope de Molière chez Jean Ribou en 1667, distinguée de la création théâtrale du 4 juin 1666 et des Œuvres de 1682."
+    },
+    "1009": {
+      "isbn": "9782253073994",
+      "title": "Dans la paix des saisons",
+      "author_details": "Signol, Christian",
+      "year": 2016,
+      "source": "https://prod.albin-michel.net/dans-la-paix-des-saisons-9782226392060"
+    },
+    "2631": {
+      "isbn": "9782081423770",
+      "title": "L’Appel de la forêt",
+      "author_details": "London, Jack",
+      "year": 1903,
+      "source": "https://constellations.education.gouv.qc.ca/index.php?lo=45221&p=il"
+    },
+    "2772": {
+      "isbn": "9782013218764",
+      "title": "Le faucon déniché",
+      "author_details": "Noguès, Jean-Côme",
+      "year": 1972,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41102229j"
+    },
+    "3389": {
+      "isbn": "9782010194306",
+      "title": "Au temps des mousquetaires : 1610-1690 : [les puissances européennes au siècle de Richelieu]",
+      "author_details": "Miquel, Pierre",
+      "year": 1978,
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgDesdevisesduDezert/index.php?id=676&lvl=notice_display"
+    },
+    "3385": {
+      "isbn": "2709805847",
+      "title": "Secrets des grands fonds",
+      "author_details": "Falco, Albert|Paccalet, Yves",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35778253s"
     }
   },
   "periods": {

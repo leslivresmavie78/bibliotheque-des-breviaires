@@ -2882,5 +2882,47 @@
     "source": "https://www.cercle-enseignement.com/Ouvrages/Gallimard-Jeunesse/Grand-format-litterature/Romans-Ado/La-Passe-miroir/(onglet)/2",
     "checked_on": "2026-12-11",
     "context": "édition originale française"
+  },
+  "1009": {
+    "isbn": "9782253073994",
+    "title": "Dans la paix des saisons",
+    "author_details": "Signol, Christian",
+    "year": 2016,
+    "source": "https://prod.albin-michel.net/dans-la-paix-des-saisons-9782226392060"
+  },
+  "2631": {
+    "isbn": "9782081423770",
+    "title": "L’Appel de la forêt",
+    "author_details": "London, Jack",
+    "year": 1903,
+    "source": "https://constellations.education.gouv.qc.ca/index.php?lo=45221&p=il"
+  },
+  "2772": {
+    "isbn": "9782013218764",
+    "title": "Le faucon déniché",
+    "author_details": "Noguès, Jean-Côme",
+    "year": 1972,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb41102229j"
+  },
+  "2753": {
+    "isbn": "9782266126021",
+    "title": "Le faucon déniché",
+    "author_details": "Noguès, Jean-Côme",
+    "year": 1972,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb41102229j"
+  },
+  "3389": {
+    "isbn": "9782010194306",
+    "title": "Au temps des mousquetaires : 1610-1690 : [les puissances européennes au siècle de Richelieu]",
+    "author_details": "Miquel, Pierre",
+    "year": 1978,
+    "source": "https://applications.ac-normandie.fr/pmb/opac_clgDesdevisesduDezert/index.php?id=676&lvl=notice_display"
+  },
+  "3385": {
+    "isbn": "2709805847",
+    "title": "Secrets des grands fonds",
+    "author_details": "Falco, Albert|Paccalet, Yves",
+    "year": 1995,
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb35778253s"
   }
 }
