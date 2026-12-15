@@ -107,3 +107,24 @@ h1{font-size:32px;font-weight:700;line-height:1.25;letter-spacing:-.025em;margin
 }
 @media(max-width:350px){.header-inner{padding-inline:12px;gap:8px}.brand-mark{width:24px}.brand strong{font-size:17px}.brand span span{font-size:13px}.main-nav .selection-nav{font-size:15px;padding-inline:7px}.selection-nav svg{display:none}.audience-button{font-size:17px}}
 @media print{#print-content h1{font-size:27px}.site-header,.page-shell,.site-footer{display:none!important}}
+
+.book-card-labels{display:flex;flex-direction:column}
+/* Share the card tracks across each row on desktop; keep the compact mobile flow. */
+@media (min-width: 1051px) {
+  @supports (grid-template-rows: subgrid) {
+    .book-grid > .book-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      grid-row: span 6;
+      row-gap: 0;
+      align-items: start;
+    }
+    .book-card-labels { grid-row: 1; }
+    .book-grid > .book-card > h3 { grid-row: 2; }
+    .book-card-body { grid-row: 3; }
+    .book-grid > .book-card > .book-themes { grid-row: 4; }
+    .book-grid > .book-card > .card-meta { grid-row: 5; margin-top: 0; }
+    .book-grid > .book-card > .card-bottom { grid-row: 6; align-self: stretch; }
+  }
+}

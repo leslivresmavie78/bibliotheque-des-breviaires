@@ -131,19 +131,20 @@ function appendBookCover(container, book, detail = false) {
 
 function makeCard(book) {
   const article = element('article', 'book-card'); article.dataset.tone = toneFor(book); article.dataset.bookId = book.id;
-  article.append(element('p', 'book-category', book.category));
-  if (book.awards.length) article.append(awardBadge());
-  const heading = element('h3');
-  heading.textContent = book.title;
-  article.append(heading);
-  const information = book.cover ? element('div', 'book-info-text') : article;
+  const labels = element('div', 'book-card-labels');
+  labels.append(element('p', 'book-category', book.category));
+  if (book.awards.length) labels.append(awardBadge());
+  article.append(labels, element('h3', '', book.title));
+  const body = element('div', 'book-card-body');
+  const information = book.cover ? element('div', 'book-info-text') : body;
   information.append(element('p', 'book-author', book.authors.join(' · ')));
   if (book.publicationLabel) information.append(element('p', 'book-publication', `${book.publicationYear === null ? 'Datation de l’œuvre' : 'Première parution connue'} : ${book.publicationLabel}`));
   if (book.cover) {
     const coverRow = element('div', 'book-card-info has-cover'); coverRow.append(information);
-    appendBookCover(coverRow, book); article.append(coverRow);
+    appendBookCover(coverRow, book); body.append(coverRow);
   }
-  article.append(element('p', `book-preview${book.summary ? '' : ' missing'}`, book.summary ? book.summary.replace(/\s+/g, ' ') : 'Résumé à venir dans le catalogue.'));
+  body.append(element('p', `book-preview${book.summary ? '' : ' missing'}`, book.summary ? book.summary.replace(/\s+/g, ' ') : 'Résumé à venir dans le catalogue.'));
+  article.append(body);
   const themes = element('div', 'book-themes');
   if (book.age) themes.append(element('span', 'theme-tag age-tag', book.age));
   else if (book.audience === 'jeunesse' || book.audience === 'ados') themes.append(element('span', 'theme-tag age-tag age-unknown', 'Âge non précisé'));
