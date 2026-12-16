@@ -36,7 +36,7 @@ function render() {
     append(info, 'p', 'permanences-time', status);
     if (row.label) append(info, 'p', 'permanences-note', row.label);
     if (row.status === 'open' && row.volunteers?.length)
-      append(info, 'p', 'permanences-hosts', 'Venez rencontrer ' + namesFormat.format(row.volunteers) + ' !');
+      append(info, 'p', 'permanences-hosts', (row.volunteers.length === 1 ? 'Venez rencontrer notre bénévole ' : 'Venez rencontrer nos bénévoles ') + namesFormat.format(row.volunteers) + ' !');
   }
 }
 function change(offset) {
