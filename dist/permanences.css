@@ -52,3 +52,11 @@
 .permanences-slot.permanences-slot-featured:last-child{padding-bottom:12px}
 .permanences-info .permanences-event-title{color:#215849;font-weight:700;margin-top:4px}
 .permanences-info .permanences-event-detail{font-size:.88rem;color:#495f58}
+
+/* Four equal, centred navigation tiles. Keep the saved list separate. */
+.header-inner .main-nav :is(#catalogue-nav,#publications-nav,#club-nav,#permanences-nav){display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;border:1px solid #bdd4df;border-radius:10px;background:#f8fbfc;color:#22596d;font-weight:650;line-height:1.25;text-align:center;padding:8px 12px}
+.header-inner .main-nav :is(#catalogue-nav,#publications-nav,#club-nav,#permanences-nav):hover:not([aria-pressed="true"]){background:#e8f4f8;border-color:#84b1c2}
+.header-inner .main-nav :is(#catalogue-nav,#publications-nav,#club-nav,#permanences-nav).active,.header-inner .main-nav :is(#catalogue-nav,#publications-nav,#club-nav,#permanences-nav)[aria-pressed="true"]{background:#176682;color:#fff;border-color:#176682}
+@media(max-width:560px){
+  .header-inner .main-nav :is(#catalogue-nav,#publications-nav,#club-nav,#permanences-nav){width:100%;height:100%;min-width:0;min-height:44px;margin:0;padding:7px 5px;font-size:clamp(13px,3.8vw,16px);white-space:normal;align-self:stretch;justify-self:stretch}
+}
