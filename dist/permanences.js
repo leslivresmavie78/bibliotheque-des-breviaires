@@ -24,7 +24,7 @@ function renderEvents(entries) {
   panel.hidden = !entries.length;
   panel.replaceChildren();
   if (!entries.length) return;
-  append(panel, 'h2', '', 'Animations du mois');
+  append(panel, 'h2', '', 'À venir · date à confirmer');
   const cards = append(panel, 'ul', 'permanences-event-list', '');
   for (const entry of entries) {
     const card = append(cards, 'li', 'permanences-event-card', '');
@@ -35,20 +35,32 @@ function renderEvents(entries) {
     append(card, 'h3', '', entry.title);
     if (entry.date) append(card, 'p', 'permanences-event-detail', 'Horaires à confirmer');
   }
-  append(panel, 'h2', 'permanences-openings-title', 'Horaires des permanences');
+  append(panel, 'h2', 'permanences-openings-title', 'Agenda du mois');
 }
 
 function render() {
   const list = el('permanences-list'), message = el('permanences-message');
-  const visible = slots.filter(row => row.date.startsWith(month.value + '-'));
+  const days = new Map(slots.filter(row => row.date.startsWith(month.value + '-')).map(row => [row.date, {...row, events:[]}]));
+  const monthEvents = events.filter(entry => entry.month === month.value);
+  for (const entry of monthEvents.filter(entry => entry.date)) {
+    const first = Number(entry.date.slice(-2));
+    const last = Number((entry.end || entry.date).slice(-2));
+    for (let day = first; day <= last && day <= 31; day++) {
+      const date = entry.month + '-' + String(day).padStart(2, '0');
+      if (!days.has(date)) days.set(date, {date, status:'event', events:[]});
+      days.get(date).events.push(entry);
+    }
+  }
+  const visible = [...days.values()].sort((a,b) => a.date.localeCompare(b.date));
   previous.disabled = month.selectedIndex <= 0;
   next.disabled = month.selectedIndex >= month.options.length - 1;
   list.replaceChildren();
-  renderEvents(events.filter(entry => entry.month === month.value));
+  renderEvents(monthEvents.filter(entry => !entry.date));
   message.textContent = visible.length ? '' : 'Aucune date publiée pour ce mois.';
   for (const row of visible) {
     const item = append(list, 'li', 'permanences-slot', '');
     item.dataset.status = row.status;
+    if (row.events.length) item.classList.add('permanences-slot-featured');
     if (row.status === 'open' && /^#[0-9a-f]{6}$/i.test(row.roster_color || '')) {
       item.style.borderInlineStart = '4px solid ' + row.roster_color;
       item.style.paddingInlineStart = '10px';
@@ -57,13 +69,18 @@ function render() {
     when.dateTime = row.date;
     const info = append(item, 'div', 'permanences-info', '');
     const status = row.status === 'open' ? `${formatTime(row.start)} à ${formatTime(row.end)}` : row.status === 'closed' ? 'Fermée' : 'À confirmer';
-    append(info, 'p', 'permanences-time', status);
+    if (row.status !== 'event') append(info, 'p', 'permanences-time', status);
     if (row.label) {
       const special = row.status === 'open' && row.label.trim().toLocaleLowerCase('fr-FR') === 'ouverture exceptionnelle';
       append(info, 'p', special ? 'permanences-note permanences-exception' : 'permanences-note', row.label);
     }
     if (row.status === 'open' && row.volunteers?.length)
       append(info, 'p', 'permanences-hosts', (row.volunteers.length === 1 ? 'Venez rencontrer notre bénévole ' : 'Venez rencontrer nos bénévoles ') + namesFormat.format(row.volunteers) + ' !');
+    for (const entry of row.events) {
+      const within = row.status === 'open' && entry.permanence_theme === true;
+      append(info, 'p', 'permanences-event-title', (within ? 'Thème de la permanence : ' : '') + entry.title);
+      if (!within) append(info, 'p', 'permanences-event-detail', row.status === 'event' ? 'Horaires à confirmer' : 'Horaires de l’animation à confirmer');
+    }
   }
 }
 function change(offset) {
