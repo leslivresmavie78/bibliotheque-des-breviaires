@@ -34,8 +34,10 @@
       "end": "12:00",
       "volunteers": [
         "Leslie",
+        "Stéphanie",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#9696fd"
     },
     {
       "date": "2027-01-16",
@@ -44,8 +46,10 @@
       "end": "12:00",
       "volunteers": [
         "Marine",
+        "Aïda",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#df6665"
     },
     {
       "date": "2027-01-23",
@@ -54,8 +58,10 @@
       "end": "12:00",
       "volunteers": [
         "Martine",
+        "Colette",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#00dadd"
     },
     {
       "date": "2027-01-30",
@@ -64,8 +70,10 @@
       "end": "12:00",
       "volunteers": [
         "Mohamed",
+        "Danièle",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#ff9d12"
     },
     {
       "date": "2027-02-06",
@@ -75,7 +83,8 @@
       "volunteers": [
         "Muriel",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#ded222"
     },
     {
       "date": "2027-02-13",
@@ -94,8 +103,10 @@
       "end": "12:00",
       "volunteers": [
         "Stéphanie",
+        "Leslie",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#d9cee8"
     },
     {
       "date": "2027-03-06",
@@ -104,8 +115,10 @@
       "end": "12:00",
       "volunteers": [
         "Aïda",
+        "Marine",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#a000ea"
     },
     {
       "date": "2027-03-13",
@@ -114,8 +127,10 @@
       "end": "12:00",
       "volunteers": [
         "Colette",
+        "Martine",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#f8b4c5"
     },
     {
       "date": "2027-03-20",
@@ -124,8 +139,10 @@
       "end": "12:00",
       "volunteers": [
         "Danièle",
+        "Mohamed",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#94d24f"
     },
     {
       "date": "2027-03-27",
@@ -138,8 +155,10 @@
       "start": "10:00",
       "end": "12:00",
       "volunteers": [
-        "Laetitia"
-      ]
+        "Laetitia",
+        "Muriel"
+      ],
+      "roster_color": "#b7edbd"
     },
     {
       "date": "2027-04-10",
@@ -157,8 +176,10 @@
       "start": "10:00",
       "end": "12:00",
       "volunteers": [
-        "Leslie"
-      ]
+        "Leslie",
+        "Stéphanie"
+      ],
+      "roster_color": "#9696fd"
     },
     {
       "date": "2027-05-01",
@@ -181,8 +202,10 @@
       "start": "10:00",
       "end": "12:00",
       "volunteers": [
-        "Marine"
-      ]
+        "Marine",
+        "Aïda"
+      ],
+      "roster_color": "#df6665"
     },
     {
       "date": "2027-05-29",
@@ -191,8 +214,10 @@
       "end": "12:00",
       "volunteers": [
         "Martine",
+        "Colette",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#00dadd"
     },
     {
       "date": "2027-06-05",
@@ -201,8 +226,10 @@
       "end": "12:00",
       "volunteers": [
         "Mohamed",
+        "Danièle",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#ff9d12"
     },
     {
       "date": "2027-06-12",
@@ -212,7 +239,8 @@
       "volunteers": [
         "Muriel",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#ded222"
     },
     {
       "date": "2027-06-19",
@@ -220,8 +248,10 @@
       "start": "10:00",
       "end": "12:00",
       "volunteers": [
-        "Stéphanie"
-      ]
+        "Stéphanie",
+        "Leslie"
+      ],
+      "roster_color": "#d9cee8"
     },
     {
       "date": "2027-06-26",
@@ -230,8 +260,10 @@
       "end": "12:00",
       "volunteers": [
         "Aïda",
+        "Marine",
         "Laetitia"
-      ]
+      ],
+      "roster_color": "#a000ea"
     },
     {
       "date": "2027-07-03",
