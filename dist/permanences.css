@@ -35,3 +35,13 @@
   .permanences-header{padding-top:22px}
   .permanences-slot{grid-template-columns:1fr;gap:3px}
 }
+
+#permanences-events h2{color:var(--ink);font-size:1.13rem;margin:0 0 10px}
+#permanences-events .permanences-openings-title{margin:20px 0 8px}
+.permanences-event-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px;list-style:none;padding:0;margin:0}
+.permanences-event-card{border:1px solid #e8def2;border-left:3px solid #9067ac;border-radius:10px;background:#faf6fc;padding:11px 12px;min-width:0;overflow-wrap:anywhere}
+.permanences-event-card h3{margin:4px 0 0;font-size:1rem;line-height:1.35;color:#352548}
+.permanences-event-card p{margin:0;font-size:.88rem;color:#624572}
+.permanences-event-card .permanences-event-date{font-weight:680}
+.permanences-event-card .permanences-event-detail{margin-top:5px;color:#5e5665}
+@media(max-width:500px){.permanences-event-list{grid-template-columns:1fr}}
