@@ -58,7 +58,10 @@ function render() {
     const info = append(item, 'div', 'permanences-info', '');
     const status = row.status === 'open' ? `${formatTime(row.start)} à ${formatTime(row.end)}` : row.status === 'closed' ? 'Fermée' : 'À confirmer';
     append(info, 'p', 'permanences-time', status);
-    if (row.label) append(info, 'p', 'permanences-note', row.label);
+    if (row.label) {
+      const special = row.status === 'open' && row.label.trim().toLocaleLowerCase('fr-FR') === 'ouverture exceptionnelle';
+      append(info, 'p', special ? 'permanences-note permanences-exception' : 'permanences-note', row.label);
+    }
     if (row.status === 'open' && row.volunteers?.length)
       append(info, 'p', 'permanences-hosts', (row.volunteers.length === 1 ? 'Venez rencontrer notre bénévole ' : 'Venez rencontrer nos bénévoles ') + namesFormat.format(row.volunteers) + ' !');
   }

@@ -45,3 +45,5 @@
 .permanences-event-card .permanences-event-date{font-weight:680}
 .permanences-event-card .permanences-event-detail{margin-top:5px;color:#5e5665}
 @media(max-width:500px){.permanences-event-list{grid-template-columns:1fr}}
+
+.permanences-info .permanences-exception{display:inline-block;max-width:100%;margin:5px 0 6px;padding:3px 9px;border-radius:6px;border:1px solid #f3c27b;background:#ffedcb;color:#843c13;font-weight:700;line-height:1.35;box-sizing:border-box}
