@@ -1,6 +1,78 @@
 {
   "publications": [
     {
+      "id": "zoom-histoires-courtes-noel-2026-12-16",
+      "type": "theme",
+      "label": "Sélection",
+      "title": "📚❤️ ZOOM SUR DES HISTOIRES COURTES !",
+      "summary": "Deux recueils de Noël à lire une petite histoire à la fois.",
+      "starts_at": "2026-12-16T00:00:00+01:00",
+      "ends_at": "2026-12-19T13:00:00+01:00",
+      "archive_only": true,
+      "period": "Communication du 16 décembre 2026",
+      "body": "Pas envie de vous lancer dans un pavé ? On vous a trouvé deux recueils de Noël à lire une petite histoire à la fois. À vous de choisir l’ambiance !\n\n🕯️ LE PIRE DES NOËLS\nLa Ligue de l’Imaginaire\nOlivier Norek, Franck Thilliez, Maxime Chattam et d’autres plumes du polar se sont lancé un défi : imaginer le pire Noël possible, chacun en quelques pages.\nAu menu : un dîner qui vire au cauchemar, un Père Noël qui joue les détectives et des braqueurs qui débarquent à la messe de minuit… Des histoires bien sombres, bien macabres, et parfois drôles juste au moment où on ne s’y attend pas.\n👉 https://booknode.com/le-pire-des-noels_03596368\n\n🎄 AU PIED DU SAPIN\nContes de Noël de Pirandello, Andersen, Maupassant…\nEt si on retrouvait plutôt les classiques ? On peut relire La Petite Fille aux allumettes d’Andersen, puis passer chez Maupassant pour un réveillon qui n’a rien d’une carte postale. Et chez Alphonse Allais, où même le Père Noël se mêle de faire des farces !\n👉 https://booknode.com/au_pied_du_sapin_080067\n\nAlors, on se fait peur ou on ressort les classiques ?\n\nAu plaisir de vous voir samedi !",
+      "books": [
+        {
+          "id": "3562",
+          "title": "Le Pire des Noëls",
+          "author": "La Ligue de l’Imaginaire",
+          "booknode": "https://booknode.com/le-pire-des-noels_03596368"
+        },
+        {
+          "id": "3489",
+          "title": "Au pied du sapin",
+          "author": "Luigi Pirandello, Hans Christian Andersen, Guy de Maupassant…",
+          "booknode": "https://booknode.com/au_pied_du_sapin_080067"
+        }
+      ],
+      "images": [
+        {
+          "src": "./archive-wa-20261216-horaires-noel.jpg",
+          "alt": "Ouvertures de Noël : samedi 19 décembre de 10 h à 12 h, samedi 26 décembre de 15 h à 17 h.",
+          "width": 1054,
+          "height": 1492
+        }
+      ]
+    },
+    {
+      "id": "selection-telefilms-noel-2026-12-14",
+      "type": "theme",
+      "label": "Sélection",
+      "title": "🎄📚 CETTE SEMAINE… ET SI ON PARLAIT DES TÉLÉFILMS DE NOËL ?",
+      "summary": "Du polar victorien, un détour par les Alpes et une rencontre au cimetière.",
+      "starts_at": "2026-12-14T00:00:00+01:00",
+      "ends_at": "2026-12-16T00:00:00+01:00",
+      "archive_only": true,
+      "period": "Communication du 14 décembre 2026",
+      "body": "Vous avez déjà regardé trois téléfilms de Noël ? Vous connaissez donc l’histoire : une jeune femme quitte la grande ville, retourne dans son village natal, rencontre un séduisant célibataire qui fabrique des meubles en bois… et découvre le véritable sens de Noël.\n\nEt tout ça avant la deuxième coupure pub !\n\nCette semaine, on troque la télécommande contre des livres. Au programme : du polar victorien, un détour par les Alpes et une rencontre au cimetière. Ça change un peu du menuisier !\n\n🔎 DES CONTES DE NOËL | Anne Perry\nChez Anne Perry, quand toute la famille se réunit pour Noël, ce n’est pas forcément pour échanger des cadeaux… Quatre enquêtes courtes à l’époque victorienne, avec des secrets de famille qui auraient mieux fait de rester bien emballés.\n👉 https://booknode.com/contes_de_noel_integrale_1_tome_1_a_tome_4_0636583\n\n🏔️ LES MECS PARFAITS SE TROUVENT EN ALTITUDE | Adèle Ninay\nOn laisse la neige de côté le temps d’un été dans les Alpes. Apparemment, il suffisait de prendre un peu d’altitude pour trouver l’amour !\n👉 https://booknode.com/les_mecs_parfaits_se_trouvent_en_altitude_03631806\n\n❤️ LE MEC DE LA TOMBE D’À CÔTÉ | Katarina Mazetti\nCertains se rencontrent au marché de Noël, d’autres sur Internet… Eux, c’est au cimetière ! Une bibliothécaire et un agriculteur que tout oppose. Côté décor romantique, on a vu plus classique.\n👉 https://booknode.com/le_mec_de_la_tombe_da_cote_017478\n\n🐭 UN NOËL ASSOURISSANT ! | Geronimo Stilton\nMême chez les souris, Noël n’est pas de tout repos ! Une aventure à partager avec les enfants.\n👉 https://booknode.com/geronimo_stilton_tome_47_un_noel_assourissant_0365272\n\nÀ bientôt à la Bibliothèque des Bréviaires !",
+      "books": [
+        {
+          "id": "1",
+          "title": "Des contes de Noël",
+          "author": "Anne Perry",
+          "booknode": "https://booknode.com/contes_de_noel_integrale_1_tome_1_a_tome_4_0636583"
+        },
+        {
+          "id": "459",
+          "title": "Les mecs parfaits se trouvent en altitude",
+          "author": "Adèle Ninay",
+          "booknode": "https://booknode.com/les_mecs_parfaits_se_trouvent_en_altitude_03631806"
+        },
+        {
+          "id": "732",
+          "title": "Le mec de la tombe d’à côté",
+          "author": "Katarina Mazetti",
+          "booknode": "https://booknode.com/le_mec_de_la_tombe_da_cote_017478"
+        },
+        {
+          "id": "2930",
+          "title": "Un Noël assourdissant !",
+          "author": "Geronimo Stilton",
+          "booknode": "https://booknode.com/geronimo_stilton_tome_47_un_noel_assourissant_0365272"
+        }
+      ]
+    },
+    {
       "id": "coup-de-coeur-sophie-jomain-2026-12-11",
       "type": "coeur",
       "label": "Coup de cœur",
