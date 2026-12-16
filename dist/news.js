@@ -1,4 +1,5 @@
 import { publicationMatches, externalLinkLabel } from './ui-core.js?v=6';
+import { setPermanencesView } from './permanences.js?v=1';
 import { setClubView } from './club.js?v=2';
 
 const CATEGORY_LABELS = { theme: 'Thème', coeur: 'Coup de cœur', auteur: 'Focus auteur', alerte: 'Actualité', actualite: 'Actualité littéraire', nouveautes: 'Nouveautés', vie: 'Vie de la bibliothèque' };
@@ -65,13 +66,15 @@ async function initNews() {
 
   function setView(archives, focus = false) {
     const club = location.hash === '#club-lecture';
-    $('catalogue-view').hidden = archives || club; $('publications-view').hidden = !archives || club;
+    const permanences = location.hash === '#permanences';
+    $('catalogue-view').hidden = archives || club || permanences; $('publications-view').hidden = !archives || club || permanences;
     $('publications-nav').classList.toggle('active', archives && !club);
     $('publications-nav').setAttribute('aria-pressed', String(archives && !club));
     setClubView(club);
+    setPermanencesView(permanences);
     document.dispatchEvent(new Event('catalogue-view-change'));
-    const title = club ? 'club-title' : 'publications-title';
-    document.querySelector('.skip-link').href = club ? '#club-title' : archives ? '#publications-title' : '#results';
+    const title = permanences ? 'permanences-title' : club ? 'club-title' : 'publications-title';
+    document.querySelector('.skip-link').href = permanences ? '#permanences' : club ? '#club-title' : archives ? '#publications-title' : '#results';
     if (focus) $(title).focus({ preventScroll: true });
   }
 
@@ -226,6 +229,9 @@ async function initNews() {
   }
 
   $('publications-nav').addEventListener('click', () => { if (location.hash !== '#selections') setHash('selections', true); setView(true, true); });
+  const showPermanences = () => { if (location.hash !== '#permanences') setHash('permanences', true); setView(false, true); };
+  $('permanences-nav').addEventListener('click', showPermanences);
+  $('footer-permanences').addEventListener('click', event => { if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return; event.preventDefault(); showPermanences(); $('permanences').scrollIntoView(); });
   $('club-nav').addEventListener('click', () => { if (location.hash !== '#club-lecture') setHash('club-lecture', true); setView(false, true); });
   document.addEventListener('show-catalogue', () => { setHash(''); setView(false); });
   $('publication-filters').addEventListener('click', event => {

@@ -1,0 +1,240 @@
+{
+  "updated_on": "2026-12-16",
+  "slots": [
+    {
+      "date": "2026-12-19",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "status": "open",
+      "start": "15:00",
+      "end": "17:00",
+      "volunteers": [
+        "Laetitia"
+      ],
+      "label": "Ouverture exceptionnelle"
+    },
+    {
+      "date": "2027-01-02",
+      "status": "pending",
+      "volunteers": []
+    },
+    {
+      "date": "2027-01-09",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Leslie",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Marine",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Martine",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-01-30",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Mohamed",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-02-06",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Muriel",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-02-13",
+      "status": "pending",
+      "volunteers": []
+    },
+    {
+      "date": "2027-02-20",
+      "status": "pending",
+      "volunteers": []
+    },
+    {
+      "date": "2027-02-27",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Stéphanie",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-03-06",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Aïda",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Colette",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-03-20",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Danièle",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-03-27",
+      "status": "closed",
+      "volunteers": []
+    },
+    {
+      "date": "2027-04-03",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-04-10",
+      "status": "pending",
+      "volunteers": []
+    },
+    {
+      "date": "2027-04-17",
+      "status": "pending",
+      "volunteers": []
+    },
+    {
+      "date": "2027-04-24",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Leslie"
+      ]
+    },
+    {
+      "date": "2027-05-01",
+      "status": "pending",
+      "volunteers": []
+    },
+    {
+      "date": "2027-05-08",
+      "status": "pending",
+      "volunteers": []
+    },
+    {
+      "date": "2027-05-15",
+      "status": "closed",
+      "volunteers": []
+    },
+    {
+      "date": "2027-05-22",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Marine"
+      ]
+    },
+    {
+      "date": "2027-05-29",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Martine",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-06-05",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Mohamed",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-06-12",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Muriel",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-06-19",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Stéphanie"
+      ]
+    },
+    {
+      "date": "2027-06-26",
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Aïda",
+        "Laetitia"
+      ]
+    },
+    {
+      "date": "2027-07-03",
+      "status": "pending",
+      "volunteers": []
+    }
+  ]
+}

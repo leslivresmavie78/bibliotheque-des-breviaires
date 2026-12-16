@@ -1,0 +1,91 @@
+const el = id => document.getElementById(id);
+const monthFormat = new Intl.DateTimeFormat('fr-FR', {month:'long', year:'numeric', timeZone:'UTC'});
+const dayFormat = new Intl.DateTimeFormat('fr-FR', {weekday:'long', day:'numeric', month:'long', timeZone:'UTC'});
+const parisDate = new Intl.DateTimeFormat('fr-CA', {year:'numeric', month:'2-digit', day:'2-digit', timeZone:'Europe/Paris'});
+const namesFormat = new Intl.ListFormat('fr-FR');
+let month, previous, next;
+let slots = [], started = false;
+
+function formatDate(format, value) { return format.format(new Date(value + 'T12:00:00Z')); }
+function upperFirst(value) { return value.charAt(0).toUpperCase() + value.slice(1); }
+function formatTime(value) {
+  const [hours, minutes] = value.split(':');
+  return Number(hours) + ' h' + (minutes === '00' ? '' : ' ' + minutes);
+}
+function append(parent, tag, css, value) {
+  const node = document.createElement(tag);
+  node.className = css;
+  node.textContent = value;
+  parent.append(node);
+  return node;
+}
+function render() {
+  const list = el('permanences-list'), message = el('permanences-message');
+  const visible = slots.filter(row => row.date.startsWith(month.value + '-'));
+  previous.disabled = month.selectedIndex <= 0;
+  next.disabled = month.selectedIndex >= month.options.length - 1;
+  list.replaceChildren();
+  message.textContent = visible.length ? '' : 'Aucune date publiée pour ce mois.';
+  for (const row of visible) {
+    const item = append(list, 'li', 'permanences-slot', '');
+    item.dataset.status = row.status;
+    const when = append(item, 'time', 'permanences-date', upperFirst(formatDate(dayFormat, row.date)));
+    when.dateTime = row.date;
+    const info = append(item, 'div', 'permanences-info', '');
+    const status = row.status === 'open' ? `${formatTime(row.start)} à ${formatTime(row.end)}` : row.status === 'closed' ? 'Fermée' : 'À confirmer';
+    append(info, 'p', 'permanences-time', status);
+    if (row.label) append(info, 'p', 'permanences-note', row.label);
+    if (row.status === 'open' && row.volunteers?.length)
+      append(info, 'p', 'permanences-hosts', 'Venez rencontrer ' + namesFormat.format(row.volunteers) + ' !');
+  }
+}
+function change(offset) {
+  const following = month.selectedIndex + offset;
+  if (following < 0 || following >= month.options.length) return;
+  const clicked = offset < 0 ? previous : next;
+  month.selectedIndex = following;
+  render();
+  if (clicked.disabled) month.focus();
+}
+
+async function load() {
+  const message = el('permanences-message');
+  try {
+    const response = await fetch('./permanences.json', {cache:'no-cache'});
+    if (!response.ok) throw new Error('Planning indisponible');
+    const data = await response.json();
+    slots = data.slots.filter(row => /^\d{4}-\d{2}-\d{2}$/.test(row.date) &&
+      (['closed','pending'].includes(row.status) ||
+        (row.status === 'open' && /^\d{2}:\d{2}$/.test(row.start) && /^\d{2}:\d{2}$/.test(row.end))))
+      .sort((a,b) => a.date.localeCompare(b.date) || (a.start || '').localeCompare(b.start || ''));
+    const months = [...new Set(slots.map(row => row.date.slice(0,7)))];
+    if (!months.length) { message.textContent = 'Aucune date publiée pour le moment.'; return; }
+    for (const value of months)
+      month.add(new Option(upperFirst(formatDate(monthFormat, value + '-01')), value));
+    // The local work machine and visitors may use a time zone other than Paris.
+    const parts = Object.fromEntries(parisDate.formatToParts(new Date()).map(({type,value}) => [type,value]));
+    const current = parts.year + '-' + parts.month;
+    month.value = months.find(value => value >= current) || months.at(-1);
+    el('permanences-controls').hidden = false;
+    render();
+  } catch {
+    message.textContent = 'Le calendrier n’a pas pu être chargé. Réessayez en actualisant la page.';
+  }
+}
+export function setPermanencesView(visible) {
+  el('permanences').hidden = !visible;
+  const nav = el('permanences-nav');
+  nav.classList.toggle('active', visible);
+  nav.setAttribute('aria-pressed', String(visible));
+  el('footer-permanences').setAttribute('aria-current', visible ? 'page' : 'false');
+  if (visible && !started) {
+    started = true;
+    month = el('permanences-month');
+    previous = el('permanences-prev');
+    next = el('permanences-next');
+    month.addEventListener('change', render);
+    previous.addEventListener('click', () => change(-1));
+    next.addEventListener('click', () => change(1));
+    load();
+  }
+}

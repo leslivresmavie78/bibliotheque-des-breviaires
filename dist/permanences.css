@@ -1,0 +1,37 @@
+#permanences{max-width:760px;margin:0 auto 34px}
+.permanences-header{padding:34px 0 16px}
+.permanences-header h1{margin:0;color:var(--ink);font-size:clamp(2rem,4vw,2.7rem);line-height:1.15}
+.permanences-header p{margin:8px 0 0}
+.permanences-content{background:#fff;border:1px solid #d5e0e6;border-radius:16px;padding:clamp(12px,3vw,26px)}
+.permanences-controls{display:flex;align-items:center;gap:8px;max-width:max-content;margin:0 0 14px}
+.permanences-controls[hidden]{display:none}
+.permanences-controls button{min-width:44px;min-height:44px;font-size:1.45rem;padding:0 10px}
+.permanences-controls button:disabled{opacity:.42;cursor:default}
+.permanences-controls label{font-weight:600;margin:0 2px}
+.permanences-controls select{max-width:100%;min-width:0;min-height:44px;border:1px solid #b8cbd5;border-radius:8px;background:#fff;color:inherit;padding:5px 7px}
+#permanences-list{list-style:none;padding:0;margin:0}
+#permanences-message{margin:0}
+#permanences-message:not(:empty){margin-bottom:10px}
+.permanences-slot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px;border-top:1px solid #dbe5e9;padding:14px 0}
+.permanences-slot:last-child{padding-bottom:0}
+.permanences-date,.permanences-time{font-weight:650}
+.permanences-info p{margin:0}
+.permanences-time{color:#145c70}
+.permanences-slot[data-status="pending"] .permanences-time{color:#794b16}
+.permanences-slot[data-status="closed"] .permanences-time{color:#575757}
+.permanences-note{font-size:.92em;color:#43535a}
+.permanences-hosts{overflow-wrap:anywhere}
+#footer-permanences{color:inherit;text-underline-offset:2px}
+@media(max-width:560px){
+  .header-inner{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .header-inner .brand{grid-column:1/4}
+  .header-inner .main-nav #selection-nav{grid-column:4;grid-row:1;width:auto;justify-self:end}
+  .header-inner .main-nav #catalogue-nav{display:inline-flex;grid-column:1/3;grid-row:2}
+  .header-inner .main-nav #publications-nav{grid-column:3/5;grid-row:2}
+  .header-inner .main-nav #club-nav{grid-column:1/3;grid-row:3}
+  .header-inner .main-nav #permanences-nav{grid-column:3/5;grid-row:3}
+}
+@media(max-width:420px){
+  .permanences-header{padding-top:22px}
+  .permanences-slot{grid-template-columns:1fr;gap:3px}
+}

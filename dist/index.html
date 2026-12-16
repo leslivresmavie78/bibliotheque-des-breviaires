@@ -13,7 +13,8 @@
   <link rel="stylesheet" href="./news.css?v=5">
   <link rel="stylesheet" href="./ergonomie.css?v=7">
   <script type="module" src="./app.js?v=20261215-card-alignment"></script>
-  <script type="module" src="./news.js?v=16"></script>
+  <link rel="stylesheet" href="./permanences.css?v=1">
+  <script type="module" src="./news.js?v=permanences1"></script>
 </head>
 <body>
   <a class="skip-link" href="#results">Aller aux livres</a>
@@ -27,6 +28,7 @@
         <button type="button" class="nav-item active" id="catalogue-nav" aria-pressed="true">Le catalogue</button>
         <button type="button" class="nav-item" id="publications-nav" aria-pressed="false">À la une</button>
         <button type="button" class="nav-item" id="club-nav" aria-pressed="false">Club de lecture</button>
+        <button type="button" class="nav-item" id="permanences-nav" aria-pressed="false">Permanences</button>
         <button type="button" class="nav-item selection-nav" id="selection-nav" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M6 4h12v17l-6-4-6 4V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span id="selection-label">Ma liste</span><span class="count-pill" id="selection-count">0</span></button>
       </nav>
     </div>
@@ -133,9 +135,25 @@
       </details>
     </div>
   </section>
+    <section id="permanences" aria-labelledby="permanences-title" hidden>
+      <header class="permanences-header">
+        <h1 id="permanences-title" tabindex="-1">Permanences</h1>
+        <p>Les prochaines ouvertures et les bénévoles qui vous accueillent.</p>
+      </header>
+      <div class="permanences-content">
+        <div class="permanences-controls" id="permanences-controls" hidden>
+          <button type="button" class="secondary-button" id="permanences-prev" aria-label="Mois précédent">‹</button>
+          <label for="permanences-month">Mois</label>
+          <select id="permanences-month"></select>
+          <button type="button" class="secondary-button" id="permanences-next" aria-label="Mois suivant">›</button>
+        </div>
+        <p id="permanences-message" role="status">Le calendrier se prépare…</p>
+        <ol id="permanences-list" aria-label="Dates de permanence"></ol>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer"><div><strong>Bibliothèque des Bréviaires</strong><span>ASLB · Le plaisir de lire, tout près de chez vous.</span></div><p>Résumés, notes et avis issus du catalogue de la bibliothèque.<br><span id="catalogue-date">Les livres sont à retrouver lors de votre visite.</span></p></footer>
+  <footer class="site-footer"><div><strong>Bibliothèque des Bréviaires</strong><span>ASLB · Le plaisir de lire, tout près de chez vous.</span></div><p><a id="footer-permanences" href="#permanences">Horaires et permanences</a><br>Résumés, notes et avis issus du catalogue de la bibliothèque.<br><span id="catalogue-date">Les livres sont à retrouver lors de votre visite.</span></p></footer>
 
   <dialog id="book-dialog" aria-labelledby="detail-title"><button type="button" class="dialog-close" id="close-dialog" aria-label="Fermer la fiche"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Fermer</span></button><div id="detail-content"></div></dialog>
   <dialog id="news-dialog" class="news-dialog" aria-labelledby="news-detail-title"><button type="button" class="dialog-close" id="close-news" aria-label="Fermer la communication"><span>Fermer</span></button><div id="news-content"></div></dialog>
