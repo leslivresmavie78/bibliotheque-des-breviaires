@@ -61,10 +61,6 @@ function render() {
     const item = append(list, 'li', 'permanences-slot', '');
     item.dataset.status = row.status;
     if (row.events.some(entry => entry.kind !== 'chess')) item.classList.add('permanences-slot-featured');
-    if (row.status === 'open' && /^#[0-9a-f]{6}$/i.test(row.roster_color || '')) {
-      item.style.borderInlineStart = '4px solid ' + row.roster_color;
-      item.style.paddingInlineStart = '10px';
-    }
     const when = append(item, 'time', 'permanences-date', upperFirst(formatDate(dayFormat, row.date)));
     when.dateTime = row.date;
     const info = append(item, 'div', 'permanences-info', '');
