@@ -51,6 +51,26 @@
     @media print { html[data-library-season] .library-season-garland, html[data-library-season] .brand .library-season-greeting { display: none; } }
   </style>
 <link rel="stylesheet" href="./noel2026.css?v=2">
+<style>
+/* Keep the first books within reach without shrinking the tap targets. */
+#catalogue-view .noel2026-filter-bar { margin: 0; }
+@media (max-width: 560px) {
+  .site-header .header-inner { padding-block: 7px; row-gap: 5px; }
+  .site-header .main-nav .nav-item { min-height: 44px; padding-block: 5px; }
+  #catalogue-view .intro { padding-block: 8px 7px; }
+  #catalogue-view .search-box { padding-block: 4px; }
+  #catalogue-view .filter-toolbar { padding-block: 3px; align-items: center; gap: 5px 9px; }
+  #catalogue-view .filter-toolbar .mobile-filter-button { flex: 0 0 auto; }
+  #catalogue-view .noel2026-filter-bar { flex: 1 1 105px; min-width: 0; }
+  #catalogue-view .noel2026-filter-bar label { white-space: normal; line-height: 1.15; gap: 5px; font-size: .88rem; }
+  #catalogue-view .noel2026-filter-bar input { flex: 0 0 18px; margin: 0; }
+  #catalogue-view .results-section { margin-top: 11px; }
+  #catalogue-view .results-toolbar { margin-bottom: 7px; }
+  #catalogue-view .results-toolbar > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+  #catalogue-view .results-toolbar h2 { margin: 0; }
+  #catalogue-view .results-toolbar p { font-size: 15px; }
+}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#results">Aller aux livres</a>
@@ -119,6 +139,9 @@
         <div class="filter-toolbar" id="filter-toolbar">
           <div class="filter-field genre-field"><label for="genre">Genre</label><select id="genre"><option value="">Tous les genres</option></select></div>
           <button type="button" class="mobile-filter-button" id="toggle-filters" aria-expanded="false" aria-controls="filter-fields"><span>Filtres et tri</span><span id="active-filter-count"></span></button>
+          <div class="noel2026-filter-bar">
+            <label for="noel2026-filter"><input id="noel2026-filter" type="checkbox" form="search-form" aria-label="Choix Éducation nationale : sélection du ministère de l’Éducation nationale"> Choix Éducation nationale</label>
+          </div>
         </div>
           <div class="filter-fields" id="filter-fields">
             <div class="filter-field author-field"><label for="author">Auteur</label><input type="search" id="author" list="authors" placeholder="Tous les auteurs" autocomplete="off"><datalist id="authors"></datalist></div>
@@ -132,9 +155,6 @@
       </form>
     </section>
 
-    <div class="noel2026-filter-bar">
-      <label for="noel2026-filter"><input id="noel2026-filter" type="checkbox" form="search-form" aria-label="Choix Éducation nationale : sélection du ministère de l’Éducation nationale"> Choix Éducation nationale</label>
-    </div>
     <div class="audience-bar" id="audience-bar"><div class="audience-buttons" id="audience-buttons" role="group" aria-label="Choisir le public"></div></div>
     <div class="active-criteria" id="active-criteria" role="group" aria-label="Critères de votre recherche" hidden><span class="criteria-label">Votre recherche :</span><div id="criteria-list" class="criteria-list"></div><button type="button" class="reset-button" id="reset-filters" hidden>Effacer les critères</button></div>
     <p class="search-notice" id="search-notice" role="status" hidden></p>
