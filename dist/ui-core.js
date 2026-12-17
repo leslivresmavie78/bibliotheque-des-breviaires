@@ -1,4 +1,4 @@
-import { AUDIENCES, FAMILIES, AGE_RANGES, LITERARY_AWARDS, normalize } from './catalogue-core.js?v=20261127-covers6';
+import { AUDIENCES, FAMILIES, AGE_RANGES, LITERARY_AWARDS, normalize } from './catalogue-core.js?v=noel2026-1';
 
 export function activeCriteria(state) {
   const criteria = [];
@@ -11,6 +11,7 @@ export function activeCriteria(state) {
   add('year', state.year === 'unknown' ? 'Première parution non renseignée' : `Première parution : ${state.year}`);
   add('age', state.age === 'unknown' ? 'Âge non renseigné' : AGE_RANGES.find(([value]) => value === state.age)?.[1] || state.age);
   add('rating', `Note : ${String(state.rating || '').replace('.', ',')} / 5 et plus`);
+  add('noel2026', 'Sélection Noël 2026');
   add('reviews', 'Avec des avis');
   const defaultSort = state.selection ? 'title' : 'recent';
   if (state.sort && state.sort !== defaultSort) criteria.push({ key: 'sort', label: `Tri : ${{ recent: 'dernières arrivées', title: 'titre A à Z', author: 'auteur A à Z', rating: 'les mieux notés' }[state.sort] || state.sort}` });
@@ -19,7 +20,7 @@ export function activeCriteria(state) {
 
 export function withoutCriterion(state, key) {
   if (!activeCriteria(state).some(criterion => criterion.key === key)) return { ...state };
-  return { ...state, [key]: key === 'sort' ? state.selection ? 'title' : 'recent' : key === 'reviews' ? false : '' };
+  return { ...state, [key]: key === 'sort' ? state.selection ? 'title' : 'recent' : (key === 'reviews' || key === 'noel2026') ? false : '' };
 }
 
 export function publicationMatches(publication, query = '') {

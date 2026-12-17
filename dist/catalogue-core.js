@@ -275,10 +275,19 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}) {
   });
 }
 
+const NOEL_2026_ISBNS = new Set([
+  '9782278064762','9782075187541','9782070577095','9782070334346',
+  '9798457834002','9782081423770','9782013225465','9782266125352',
+  '9782075220651','9782266117807'
+]);
+export function noel2026Match(book) {
+  const isbn = String(book.isbn || '').replace(/[\s-]/g, '');
+  return !NOEL_2026_ISBNS.has(isbn) ? '' : isbn === '9782266117807' ? 'coffret' : 'title';
+}
 export function filterBooks(books, state, selected) {
   const query = resolveQuery(books, state.q), authorQuery = resolveQuery(books, state.author, true), filtered = [];
   for (const book of books) {
-    if (state.genre && !book.families.includes(state.genre) || state.audience && book.audience !== state.audience || !ageMatches(book, state.age) || state.rating && (book.rating === null || book.rating < Number(state.rating)) || state.reviews && !book.reviews || state.selection && !selected.has(book.id)) continue;
+    if (state.noel2026 && !noel2026Match(book) || state.genre && !book.families.includes(state.genre) || state.audience && book.audience !== state.audience || !ageMatches(book, state.age) || state.rating && (book.rating === null || book.rating < Number(state.rating)) || state.reviews && !book.reviews || state.selection && !selected.has(book.id)) continue;
     if (state.award && (state.award === 'any' ? !book.awards.length : !book.awardKeys.includes(state.award))) continue;
     if (state.year && (state.year === 'unknown' ? book.publicationYear !== null || Boolean(book.publicationLabel) : book.publicationYear !== Number(state.year))) continue;
     if (!Number.isFinite(queryScore(book, authorQuery, true))) continue;
@@ -304,7 +313,7 @@ export function filterBooks(books, state, selected) {
 
 export function searchCatalogue(books, state, selected, { relaxFilters = false } = {}) {
   const found = filterBooks(books, state, selected);
-  if (!relaxFilters || state.selection || searchKey(state.q).length < 4 || ![state.author, state.genre, state.audience, state.age, state.rating, state.reviews].some(Boolean)) return { books: found, state, broadened: false };
+  if (!relaxFilters || state.noel2026 || state.selection || searchKey(state.q).length < 4 || ![state.author, state.genre, state.audience, state.age, state.rating, state.reviews].some(Boolean)) return { books: found, state, broadened: false };
   const widerState = { ...state, author: '', genre: '', audience: '', age: '', rating: '', award: '', year: '', reviews: false };
   const widerBooks = filterBooks(books, widerState, selected), key = searchKey(state.q);
   const exactTitleIsHidden = widerBooks.some(book => book.titleKey === key) && !found.some(book => book.titleKey === key);
