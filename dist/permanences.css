@@ -9,11 +9,11 @@
 .permanences-controls button:disabled{opacity:.42;cursor:default}
 .permanences-controls label{font-weight:600;margin:0 2px}
 .permanences-controls select{max-width:100%;min-width:0;min-height:44px;border:1px solid #b8cbd5;border-radius:8px;background:#fff;color:inherit;padding:5px 7px}
-#permanences-list{list-style:none;padding:0;margin:0}
+#permanences-list{display:grid;gap:10px;list-style:none;padding:0;margin:0}
 #permanences-message{margin:0}
 #permanences-message:not(:empty){margin-bottom:10px}
-.permanences-slot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px;border-top:1px solid #dbe5e9;padding:14px 0}
-.permanences-slot:last-child{padding-bottom:0}
+.permanences-slot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px;border:1px solid #d5e0e6;border-radius:10px;background:#fff;padding:12px}
+.permanences-slot[data-status="closed"]{background:#f8fafb}
 .permanences-date,.permanences-time{font-weight:650}
 .permanences-info p{margin:0}
 .permanences-time{color:#145c70}
@@ -48,8 +48,7 @@
 
 .permanences-info .permanences-exception{display:inline-block;max-width:100%;margin:5px 0 6px;padding:3px 9px;border-radius:6px;border:1px solid #f3c27b;background:#ffedcb;color:#843c13;font-weight:700;line-height:1.35;box-sizing:border-box}
 
-.permanences-slot.permanences-slot-featured{background:#edf7f4;border:1px solid #cfe4dd;border-radius:10px;padding:12px;margin:6px 0}
-.permanences-slot.permanences-slot-featured:last-child{padding-bottom:12px}
+.permanences-slot.permanences-slot-featured{background:#edf7f4;border-color:#cfe4dd}
 .permanences-info .permanences-event-title{color:#215849;font-weight:700;margin-top:4px}
 .permanences-info .permanences-event-detail{font-size:.88rem;color:#495f58}
 
