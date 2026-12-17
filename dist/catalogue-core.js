@@ -260,6 +260,13 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}) {
     const ratingNumber = Number((row.rating || '').replace(',', '.'));
     const rating = Number.isFinite(ratingNumber) && ratingNumber > 0 && ratingNumber <= 5 ? ratingNumber : null;
     const book = { id: row._id, title: row.title, authors, sortAuthor: row.author_details.split('|')[0], category, age, minAge, audience, themes, rating, series: row.series_details || '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
+    const noel = noel2026Recommendation(book.isbn);
+    if (noel) {
+      // Le conseil mis à jour n’altère pas le rayon du livre.
+      book.age = noel.label;
+      book.minAge = noel.min;
+      book.noel2026Age = noel.range;
+    }
     book.awardKeys = awardKeys(book.awards);
     const publication = publicationFor(row, publicationData);
     book.publicationYear = publication?.year ?? null;
@@ -275,14 +282,23 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}) {
   });
 }
 
-const NOEL_2026_ISBNS = new Set([
-  '9782278064762','9782075187541','9782070577095','9782070334346',
-  '9798457834002','9782081423770','9782013225465','9782266125352',
-  '9782075220651','9782266117807'
+// Tranches officielles de la sélection de Noël 2026 (« En vacances, je lis aussi »).
+const NOEL_2026_AGES = new Map([
+  ['9782278064762', [2, 4]],
+  ['9782075187541', [8, 11]], ['9782070577095', [8, 11]], ['9782070334346', [8, 11]],
+  ['9798457834002', [8, 11]], ['9782081423770', [8, 11]], ['9782013225465', [8, 11]],
+  ['9782266125352', [15, null]], ['9782075220651', [15, null]],
+  ['9782266117807', [15, null, 'coffret']],
 ]);
+export function noel2026Recommendation(isbn) {
+  const match = NOEL_2026_AGES.get(String(isbn || '').replace(/[\s-]/g, ''));
+  if (!match) return null;
+  const [min, max, scope = 'title'] = match;
+  const range = max === null ? `${min} ans et plus` : `${min}–${max} ans`;
+  return { min, range, scope, label: `À partir de ${min} ans${scope === 'coffret' ? ' (tome 2)' : ''}` };
+}
 export function noel2026Match(book) {
-  const isbn = String(book.isbn || '').replace(/[\s-]/g, '');
-  return !NOEL_2026_ISBNS.has(isbn) ? '' : isbn === '9782266117807' ? 'coffret' : 'title';
+  return noel2026Recommendation(book.isbn)?.scope || '';
 }
 export function filterBooks(books, state, selected) {
   const query = resolveQuery(books, state.q), authorQuery = resolveQuery(books, state.author, true), filtered = [];
