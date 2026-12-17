@@ -69,3 +69,12 @@
 .permanences-info > :not(.permanences-chess) + .permanences-chess{margin-top:8px}
 .permanences-chess-title{font-weight:700}
 .permanences-chess a{color:inherit;text-underline-offset:2px}
+
+/* Give the native month picker enough room for the full month and year on phones. */
+@media (max-width:560px){
+  .permanences-controls:not([hidden]){display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:6px 8px;max-width:none;width:100%}
+  .permanences-controls label{grid-column:1/-1;grid-row:1;margin:0;text-align:center}
+  #permanences-prev{grid-column:1;grid-row:2}
+  #permanences-month{grid-column:2;grid-row:2;width:100%;box-sizing:border-box}
+  #permanences-next{grid-column:3;grid-row:2}
+}
