@@ -83,8 +83,15 @@ function render() {
         continue;
       }
       const within = row.status === 'open' && entry.permanence_theme === true;
-      append(info, 'p', 'permanences-event-title', (within ? 'Thème de la permanence : ' : '') + entry.title);
-      if (!within) append(info, 'p', 'permanences-event-detail', row.status === 'event' ? 'Horaires à confirmer' : 'Horaires de l’animation à confirmer');
+      const timed = /^([01]\d|2[0-3]):[0-5]\d$/.test(entry.start_time || '') &&
+        /^([01]\d|2[0-3]):[0-5]\d$/.test(entry.end_time || '') && entry.start_time < entry.end_time;
+      const prefix = within ? 'Thème de la permanence : ' : timed ? `${formatTime(entry.start_time)} à ${formatTime(entry.end_time)} · ` : '';
+      append(info, 'p', 'permanences-event-title', prefix + entry.title);
+      if (typeof entry.detail === 'string' && entry.detail.trim()) {
+        append(info, 'p', 'permanences-event-detail', entry.detail);
+      } else if (!within && !timed) {
+        append(info, 'p', 'permanences-event-detail', row.status === 'event' ? 'Horaires à confirmer' : 'Horaires de l’animation à confirmer');
+      }
     }
   }
 }
@@ -102,7 +109,7 @@ async function load() {
   try {
     const [response, eventData] = await Promise.all([
       fetch('./permanences.json', {cache:'no-cache'}),
-      fetch('./animations.json', {cache:'no-cache'}).then(response => response.ok ? response.json() : null).catch(() => null)
+      fetch('./animations.json?v=2', {cache:'no-cache'}).then(response => response.ok ? response.json() : null).catch(() => null)
     ]);
     const isDate = value => /^\d{4}-\d{2}-\d{2}$/.test(value || '') && Number.isFinite(Date.parse(value));
     events = (Array.isArray(eventData?.events) ? eventData.events : []).filter(entry =>

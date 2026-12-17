@@ -16,12 +16,16 @@
       "month": "2027-01",
       "date": "2027-01-16",
       "title": "Rentrée littéraire",
-      "permanence_theme": true
+      "permanence_theme": true,
+      "detail": "Venez découvrir nos derniers achats et trouver votre prochaine lecture !"
     },
     {
       "month": "2027-01",
       "date": "2027-01-23",
-      "title": "Nuit de la lecture (projet à confirmer)"
+      "title": "Nuit de la lecture",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "detail": "La soirée est en cours d’organisation. On vous en dit plus très vite !"
     },
     {
       "month": "2027-02",
