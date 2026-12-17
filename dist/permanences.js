@@ -19,6 +19,12 @@ function append(parent, tag, css, value) {
   parent.append(node);
   return node;
 }
+function hours(start, end) { return `${formatTime(start)} à ${formatTime(end)}`; }
+function sessionHeading(parent, time, title) {
+  const line = append(parent, 'p', 'permanences-session-heading', '');
+  if (time) append(line, 'span', 'permanences-time', time);
+  if (title) append(line, 'span', 'permanences-session-name', title);
+}
 function renderEvents(entries) {
   const panel = el('permanences-events');
   panel.hidden = !entries.length;
@@ -60,22 +66,19 @@ function render() {
   for (const row of visible) {
     const item = append(list, 'li', 'permanences-slot', '');
     item.dataset.status = row.status;
-    if (row.events.some(entry => entry.kind !== 'chess')) item.classList.add('permanences-slot-featured');
     const when = append(item, 'time', 'permanences-date', upperFirst(formatDate(dayFormat, row.date)));
     when.dateTime = row.date;
     const info = append(item, 'div', 'permanences-info', '');
-    const status = row.status === 'open' ? `${formatTime(row.start)} à ${formatTime(row.end)}` : row.status === 'closed' ? 'Fermée' : 'À confirmer';
-    if (row.status !== 'event') append(info, 'p', 'permanences-time', status);
-    if (row.label) {
-      const special = row.status === 'open' && row.label.trim().toLocaleLowerCase('fr-FR') === 'ouverture exceptionnelle';
-      append(info, 'p', special ? 'permanences-note permanences-exception' : 'permanences-note', row.label);
-    }
+    const special = row.status === 'open' && row.label?.trim().toLocaleLowerCase('fr-FR') === 'ouverture exceptionnelle';
+    if (row.status === 'open') sessionHeading(info, hours(row.start, row.end), special ? 'Ouverture exceptionnelle' : 'Permanence');
+    else if (row.status !== 'event') sessionHeading(info, '', row.status === 'closed' ? 'Fermée' : 'À confirmer');
+    if (row.label && !special) append(info, 'p', 'permanences-note', row.label);
     if (row.status === 'open' && row.volunteers?.length)
       append(info, 'p', 'permanences-hosts', (row.volunteers.length === 1 ? 'Venez rencontrer notre bénévole ' : 'Venez rencontrer nos bénévoles ') + namesFormat.format(row.volunteers) + ' !');
     for (const entry of row.events) {
       if (entry.kind === 'chess') {
         const session = append(info, 'div', 'permanences-chess', '');
-        append(session, 'p', 'permanences-chess-title', `${formatTime(entry.start_time)} à ${formatTime(entry.end_time)} · ${entry.title}`);
+        sessionHeading(session, hours(entry.start_time, entry.end_time), entry.title);
         append(session, 'p', '', 'Bibliothèque réservée au club sur ce créneau.');
         const enrollment = append(session, 'p', '', 'Pour les enfants, inscription obligatoire auprès de l’ASLB : ');
         const link = append(enrollment, 'a', '', 'aslb78610@gmail.com');
@@ -85,12 +88,13 @@ function render() {
       const within = row.status === 'open' && entry.permanence_theme === true;
       const timed = /^([01]\d|2[0-3]):[0-5]\d$/.test(entry.start_time || '') &&
         /^([01]\d|2[0-3]):[0-5]\d$/.test(entry.end_time || '') && entry.start_time < entry.end_time;
-      const prefix = within ? 'Thème de la permanence : ' : timed ? `${formatTime(entry.start_time)} à ${formatTime(entry.end_time)} · ` : '';
-      append(info, 'p', 'permanences-event-title', prefix + entry.title);
+      const block = append(info, 'div', within ? 'permanences-theme' : 'permanences-session', '');
+      if (within) append(block, 'p', 'permanences-event-title', 'Thème de la permanence : ' + entry.title);
+      else sessionHeading(block, timed ? hours(entry.start_time, entry.end_time) : '', entry.title);
       if (typeof entry.detail === 'string' && entry.detail.trim()) {
-        append(info, 'p', 'permanences-event-detail', entry.detail);
+        append(block, 'p', 'permanences-event-detail', entry.detail);
       } else if (!within && !timed) {
-        append(info, 'p', 'permanences-event-detail', row.status === 'event' ? 'Horaires à confirmer' : 'Horaires de l’animation à confirmer');
+        append(block, 'p', 'permanences-event-detail', 'Horaires à confirmer');
       }
     }
   }
