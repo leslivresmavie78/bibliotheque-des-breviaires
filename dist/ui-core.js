@@ -11,7 +11,7 @@ export function activeCriteria(state) {
   add('year', state.year === 'unknown' ? 'Première parution non renseignée' : `Première parution : ${state.year}`);
   add('age', state.age === 'unknown' ? 'Âge non renseigné' : AGE_RANGES.find(([value]) => value === state.age)?.[1] || state.age);
   add('rating', `Note : ${String(state.rating || '').replace('.', ',')} / 5 et plus`);
-  add('noel2026', 'Sélection Noël 2026');
+  add('noel2026', 'Sélection du ministère de l’Éducation nationale');
   add('reviews', 'Avec des avis');
   const defaultSort = state.selection ? 'title' : 'recent';
   if (state.sort && state.sort !== defaultSort) criteria.push({ key: 'sort', label: `Tri : ${{ recent: 'dernières arrivées', title: 'titre A à Z', author: 'auteur A à Z', rating: 'les mieux notés' }[state.sort] || state.sort}` });
