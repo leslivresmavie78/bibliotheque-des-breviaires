@@ -1,4 +1,4 @@
-import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=noel2026-1';
+import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=noel2026-ages1';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=noel2026-2';
 
 const $ = id => document.getElementById(id);
@@ -284,6 +284,10 @@ function openBook(id) {
   restoreFocus = document.activeElement; activeBook = book;
   const header = element('div', 'detail-header');
   header.append(element('p', 'detail-category', [book.category, book.age].filter(Boolean).join(' · ')));
+  if (book.noel2026Age) {
+    const scope = noel2026Match(book) === 'coffret' ? ' pour Les Deux Tours (tome 2)' : '';
+    header.append(element('p', 'detail-age-note', `Tranche conseillée par le ministère de l’Éducation nationale : ${book.noel2026Age}${scope}.`));
+  }
   if (!book.age && (book.audience === 'jeunesse' || book.audience === 'ados')) header.append(element('p', 'detail-age-note', 'Âge conseillé non renseigné dans le catalogue.'));
   const title = element('h2', '', book.title); title.id = 'detail-title'; header.append(title);
   const information = book.cover ? element('div', 'book-info-text') : header;
