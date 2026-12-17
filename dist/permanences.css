@@ -63,3 +63,9 @@
 
 .site-footer .footer-brand-marks{display:flex;align-items:center;gap:8px;margin-top:8px;line-height:1}
 .site-footer .footer-brand-marks img{display:block;object-fit:contain;flex:none;border-radius:4px}
+
+/* Reserved afternoon sessions are distinct from public opening hours. */
+.permanences-chess{background:#f6f1fa;border:1px solid #e6d9ee;border-radius:8px;padding:8px 10px;color:#422e57;overflow-wrap:anywhere;font-size:.92em}
+.permanences-info > :not(.permanences-chess) + .permanences-chess{margin-top:8px}
+.permanences-chess-title{font-weight:700}
+.permanences-chess a{color:inherit;text-underline-offset:2px}

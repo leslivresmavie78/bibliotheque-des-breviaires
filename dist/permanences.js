@@ -60,7 +60,7 @@ function render() {
   for (const row of visible) {
     const item = append(list, 'li', 'permanences-slot', '');
     item.dataset.status = row.status;
-    if (row.events.length) item.classList.add('permanences-slot-featured');
+    if (row.events.some(entry => entry.kind !== 'chess')) item.classList.add('permanences-slot-featured');
     if (row.status === 'open' && /^#[0-9a-f]{6}$/i.test(row.roster_color || '')) {
       item.style.borderInlineStart = '4px solid ' + row.roster_color;
       item.style.paddingInlineStart = '10px';
@@ -77,6 +77,15 @@ function render() {
     if (row.status === 'open' && row.volunteers?.length)
       append(info, 'p', 'permanences-hosts', (row.volunteers.length === 1 ? 'Venez rencontrer notre bénévole ' : 'Venez rencontrer nos bénévoles ') + namesFormat.format(row.volunteers) + ' !');
     for (const entry of row.events) {
+      if (entry.kind === 'chess') {
+        const session = append(info, 'div', 'permanences-chess', '');
+        append(session, 'p', 'permanences-chess-title', `${formatTime(entry.start_time)} à ${formatTime(entry.end_time)} · ${entry.title}`);
+        append(session, 'p', '', 'Bibliothèque réservée au club sur ce créneau.');
+        const enrollment = append(session, 'p', '', 'Pour les enfants, inscription obligatoire auprès de l’ASLB : ');
+        const link = append(enrollment, 'a', '', 'aslb78610@gmail.com');
+        link.href = 'mailto:aslb78610@gmail.com';
+        continue;
+      }
       const within = row.status === 'open' && entry.permanence_theme === true;
       append(info, 'p', 'permanences-event-title', (within ? 'Thème de la permanence : ' : '') + entry.title);
       if (!within) append(info, 'p', 'permanences-event-detail', row.status === 'event' ? 'Horaires à confirmer' : 'Horaires de l’animation à confirmer');
@@ -103,6 +112,8 @@ async function load() {
     events = (Array.isArray(eventData?.events) ? eventData.events : []).filter(entry =>
       /^\d{4}-(0[1-9]|1[0-2])$/.test(entry?.month || '') && typeof entry.title === 'string' &&
       (!entry.date || (isDate(entry.date) && entry.date.startsWith(entry.month + '-'))) &&
+      (entry.kind !== 'chess' || (entry.date && /^([01]\d|2[0-3]):[0-5]\d$/.test(entry.start_time || '') &&
+        /^([01]\d|2[0-3]):[0-5]\d$/.test(entry.end_time || '') && entry.start_time < entry.end_time)) &&
       (!entry.end || (entry.date && isDate(entry.end) && entry.end.startsWith(entry.month + '-') && entry.end > entry.date)))
       .sort((a,b) => (a.date || '').localeCompare(b.date || ''));
     if (!response.ok) throw new Error('Planning indisponible');

@@ -6,6 +6,14 @@
     },
     {
       "month": "2027-01",
+      "date": "2027-01-09",
+      "title": "Club d’échecs",
+      "kind": "chess",
+      "start_time": "16:00",
+      "end_time": "17:00"
+    },
+    {
+      "month": "2027-01",
       "date": "2027-01-16",
       "title": "Rentrée littéraire",
       "permanence_theme": true
@@ -15,6 +23,46 @@
       "date": "2027-01-23",
       "end": "2027-01-24",
       "title": "Nuit de la lecture"
+    },
+    {
+      "month": "2027-02",
+      "date": "2027-02-06",
+      "title": "Club d’échecs",
+      "kind": "chess",
+      "start_time": "16:00",
+      "end_time": "17:00"
+    },
+    {
+      "month": "2027-03",
+      "date": "2027-03-06",
+      "title": "Club d’échecs",
+      "kind": "chess",
+      "start_time": "16:00",
+      "end_time": "17:00"
+    },
+    {
+      "month": "2027-04",
+      "date": "2027-04-03",
+      "title": "Club d’échecs",
+      "kind": "chess",
+      "start_time": "16:00",
+      "end_time": "17:00"
+    },
+    {
+      "month": "2027-05",
+      "date": "2027-05-15",
+      "title": "Club d’échecs",
+      "kind": "chess",
+      "start_time": "16:00",
+      "end_time": "17:00"
+    },
+    {
+      "month": "2027-06",
+      "date": "2027-06-05",
+      "title": "Club d’échecs",
+      "kind": "chess",
+      "start_time": "16:00",
+      "end_time": "17:00"
     }
   ]
 }
