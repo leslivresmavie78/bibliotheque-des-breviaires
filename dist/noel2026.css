@@ -1,8 +1,6 @@
-.noel2026-filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:12px 0;color:#31584e}
-.noel2026-filter-bar label{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;cursor:pointer}
+.noel2026-filter-bar{display:flex;align-items:center;margin:2px 0;color:#31584e}
+.noel2026-filter-bar label{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:.92rem;font-weight:600;cursor:pointer;white-space:nowrap}
 .noel2026-filter-bar input{width:18px;height:18px;accent-color:#31584e}
-.noel2026-filter-bar a,.noel2026-badge{color:#31584e;text-underline-offset:2px}
-.noel2026-filter-bar a{font-size:.875rem;display:inline-flex;align-items:center;min-height:44px}
-.book-card .noel2026-badge{background:#e8f2ed;border-color:#94b1a5;color:#294c43;text-decoration:underline;max-width:100%;white-space:normal}
+.book-card .noel2026-badge{background:#e8f2ed;border-color:#94b1a5;color:#294c43;max-width:100%;white-space:normal}
 .noel2026-note{font-size:.81rem;color:#31584e}
-@media(max-width:420px){.noel2026-filter-bar{column-gap:12px}.noel2026-filter-bar a{min-height:34px}}
+.noel2026-filter-bar input:focus-visible{outline:2px solid #174c3e;outline-offset:3px}

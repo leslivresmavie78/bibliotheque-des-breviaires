@@ -153,8 +153,7 @@ function makeCard(book) {
   else if (book.audience === 'jeunesse' || book.audience === 'ados') themes.append(element('span', 'theme-tag age-tag age-unknown', 'Âge non précisé'));
   const christmasMatch = noel2026Match(book);
   if (christmasMatch) {
-    const badge = element('a', 'theme-tag noel2026-badge', 'Sélection du ministère de l’Éducation nationale');
-    badge.href = 'https://www.education.gouv.fr/en-vacances-je-lis-aussi-467535#chapitre-ancre2';
+    const badge = element('span', 'theme-tag noel2026-badge', 'Sélection du ministère de l’Éducation nationale');
     themes.append(badge);
     if (christmasMatch === 'coffret') themes.append(element('span', 'noel2026-note', 'Les Deux Tours (tome 2) est inclus dans ce coffret.'));
   }
