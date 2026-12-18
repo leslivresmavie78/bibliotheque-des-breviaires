@@ -43,12 +43,14 @@
     .library-season-garland > svg { display: block; width: 100%; height: 22px; }
     .library-season-halo { opacity: 0; animation: library-season-glow 2.1s var(--halo-delay) ease-in-out 2 both; }
     @keyframes library-season-glow { 0%, 59%, 100% { opacity: 0; } 20%, 31% { opacity: .72; } }
-    .library-season-flake { position: absolute; left: var(--x); top: -5px; width: var(--size); height: var(--size); border-radius: 50%; background: #d3e6ee; animation: library-season-drift var(--speed) var(--delay) ease-in 1 both; }
-    @keyframes library-season-drift { 0% { opacity: 0; transform: translate(0,0); } 25%, 65% { opacity: .8; } 100% { opacity: 0; transform: translate(8px,26px); } }
+    .library-season-snow { display: none; }
+    html[data-library-season="christmas"] .library-season-snow { display: block; position: absolute; inset: 0 0 auto; height: 118px; z-index: 2; overflow: hidden; pointer-events: none; }
+    .library-season-flake { position: absolute; left: var(--x); top: -12px; color: #b6d5e0; font: normal var(--size)/1 system-ui, sans-serif; text-shadow: 0 0 1px #fff; animation: library-season-drift var(--speed) var(--delay) linear 1 both; }
+    @keyframes library-season-drift { 0% { opacity: 0; transform: translate(0,0); } 22% { opacity: .8; } 74% { opacity: .73; } 100% { opacity: 0; transform: translate(var(--drift),104px); } }
     html[data-library-season="new-year"] .brand .library-season-greeting { display: flex; align-items: center; gap: .32rem; margin-top: .25rem; color: #17668a; font-size: .79rem; font-weight: 600; line-height: 1.25; white-space: nowrap; }
     .brand .library-season-star { color: #906219; font-size: .8em; }
     @media (prefers-reduced-motion: reduce) { .library-season-flake, .library-season-halo { display: none; animation: none; } }
-    @media print { html[data-library-season] .library-season-garland, html[data-library-season] .brand .library-season-greeting { display: none; } }
+    @media print { html[data-library-season] .library-season-garland, html[data-library-season] .library-season-snow, html[data-library-season] .brand .library-season-greeting { display: none; } }
   </style>
 <link rel="stylesheet" href="./noel2026.css?v=2">
 <style>
@@ -105,10 +107,14 @@
         <rect class="library-season-halo" width="100%" height="22" style="--halo-delay:.35s" fill="url(#library-season-halo-1)"/>
         <rect class="library-season-halo" width="100%" height="22" style="--halo-delay:.7s" fill="url(#library-season-halo-2)"/>
       </svg>
-      <i class="library-season-flake" style="--x:12%;--size:3px;--speed:4s;--delay:0s"></i>
-      <i class="library-season-flake" style="--x:36%;--size:4px;--speed:3.8s;--delay:0.4s"></i>
-      <i class="library-season-flake" style="--x:63%;--size:3px;--speed:4s;--delay:0.2s"></i>
-      <i class="library-season-flake" style="--x:86%;--size:4px;--speed:3.9s;--delay:0.65s"></i>
+    </div>
+    <div class="library-season-snow" aria-hidden="true">
+      <i class="library-season-flake" style="--x:8%;--size:9px;--speed:3.6s;--delay:0s;--drift:10px">❄</i>
+      <i class="library-season-flake" style="--x:23%;--size:12px;--speed:3.9s;--delay:.25s;--drift:-12px">❄</i>
+      <i class="library-season-flake" style="--x:42%;--size:8px;--speed:3.7s;--delay:.48s;--drift:8px">❄</i>
+      <i class="library-season-flake" style="--x:59%;--size:11px;--speed:4s;--delay:.08s;--drift:-9px">❄</i>
+      <i class="library-season-flake" style="--x:75%;--size:8px;--speed:3.7s;--delay:.4s;--drift:11px">❄</i>
+      <i class="library-season-flake" style="--x:92%;--size:12px;--speed:3.8s;--delay:.3s;--drift:-13px">❄</i>
     </div>
     <div class="header-inner">
       <a class="brand" href="./" aria-label="Bibliothèque des Bréviaires, accueil">
