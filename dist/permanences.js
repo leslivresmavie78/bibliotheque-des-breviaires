@@ -91,6 +91,9 @@ function render() {
       const block = append(info, 'div', within ? 'permanences-theme' : 'permanences-session', '');
       if (within) append(block, 'p', 'permanences-event-title', 'Thème de la permanence : ' + entry.title);
       else sessionHeading(block, timed ? hours(entry.start_time, entry.end_time) : '', entry.title);
+      if (Array.isArray(entry.hosts) && entry.hosts.length && entry.hosts.every(name => typeof name === 'string' && name.trim())) {
+        append(block, 'p', 'permanences-hosts', 'Animée par ' + namesFormat.format(entry.hosts));
+      }
       if (typeof entry.detail === 'string' && entry.detail.trim()) {
         append(block, 'p', 'permanences-event-detail', entry.detail);
       } else if (!within && !timed) {
@@ -113,7 +116,7 @@ async function load() {
   try {
     const [response, eventData] = await Promise.all([
       fetch('./permanences.json', {cache:'no-cache'}),
-      fetch('./animations.json?v=2', {cache:'no-cache'}).then(response => response.ok ? response.json() : null).catch(() => null)
+      fetch('./animations.json?v=3', {cache:'no-cache'}).then(response => response.ok ? response.json() : null).catch(() => null)
     ]);
     const isDate = value => /^\d{4}-\d{2}-\d{2}$/.test(value || '') && Number.isFinite(Date.parse(value));
     events = (Array.isArray(eventData?.events) ? eventData.events : []).filter(entry =>
