@@ -74,7 +74,7 @@ function render() {
     else if (row.status !== 'event') sessionHeading(info, '', row.status === 'closed' ? 'Fermée' : 'À confirmer');
     if (row.label && !special) append(info, 'p', 'permanences-note', row.label);
     if (row.status === 'open' && row.volunteers?.length)
-      append(info, 'p', 'permanences-hosts', (row.volunteers.length === 1 ? 'Venez rencontrer notre bénévole ' : 'Venez rencontrer nos bénévoles ') + namesFormat.format(row.volunteers) + ' !');
+      append(info, 'p', 'permanences-hosts', 'De permanence : ' + namesFormat.format(row.volunteers));
     for (const entry of row.events) {
       if (entry.kind === 'chess') {
         const session = append(info, 'div', 'permanences-chess', '');
