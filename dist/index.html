@@ -58,6 +58,9 @@
     html[data-library-season] .library-season-snow { display: block; position: absolute; inset: 0 0 auto; height: 118px; z-index: 2; overflow: hidden; pointer-events: none; }
     .library-season-flake { position: absolute; left: var(--x); top: -12px; color: #b6d5e0; font: normal var(--size)/1 system-ui, sans-serif; text-shadow: 0 0 1px #fff; animation: library-season-drift var(--speed) var(--delay) linear 1 both; }
     .library-season-flake::before { content: "❄"; }
+    html[data-library-season="christmas"] .library-season-snow { height: 159px; z-index: 4; }
+    html[data-library-season="christmas"] .library-season-flake { top: -19px; color: #6999ac; font-size: calc(var(--size) + 6px); text-shadow: 0 0 2px #fff, 0 1px 1px #fff; animation-name: library-christmas-fall; animation-duration: 4.65s; animation-delay: var(--snow-delay, 0s); }
+    @keyframes library-christmas-fall { 0% { opacity: 0; transform: translate(0,0); } 12% { opacity: .94; } 80% { opacity: .9; } 100% { opacity: 0; transform: translate(var(--drift),159px); } }
     html[data-library-season="new-year"] .library-season-flake { color: #b38326; }
     html[data-library-season="new-year"] .library-season-flake::before { content: "✦"; }
     html[data-library-season="valentine"] .library-season-flake { color: #b55371; }
@@ -126,12 +129,12 @@
       </svg>
     </div>
     <div class="library-season-snow" aria-hidden="true">
-      <i class="library-season-flake" style="--x:8%;--size:9px;--speed:3.6s;--delay:0s;--drift:10px"></i>
-      <i class="library-season-flake" style="--x:23%;--size:12px;--speed:3.9s;--delay:.25s;--drift:-12px"></i>
-      <i class="library-season-flake" style="--x:42%;--size:8px;--speed:3.7s;--delay:.48s;--drift:8px"></i>
-      <i class="library-season-flake" style="--x:59%;--size:11px;--speed:4s;--delay:.08s;--drift:-9px"></i>
-      <i class="library-season-flake" style="--x:75%;--size:8px;--speed:3.7s;--delay:.4s;--drift:11px"></i>
-      <i class="library-season-flake" style="--x:92%;--size:12px;--speed:3.8s;--delay:.3s;--drift:-13px"></i>
+      <i class="library-season-flake" style="--x:8%;--size:9px;--speed:3.6s;--delay:0s;--drift:10px;--snow-delay:0s"></i>
+      <i class="library-season-flake" style="--x:23%;--size:12px;--speed:3.9s;--delay:.25s;--drift:-12px;--snow-delay:.18s"></i>
+      <i class="library-season-flake" style="--x:42%;--size:8px;--speed:3.7s;--delay:.48s;--drift:8px;--snow-delay:.30s"></i>
+      <i class="library-season-flake" style="--x:59%;--size:11px;--speed:4s;--delay:.08s;--drift:-9px;--snow-delay:.06s"></i>
+      <i class="library-season-flake" style="--x:75%;--size:8px;--speed:3.7s;--delay:.4s;--drift:11px;--snow-delay:.24s"></i>
+      <i class="library-season-flake" style="--x:92%;--size:12px;--speed:3.8s;--delay:.3s;--drift:-13px;--snow-delay:.12s"></i>
     </div>
     <div class="header-inner">
       <a class="brand" href="./" aria-label="Bibliothèque des Bréviaires, accueil">
