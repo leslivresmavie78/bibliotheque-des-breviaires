@@ -1,4 +1,4 @@
-import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=noel2026-ages1';
+import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=localisation1';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=noel2026-2';
 
 const $ = id => document.getElementById(id);
@@ -313,6 +313,7 @@ function openBook(id) {
   const share = element('button', 'secondary-button', 'Copier le lien du livre'); share.type = 'button';
   share.addEventListener('click', () => copyText(bookURL(book), 'Lien du livre copié.'));
   actions.append(save, share); body.append(actions);
+  if (book.language === 'en') body.append(element('p', 'detail-series', 'Langue : anglais'));
   if (book.series && !/^french\s+[ée]dition$/i.test(book.series.trim())) body.append(element('p', 'detail-series', `Série : ${book.series.replace(/\s*\(?french\s+[ée]dition\)?\s*/ig, ' ').trim()}`));
   if (book.themes.length) {
     const themes = element('div', 'book-themes');

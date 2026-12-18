@@ -241,6 +241,14 @@ export function coverFor(row, publicationYear, data) {
   return entry;
 }
 
+// Localized series for these exact French editions; keep import UUIDs outside the public site.
+const FRENCH_SERIES = Object.freeze({
+  '9782742771905': 'Le Mec de la tombe d’à côté (1)',
+  '9782226192073': 'Geronimo Stilton (47)',
+});
+// Only editions verified against the publisher: no language label by default.
+const VERIFIED_ENGLISH = new Set(['9780307566638', '9780451215772', '9781783442010']);
+
 export function prepareBooks(rows, publicationData = {}, coverData = {}) {
   const ids = new Set();
   return rows.map(row => {
@@ -259,7 +267,7 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}) {
     const audience = editorialAge ? audienceFor(category, null) : audienceFor(category, minAge);
     const ratingNumber = Number((row.rating || '').replace(',', '.'));
     const rating = Number.isFinite(ratingNumber) && ratingNumber > 0 && ratingNumber <= 5 ? ratingNumber : null;
-    const book = { id: row._id, title: row.title, authors, sortAuthor: row.author_details.split('|')[0], category, age, minAge, audience, themes, rating, series: row.series_details || '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
+    const book = { id: row._id, title: row.title, authors, sortAuthor: row.author_details.split('|')[0], category, age, minAge, audience, themes, rating, series: FRENCH_SERIES[row.isbn] || row.series_details || '', language: VERIFIED_ENGLISH.has(row.isbn) ? 'en' : '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
     const noel = noel2026Recommendation(book.isbn);
     if (noel) {
       // Le conseil mis à jour n’altère pas le rayon du livre.
