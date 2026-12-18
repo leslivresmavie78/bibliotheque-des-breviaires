@@ -247,7 +247,7 @@ const FRENCH_SERIES = Object.freeze({
   '9782226192073': 'Geronimo Stilton (47)',
 });
 // Only editions verified against the publisher: no language label by default.
-const VERIFIED_ENGLISH = new Set(['9780307566638', '9780451215772', '9781783442010']);
+const VERIFIED_ENGLISH = new Set(['9780385335522','9780307566638','9780451215772','0864924054','9781910200803','9780603574221','9780603574191','9781405279642','9781405279635','9781934824795','9781781688953','9781557048400','9782278068616','9781783442010','9780789429186','9780789439901','9780152058104']);
 
 export function prepareBooks(rows, publicationData = {}, coverData = {}) {
   const ids = new Set();
