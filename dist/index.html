@@ -21,36 +21,53 @@
       const christmasEnd = Date.UTC(2026, 11, 31, 23);
       const newYearEnd = Date.UTC(2027, 0, 7, 23);
       const christmasStart = Date.UTC(2026, 10, 30, 23);
+      const filterMoveDate = Date.UTC(2027, 0, 3, 23);
+      const valentineStart = Date.UTC(2027, 1, 13, 23);
+      const valentineEnd = Date.UTC(2027, 1, 14, 23);
       let timer;
+      function placeMinistryFilter(now) {
+        const filter = document.querySelector('.noel2026-filter-bar');
+        const fields = document.getElementById('filter-fields');
+        if (now >= filterMoveDate && filter && fields && filter.parentElement !== fields) fields.append(filter);
+      }
       function refreshSeason() {
         clearTimeout(timer);
         const now = Date.now();
         const theme = now >= christmasStart && now < christmasEnd ? 'christmas'
-          : now >= christmasEnd && now < newYearEnd ? 'new-year' : '';
+          : now >= christmasEnd && now < newYearEnd ? 'new-year'
+          : now >= valentineStart && now < valentineEnd ? 'valentine' : '';
         if (theme) document.documentElement.dataset.librarySeason = theme;
         else delete document.documentElement.dataset.librarySeason;
-        const next = [christmasStart, christmasEnd, newYearEnd].find(date => date > now);
+        placeMinistryFilter(now);
+        const next = [christmasStart, christmasEnd, filterMoveDate, newYearEnd, valentineStart, valentineEnd].find(date => date > now);
         if (next) timer = setTimeout(refreshSeason, Math.min(next - now, 2147483647));
       }
       refreshSeason();
+      document.addEventListener('DOMContentLoaded', refreshSeason, { once: true });
       document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshSeason(); });
       window.addEventListener('pageshow', refreshSeason);
     })();
   </script>
   <style>
-    .library-season-garland, .brand .library-season-greeting { display: none; }
+    .library-season-garland, .brand .library-season-greeting, .brand .library-season-valentine { display: none; }
     html[data-library-season="christmas"] .library-season-garland { display: block; position: relative; height: 22px; overflow: hidden; pointer-events: none; }
     .library-season-garland > svg { display: block; width: 100%; height: 22px; }
     .library-season-halo { opacity: 0; animation: library-season-glow 2.1s var(--halo-delay) ease-in-out 2 both; }
     @keyframes library-season-glow { 0%, 59%, 100% { opacity: 0; } 20%, 31% { opacity: .72; } }
     .library-season-snow { display: none; }
-    html[data-library-season="christmas"] .library-season-snow { display: block; position: absolute; inset: 0 0 auto; height: 118px; z-index: 2; overflow: hidden; pointer-events: none; }
+    html[data-library-season] .library-season-snow { display: block; position: absolute; inset: 0 0 auto; height: 118px; z-index: 2; overflow: hidden; pointer-events: none; }
     .library-season-flake { position: absolute; left: var(--x); top: -12px; color: #b6d5e0; font: normal var(--size)/1 system-ui, sans-serif; text-shadow: 0 0 1px #fff; animation: library-season-drift var(--speed) var(--delay) linear 1 both; }
+    .library-season-flake::before { content: "❄"; }
+    html[data-library-season="new-year"] .library-season-flake { color: #b38326; }
+    html[data-library-season="new-year"] .library-season-flake::before { content: "✦"; }
+    html[data-library-season="valentine"] .library-season-flake { color: #b55371; }
+    html[data-library-season="valentine"] .library-season-flake::before { content: "♥"; }
     @keyframes library-season-drift { 0% { opacity: 0; transform: translate(0,0); } 22% { opacity: .8; } 74% { opacity: .73; } 100% { opacity: 0; transform: translate(var(--drift),104px); } }
-    html[data-library-season="new-year"] .brand .library-season-greeting { display: flex; align-items: center; gap: .32rem; margin-top: .25rem; color: #17668a; font-size: .79rem; font-weight: 600; line-height: 1.25; white-space: nowrap; }
+    html[data-library-season="new-year"] .brand .library-season-greeting, html[data-library-season="valentine"] .brand .library-season-valentine { display: flex; align-items: center; gap: .32rem; margin-top: .25rem; color: #17668a; font-size: .79rem; font-weight: 600; line-height: 1.25; white-space: nowrap; }
+    html[data-library-season="valentine"] .brand .library-season-valentine { color: #913653; }
     .brand .library-season-star { color: #906219; font-size: .8em; }
     @media (prefers-reduced-motion: reduce) { .library-season-flake, .library-season-halo { display: none; animation: none; } }
-    @media print { html[data-library-season] .library-season-garland, html[data-library-season] .library-season-snow, html[data-library-season] .brand .library-season-greeting { display: none; } }
+    @media print { html[data-library-season] .library-season-garland, html[data-library-season] .library-season-snow, html[data-library-season] .brand .library-season-greeting, html[data-library-season] .brand .library-season-valentine { display: none; } }
   </style>
 <link rel="stylesheet" href="./noel2026.css?v=2">
 <style>
@@ -109,17 +126,17 @@
       </svg>
     </div>
     <div class="library-season-snow" aria-hidden="true">
-      <i class="library-season-flake" style="--x:8%;--size:9px;--speed:3.6s;--delay:0s;--drift:10px">❄</i>
-      <i class="library-season-flake" style="--x:23%;--size:12px;--speed:3.9s;--delay:.25s;--drift:-12px">❄</i>
-      <i class="library-season-flake" style="--x:42%;--size:8px;--speed:3.7s;--delay:.48s;--drift:8px">❄</i>
-      <i class="library-season-flake" style="--x:59%;--size:11px;--speed:4s;--delay:.08s;--drift:-9px">❄</i>
-      <i class="library-season-flake" style="--x:75%;--size:8px;--speed:3.7s;--delay:.4s;--drift:11px">❄</i>
-      <i class="library-season-flake" style="--x:92%;--size:12px;--speed:3.8s;--delay:.3s;--drift:-13px">❄</i>
+      <i class="library-season-flake" style="--x:8%;--size:9px;--speed:3.6s;--delay:0s;--drift:10px"></i>
+      <i class="library-season-flake" style="--x:23%;--size:12px;--speed:3.9s;--delay:.25s;--drift:-12px"></i>
+      <i class="library-season-flake" style="--x:42%;--size:8px;--speed:3.7s;--delay:.48s;--drift:8px"></i>
+      <i class="library-season-flake" style="--x:59%;--size:11px;--speed:4s;--delay:.08s;--drift:-9px"></i>
+      <i class="library-season-flake" style="--x:75%;--size:8px;--speed:3.7s;--delay:.4s;--drift:11px"></i>
+      <i class="library-season-flake" style="--x:92%;--size:12px;--speed:3.8s;--delay:.3s;--drift:-13px"></i>
     </div>
     <div class="header-inner">
       <a class="brand" href="./" aria-label="Bibliothèque des Bréviaires, accueil">
         <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 10c-4-3-10-3-15-1v23c5-2 11-2 15 1 4-3 10-3 15-1V9c-5-2-11-2-15 1Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M20 10v23M10 15c2-.5 4-.4 6 .3M10 20c2-.5 4-.4 6 .3M25 15c2-.7 4-.8 6-.3M25 20c2-.7 4-.8 6-.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-        <span><strong>Bibliothèque</strong><span>des Bréviaires</span><small class="library-season-greeting"><b class="library-season-star" aria-hidden="true">✦</b> Bonne année 2027 ! <b class="library-season-star" aria-hidden="true">✦</b></small></span>
+        <span><strong>Bibliothèque</strong><span>des Bréviaires</span><small class="library-season-greeting"><b class="library-season-star" aria-hidden="true">✦</b> Bonne année 2027 ! <b class="library-season-star" aria-hidden="true">✦</b></small><small class="library-season-valentine">Bonne Saint-Valentin !</small></span>
       </a>
       <nav class="main-nav" aria-label="Navigation principale">
         <button type="button" class="nav-item active" id="catalogue-nav" aria-pressed="true">Le catalogue</button>
