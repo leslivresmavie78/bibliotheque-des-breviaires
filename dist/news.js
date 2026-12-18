@@ -1,5 +1,5 @@
 import { publicationMatches, externalLinkLabel } from './ui-core.js?v=6';
-import { setPermanencesView } from './permanences.js?v=7';
+import { setPermanencesView } from './permanences.js?v=8';
 import { setClubView } from './club.js?v=2';
 
 const CATEGORY_LABELS = { theme: 'Thème', coeur: 'Coup de cœur', auteur: 'Focus auteur', alerte: 'Actualité', actualite: 'Actualité littéraire', nouveautes: 'Nouveautés', vie: 'Vie de la bibliothèque' };
