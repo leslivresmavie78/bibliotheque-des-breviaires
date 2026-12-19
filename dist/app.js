@@ -402,7 +402,20 @@ async function loadCatalogue() {
     const response = await fetch(new URL('./catalogue.csv', import.meta.url), { cache: 'no-cache' });
     if (!response.ok) throw new Error(`Catalogue : ${response.status}`);
     const [publicationData, coverData] = await Promise.all(['./publication-years.json', './book-covers.json'].map(path => fetch(new URL(path, import.meta.url), { cache: 'no-cache' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))));
-    books = prepareBooks(parseCSV(await response.text()), publicationData, coverData); byId = new Map(books.map(book => [book.id, book]));
+    const rows = parseCSV(await response.text());
+    const changes = await fetch(new URL('./catalogue-ajouts.json', import.meta.url), { cache: 'no-cache' })
+      .then(reply => reply.ok ? reply.json() : null).catch(() => null);
+    if (changes && Array.isArray(changes.updates) && Array.isArray(changes.additions)) {
+      const byRowId = new Map(rows.map(row => [row._id, row]));
+      for (const update of changes.updates) {
+        const row = byRowId.get(update._id);
+        if (row && typeof update.series_details === 'string') row.series_details = update.series_details;
+      }
+      for (const row of changes.additions) {
+        if (row._id && row.title && !byRowId.has(row._id)) { rows.push(row); byRowId.set(row._id, row); }
+      }
+    }
+    books = prepareBooks(rows, publicationData, coverData); byId = new Map(books.map(book => [book.id, book]));
     selected = new Set([...selected].filter(id => byId.has(id)));
     const authors = [...new Set(books.flatMap(book => book.authors))].sort(new Intl.Collator('fr', { sensitivity: 'base' }).compare);
     const authorOptions = document.createDocumentFragment(); for (const author of authors) { const option = element('option'); option.value = author; authorOptions.append(option); }
@@ -422,8 +435,9 @@ async function loadCatalogue() {
     state = stateFromURL(); syncControls(); ready = true; render();
     if (location.hash.startsWith('#livre=')) { const id = decodeURIComponent(location.hash.slice(7)); if (byId.has(id)) openBook(id); else notify('Ce livre ne figure plus dans le catalogue.'); }
     fetch(new URL('./catalogue-meta.json', import.meta.url), { cache: 'no-cache' }).then(response => response.ok ? response.json() : null).then(metadata => {
-      if (metadata?.imported_on && /^\d{4}-\d{2}-\d{2}$/.test(metadata.imported_on)) {
-        const [year, month, day] = metadata.imported_on.split('-'); $('catalogue-date').textContent = `Catalogue mis en ligne le ${day}-${month}-${year}.`;
+      const publicationDate = changes?.updated_on || metadata?.imported_on;
+      if (publicationDate && /^\d{4}-\d{2}-\d{2}$/.test(publicationDate)) {
+        const [year, month, day] = publicationDate.split('-'); $('catalogue-date').textContent = `Catalogue mis en ligne le ${day}-${month}-${year}.`;
       }
     }).catch(() => {});
   } catch (error) {
