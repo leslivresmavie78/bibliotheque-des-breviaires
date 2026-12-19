@@ -343,9 +343,11 @@ function openBook(id) {
     section.append(list); body.append(section);
   }
   addTextSection(body, 'Le résumé', book.summary, 'Le résumé de ce livre n’est pas encore renseigné.');
-  const reviewsSection = addTextSection(body, 'Les avis', book.reviews, 'Aucun avis renseigné pour le moment.', true);
+  const sourceSuffix = book.reviewSource ? `\n\nSource : ${book.reviewSource.site}` : '';
+  const reviewText = sourceSuffix && book.reviews.endsWith(sourceSuffix) ? book.reviews.slice(0, -sourceSuffix.length) : book.reviews;
+  const reviewsSection = addTextSection(body, 'Les avis', reviewText, 'Aucun avis renseigné pour le moment.', true);
   if (book.reviewSource) {
-    const credit = element('p', 'detail-source', 'Avis reformulé d’après ');
+    const credit = element('p', 'review-source', 'Source : ');
     credit.append(editorialSourceLink(book.reviewSource, book.reviewSource.site));
     reviewsSection.append(credit);
   }
@@ -432,6 +434,13 @@ async function loadCatalogue() {
         const row = byRowId.get(update._id);
         if (row && typeof update.series_details === 'string') row.series_details = update.series_details;
       }
+      for (const entry of Array.isArray(changes.rating_updates) ? changes.rating_updates : []) {
+        const row = byRowId.get(entry._id);
+        if (!row || row.title !== entry.title || row.author_details !== entry.author_details || row.isbn !== entry.isbn) continue;
+        const current = Number(row.rating?.replace(',', '.'));
+        const incoming = typeof entry.rating === 'string' ? Number(entry.rating) : NaN;
+        if (!(current > 0 && current <= 5) && Number.isFinite(incoming) && incoming > 0 && incoming <= 5) row.rating = entry.rating;
+      }
       for (const row of changes.additions) {
         if (row._id && row.title && !byRowId.has(row._id)) { rows.push(row); byRowId.set(row._id, row); }
       }
@@ -441,7 +450,9 @@ async function loadCatalogue() {
     books = prepareBooks(rows, yearsWithAdditions, coversWithAdditions);
     for (const book of books) {
       const rate = editorialSource(changes?.rating_sources?.[book.id]);
-      if (book.rating && Number.isInteger(rate?.votes) && rate.votes > 0) book.ratingSource = rate;
+      const rawSourceRating = typeof rate?.original === 'string' ? rate.original.match(/^([\d.]+)\/(5|10|20)$/) : null;
+      if (book.rating && rawSourceRating && Math.abs(book.rating - Number(rawSourceRating[1]) * 5 / Number(rawSourceRating[2])) < 0.00001
+          && Number.isInteger(rate.votes) && rate.votes > 0) book.ratingSource = rate;
       const review = editorialSource(changes?.review_sources?.[book.id]);
       if (book.reviews && review) book.reviewSource = review;
     }
