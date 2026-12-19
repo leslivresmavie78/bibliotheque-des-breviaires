@@ -1,4 +1,4 @@
-import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=localisation2';
+import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=catalogue32-clean';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=noel2026-2';
 
 const $ = id => document.getElementById(id);
@@ -415,7 +415,9 @@ async function loadCatalogue() {
         if (row._id && row.title && !byRowId.has(row._id)) { rows.push(row); byRowId.set(row._id, row); }
       }
     }
-    books = prepareBooks(rows, publicationData, coverData); byId = new Map(books.map(book => [book.id, book]));
+    const yearsWithAdditions = { ...publicationData, books: { ...publicationData.books, ...changes?.years } };
+    const coversWithAdditions = { ...coverData, books: { ...coverData.books, ...changes?.covers } };
+    books = prepareBooks(rows, yearsWithAdditions, coversWithAdditions); byId = new Map(books.map(book => [book.id, book]));
     selected = new Set([...selected].filter(id => byId.has(id)));
     const authors = [...new Set(books.flatMap(book => book.authors))].sort(new Intl.Collator('fr', { sensitivity: 'base' }).compare);
     const authorOptions = document.createDocumentFragment(); for (const author of authors) { const option = element('option'); option.value = author; authorOptions.append(option); }
