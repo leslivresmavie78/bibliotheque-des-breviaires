@@ -456,6 +456,20 @@
     }
   },
   "covers": {
+    "3565": {
+      "_id": "3565",
+      "isbn": "9782211344432",
+      "title": "Comment le Père Noël descend par la cheminée",
+      "author_details": "Barnett, Mac",
+      "series_details": "",
+      "width": 315,
+      "height": 399,
+      "src": "book-covers/019b2033d92b232504888bc0e1a8ddf32f614a68d7db2b042f5fc209dade1c41.jpg",
+      "sha256": "019b2033d92b232504888bc0e1a8ddf32f614a68d7db2b042f5fc209dade1c41",
+      "source": "https://www.ecoledesloisirs.fr/livre/comment-pere-noel-descend-par-cheminee",
+      "image_source": "https://www.ecoledesloisirs.fr/sites/default/files/styles/pdp_detail_x2/public/couvertures/9782211344432_C.png.avif?itok=vKugAKEG",
+      "source_type": "publisher"
+    },
     "3573": {
       "_id": "3573",
       "isbn": "9782732456058",
