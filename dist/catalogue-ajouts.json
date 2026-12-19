@@ -470,6 +470,20 @@
       "image_source": "https://www.ecoledesloisirs.fr/sites/default/files/styles/pdp_detail_x2/public/couvertures/9782211344432_C.png.avif?itok=vKugAKEG",
       "source_type": "publisher"
     },
+    "3572": {
+      "_id": "3572",
+      "isbn": "9782265088795",
+      "title": "Vengeance en Prada : Le retour du diable",
+      "author_details": "Weisberger, Lauren|Barbaste, Christine",
+      "series_details": "Le Diable s’habille en Prada (2)",
+      "width": 286,
+      "height": 460,
+      "src": "book-covers/49e2f7f46d7576da7a2edc9150133513bbcd43511be7c143198f6da360123853.jpg",
+      "sha256": "49e2f7f46d7576da7a2edc9150133513bbcd43511be7c143198f6da360123853",
+      "source": "https://www.mollat.com/livres/172663/lauren-weisberger-vengeance-en-prada-le-retour-du-diable",
+      "image_source": "https://media.electre-ng.com/images/image-id/1df7d0ce9af11b7cddbbca47fa331002b3dbf8a6ebbfa3e7478fa5cdff213f61.jpg",
+      "source_type": "bookseller"
+    },
     "3573": {
       "_id": "3573",
       "isbn": "9782732456058",
@@ -539,6 +553,34 @@
       "source": "https://www.mollat.com/livres/3233238/antonio-carmona-on-ne-dit-pas-sayonara",
       "image_source": "https://media.electre-ng.com/images/image-id/ae2a258e1b1acbfb993b32a6147ac3f14c1f933d682d9bce6d8555430bf030cd.webp",
       "source_type": "bookseller"
+    },
+    "3582": {
+      "_id": "3582",
+      "isbn": "9782954317922",
+      "title": "Les Animals : La vie sauvage des animals",
+      "author_details": "Baron, Christoff",
+      "series_details": "Les Animals (1)",
+      "width": 315,
+      "height": 445,
+      "src": "book-covers/d8c814f8288e41cba0b39991f2a251cbe716c0ad63f4638ffd04e2591c8867c8.jpg",
+      "sha256": "d8c814f8288e41cba0b39991f2a251cbe716c0ad63f4638ffd04e2591c8867c8",
+      "source": "https://www.bdzoom.com/139053/interviews/%C2%AB-les-animals-%C2%BB-tel-quen-francais-interview-christoff-baron/",
+      "image_source": "https://www.bdzoom.com/wp-content/uploads/2019/02/Couverture-La-Vie-sauvage-des-animals-555x784.jpg",
+      "source_type": "reader"
+    },
+    "3583": {
+      "_id": "3583",
+      "isbn": "9782075133418",
+      "title": "Plus drôle que toi !",
+      "author_details": "Elliott, Rebecca|Fiore, Faustina",
+      "series_details": "",
+      "width": 315,
+      "height": 457,
+      "src": "book-covers/fe7f3c4e146c7e88467a2ef02f509c1d7158a0ad1a091d8195bf449d22af21d4.jpg",
+      "sha256": "fe7f3c4e146c7e88467a2ef02f509c1d7158a0ad1a091d8195bf449d22af21d4",
+      "source": "https://www.gallimard-jeunesse.fr/9782075133418/plus-drole-que-toi.html",
+      "image_source": "https://media.groupe.gallimard.fr/couvHD/J02253.jpg",
+      "source_type": "publisher"
     }
   }
 }
