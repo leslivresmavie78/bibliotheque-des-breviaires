@@ -91,13 +91,24 @@ function updateSelectionCounter() {
   return count;
 }
 
+function editorialSource(entry) {
+  if (typeof entry?.site !== 'string' || typeof entry?.url !== 'string') return null;
+  try { return new URL(entry.url).protocol === 'https:' ? entry : null; } catch { return null; }
+}
+
+function editorialSourceLink(source, label) {
+  const link = element('a', '', label); link.href = source.url;
+  link.target = '_blank'; link.rel = 'noopener noreferrer'; return link;
+}
+
 function ratingElement(book, detail = false) {
   if (book.rating === null) return element('span', 'no-rating', 'Pas encore de note');
   const el = element('span', 'rating-value');
-  el.setAttribute('aria-label', `Note du catalogue : ${ratingFormat.format(book.rating)} sur 5`);
+  const ratingLabel = book.ratingSource ? `Note des lecteurs (${book.ratingSource.site})` : 'Note du catalogue';
+  el.setAttribute('aria-label', `${ratingLabel} : ${ratingFormat.format(book.rating)} sur 5`);
   const star = element('span', 'rating-star', '★'); star.setAttribute('aria-hidden', 'true');
   el.append(star, document.createTextNode(`${ratingFormat.format(book.rating)} / 5`));
-  if (detail) el.title = 'Note renseignée dans le catalogue de la bibliothèque';
+  if (detail || book.ratingSource) el.title = ratingLabel;
   return el;
 }
 
@@ -277,6 +288,7 @@ function addTextSection(target, heading, value, missing, review = false) {
   if (!value) section.append(element('p', 'missing', missing));
   else for (const paragraph of value.split(/\n\s*\n/).filter(x => x.trim())) section.append(element('p', review ? 'review-paragraph' : '', paragraph.trim()));
   target.append(section);
+  return section;
 }
 
 function openBook(id) {
@@ -300,7 +312,11 @@ function openBook(id) {
   }
   if (book.awards.length) information.append(awardBadge());
   const meta = element('div', 'detail-meta'); meta.append(ratingElement(book, true));
-  if (book.rating) meta.append(element('span', '', 'Note du catalogue'));
+  if (book.ratingSource) {
+    const { site, votes, scope } = book.ratingSource;
+    const label = `Lecteurs ${site} · ${votes.toLocaleString('fr-FR')} notes${scope ? ` (${scope})` : ''}`;
+    meta.append(editorialSourceLink(book.ratingSource, label));
+  } else if (book.rating) meta.append(element('span', '', 'Note du catalogue'));
   information.append(meta);
   if (book.cover) {
     const coverRow = element('div', 'detail-book-info has-cover'); coverRow.append(information);
@@ -327,8 +343,13 @@ function openBook(id) {
     section.append(list); body.append(section);
   }
   addTextSection(body, 'Le résumé', book.summary, 'Le résumé de ce livre n’est pas encore renseigné.');
-  addTextSection(body, 'Les avis', book.reviews, 'Aucun avis renseigné pour le moment.', true);
-  body.append(element('p', 'detail-source', 'Résumé, note et avis repris du catalogue de la Bibliothèque des Bréviaires. Pour connaître la disponibilité du livre, renseignez-vous à la bibliothèque.'));
+  const reviewsSection = addTextSection(body, 'Les avis', book.reviews, 'Aucun avis renseigné pour le moment.', true);
+  if (book.reviewSource) {
+    const credit = element('p', 'detail-source', 'Avis reformulé d’après ');
+    credit.append(editorialSourceLink(book.reviewSource, book.reviewSource.site));
+    reviewsSection.append(credit);
+  }
+  body.append(element('p', 'detail-source', 'Pour connaître la disponibilité du livre, renseignez-vous à la bibliothèque.'));
   $('detail-content').replaceChildren(header, body); updateDetailSelection();
   const url = new URL(location.href); url.hash = `livre=${encodeURIComponent(id)}`; history.replaceState(null, '', url);
   document.body.classList.add('dialog-open');
@@ -417,7 +438,14 @@ async function loadCatalogue() {
     }
     const yearsWithAdditions = { ...publicationData, books: { ...publicationData.books, ...changes?.years } };
     const coversWithAdditions = { ...coverData, books: { ...coverData.books, ...changes?.covers } };
-    books = prepareBooks(rows, yearsWithAdditions, coversWithAdditions); byId = new Map(books.map(book => [book.id, book]));
+    books = prepareBooks(rows, yearsWithAdditions, coversWithAdditions);
+    for (const book of books) {
+      const rate = editorialSource(changes?.rating_sources?.[book.id]);
+      if (book.rating && Number.isInteger(rate?.votes) && rate.votes > 0) book.ratingSource = rate;
+      const review = editorialSource(changes?.review_sources?.[book.id]);
+      if (book.reviews && review) book.reviewSource = review;
+    }
+    byId = new Map(books.map(book => [book.id, book]));
     selected = new Set([...selected].filter(id => byId.has(id)));
     const authors = [...new Set(books.flatMap(book => book.authors))].sort(new Intl.Collator('fr', { sensitivity: 'base' }).compare);
     const authorOptions = document.createDocumentFragment(); for (const author of authors) { const option = element('option'); option.value = author; authorOptions.append(option); }
