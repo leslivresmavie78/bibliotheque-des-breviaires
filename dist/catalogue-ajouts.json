@@ -512,6 +512,18 @@
       "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/03/4c/d4/13913091/1540-1/tsp20250531083344/SchizophreniA.jpg",
       "source_type": "bookseller"
     },
+    "3567": {
+      "_id": "3567",
+      "isbn": "9782959325731",
+      "title": "Objectif Contes : Il était une fois… Mantes-la-Jolie",
+      "author_details": "Régien, Éléonore|Raoul, Yannick",
+      "series_details": "",
+      "width": 360,
+      "height": 570,
+      "src": "book-covers/bd9f4b092d7901c713fcb749e41ebefa5d7d447b0ce8af5a7afb6eb59d0f09c5.jpg",
+      "sha256": "bd9f4b092d7901c713fcb749e41ebefa5d7d447b0ce8af5a7afb6eb59d0f09c5",
+      "source_type": "library-photo"
+    },
     "3568": {
       "_id": "3568",
       "isbn": "9782280364355",
