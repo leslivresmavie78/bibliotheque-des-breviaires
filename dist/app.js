@@ -343,14 +343,19 @@ function openBook(id) {
     section.append(list); body.append(section);
   }
   addTextSection(body, 'Le résumé', book.summary, 'Le résumé de ce livre n’est pas encore renseigné.');
-  const sourceSuffix = book.reviewSource ? `\n\nSource : ${book.reviewSource.site}` : '';
-  const reviewText = sourceSuffix && book.reviews.endsWith(sourceSuffix) ? book.reviews.slice(0, -sourceSuffix.length) : book.reviews;
-  const reviewsSection = addTextSection(body, 'Les avis', reviewText, 'Aucun avis renseigné pour le moment.', true);
   if (book.reviewSource) {
-    const credit = element('p', 'review-source', 'Source : ');
-    credit.append(editorialSourceLink(book.reviewSource, book.reviewSource.site));
-    reviewsSection.append(credit);
-  }
+    const source = book.reviewSource;
+    const prefix = `${source.kind} · ${source.site}\n`;
+    const reviewText = book.reviews.startsWith(prefix) ? book.reviews.slice(prefix.length) : book.reviews;
+    const section = element('section', 'detail-section');
+    section.append(element('h3', '', 'Les avis'));
+    const card = element('div', 'review-paragraph');
+    const credit = element('strong', '', `${source.kind} · `);
+    credit.append(editorialSourceLink(source, source.site));
+    card.append(credit, element('br'), document.createTextNode(reviewText));
+    section.append(card);
+    body.append(section);
+  } else addTextSection(body, 'Les avis', book.reviews, 'Aucun avis renseigné pour le moment.', true);
   body.append(element('p', 'detail-source', 'Pour connaître la disponibilité du livre, renseignez-vous à la bibliothèque.'));
   $('detail-content').replaceChildren(header, body); updateDetailSelection();
   const url = new URL(location.href); url.hash = `livre=${encodeURIComponent(id)}`; history.replaceState(null, '', url);
