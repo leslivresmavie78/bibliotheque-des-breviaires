@@ -522,7 +522,9 @@
       "height": 570,
       "src": "book-covers/bd9f4b092d7901c713fcb749e41ebefa5d7d447b0ce8af5a7afb6eb59d0f09c5.jpg",
       "sha256": "bd9f4b092d7901c713fcb749e41ebefa5d7d447b0ce8af5a7afb6eb59d0f09c5",
-      "source_type": "library-photo"
+      "source_type": "reader",
+      "source": "https://www.foyles.co.uk/book/objectif-contes/l-onore-r-gien/9782959325731",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/bd9f4b092d7901c713fcb749e41ebefa5d7d447b0ce8af5a7afb6eb59d0f09c5.jpg"
     },
     "3568": {
       "_id": "3568",
