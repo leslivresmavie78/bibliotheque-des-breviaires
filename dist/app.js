@@ -1,7 +1,43 @@
+import { createAnalytics } from './analytics-core.js?v=audience-1';
 import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=catalogue32-clean';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=noel2026-2';
 
 const $ = id => document.getElementById(id);
+let preferenceStorage;
+try { preferenceStorage = window.localStorage; } catch {}
+const analytics = createAnalytics({
+  endpoint: $('analytics-config')?.content,
+  storage: preferenceStorage,
+  request: window.fetch?.bind(window),
+  navigator: window.navigator
+});
+function setUpAnalytics() {
+  const panel = $('analytics-choice'), footer = $('analytics-settings'), status = $('analytics-status');
+  if (!analytics.enabled || !panel || !footer || !status) return;
+  const refresh = () => {
+    const choice = analytics.pref();
+    panel.hidden = Boolean(choice);
+    status.textContent = choice === 'yes' ? 'Statistiques autorisées sur cet appareil.'
+      : choice === 'no' ? 'Statistiques refusées sur cet appareil.' : 'Statistiques désactivées tant que vous n’avez pas accepté.';
+  };
+  footer.hidden = false;
+  for (const root of [panel, footer]) {
+    for (const button of root.querySelectorAll('button[data-analytics-choice]')) {
+      button.addEventListener('click', event => {
+        if (!event.isTrusted) return;
+        analytics.choose(button.dataset.analyticsChoice);
+        refresh();
+      });
+    }
+  }
+  window.addEventListener('storage', refresh);
+  for (const [id, label] of [['catalogue-nav','catalogue'],['publications-nav','actualites'],['club-nav','club'],['permanences-nav','permanences'],['selection-nav','liste']]) {
+    $(id)?.addEventListener('click', event => { if (event.isTrusted) analytics.nav(label); });
+  }
+  refresh();
+  analytics.page();
+}
+
 const PAGE_SIZE = 24;
 const STORAGE_KEY = 'breviaires-selection-v1';
 const numberFormat = new Intl.NumberFormat('fr-FR');
@@ -173,9 +209,9 @@ function makeCard(book) {
   const bottom = element('div', 'card-bottom');
   const open = element('button', 'primary-button card-open', 'Voir le livre'); open.type = 'button';
   open.setAttribute('aria-label', `Voir le livre : ${book.title}`);
-  open.addEventListener('click', event => { event.stopPropagation(); openBook(book.id); });
+  open.addEventListener('click', event => { event.stopPropagation(); if (event.isTrusted) analytics.book(book); openBook(book.id); });
   bottom.append(open, bookmarkButton(book)); article.append(bottom);
-  article.addEventListener('click', event => { if (!event.target.closest('button, a, input')) openBook(book.id); });
+  article.addEventListener('click', event => { if (!event.target.closest('button, a, input')) { if (event.isTrusted) analytics.book(book); openBook(book.id); } });
   return article;
 }
 
@@ -493,7 +529,7 @@ async function loadCatalogue() {
   } finally { loading = false; }
 }
 
-$('search-form').addEventListener('submit', event => { event.preventDefault(); refreshFromInputs(true); });
+$('search-form').addEventListener('submit', event => { event.preventDefault(); if (event.isTrusted && ready) analytics.search($('search').value, books); refreshFromInputs(true); });
 for (const id of ['search', 'author']) $(id).addEventListener('input', () => { clearTimeout(debounce); debounce = setTimeout(() => refreshFromInputs(id === 'search'), 220); });
 for (const id of ['genre', 'age', 'rating', 'award', 'year', 'with-reviews', 'sort', 'noel2026-filter']) $(id).addEventListener('change', refreshFromInputs);
 $('reset-filters').addEventListener('click', () => { const selection = state.selection; state = { ...defaults(), selection, sort: selection ? 'title' : 'recent' }; searchNotice = ''; page = 1; syncControls(); render(); });
@@ -527,3 +563,4 @@ window.addEventListener('storage', event => { if (event.key === STORAGE_KEY) { s
 window.addEventListener('popstate', () => { clearTimeout(debounce); state = stateFromURL(); searchNotice = ''; page = 1; syncControls(); render(); });
 window.addEventListener('hashchange', () => { if (location.hash.startsWith('#livre=')) { const book = byId.get(decodeURIComponent(location.hash.slice(7))); if (book) openBook(book.id); } else if ($('book-dialog').open) $('book-dialog').close(); });
 loadCatalogue();
+setUpAnalytics();

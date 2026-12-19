@@ -12,7 +12,8 @@
   <link rel="stylesheet" href="./simple.css?v=8">
   <link rel="stylesheet" href="./news.css?v=5">
   <link rel="stylesheet" href="./ergonomie.css?v=7">
-  <script type="module" src="./app.js?v=sources-presse-20261219"></script>
+  <meta id="analytics-config" content="https://biblio-breviaires.goatcounter.com/count">
+  <script type="module" src="./app.js?v=audience-20261219"></script>
   <link rel="stylesheet" href="./permanences.css?v=9">
   <script type="module" src="./news.js?v=permanences9"></script>
   <script>
@@ -101,6 +102,17 @@
   #catalogue-view .results-toolbar h2 { margin: 0; }
   #catalogue-view .results-toolbar p { font-size: 15px; }
 }
+</style>
+<style>
+#analytics-choice[hidden], #analytics-settings[hidden] { display: none; }
+#analytics-choice { position: fixed; z-index: 20; bottom: max(10px, env(safe-area-inset-bottom)); inset-inline: max(12px, env(safe-area-inset-left)); margin-inline: auto; max-width: 680px; box-sizing: border-box; padding: 14px 16px; background: #fff; color: #233740; border: 1px solid #76939d; border-radius: 12px; box-shadow: 0 4px 18px #20374025; }
+#analytics-choice p { margin: 4px 0 8px; line-height: 1.4; }
+.analytics-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.analytics-actions button { min-height: 44px; padding: 6px 12px; }
+#analytics-settings { margin: 0 auto 24px; padding: 0 16px; max-width: 760px; color: #233740; box-sizing: border-box; }
+#analytics-settings summary { cursor: pointer; text-decoration: underline; width: fit-content; }
+#analytics-settings p { margin: 8px 0; line-height: 1.45; }
+@media print { #analytics-choice, #analytics-settings { display: none !important; } }
 </style>
 </head>
 <body>
@@ -274,6 +286,19 @@
   </main>
 
   <footer class="site-footer"><div><strong>Bibliothèque des Bréviaires</strong><span>ASLB · Le plaisir de lire, tout près de chez vous.</span><div class="footer-brand-marks"><img src="./logo-aslb.webp" width="36" height="36" alt="Logo de l’ASLB"><img src="./logo-bibliotheque.webp" width="40" height="40" alt="Logo de la bibliothèque des Bréviaires"></div></div><p><a id="footer-permanences" href="#permanences">Horaires et permanences</a><br><a href="mailto:bibliotheque.breviaires@gmail.com" aria-label="Écrire à la bibliothèque">Nous écrire</a><br><span id="footer-adhesion">Emprunt gratuit si vous êtes adhérent à l’ASLB.</span><br><a href="https://aslb.jimdofree.com/sections-pr%C3%A9-inscriptions/">S’inscrire à l’ASLB</a><br><span id="footer-dons">Nous acceptons les dons de livres récents et en très bon état, à déposer pendant nos permanences.</span><br><span id="catalogue-date">Les livres sont à retrouver lors de votre visite.</span></p></footer>
+  <details id="analytics-settings" hidden>
+    <summary>Confidentialité et statistiques</summary>
+    <p>L’ASLB utilise GoatCounter uniquement avec votre accord pour compter les ouvertures de l’appli, les clics sur ses rubriques et les fiches de livres, et les recherches qui correspondent exactement à un titre ou à un ISBN du catalogue. Le texte saisi et les listes personnelles ne sont pas envoyés.</p>
+    <p>Pas de cookie de suivi ni de profil visiteur. Pour recevoir le comptage, GoatCounter traite brièvement certaines données techniques, comme l’adresse IP. Le tableau de bord est privé et les statistiques sont conservées jusqu’à 365 jours. <a href="https://www.goatcounter.com/help/privacy" rel="noreferrer">Confidentialité chez GoatCounter</a>.</p>
+    <p>Votre choix reste sur cet appareil pendant six mois. Vous pouvez le modifier ici à tout moment. <a href="mailto:bibliotheque.breviaires@gmail.com">Contacter la bibliothèque</a>.</p>
+    <div class="analytics-actions"><button type="button" class="secondary-button" data-analytics-choice="no">Refuser</button><button type="button" class="secondary-button" data-analytics-choice="yes">Accepter</button></div>
+    <p id="analytics-status" role="status"></p>
+  </details>
+  <aside id="analytics-choice" role="region" aria-labelledby="analytics-choice-title" hidden>
+    <strong id="analytics-choice-title">Des statistiques, seulement si vous le souhaitez</strong>
+    <p>Pour améliorer le catalogue, la bibliothèque peut compter les visites, les clics et les recherches de livres reconnues, sans profil visiteur. Vous pouvez refuser sans rien perdre et changer d’avis en bas de page.</p>
+    <div class="analytics-actions"><button type="button" class="secondary-button" data-analytics-choice="no">Refuser</button><button type="button" class="secondary-button" data-analytics-choice="yes">Accepter</button></div>
+  </aside>
 
   <dialog id="book-dialog" aria-labelledby="detail-title"><button type="button" class="dialog-close" id="close-dialog" aria-label="Fermer la fiche"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Fermer</span></button><div id="detail-content"></div></dialog>
   <dialog id="news-dialog" class="news-dialog" aria-labelledby="news-detail-title"><button type="button" class="dialog-close" id="close-news" aria-label="Fermer la communication"><span>Fermer</span></button><div id="news-content"></div></dialog>
