@@ -188,6 +188,7 @@ function makeCard(book) {
   const body = element('div', 'book-card-body');
   const information = book.cover ? element('div', 'book-info-text') : body;
   information.append(element('p', 'book-author', book.authors.join(' · ')));
+  if (book.availability) { const status = element('p', 'book-publication'); status.append(element('strong', '', book.availability)); information.append(status); }
   if (book.publicationLabel) information.append(element('p', 'book-publication', `${book.publicationYear === null ? 'Datation de l’œuvre' : 'Première parution connue'} : ${book.publicationLabel}`));
   if (book.cover) {
     const coverRow = element('div', 'book-card-info has-cover'); coverRow.append(information);
@@ -340,6 +341,7 @@ function openBook(id) {
   const title = element('h2', '', book.title); title.id = 'detail-title'; header.append(title);
   const information = book.cover ? element('div', 'book-info-text') : header;
   information.append(element('p', 'detail-authors', book.authors.join(' · ')));
+  if (book.availability) { const status = element('p', 'detail-age-note'); status.append(element('strong', '', book.availability)); information.append(status); }
   if (book.publicationLabel) {
     const publication = element('p', 'detail-publication', book.publicationYear === null ? 'Datation de l’œuvre : ' : 'Première parution connue : ');
     const year = element('a', '', book.publicationLabel); year.href = book.publicationSource;
@@ -392,7 +394,7 @@ function openBook(id) {
     section.append(card);
     body.append(section);
   } else addTextSection(body, 'Les avis', book.reviews, 'Aucun avis renseigné pour le moment.', true);
-  body.append(element('p', 'detail-source', 'Pour connaître la disponibilité du livre, renseignez-vous à la bibliothèque.'));
+  if (!book.availability) body.append(element('p', 'detail-source', 'Pour connaître la disponibilité du livre, renseignez-vous à la bibliothèque.'));
   $('detail-content').replaceChildren(header, body); updateDetailSelection();
   const url = new URL(location.href); url.hash = `livre=${encodeURIComponent(id)}`; history.replaceState(null, '', url);
   document.body.classList.add('dialog-open');
@@ -482,8 +484,13 @@ async function loadCatalogue() {
         const incoming = typeof entry.rating === 'string' ? Number(entry.rating) : NaN;
         if (!(current > 0 && current <= 5) && Number.isFinite(incoming) && incoming > 0 && incoming <= 5) row.rating = entry.rating;
       }
+      const followingISBN = new Set(rows.map(row => row.isbn).filter(Boolean));
       for (const row of changes.additions) {
-        if (row._id && row.title && !byRowId.has(row._id)) { rows.push(row); byRowId.set(row._id, row); }
+        if (!row._id || !row.title || byRowId.has(row._id)) continue;
+        // Website-only placeholders are superseded by a future catalogued copy.
+        if (row._id === `public-${row.isbn}` && followingISBN.has(row.isbn)) continue;
+        rows.push(row); byRowId.set(row._id, row);
+        if (row.isbn) followingISBN.add(row.isbn);
       }
     }
     const yearsWithAdditions = { ...publicationData, books: { ...publicationData.books, ...changes?.years } };
@@ -498,6 +505,16 @@ async function loadCatalogue() {
       if (book.reviews && review) book.reviewSource = review;
     }
     byId = new Map(books.map(book => [book.id, book]));
+    for (const [isbn, notice] of Object.entries(changes?.availability ?? {})) {
+      if (!/^97[89]\d{10}$/.test(isbn) || notice?.id !== `public-${isbn}` || !/^\d{4}-\d{2}-\d{2}$/.test(notice?.date)) continue;
+      const date = new Date(notice.date + 'T12:00:00Z');
+      if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== notice.date) continue;
+      const copies = books.filter(book => book.isbn === isbn);
+      if (!copies.length) continue;
+      const label = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'Europe/Paris' }).format(date);
+      for (const book of copies) book.availability = `Disponible à partir du ${label} à la Bibliothèque des Bréviaires`;
+      if (!byId.has(notice.id)) byId.set(notice.id, copies[0]);
+    }
     selected = new Set([...selected].filter(id => byId.has(id)));
     const authors = [...new Set(books.flatMap(book => book.authors))].sort(new Intl.Collator('fr', { sensitivity: 'base' }).compare);
     const authorOptions = document.createDocumentFragment(); for (const author of authors) { const option = element('option'); option.value = author; authorOptions.append(option); }

@@ -294,6 +294,20 @@
       "genre": "Roman ado | À partir de 12 ans | Humour • Stand-up • Confiance en soi",
       "date_added": "2026-12-19 12:14:15",
       "literary_awards": ""
+    },
+    {
+      "_id": "public-9782080476418",
+      "title": "Nous qui avons connu Solange",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782080476418",
+      "rating": "",
+      "series_details": "",
+      "pages": "432",
+      "description": "Dans les années 1920, Célestine espère que ses études lui permettront de quitter la ferme familiale. Solange, elle, est enfermée dans une école de préservation pour jeunes filles. Un secret relie leurs destins et laisse des traces sur quatre générations de femmes.",
+      "notes": "",
+      "genre": "Roman historique | À partir de 15 ans (conseil de lecture) | Secrets de famille • Destins de femmes • Transmission",
+      "date_added": "2026-12-20 21:00:00",
+      "literary_awards": "Prix Maison de la Presse 2026"
     }
   ],
   "updates": [
@@ -453,6 +467,13 @@
       "author_details": "Elliott, Rebecca|Fiore, Faustina",
       "year": 2020,
       "source": "https://www.penguin.co.uk/books/312070/pretty-funny-by-elliott-rebecca/9780241374627"
+    },
+    "public-9782080476418": {
+      "isbn": "9782080476418",
+      "title": "Nous qui avons connu Solange",
+      "author_details": "Vareille, Marie",
+      "year": 2026,
+      "source": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001293893&titre_livre=Nous_qui_avons_connu_Solange"
     }
   },
   "covers": {
@@ -749,6 +770,20 @@
       "source": "https://www.gallimard-jeunesse.fr/9782075133418/plus-drole-que-toi.html",
       "image_source": "https://media.groupe.gallimard.fr/couvHD/J02253.jpg",
       "source_type": "publisher"
+    },
+    "public-9782080476418": {
+      "_id": "public-9782080476418",
+      "isbn": "9782080476418",
+      "title": "Nous qui avons connu Solange",
+      "author_details": "Vareille, Marie",
+      "series_details": "",
+      "width": 303,
+      "height": 460,
+      "src": "book-covers/9077a571368f0a5cab5f34fa91a178699dcf5b3c375ac3899f34be80d027be37.jpg",
+      "sha256": "9077a571368f0a5cab5f34fa91a178699dcf5b3c375ac3899f34be80d027be37",
+      "source": "https://www.cultura.com/p-nous-qui-avons-connu-solange-marie-vareille-9782080476418.html",
+      "image_source": "https://cdn.cultura.com/cdn-cgi/image/width%3D830/media/pim/12856928_image_type_product_shot_FOUR_non_TRANSCODE_1_FR",
+      "source_type": "bookseller"
     }
   },
   "rating_sources": {
@@ -1058,5 +1093,11 @@
       "isbn": "9782846346528",
       "rating": "3.85"
     }
-  ]
+  ],
+  "availability": {
+    "9782080476418": {
+      "id": "public-9782080476418",
+      "date": "2027-01-14"
+    }
+  }
 }
