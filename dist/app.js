@@ -430,14 +430,16 @@ function openBook(id) {
   if (book.recommendations?.length) {
     const section = element('section', 'detail-section');
     section.append(element('h3', '', 'Conseils de lecture'));
-    for (const { source, quote, profile } of book.recommendations) {
+    for (const { source, quote } of book.recommendations) {
       const card = element('div', 'review-paragraph');
-      const credit = element('strong', '', `${source.kind} · `);
-      credit.append(editorialSourceLink(source, source.site));
+      const credit = element('strong', '', `${source.kind} · ${source.site}`);
       card.append(credit, element('br'), document.createTextNode(quote));
-      if (source.kind === 'Avis vidéo') card.append(element('br'), editorialSourceLink(source, 'Voir son avis en vidéo'));
-      else if (source.kind === 'Conseil Instagram') card.append(element('br'), editorialSourceLink(source, 'Voir sa sélection sur Instagram'));
-      if (profile) card.append(element('br'), editorialSourceLink(profile, 'Retrouver sur Instagram'));
+      const isVideo = source.kind === 'Avis vidéo' || (source.kind === 'Conseil Instagram' && new URL(source.url).pathname.startsWith('/reel/'));
+      const label = isVideo ? 'Voir son avis en vidéo' : source.kind === 'Conseil Instagram' ? 'Voir sa sélection sur Instagram' : 'Lire son avis';
+      const link = editorialSourceLink(source, label);
+      link.style.color = '#25664b';
+      link.style.fontWeight = '600';
+      card.append(element('br'), link);
       section.append(card);
     }
     body.append(section);

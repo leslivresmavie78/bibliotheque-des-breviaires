@@ -1285,6 +1285,19 @@
         "url": "https://www.kirkusreviews.com/book-reviews/david-aaron/crossing-by-night/",
         "kind": "📰 Revue spécialisée"
       }
+    },
+    {
+      "_id": "3152",
+      "title": "La Dernière Allumette",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782253251033",
+      "previous_notes": "Marie, libraire Fnac : « Un roman aussi captivant que profondément émouvant. »\n\nLisa, libraire Fnac : « Un roman poignant où secrets »\n\nAvis lecteur Fnac : « format poche appréciable »",
+      "notes": "📚 Libraire · Vanessa, librairie Le Chat Botté\n« Pour ma part, il m’a fallu plusieurs minutes pour en digérer la fin et assembler toutes les pièces du puzzle. »",
+      "source": {
+        "site": "Vanessa, librairie Le Chat Botté",
+        "url": "https://www.librairielechatbotte.com/chat/books/la-derniere-allumette/",
+        "kind": "📚 Libraire"
+      }
     }
   ],
   "recommendation_updates": [
