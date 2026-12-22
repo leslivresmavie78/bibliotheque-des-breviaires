@@ -1326,6 +1326,19 @@
         "kind": "Avis vidéo"
       },
       "profile": "https://www.instagram.com/triple_l_de_mag/"
+    },
+    {
+      "_id": "3518",
+      "title": "L’Île de Yule",
+      "author_details": "Gustawsson, Johana",
+      "isbn": "9782253245681",
+      "quote": "« Tu veux une île… mais la seule à ta portée, c’est l’îlot de ta cuisine »",
+      "source": {
+        "site": "Triple L de Mag",
+        "url": "https://www.instagram.com/p/DhPi_yRCNBV/?img_index=7",
+        "kind": "Conseil Instagram"
+      },
+      "profile": "https://www.instagram.com/triple_l_de_mag/"
     }
   ]
 }

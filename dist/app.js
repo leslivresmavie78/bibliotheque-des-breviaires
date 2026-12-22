@@ -436,6 +436,7 @@ function openBook(id) {
       credit.append(editorialSourceLink(source, source.site));
       card.append(credit, element('br'), document.createTextNode(quote));
       if (source.kind === 'Avis vidéo') card.append(element('br'), editorialSourceLink(source, 'Voir son avis en vidéo'));
+      else if (source.kind === 'Conseil Instagram') card.append(element('br'), editorialSourceLink(source, 'Voir sa sélection sur Instagram'));
       if (profile) card.append(element('br'), editorialSourceLink(profile, 'Retrouver sur Instagram'));
       section.append(card);
     }
