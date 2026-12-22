@@ -214,12 +214,9 @@ function editorialSourceLink(source, label) {
 function ratingElement(book, detail = false) {
   if (book.rating === null) return element('span', 'no-rating', book.ratingPending ? 'Note à vérifier' : 'Pas encore de note');
   const el = element('span', 'rating-value');
-  const ratingLabel = book.ratingSource ? `Note des lecteurs (${book.ratingSource.site})` : 'Note du catalogue';
-  el.setAttribute('aria-label', `${ratingLabel} : ${ratingFormat.format(book.rating)} sur 5`);
+  el.setAttribute('aria-label', `Note : ${ratingFormat.format(book.rating)} sur 5`);
   const star = element('span', 'rating-star', '★'); star.setAttribute('aria-hidden', 'true');
   el.append(star, document.createTextNode(`${ratingFormat.format(book.rating)} / 5`));
-  if (detail && book.ratingSource) { const source = editorialSourceLink(book.ratingSource, book.ratingSource.site + ' · ' + numberFormat.format(book.ratingSource.votes) + ' avis'); source.className = 'rating-source'; el.append(document.createTextNode(' · '), source); }
-  if (detail || book.ratingSource) el.title = ratingLabel;
   return el;
 }
 
@@ -425,11 +422,6 @@ function openBook(id) {
   }
   if (book.awards.length) information.append(awardBadge());
   const meta = element('div', 'detail-meta'); meta.append(ratingElement(book, true));
-  if (book.ratingSource) {
-    const { site, votes, scope } = book.ratingSource;
-    const label = `Lecteurs ${site} · ${votes.toLocaleString('fr-FR')} notes${scope ? ` (${scope})` : ''}`;
-    meta.append(editorialSourceLink(book.ratingSource, label));
-  } else if (book.rating) meta.append(element('span', '', 'Note du catalogue'));
   information.append(meta);
   if (book.cover) {
     const coverRow = element('div', 'detail-book-info has-cover'); coverRow.append(information);
