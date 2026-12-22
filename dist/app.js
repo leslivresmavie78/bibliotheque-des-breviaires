@@ -400,6 +400,68 @@ function addTextSection(target, heading, value, missing, review = false) {
   return section;
 }
 
+
+function legacyReviewHeading(value) {
+  const clean = value.trim().replace(/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+/u, '');
+  return /^(?:Avis\b|Presse\b|Critique\b|Chronique\b|Lecteu(?:r|se)s?\b|Libraire\b|Bibliothécaires\b|Conseil libraire\b|Note critique\b|Bibliothèque des Bréviaires\b|Note du catalogue\b|Sélection\b|Revue\b|[\p{L}][\p{L}\p{M} .’'-]{0,80},\s*(?:libraire|écrivain|écrivaine)\b)/iu.test(clean);
+}
+function legacyReviewCards(value) {
+  if (!value) return [];
+  const lines = String(value).replace(/<br\s*\/?>/gi, '\n').replace(/\r\n?/g, '\n').split('\n');
+  const sections = []; let current = [];
+  const flush = () => { if (current.some(s => s.trim())) sections.push(current.join('\n').trim()); current = []; };
+  for (const line of lines) {
+    if (!line.trim()) {
+      if (!(current.length === 1 && legacyReviewHeading(current[0]) && !/[:«“"]/.test(current[0]))) flush();
+      continue;
+    }
+    if (current.length && legacyReviewHeading(line)) flush();
+    current.push(line);
+  }
+  flush();
+  return sections.map(section => {
+    const firstBreak = section.indexOf('\n');
+    const firstLine = firstBreak < 0 ? section : section.slice(0, firstBreak);
+    const rest = firstBreak < 0 ? '' : section.slice(firstBreak + 1).trim();
+    if (legacyReviewHeading(firstLine)) {
+      const colon = firstLine.indexOf(':');
+      const quoteStart = firstLine.search(/[«“"]/);
+      if (colon >= 0 && (quoteStart < 0 || colon < quoteStart) && firstLine.slice(colon + 1).trim()) {
+        return { label: firstLine.slice(0, colon).trim().replace(/\s+·\s*$/, ''), text: [firstLine.slice(colon + 1).trim(), rest].filter(Boolean).join('\n') };
+      }
+      if (rest) return { label: firstLine.replace(/:\s*$/, '').trim(), text: rest };
+      if (quoteStart > 0) return { label: firstLine.slice(0,quoteStart).trim().replace(/:\s*$/, ''), text: firstLine.slice(quoteStart).trim() };
+    }
+    return { label: 'Avis du catalogue · source non vérifiée', text: section };
+  });
+}
+function appendReviewCard(section, { label, source, text, isQuote = false }) {
+  if (!text?.trim()) return;
+  const card = element('div', 'review-paragraph');
+  const credit = element('strong', 'review-credit', source ? (source.kind ? source.kind + ' · ' : '') : label);
+  if (source) credit.append(editorialSourceLink(source, source.site));
+  const content = text.trim();
+  const body = isQuote && !/^[«“"]/.test(content) ? '« ' + content + ' »' : content;
+  card.append(credit, element('br'), document.createTextNode(body));
+  section.append(card);
+}
+function appendBookReviews(body, book) {
+  const section = element('section', 'detail-section');
+  section.append(element('h3', '', 'Les avis'));
+  if (book.reviewCards?.length) {
+    for (const {source, quote} of book.reviewCards) appendReviewCard(section, {source, text: quote, isQuote:true});
+  } else if (book.reviewSource) {
+    const source = book.reviewSource;
+    const prefix = source.kind + ' · ' + source.site + '\n';
+    const raw = book.reviews.startsWith(prefix) ? book.reviews.slice(prefix.length) : book.reviews;
+    appendReviewCard(section, {source, text:raw});
+  } else {
+    for (const card of legacyReviewCards(book.reviews)) appendReviewCard(section, card);
+  }
+  if (section.childElementCount === 1) section.append(element('p', 'missing', 'Aucun avis renseigné pour le moment.'));
+  body.append(section);
+}
+
 function openBook(id) {
   const book = byId.get(id); if (!book) return;
   restoreFocus = document.activeElement; activeBook = book;
@@ -448,30 +510,7 @@ function openBook(id) {
     section.append(list); body.append(section);
   }
   addTextSection(body, 'Le résumé', book.summary, 'Le résumé de ce livre n’est pas encore renseigné.');
-  if (book.reviewCards?.length) {
-    const section = element('section', 'detail-section');
-    section.append(element('h3', '', 'Les avis'));
-    for (const { source, quote } of book.reviewCards) {
-      const card = element('div', 'review-paragraph');
-      const credit = element('strong', '', `${source.kind} · `);
-      credit.append(editorialSourceLink(source, source.site));
-      card.append(credit, element('br'), document.createTextNode(`« ${quote} »`));
-      section.append(card);
-    }
-    body.append(section);
-  } else if (book.reviewSource) {
-    const source = book.reviewSource;
-    const prefix = `${source.kind} · ${source.site}\n`;
-    const reviewText = book.reviews.startsWith(prefix) ? book.reviews.slice(prefix.length) : book.reviews;
-    const section = element('section', 'detail-section');
-    section.append(element('h3', '', 'Les avis'));
-    const card = element('div', 'review-paragraph');
-    const credit = element('strong', '', `${source.kind} · `);
-    credit.append(editorialSourceLink(source, source.site));
-    card.append(credit, element('br'), document.createTextNode(reviewText));
-    section.append(card);
-    body.append(section);
-  } else addTextSection(body, 'Les avis', book.reviews, 'Aucun avis renseigné pour le moment.', true);
+  appendBookReviews(body, book);
   if (book.recommendations?.length) {
     const section = element('section', 'detail-section');
     section.append(element('h3', '', 'Conseils de lecture'));
