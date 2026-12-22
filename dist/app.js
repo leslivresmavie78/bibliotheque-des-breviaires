@@ -487,8 +487,8 @@ function openBook(id) {
       const card = element('div', 'review-paragraph');
       const credit = element('strong', '', `${source.kind} · ${source.site}`);
       card.append(credit, element('br'), document.createTextNode(quote));
-      const isVideo = source.kind === 'Avis vidéo' || (source.kind === 'Conseil Instagram' && new URL(source.url).pathname.startsWith('/reel/'));
-      const label = isVideo ? 'Voir son avis en vidéo' : source.kind === 'Conseil Instagram' ? 'Voir sa sélection sur Instagram' : 'Lire son avis';
+      const isInstagram = /^(?:www\.)?instagram\.com$/i.test(new URL(source.url).hostname);
+      const label = isInstagram ? "Voir la com' sur Instagram" : source.kind === 'Avis vidéo' ? 'Voir son avis en vidéo' : 'Lire son avis';
       const link = editorialSourceLink(source, label);
       link.style.color = '#25664b';
       link.style.fontWeight = '600';
