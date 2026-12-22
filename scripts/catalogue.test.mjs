@@ -587,3 +587,15 @@ test('Les archives se trient par publication, conservent les anciens textes et f
   assert.deepEqual(filterPublications(items, 'auteur', newsNow).map(item => item.id), ['auteur']);
   assert.equal(items[0], old);
 });
+
+import { createAnalytics } from '../dist/analytics-core.js';
+test('compteur anonyme : accord renouvelé, aucun texte brut, refus et GPC respectés',()=>{
+ const endpoint='https://reception-anonyme-biblio.basicmyrtle2.chatgpt.site/collect', requests=[];
+ const storage=new Map([['breviaires-mesure-audience-v1',JSON.stringify({choice:'yes',until:Date.now()+10000})]]);
+ const a=createAnalytics({endpoint,storage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},request:async(u,o)=>{requests.push([u,o]);return {status:204}}});
+ assert.equal(a.pref(),'');a.page();assert.equal(requests.length,0);a.choose('yes');a.page();a.nav('catalogue');a.book({id:'public-9782080476418',title:'Non transmis'});a.search('Un titre',[{id:12,title:'Un titre'}]);a.search('Texte perso',[{id:12,title:'Un titre'}]);
+ assert.deepEqual(requests.map(([u,o])=>JSON.parse(o.body)),[{kind:'visit',item:''},{kind:'nav',item:'catalogue'},{kind:'book',item:'public-9782080476418'},{kind:'search',item:'12'}]);
+ for(const [u,o] of requests){assert.equal(u,endpoint);assert.equal(o.credentials,'omit');assert.equal(o.referrerPolicy,'no-referrer');}
+ a.choose('no');a.book({id:12});assert.equal(requests.length,4);
+ assert.equal(createAnalytics({endpoint,storage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},request:()=>{},navigator:{globalPrivacyControl:true}}).enabled,false);
+});

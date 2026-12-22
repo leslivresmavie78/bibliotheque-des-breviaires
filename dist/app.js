@@ -1,4 +1,4 @@
-import { createAnalytics } from './analytics-core.js?v=audience-1';
+import { createAnalytics } from './analytics-core.js?v=compteur-anonyme-20261222';
 import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=catalogue32-clean';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=noel2026-2';
 
