@@ -2105,6 +2105,156 @@
           "quote": "Ça m’a donné envie de relire pleins de livres ce que j’avais perdu un peu ces derniers temps"
         }
       ]
+    },
+    {
+      "_id": "3414",
+      "title": "La vie rêvée des chaussettes orphelines",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782368125588",
+      "previous_notes": "Avis lecteur Fnac : « L'histoire est prenante »\n\nAvis lecteur Fnac : « J'adore le style de cette auteure »\n\nAvis lecteur Fnac : « et j'adore son style d'écriture. »",
+      "cards": [
+        {
+          "source": {
+            "site": "France Net Infos",
+            "kind": "📰 Chronique de lectrice",
+            "url": "https://www.francenetinfos.com/la-vie-revee-des-chaussettes-orphelines-de-marie-vareille-192009/"
+          },
+          "quote": "Bien au contraire, avec un talent incroyable, Marie Vareille manie un style plein d’humour et de sincérité."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Laurence L.",
+            "url": "https://www.fnac.com/a14283506/Marie-Vareille-La-vie-revee-des-chaussettes-orphelines"
+          },
+          "quote": "Mais quelle merveille!!merci merci madame,ce livre a tout:une histoire palpitante,une héroïne attachante,émouvante,tourmentée et un dénouement totalement insoupçonnable !!!"
+        }
+      ]
+    },
+    {
+      "_id": "3188",
+      "title": "Une belle vie",
+      "author_details": "Grimaldi, Virginie",
+      "isbn": "9782253248385",
+      "previous_notes": "Manon, libraire Fnac : « qui aborde avec justesse des thèmes sensibles. »\n\nLorine, libraire Fnac : « Une lecture pleine de moments émouvants »\n\nAvis lecteur Fnac : « Comme tous ses livres… j adore ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Marie-France B. · Journal de Québec",
+            "url": "https://www.journaldequebec.com/2023/08/13/retrouver-la-belle-vie-au-bord-de-locean"
+          },
+          "quote": "L’histoire émouvante, pleine de vie, qu’elle raconte touchera les cordes sensibles de beaucoup de lecteurs."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Annie H.",
+            "url": "https://www.fnac.com/Une-belle-vie/a17960039/avis"
+          },
+          "quote": "J'ai passé un excellent moment en compagnie de ces 2 sœurs extrêmement vulnérables mais tout aussi courageuses."
+        }
+      ]
+    },
+    {
+      "_id": "3159",
+      "title": "Maia",
+      "author_details": "Riley, Lucinda",
+      "isbn": "9782253262329",
+      "previous_notes": "Melina, libraire Fnac : « Lucinda Riley tisse une intrigue passionnante et addictive. »\n\nLaura, libraire Fnac : « Les personnages sont profondément attachants : »\n\nAvis lecteur Fnac : « j'ai dévoré les pages de ce roman. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Delphine · Librairie Le Chat Botté",
+            "url": "https://www.librairielechatbotte.com/chat/books/les-sept-soeurs-tome-1-maia/"
+          },
+          "quote": "On découvre l’histoire d’un pays, sa culture et aussi une belle histoire d’amour."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Aurélie B.",
+            "url": "https://www.fnac.com/a14341556/Les-Sept-Soeurs-Tome-1-Maia-Les-sept-Soeurs-Tome-1-Lucinda-Riley"
+          },
+          "quote": "J'ai beaucoup aimé suivre l'histoire de Maia, entre secrets de famille, quête d'identité et voyage au cœur du Brésil."
+        }
+      ]
+    },
+    {
+      "_id": "3580",
+      "title": "L'enfant du lac",
+      "author_details": "Morton, Kate|Homassel, Anne-Sylvie",
+      "isbn": "9782385294052",
+      "previous_notes": "📰 Presse · Publishers Weekly\n« The compelling story moves back and forth in time […] » (extrait en anglais)",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Marie-Laure T. · Page des Libraires",
+            "url": "https://www.pagedeslibraires.fr/livre/lenfant-du-lac"
+          },
+          "quote": "Se plonger dans un roman de Kate Morton, c’est comme se glisser sous une couette douillette."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "flora_bouquine",
+            "url": "https://www.fnac.com/L-enfant-du-lac/a21061501/avis"
+          },
+          "quote": "Entre secrets de famille, drame historique, et enquête policière, Kate Morton joue habilement avec les époques pour maintenir un suspense constant."
+        }
+      ]
+    },
+    {
+      "_id": "3474",
+      "title": "Danser au bord de l’abîme",
+      "author_details": "Delacourt, Grégoire",
+      "isbn": "9782709659567",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice salue l’écriture poétique et l’intensité des émotions, mais reste partagée et déstabilisée par les deux dernières parties.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Public",
+            "url": "https://www.public.fr/livre-danser-au-bord-de-l-abime-quand-le-bonheur-ne-suffit-plus"
+          },
+          "quote": "L’auteur se glisse dans la peau d’une femme avec délicatesse, le ton est juste et comme à son habitude, plein de poésie."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Cath S.",
+            "url": "https://www.fnac.com/Danser-au-bord-de-l-abime/a11093343/avis"
+          },
+          "quote": "Un beau Delacourt ! J'avoue avoir été surprise par la fin ce qui est parfait ! Un bel hymme à la vie !"
+        }
+      ]
+    },
+    {
+      "_id": "3538",
+      "title": "Un hiver pour te résister",
+      "author_details": "Moncomble, Morgane",
+      "isbn": "9782755679540",
+      "previous_notes": "Manon, libraire Fnac : « J'adore sa force de caractère et son ambition. »\n\nNoa, libraire Fnac : « Après un premier tome déjà très apprécié »\n\nAvis lecteur Fnac : « Une histoire si délicieuse je recommande tellement. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Mathilde · Fnac Aurillac",
+            "url": "https://www.fr.fnac.be/a18618831/Les-4-Saisons-Seasons-Tome-2-Un-hiver-pour-te-resister-Morgane-Moncomble"
+          },
+          "quote": "Les personnages portent leurs failles comme des cicatrices visibles ce qui les rend humains. L’histoire se dévore, addictive."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Léa B.",
+            "url": "https://www.fnac.com/Un-hiver-pour-te-resister/a20883295/avis"
+          },
+          "quote": "J'ai toujours adoré le patinage artistique alors forcément ce livre a été mon préféré"
+        }
+      ]
     }
   ],
   "rating_corrections": [
