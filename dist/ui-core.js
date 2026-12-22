@@ -1,4 +1,4 @@
-import { AUDIENCES, FAMILIES, AGE_RANGES, LITERARY_AWARDS, normalize } from './catalogue-core.js?v=noel2026-1';
+import { AUDIENCES, FAMILIES, AGE_RANGES, LITERARY_AWARDS, normalize } from './catalogue-core.js?v=filtre-instagram-20261222';
 
 export function activeCriteria(state) {
   const criteria = [];
@@ -13,6 +13,7 @@ export function activeCriteria(state) {
   add('rating', `Note : ${String(state.rating || '').replace('.', ',')} / 5 et plus`);
   add('noel2026', 'Sélection du ministère de l’Éducation nationale');
   add('reviews', 'Avec des avis');
+  add('instagram', 'Avec un conseil Instagram');
   const defaultSort = state.selection ? 'title' : 'recent';
   if (state.sort && state.sort !== defaultSort) criteria.push({ key: 'sort', label: `Tri : ${{ recent: 'dernières arrivées', title: 'titre A à Z', author: 'auteur A à Z', rating: 'les mieux notés' }[state.sort] || state.sort}` });
   return criteria;
@@ -20,7 +21,7 @@ export function activeCriteria(state) {
 
 export function withoutCriterion(state, key) {
   if (!activeCriteria(state).some(criterion => criterion.key === key)) return { ...state };
-  return { ...state, [key]: key === 'sort' ? state.selection ? 'title' : 'recent' : (key === 'reviews' || key === 'noel2026') ? false : '' };
+  return { ...state, [key]: key === 'sort' ? state.selection ? 'title' : 'recent' : (key === 'reviews' || key === 'noel2026' || key === 'instagram') ? false : '' };
 }
 
 export function publicationMatches(publication, query = '') {

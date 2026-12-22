@@ -1,6 +1,6 @@
 import { createAnalytics } from './analytics-core.js?v=compteur-anonyme-20261222';
-import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=catalogue32-clean';
-import { activeCriteria, withoutCriterion } from './ui-core.js?v=noel2026-2';
+import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=filtre-instagram-20261222';
+import { activeCriteria, withoutCriterion } from './ui-core.js?v=filtre-instagram-20261222';
 
 const $ = id => document.getElementById(id);
 let preferenceStorage;
@@ -42,7 +42,7 @@ const PAGE_SIZE = 24;
 const STORAGE_KEY = 'breviaires-selection-v1';
 const numberFormat = new Intl.NumberFormat('fr-FR');
 const ratingFormat = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });
-const defaults = () => ({ q: '', author: '', genre: '', audience: '', age: '', rating: '', award: '', year: '', reviews: false, noel2026: false, selection: false, sort: 'recent' });
+const defaults = () => ({ q: '', author: '', genre: '', audience: '', age: '', rating: '', award: '', year: '', reviews: false, instagram: false, noel2026: false, selection: false, sort: 'recent' });
 let state = defaults(), browseState = null, books = [], byId = new Map(), filtered = [], page = 1, ready = false;
 let selected = new Set(), debounce, toastTimer, activeBook = null, loading = false, restoreFocus = null, searchNotice = '';
 
@@ -94,6 +94,7 @@ function stateFromURL() {
   if (params.get('year') === 'unknown' || /^\d{4}$/.test(params.get('year') || '') && Number(params.get('year')) >= 1450 && Number(params.get('year')) <= new Date().getFullYear()) next.year = params.get('year');
   if (['recent', 'title', 'author', 'rating'].includes(params.get('sort'))) next.sort = params.get('sort');
   next.noel2026 = params.get('noel2026') === '1';
+  next.instagram = params.get('instagram') === '1';
   next.reviews = params.get('reviews') === '1'; next.selection = params.get('selection') === '1';
   return next;
 }
@@ -105,6 +106,7 @@ function syncURL() {
   if (state.age) url.searchParams.set('age', state.age);
   if (state.noel2026) url.searchParams.set('noel2026', '1');
   if (state.reviews) url.searchParams.set('reviews', '1');
+  if (state.instagram) url.searchParams.set('instagram', '1');
   if (state.selection) url.searchParams.set('selection', '1');
   if (state.sort !== 'recent') url.searchParams.set('sort', state.sort);
   history.replaceState(null, '', url);
@@ -114,6 +116,7 @@ function syncControls() {
   $('search').value = state.q; $('author').value = state.author; $('genre').value = state.genre;
   $('rating').value = state.rating; $('with-reviews').checked = state.reviews; $('sort').value = state.sort;
   $('noel2026-filter').checked = state.noel2026;
+  if ($('with-instagram')) $('with-instagram').checked = state.instagram;
   $('age').value = state.age;
   $('award').value = state.award; $('year').value = state.year;
 }
@@ -294,7 +297,7 @@ function renderChips() {
   for (const [value, label] of AUDIENCES) {
     const button = element('button', `audience-button${state.audience === value ? ' active' : ''}`, label); button.type = 'button';
     button.setAttribute('aria-pressed', String(state.audience === value)); button.dataset.audience = value;
-    button.addEventListener('click', () => { clearTimeout(debounce); state = { ...defaults(), q: state.q, audience: value, noel2026: state.noel2026, selection: state.selection }; searchNotice = ''; page = 1; syncControls(); render(); });
+    button.addEventListener('click', () => { clearTimeout(debounce); state = { ...defaults(), q: state.q, audience: value, noel2026: state.noel2026, instagram: state.instagram, selection: state.selection }; searchNotice = ''; page = 1; syncControls(); render(); });
     publicFragment.append(button);
   }
   $('audience-buttons').replaceChildren(publicFragment);
@@ -324,8 +327,8 @@ function renderActiveCriteria() {
 function render(resultBooks) {
   if (!ready) return;
   const count = updateSelectionCounter();
-  const filterCount = [state.author, state.genre, state.audience, state.age, state.rating, state.award, state.year, state.reviews].filter(Boolean).length;
-  const extraCount = [state.author, state.genre, state.age, state.rating, state.award, state.year, state.reviews, state.sort !== (state.selection ? 'title' : 'recent')].filter(Boolean).length;
+  const filterCount = [state.author, state.genre, state.audience, state.age, state.rating, state.award, state.year, state.reviews, state.instagram].filter(Boolean).length;
+  const extraCount = [state.author, state.genre, state.age, state.rating, state.award, state.year, state.reviews, state.instagram, state.sort !== (state.selection ? 'title' : 'recent')].filter(Boolean).length;
   $('active-filter-count').textContent = extraCount ? `(${extraCount})` : '';
   $('reset-filters').hidden = !(state.q || filterCount || state.sort !== (state.selection ? 'title' : 'recent'));
   syncNavigation();
@@ -553,6 +556,7 @@ function refreshFromInputs(expand = false) {
   state.q = $('search').value; state.author = $('author').value; state.genre = $('genre').value;
   state.rating = $('rating').value; state.reviews = $('with-reviews').checked; state.sort = $('sort').value;
   state.noel2026 = $('noel2026-filter').checked;
+  if ($('with-instagram')) state.instagram = $('with-instagram').checked;
   state.age = $('age').value;
   state.award = $('award').value; state.year = $('year').value;
   if (!ready) return;
@@ -655,7 +659,7 @@ async function loadCatalogue() {
 
 $('search-form').addEventListener('submit', event => { event.preventDefault(); if (event.isTrusted && ready) analytics.search($('search').value, books); refreshFromInputs(true); });
 for (const id of ['search', 'author']) $(id).addEventListener('input', () => { clearTimeout(debounce); debounce = setTimeout(() => refreshFromInputs(id === 'search'), 220); });
-for (const id of ['genre', 'age', 'rating', 'award', 'year', 'with-reviews', 'sort', 'noel2026-filter']) $(id).addEventListener('change', refreshFromInputs);
+for (const id of ['genre', 'age', 'rating', 'award', 'year', 'with-reviews', 'sort', 'noel2026-filter', 'with-instagram']) $(id)?.addEventListener('change', refreshFromInputs);
 $('reset-filters').addEventListener('click', () => { const selection = state.selection; state = { ...defaults(), selection, sort: selection ? 'title' : 'recent' }; searchNotice = ''; page = 1; syncControls(); render(); });
 $('empty-reset').addEventListener('click', () => {
   if (state.selection && updateSelectionCounter()) {
