@@ -2692,6 +2692,393 @@
           "quote": "Parfaitement adapté aux enfants et toujours richement illustré, vous saurez tout sur cette compétition mondiale."
         }
       ]
+    },
+    {
+      "_id": "71",
+      "title": "L’Été où je suis devenue jolie",
+      "author_details": "Han, Jenny",
+      "isbn": "9782226474247",
+      "previous_notes": "Stephanie, libraire Fnac : « Un bon roman jeunesse »\n\nAvis lecteur Fnac : « mais comme je l'ai adoré »\n\nAvis lecteur Fnac : « Une très belle histoire »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Bertrand L.",
+            "url": "https://www.fnac.com/L-Ete-ou-je-suis-devenue-jolie-tome-1-edition-2022/a16737145/avis"
+          },
+          "quote": "C'est un roman magique qui m'a complètement embarquée, j'avais de nouveau seize ans."
+        }
+      ]
+    },
+    {
+      "_id": "174",
+      "title": "Une saison de passion",
+      "author_details": "Steel, Danielle",
+      "isbn": "9782258048157",
+      "previous_notes": "💬 Avis lecteur Fnac\n« C`est une belle histoire d`amour sans être vulgaire. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur",
+            "site": "Doudou · CritiquesLibres",
+            "url": "https://www.critiqueslibres.com/livre/1292-une-saison-de-passion-steel-danielle"
+          },
+          "quote": "Une nouvelle fois, Danielle Steel nous prouve combien elle sait conter ces destins de femmes extraordinaires."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Anonyme",
+            "url": "https://www.fnac.com/Une-saison-de-passion/a315293/avis"
+          },
+          "quote": "C`est une belle histoire d`amour sans être vulgaire."
+        }
+      ]
+    },
+    {
+      "_id": "874",
+      "title": "Sauve-moi",
+      "author_details": "Musso, Guillaume",
+      "isbn": "9782266158329",
+      "previous_notes": "📰 Presse Le Parisien\n« Un numéro de haute voltige entre la passion et le suspense. » Lire est un plaisir – Brice Depasse « Guillaume Musso est un peu le James Cameron ou le Steven Spielberg de la littérature française contemporaine. » Nice-Matin « Une plume en or. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Le Parisien · citation relayée par l’éditeur",
+            "url": "https://www.livredepoche.com/livre/sauve-moi-9782253912873/"
+          },
+          "quote": "Un numéro de haute voltige entre la passion et le suspense."
+        }
+      ]
+    },
+    {
+      "_id": "1126",
+      "title": "Ce que le jour doit à la nuit",
+      "author_details": "Khadra, Yasmina",
+      "isbn": "9782260017585",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Un magnifique récit qui s’adresse à tous les esprits curieux. »\n\n❤️ Avis libraire Fnac\n« Grand roman passionné et émouvant sur l'Algérie coloniale. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Christine R. · Le Monde",
+            "url": "https://www.lemonde.fr/livres/article/2008/10/09/ce-que-le-jour-doit-a-la-nuit-de-yasmina-khadra_1104798_3260.html"
+          },
+          "quote": "Une fresque éblouissante."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Nicolas R.",
+            "url": "https://www.fnac.com/a2259279/Yasmina-Khadra-Ce-que-le-jour-doit-a-la-nuit"
+          },
+          "quote": "Un grand écrivain qui permet, à travers son personnage, de se plonger dans les tourments de la guerre d'indépendance algérienne."
+        }
+      ]
+    },
+    {
+      "_id": "1159",
+      "title": "Et si c’était vrai...",
+      "author_details": "Lévy, Marc",
+      "isbn": "9782266104531",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Un roman tendre, original et plein d'émotion qui se lit d'une traite. »\n\n💬 Avis lecteur Fnac\n« Une très belle histoire d'amour mêlant humour et fantastique. »\n\n💬 Avis lecteur Babelio\n« Le roman qui a révélé Marc Levy. Une histoire touchante et pleine de poésie. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Pascale N. · Voir",
+            "url": "https://voir.ca/livres/2000/03/02/et-si-cetait-vrai-marc-levy-fantome-damour/"
+          },
+          "quote": "Marc Lévy nous invite à croire à l’impossible, à la survie de l’âme, à un monde parallèle, au pouvoir de la pensée, de l’amour."
+        }
+      ]
+    },
+    {
+      "_id": "1221",
+      "title": "Repose-toi sur moi",
+      "author_details": "Joncour, Serge",
+      "isbn": "9782290138113",
+      "previous_notes": "❤️ Avis libraire Fnac\n« une écriture simple et tellement délicate. »\n\n💬 Avis lecteur Fnac\n« on passe un bon moment bonne évasion »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "nine",
+            "url": "https://www.fnac.com/a10283217/Serge-Joncour-Repose-toi-sur-moi"
+          },
+          "quote": "Il y a tellement longtemps que je n'avais pas lu une histoire qui me tord l'estomac!"
+        }
+      ]
+    },
+    {
+      "_id": "1237",
+      "title": "L’annonce",
+      "author_details": "Lafon, Marie-Hélène",
+      "isbn": "9782283023488",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Bien ecrit, bienveillant rural. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Télérama",
+            "url": "https://www.telerama.fr/livres/lannonce,68333.php"
+          },
+          "quote": "Les sentiments se cachent derrière la description minutieuse des gestes. On pense à Raymond Depardon dans cette histoire portée par une écriture sensuelle et terrienne."
+        }
+      ]
+    },
+    {
+      "_id": "1437",
+      "title": "Je l’aimais",
+      "author_details": "Gavalda, Anna",
+      "isbn": "9782842630522",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (extrait)\n« D'autres événements connexes sont décrits de façon tour à tour savoureuse et poignante, tels de petites nouvelles au sein du roman. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Jean-Luc D. · Le Monde",
+            "url": "https://www.lemonde.fr/archives/article/2002/02/15/rencontre-singuliere_4211793_1819218.html"
+          },
+          "quote": "La narratrice tombe insensiblement sous le charme de son aîné, et Je l'aimais dévoile peu à peu une multiplicité de sens."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Anonyme",
+            "url": "https://www.fnac.com/a1262291/Anna-Gavalda-Je-l-aimais"
+          },
+          "quote": "J'ai lu le livre d'une traite,et j'y pense souvent. On vit l'histoire, c'est beau et triste à pleurer"
+        }
+      ]
+    },
+    {
+      "_id": "1583",
+      "title": "L’homme qui murmurait à l’oreille des chevaux",
+      "author_details": "Evans, Nicholas",
+      "isbn": "9782226084798",
+      "previous_notes": "📰 Presse L'Express\n« Je défie quiconque de ne pas dévorer d'une traite ce grand roman populaire mené bride abattue dans les hautes prairies où sont nés le mustang, l'appaloosa et le pinto. »\n\n💬 Avis lecteur Fnac\n« Une histoire hors du commun, une fin triste mais merveilleuse. Je le conseille à tous ceux qui aiment les chevaux et les histoires d'amour. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Jérôme G. · L’Express (citation relayée par Hachette)",
+            "url": "https://www.hachette.fr/livre/lhomme-qui-murmurait-a-loreille-des-chevaux-9791035407759/"
+          },
+          "quote": "Je défie quiconque de ne pas dévorer d'une traite […] ce grand roman populaire mené bride abattue"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "alyx2010 (sur le roman, autre édition)",
+            "url": "https://www.fnac.com/L-Homme-qui-murmurait-a-l-oreille-des-chevaux/a278200/avis"
+          },
+          "quote": "[…] une magnifique histoire d'amour à triple facettes : amour des chevaux et de la nature, amour d'une mère et sa fille […]"
+        }
+      ]
+    },
+    {
+      "_id": "1638",
+      "title": "Quand souffle le vent du nord",
+      "author_details": "Glattauer, Daniel",
+      "isbn": "9782253157304",
+      "previous_notes": "📰 Presse Le Figaro Littéraire\n« Un roman d'une intelligence et d'une délicatesse rares, qui renouvelle avec brio le genre épistolaire. »\n\n💬 Avis lecteur Fnac\n« Une histoire originale, pleine d'humour et d'émotion. Impossible de décrocher avant la fin. »\n\n💬 Avis lecteur Babelio\n« Un véritable coup de cœur. Les dialogues sont brillants et les personnages profondément attachants. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Frédéric L. · Le Monde",
+            "url": "https://www.lemonde.fr/livres/article/2010/04/15/quand-souffle-le-vent-du-nord-gut-gegen-nordwind-de-daniel-glattauer_1333894_3260.html"
+          },
+          "quote": "[…] le lecteur attend lui aussi avec impatience le mail suivant et, du coup, lit ce livre d'une traite."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Samantha C.",
+            "url": "https://www.fnac.com/a3398543/Daniel-Glattauer-Quand-souffle-le-vent-du-nord"
+          },
+          "quote": "Une écriture palpitante qui se lit très vite, du suspense, des émotions, de l'amour quoiqu'en pensent les personnages."
+        }
+      ]
+    },
+    {
+      "_id": "1827",
+      "title": "Orgueil et Préjugé",
+      "author_details": "Austen, Jane",
+      "isbn": "9782211227506",
+      "previous_notes": "💬 Avis lecteur Fnac\n« L'histoire est magnifique, le vocabulaire poétique et les personnages restent dans nos vies. »\n\n💬 Avis lecteur Fnac\n« Parce que Jane Austin restera mon écrivaine préférée de tout les temps. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Le Monde (sur l’œuvre originale)",
+            "url": "https://www.lemonde.fr/archives/article/1979/09/21/le-monde-romanesque-de-jane-austen_2783476_1819218.html"
+          },
+          "quote": "[…] avec une pudeur jamais démentie, elle parvient à faire sentir ce qu’il y a d’indicible dans les imprudences du cœur."
+        }
+      ]
+    },
+    {
+      "_id": "1869",
+      "title": "En attendant Bojangles",
+      "author_details": "Bourdeaut, Olivier",
+      "isbn": "9782072844812",
+      "previous_notes": "💬 Avis lecteur Babelio\n« Un roman tendre, drôle et bouleversant. Une histoire d'amour hors du commun portée par une écriture pleine de poésie. Une véritable pépite. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Télérama",
+            "url": "https://www.telerama.fr/livres/en-attendant-bojangles,138327.php"
+          },
+          "quote": "C'est une histoire d'amour fou, un premier roman qui veut « botter le cul à la raison », porté par la voix de Nina Simone."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Leslie L.",
+            "url": "https://www.fnac.com/a13087465/Olivier-Bourdeaut-En-attendant-Bojangles"
+          },
+          "quote": "Le discours enfantin est manié avec une telle précision, j'ai adoré!! Le récit est drôle, l'action soutenue, bref tous les ingrédients sont là."
+        }
+      ]
+    },
+    {
+      "_id": "1878",
+      "title": "La promesse de l’océan",
+      "author_details": "Bourdin, Françoise",
+      "isbn": "9782266255486",
+      "previous_notes": "📚 Avis repris du catalogue – source non précisée : « Françoise Bourdin dépeint les beaux paysages bretons et livre un joli tableau des Côtes-d'Armor. » — L'Hebdomadaire d'Armor\n\n💬 Avis lecteur Fnac\n« J'adore cette écrivaine et comme à chaque fois l'histoire nous met dans une bulle. J'ai dévoré ce livre... »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "angel31400",
+            "url": "https://www.fnac.com/a8298506/Francoise-Bourdin-La-Promesse-de-l-ocean"
+          },
+          "quote": "j'ai dévoré ce livre avec une histoire simple mais avec comme d'habitude des non dis et des sentiments complexes"
+        }
+      ]
+    },
+    {
+      "_id": "2523",
+      "title": "Jane Eyre",
+      "author_details": "Brontë, Charlotte",
+      "isbn": "9782013229692",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn lecteur admire la complexité des sentiments, la poésie du récit et une héroïne à laquelle il s’attache fortement. L’histoire d’amour dépasse pour lui les obstacles habituels du mélodrame.",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Marie-Claude D. (sur le roman, autre édition)",
+            "url": "https://www.fnac.com/a17075850/Charlotte-Bronte-Jane-Eyre"
+          },
+          "quote": "Ma petite fille de 11 ans était enchantée de ce beau livre de ma jeunesse que je continue à relire de temps en temps."
+        }
+      ]
+    },
+    {
+      "_id": "3171",
+      "title": "Twisted Love",
+      "author_details": "Huang, Ana",
+      "isbn": "9782755670356",
+      "previous_notes": "Avis lecteur Fnac : « J'ai adoré ce livre »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "La bibliothèque de Flavie",
+            "url": "https://www.fnac.com/Twisted-Love-Tome-1/a18242656/avis"
+          },
+          "quote": "Avec le passé compliqué des deux protagonistes, ça nous donne une intrigue remplie de secrets, révélations et retournement de situations."
+        }
+      ]
+    },
+    {
+      "_id": "3219",
+      "title": "Les Quatre saisons de l’été",
+      "author_details": "Delacourt, Grégoire",
+      "isbn": "9782253066163",
+      "previous_notes": "💬 Avis lecteur Fnac\n« des histoires qui s'emmêlent avec beaucoup d'émotions. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Les Notes",
+            "url": "https://www.les-notes.fr/analyse/les-quatre-saisons-de-lete/"
+          },
+          "quote": "Dans ce nouveau roman, Grégoire Delacourt […] entremêle leurs destins avec un incontestable talent."
+        }
+      ]
+    },
+    {
+      "_id": "3472",
+      "title": "La Mémoire de l’eau",
+      "author_details": "Cowley Heller, Miranda",
+      "isbn": "9782258195219",
+      "previous_notes": "Avis lecteur Fnac : « Rien d'exceptionnel mais un bon moment. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Fl. N. · Le Monde des livres",
+            "url": "https://www.lemonde.fr/livres/article/2022/09/01/olivier-assoulyn-ghazi-rabihavi-yves-ravey-joachim-schnerf-seo-mi-ae-les-breves-critiques-de-la-rentree-litteraire_6139871_3260.html"
+          },
+          "quote": "[…] l’omniprésence de l’eau et les frémissements de la nature ajoutant encore à la vibrante sensualité du texte."
+        }
+      ]
+    },
+    {
+      "_id": "3506",
+      "title": "The Deal",
+      "author_details": "Kennedy, Elle",
+      "isbn": "9782755674903",
+      "previous_notes": "Camille, libraire Fnac : « complicité et une plume addictive »\n\nAvis lecteur Fnac : « On aime vivre avec les personnages »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Chronique littéraire",
+            "site": "Carnet Parisien",
+            "url": "https://www.carnetparisien.fr/the-deal-elle-kennedy"
+          },
+          "quote": "Avec énormément d’humour, Elle Kennedy revisite les clichés du genre et nous transporte grâce à des personnages aussi forts que plein de caractère !"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Anne-Lise A.",
+            "url": "https://www.fnac.com/Off-campus-Tome-01/a20109522/avis"
+          },
+          "quote": "J’adore le style d’écriture c’est frais on ne s’ennuie pas"
+        }
+      ]
+    },
+    {
+      "_id": "3537",
+      "title": "Un printemps pour te succomber",
+      "author_details": "Moncomble, Morgane",
+      "isbn": "9782755681185",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Leur relation, entre tensions et tendresse, m’a captivée. »\n\n💬 Avis lecteur Fnac\n« les personnages sont attachants, j'ai aimé voir leur relation évoluer. »\n\n💬 Avis lecteur Fnac\n« J'aimerai pouvoir redecouvrir ces livres tant ils étaient agréables à lire ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Chronique littéraire",
+            "site": "Conso-Mag",
+            "url": "https://www.conso-mag.com/livre-un-printemps-pour-te-succomber-de-morgane-moncomble/"
+          },
+          "quote": "Alors en somme, ce livre est un coup de cœur immense. Je l’ai adoré et je suis si triste de quitter Nolia et Camille."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Clh S.",
+            "url": "https://www.fnac.com/Un-printemps-pour-te-succomber/a21109661/avis"
+          },
+          "quote": "La romance est vraiment bien amené et les personnages sont attachants. Je recommande !"
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -2829,6 +3216,259 @@
           0,
           0,
           11
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "3506",
+      "title": "The Deal",
+      "author_details": "Kennedy, Elle",
+      "isbn": "9782755674903",
+      "previous_rating": "4.5",
+      "rating": "4.93",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a20109522/Off-Campus-Off-campus-Tome-01-Elle-Kennedy",
+        "votes": 44,
+        "original": "4.93/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          3,
+          41
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "3538",
+      "title": "Un hiver pour te résister",
+      "author_details": "Moncomble, Morgane",
+      "isbn": "9782755679540",
+      "previous_rating": "4.5",
+      "rating": "4.76",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Un-hiver-pour-te-resister/a20883295/avis",
+        "votes": 96,
+        "original": "4.76/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          1,
+          1,
+          14,
+          79
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "3537",
+      "title": "Un printemps pour te succomber",
+      "author_details": "Moncomble, Morgane",
+      "isbn": "9782755681185",
+      "previous_rating": "4.5",
+      "rating": "4.80",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Un-printemps-pour-te-succomber/a21109661/avis",
+        "votes": 74,
+        "original": "4.80/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          3,
+          6,
+          64
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "3171",
+      "title": "Twisted Love",
+      "author_details": "Huang, Ana",
+      "isbn": "9782755670356",
+      "previous_rating": "4.5",
+      "rating": "4.52",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a18242656/Twisted-Twisted-Love-Tome-1-Ana-Huang",
+        "votes": 105,
+        "original": "4.52/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          4,
+          10,
+          14,
+          76
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "71",
+      "title": "L’Été où je suis devenue jolie",
+      "author_details": "Han, Jenny",
+      "isbn": "9782226474247",
+      "previous_rating": "4.5",
+      "rating": "4.60",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a16737145/L-Ete-Ou-the-Summer-I-Turned-Pretty-Tome-1-L-Ete-ou-je-suis-devenue-jolie-tome-1-edition-2022-Jenny-Han",
+        "votes": 30,
+        "original": "4.60/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          2,
+          5,
+          22
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "1638",
+      "title": "Quand souffle le vent du nord",
+      "author_details": "Glattauer, Daniel",
+      "isbn": "9782253157304",
+      "previous_rating": "4",
+      "rating": "4.28",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a3398543/Daniel-Glattauer-Quand-souffle-le-vent-du-nord",
+        "votes": 74,
+        "original": "4.28/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          5,
+          6,
+          18,
+          43
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "1437",
+      "title": "Je l’aimais",
+      "author_details": "Gavalda, Anna",
+      "isbn": "9782842630522",
+      "previous_rating": "4.5",
+      "rating": "4.27",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1262291/Anna-Gavalda-Je-l-aimais",
+        "votes": 41,
+        "original": "4.27/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          1,
+          4,
+          11,
+          23
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "1869",
+      "title": "En attendant Bojangles",
+      "author_details": "Bourdeaut, Olivier",
+      "isbn": "9782072844812",
+      "previous_rating": "4",
+      "rating": "4.59",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a13087465/Olivier-Bourdeaut-En-attendant-Bojangles",
+        "votes": 39,
+        "original": "4.59/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          1,
+          1,
+          7,
+          29
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "1126",
+      "title": "Ce que le jour doit à la nuit",
+      "author_details": "Khadra, Yasmina",
+      "isbn": "9782260017585",
+      "previous_rating": "4.5",
+      "rating": "4.47",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a2259279/Yasmina-Khadra-Ce-que-le-jour-doit-a-la-nuit",
+        "votes": 34,
+        "original": "4.47/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          1,
+          1,
+          5,
+          25
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "1221",
+      "title": "Repose-toi sur moi",
+      "author_details": "Joncour, Serge",
+      "isbn": "9782290138113",
+      "previous_rating": "4.5",
+      "rating": "4.41",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10283217/Serge-Joncour-Repose-toi-sur-moi",
+        "votes": 17,
+        "original": "4.41/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          2,
+          6,
+          9
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "1878",
+      "title": "La promesse de l’océan",
+      "author_details": "Bourdin, Françoise",
+      "isbn": "9782266255486",
+      "previous_rating": "4.5",
+      "rating": "4.27",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a8298506/Francoise-Bourdin-La-Promesse-de-l-ocean",
+        "votes": 15,
+        "original": "4.27/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          2,
+          1,
+          3,
+          9
         ],
         "checked_on": "2026-12-22"
       }
