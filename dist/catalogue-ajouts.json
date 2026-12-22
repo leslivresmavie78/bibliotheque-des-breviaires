@@ -265,7 +265,7 @@
       "notes": "📰 Revue spécialisée · Céline L. (Lecture Jeunesse)\n« Bien que le thème central soit la mort, le roman est joyeux et les personnages attachants. »",
       "genre": "Roman jeunesse | À partir de 11 ans | Deuil • Famille • Japon • Amitié",
       "date_added": "2026-12-19 11:05:10",
-      "literary_awards": ""
+      "literary_awards": "Concours du premier roman Gallimard Jeunesse, Télérama et RTL 2023 • Prix Littérado 2025 (6e-5e) • Prix Collégiens lecteurs de Gironde 2025 • Prix du Livre élu ados 2025 • Prix Livrentête 2025"
     },
     {
       "_id": "3582",
@@ -1920,6 +1920,18 @@
       "source": {
         "site": "Jean-Baptiste Andrea · La Procure Versailles",
         "url": "https://www.instagram.com/reel/DhNpG8VhVPf/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "3581",
+      "title": "On ne dit pas sayonara",
+      "author_details": "Carmona, Antonio",
+      "isbn": "9782075219112",
+      "quote": "« Antonio Carmona fait émerger la joie et ratatine toute mélancolie. Une histoire terriblement revigorante et débordante de fantaisie ! »",
+      "source": {
+        "site": "Télérama · citation relayée par Gallimard Jeunesse",
+        "url": "https://www.instagram.com/p/DEkrSz9ta1B/?img_index=5",
         "kind": "Conseil Instagram"
       }
     }
