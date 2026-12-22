@@ -41,7 +41,7 @@ function setUpAnalytics() {
 const PAGE_SIZE = 24;
 const STORAGE_KEY = 'breviaires-selection-v1';
 const numberFormat = new Intl.NumberFormat('fr-FR');
-const ratingFormat = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 1 });
+const ratingFormat = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });
 const defaults = () => ({ q: '', author: '', genre: '', audience: '', age: '', rating: '', award: '', year: '', reviews: false, noel2026: false, selection: false, sort: 'recent' });
 let state = defaults(), browseState = null, books = [], byId = new Map(), filtered = [], page = 1, ready = false;
 let selected = new Set(), debounce, toastTimer, activeBook = null, loading = false, restoreFocus = null, searchNotice = '';
@@ -140,7 +140,7 @@ function catalogueIdentityMatches(row, entry) {
 // Recommendations are independent of press reviews and never replace them.
 function applyEditorialAdditions(rows, changes) {
   const byRowId = new Map(rows.map(row => [row._id, row]));
-  const reviewSources = new Map(), recommendations = new Map();
+  const reviewSources = new Map(), recommendations = new Map(), reviewCards = new Map();
   for (const entry of Array.isArray(changes?.review_updates) ? changes.review_updates : []) {
     const row = byRowId.get(entry._id);
     const source = editorialSource(entry.source);
@@ -149,6 +149,29 @@ function applyEditorialAdditions(rows, changes) {
         || typeof entry.notes !== 'string' || !entry.notes.trim()) continue;
     row.notes = entry.notes;
     reviewSources.set(row._id, source);
+  }
+  for (const entry of Array.isArray(changes?.review_cards) ? changes.review_cards : []) {
+    const row = byRowId.get(entry._id);
+    if (!catalogueIdentityMatches(row, entry) || row.notes !== entry.previous_notes || !Array.isArray(entry.cards) || !entry.cards.length) continue;
+    const valid = entry.cards.every(item => editorialSource(item.source) && typeof item.source.kind === 'string'
+      && typeof item.quote === 'string' && item.quote.trim());
+    if (!valid || entry.cards.filter(item => item.source.kind === '💬 Avis lecteur Fnac').length > 1) continue;
+    row.notes = entry.cards.map(item => `${item.source.kind} · ${item.source.site}\n« ${item.quote} »`).join('\n\n');
+    reviewCards.set(row._id, entry.cards);
+  }
+  // Suppress explicitly labelled summaries, and unmistakable third-person paraphrases
+  // in legacy review paragraphs. Never alter the original catalogue CSV.
+  for (const row of rows) {
+    if (!row.notes || reviewCards.has(row._id)) continue;
+    const before = row.notes;
+    row.notes = before.split(/\r?\n[ \t]*\r?\n/).filter(part => {
+      const header = part.split(/\r?\n/)[0];
+      if (/synth[èe]se/i.test(header)) return false;
+      if (/^(?:[💬📰📚📖❤️]+\s*)?(?:Avis|Presse|Critique)/u.test(header)
+        && !/[«“"]/.test(part) && /\b(?:[Ll]e lecteur|[Ll]a lectrice|[Uu]n lecteur|[Uu]ne lectrice|[Ll]es lecteurs|[Ll]a critique|[Ll]e critique)\b/.test(part)) return false;
+      return true;
+    }).join('\n\n').trim();
+    if (row.notes !== before) reviewSources.delete(row._id);
   }
   for (const entry of Array.isArray(changes?.recommendation_updates) ? changes.recommendation_updates : []) {
     const row = byRowId.get(entry._id);
@@ -162,7 +185,22 @@ function applyEditorialAdditions(rows, changes) {
       recommendations.set(row._id, list);
     }
   }
-  return { reviewSources, recommendations };
+  return { reviewSources, recommendations, reviewCards };
+}
+
+function applyRatingCorrections(rows, changes) {
+  const sources = new Map(), byId = new Map(rows.map(row => [row._id, row]));
+  for (const entry of Array.isArray(changes?.rating_corrections) ? changes.rating_corrections : []) {
+    const row = byId.get(entry._id), source = editorialSource(entry.source);
+    const value = Number(entry.rating), counts = source?.distribution;
+    if (!catalogueIdentityMatches(row, entry) || row.rating !== entry.previous_rating || !source
+        || !Array.isArray(counts) || counts.length !== 5 || !counts.every(n => Number.isInteger(n) && n >= 0)
+        || counts.reduce((a,b) => a+b, 0) !== source.votes || source.votes < 10
+        || !(value > 0 && value <= 5) || Math.abs(value - counts.reduce((a,b,i) => a+b*(i+1), 0)/source.votes) > 0.005001
+        || source.original !== entry.rating + '/5') continue;
+    row.rating = entry.rating; sources.set(row._id, source);
+  }
+  return sources;
 }
 
 function editorialSourceLink(source, label) {
@@ -171,12 +209,13 @@ function editorialSourceLink(source, label) {
 }
 
 function ratingElement(book, detail = false) {
-  if (book.rating === null) return element('span', 'no-rating', 'Pas encore de note');
+  if (book.rating === null) return element('span', 'no-rating', book.ratingPending ? 'Note à vérifier' : 'Pas encore de note');
   const el = element('span', 'rating-value');
   const ratingLabel = book.ratingSource ? `Note des lecteurs (${book.ratingSource.site})` : 'Note du catalogue';
   el.setAttribute('aria-label', `${ratingLabel} : ${ratingFormat.format(book.rating)} sur 5`);
   const star = element('span', 'rating-star', '★'); star.setAttribute('aria-hidden', 'true');
   el.append(star, document.createTextNode(`${ratingFormat.format(book.rating)} / 5`));
+  if (detail && book.ratingSource) { const source = editorialSourceLink(book.ratingSource, book.ratingSource.site + ' · ' + numberFormat.format(book.ratingSource.votes) + ' avis'); source.className = 'rating-source'; el.append(document.createTextNode(' · '), source); }
   if (detail || book.ratingSource) el.title = ratingLabel;
   return el;
 }
@@ -414,7 +453,18 @@ function openBook(id) {
     section.append(list); body.append(section);
   }
   addTextSection(body, 'Le résumé', book.summary, 'Le résumé de ce livre n’est pas encore renseigné.');
-  if (book.reviewSource) {
+  if (book.reviewCards?.length) {
+    const section = element('section', 'detail-section');
+    section.append(element('h3', '', 'Les avis'));
+    for (const { source, quote } of book.reviewCards) {
+      const card = element('div', 'review-paragraph');
+      const credit = element('strong', '', `${source.kind} · `);
+      credit.append(editorialSourceLink(source, source.site));
+      card.append(credit, element('br'), document.createTextNode(`« ${quote} »`));
+      section.append(card);
+    }
+    body.append(section);
+  } else if (book.reviewSource) {
     const source = book.reviewSource;
     const prefix = `${source.kind} · ${source.site}\n`;
     const reviewText = book.reviews.startsWith(prefix) ? book.reviews.slice(prefix.length) : book.reviews;
@@ -543,15 +593,20 @@ async function loadCatalogue() {
         if (row.isbn) followingISBN.add(row.isbn);
       }
     }
+    const correctedRatings = applyRatingCorrections(rows, changes);
     const editorial = applyEditorialAdditions(rows, changes);
     const yearsWithAdditions = { ...publicationData, books: { ...publicationData.books, ...changes?.years } };
     const coversWithAdditions = { ...coverData, books: { ...coverData.books, ...changes?.covers } };
     books = prepareBooks(rows, yearsWithAdditions, coversWithAdditions);
     for (const book of books) {
-      const rate = editorialSource(changes?.rating_sources?.[book.id]);
+      const rate = correctedRatings.get(book.id) ?? editorialSource(changes?.rating_sources?.[book.id]);
       const rawSourceRating = typeof rate?.original === 'string' ? rate.original.match(/^([\d.]+)\/(5|10|20)$/) : null;
       if (book.rating && rawSourceRating && Math.abs(book.rating - Number(rawSourceRating[1]) * 5 / Number(rawSourceRating[2])) < 0.00001
           && Number.isInteger(rate.votes) && rate.votes > 0) book.ratingSource = rate;
+      if (book.rating === 5 && (!book.ratingSource || book.ratingSource.votes < 10 || !book.ratingSource.distribution)) {
+        book.rating = null; book.ratingPending = true;
+      }
+      if (editorial.reviewCards.has(book.id)) book.reviewCards = editorial.reviewCards.get(book.id);
       const review = editorial.reviewSources.get(book.id) ?? editorialSource(changes?.review_sources?.[book.id]);
       if (book.reviews && review) book.reviewSource = review;
       if (editorial.recommendations.has(book.id)) book.recommendations = editorial.recommendations.get(book.id);

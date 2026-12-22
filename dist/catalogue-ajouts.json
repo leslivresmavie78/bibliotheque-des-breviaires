@@ -1863,5 +1863,342 @@
         "kind": "Conseil Instagram"
       }
     }
+  ],
+  "review_cards": [
+    {
+      "_id": "3430",
+      "title": "Désenchantées",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782253244431",
+      "previous_notes": "Avis lecteur Fnac : « Surprenante et magnifique histoire »\n\nAvis lecteur Fnac : « Roman assez captivant : »\n\nAvis lecteur Fnac : « J’ai dévoré ce livre »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Librairie Mollat",
+            "url": "https://www.mollat.com/livres/2724095/marie-vareille-desenchantees"
+          },
+          "quote": "Un roman addictif sur l'amitié féminine, sur les secrets qu'on garde, sur les silences entre adolescents."
+        },
+        {
+          "source": {
+            "kind": "📰 Chronique de lectrice",
+            "site": "Holly Goli · 20 Minutes Books",
+            "url": "https://www.20minutes.fr/arts-stars/livres/3296367-20220608-marie-vareille-amities-enfance-desenchantees-dernier-roman"
+          },
+          "quote": "Cette lecture est d’autant plus bluffante qu’elle nous replonge dans une période qui nous a marqués : les années 1990."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "je_lis_nous_lisons",
+            "url": "https://www.fnac.com/Desenchantees/a16687995/avis"
+          },
+          "quote": "Ce roman, empli de nostalgie, doux et amer à la fois, riche d’émotions, m’a transporté sur les traces de mon adolescence."
+        }
+      ]
+    },
+    {
+      "_id": "3152",
+      "title": "La Dernière Allumette",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782253251033",
+      "previous_notes": "📚 Libraire · Vanessa, librairie Le Chat Botté\n« Pour ma part, il m’a fallu plusieurs minutes pour en digérer la fin et assembler toutes les pièces du puzzle. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Critique littéraire",
+            "site": "Claire · Onirik",
+            "url": "https://www.onirik.net/2024/03/16/la-derniere-allumette-avis/"
+          },
+          "quote": "La Dernière allumette est de ces romans-tiroirs dont on ne peut pas véritablement résumer l’intrigue sans la trahir."
+        },
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Vanessa, librairie Le Chat Botté",
+            "url": "https://www.librairielechatbotte.com/chat/books/la-derniere-allumette/"
+          },
+          "quote": "Pour ma part, il m’a fallu plusieurs minutes pour en digérer la fin et assembler toutes les pièces du puzzle."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Meggane S.",
+            "url": "https://www.fnac.com/La-Derniere-Allumette/a21010578/avis"
+          },
+          "quote": "Les points de vue s'entremêlent avec brio jusqu'à la dernière page. Un roman fort, que je recommande !"
+        }
+      ]
+    },
+    {
+      "_id": "3523",
+      "title": "D’autres printemps",
+      "author_details": "Grimaldi, Virginie",
+      "isbn": "9782080510655",
+      "previous_notes": "Avis lecteur Fnac : « particulièrement dans celui-ci qui est emouvant »\n\nAvis lecteur Fnac : « Tres satisfait je recommande ce livre »\n\nAvis lecteur Fnac : « Facile à lire et accaparent bien écrit »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Laetitia Hélary · Ouest-France",
+            "url": "https://www.ouest-france.fr/culture/livres/critiques-litteraires/avec-dautres-printemps-virginie-grimaldi-nous-embarque-dans-une-emouvante-viree-en-italie-0af78574-758c-11f1-9172-187ee382b87f"
+          },
+          "quote": "Comme dans ses précédents ouvrages, l’histoire se concentre autour des femmes et apporte du soleil dans la grisaille de la vie."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Lucie R. (achat vérifié)",
+            "url": "https://www.fnac.com/D-autres-printemps/a22744600/avis"
+          },
+          "quote": "Je l’ai dévoré en 1 journée, comme d’habitude avec Virginie Grimaldi, de l’émotion et des rires"
+        }
+      ]
+    },
+    {
+      "_id": "public-9782080476418",
+      "title": "Nous qui avons connu Solange",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782080476418",
+      "previous_notes": "",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Zoé Puyremond · Biba",
+            "url": "https://www.bibamagazine.fr/culture/livres/un-roman-que-jai-referme-en-larmes-le-dernier-roman-de-marie-vareille-gagnant-du-prix-maison-de-la-presse-2026-517682.html"
+          },
+          "quote": "Il est de ces romans qui nous touchent en plein cœur. Que l’on referme difficilement et que l’on recommande à tout le monde."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Lectrice",
+            "url": "https://www.fnac.com/Nous-qui-avons-connu-Solange/a22471776/avis"
+          },
+          "quote": "Difficile de ne pas enchaîner les chapitres tant j’ai été prise par l’histoire."
+        }
+      ]
+    },
+    {
+      "_id": "3518",
+      "title": "L’Île de Yule",
+      "author_details": "Gustawsson, Johana",
+      "isbn": "9782253245681",
+      "previous_notes": "Avis lecteur Fnac : « je recommande ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Le Monde des livres",
+            "url": "https://www.lemonde.fr/livres/article/2023/03/30/bois-aux-renards-heat-2-le-couteau-des-sables-sans-collier-nos-choix-de-polars_6167495_3260.html"
+          },
+          "quote": "Cela commence comme un roman à énigme où nul n’est tout à fait ce qu’il dit être, […] Impossible à lâcher avant la dernière page."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Monkoeure (achat vérifié)",
+            "url": "https://www.fnac.com/L-Ile-de-Yule/a18773337/avis"
+          },
+          "quote": "Se lit très bien mais c est au bout de la 200eme page que j ai commencé à y trouver de l intérêt."
+        }
+      ]
+    },
+    {
+      "_id": "3195",
+      "title": "La Femme de ménage",
+      "author_details": "McFadden, Freida",
+      "isbn": "9782290391174",
+      "previous_notes": "Lily, libraire Fnac : « un mari beaucoup trop séduisant »\n\nAvis lecteur Fnac : « Suspense facile à lire. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Le Monde",
+            "url": "https://www.lemonde.fr/economie/article/2025/03/02/la-femme-de-menage-depasse-le-cap-du-million-d-exemplaires-en-poche_6572781_3234.html"
+          },
+          "quote": "[…] un thriller bien mené qui mêle désir de revanche et psychopathie […]"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Dampaton (achat vérifié)",
+            "url": "https://www.fnac.com/La-femme-de-menage/a17457115/avis"
+          },
+          "quote": "J’ai beaucoup aimé La Femme de ménage : un thriller captivant, rythmé et plein de rebondissements. Impossible de le lâcher avant la dernière page."
+        }
+      ]
+    },
+    {
+      "_id": "3529",
+      "title": "Un animal sauvage",
+      "author_details": "Dicker, Joël",
+      "isbn": "9782889730476",
+      "previous_notes": "Avis lecteur Fnac : « surprenant du début à la fin »\n\nAvis lecteur Fnac : « J'ai adoré ! »\n\nAvis lecteur Fnac : « Récit très prenant Du grand Joël dicker ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Anne Michelet · Version Femina",
+            "url": "https://www.femina.fr/article/quels-romans-lire-cette-semaine-notre-selection-avec-un-animal-sauvage-le-thriller-haletant-de-joel-dicker"
+          },
+          "quote": "Joël Dicker est sans conteste un virtuose dont la construction remarquable et maîtrisée ménage un suspense fou jusqu'au point final."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Daniel P. (achat vérifié)",
+            "url": "https://www.fnac.com/Un-Animal-Sauvage/a22485825/avis"
+          },
+          "quote": "ça change des précédents. Une fois la lecture commencée on ne s arrête plus . J ai adoré !"
+        }
+      ]
+    },
+    {
+      "_id": "2134",
+      "title": "Fourth Wing",
+      "author_details": "Yarros, Rebecca",
+      "isbn": "9782755681444",
+      "previous_notes": "❤️ Bibliothèque des Bréviaires\nUn vrai coup de cœur !\n\n📰 Presse Publishers Weekly\n« Les lecteur.rices seront envoûtés et impatients d’en savoir plus. »\n\n💬 Avis lecteur Fnac\n« Captivant, addictif, riche, j’adore, j’adore ! »\n\n💬 Avis lecteur Fnac\n« Une histoire épique de dragons et de complot politique qui donne envie de connaître la suite. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Critique littéraire",
+            "site": "Emmanuelle · Onirik",
+            "url": "https://www.onirik.net/2025/01/04/fourth-wing-avis/"
+          },
+          "quote": "En bref, ce livre est bien plus qu’une simple romantasy, et plus frais qu’une classique fantasy."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Bérénice Nzr",
+            "url": "https://www.fnac.com/a21109665/The-Empyrean-Fourth-Wing-The-Empyrean-Tome-01-Rebecca-Yarros"
+          },
+          "quote": "J'ai adoré l'écriture, l'histoire, les personnages. Je l'ai lu d'une traite et j'ai commencé le tome 2 dans la foulée. Bref, une merveille !"
+        }
+      ]
+    },
+    {
+      "_id": "2139",
+      "title": "Iron Flame",
+      "author_details": "Yarros, Rebecca",
+      "isbn": "9782755681505",
+      "previous_notes": "❤️ Bibliothèque des Bréviaires\nUn vrai coup de cœur !\n\n💬 Avis lecteur Fnac\n« J’avais dévoré le tome 1, ça a été la même pour celui-ci ! »\n\n💬 Avis lecteur Fnac\n« J’ai adoré cette suite !! Si on a bien accroché à l’univers de Violet et Xaden alors il est plaisant de les suivre tout au long de ce tome 2. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Critique littéraire",
+            "site": "eMaginarock",
+            "url": "https://www.emaginarock.fr/2025/livres/iron-flame-rebecca-yarros/"
+          },
+          "quote": "L’histoire, bien que riche en rebondissements, souffre d’un rythme inégal qui rend certains passages laborieux."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Florian P. (achat vérifié)",
+            "url": "https://www.fnac.com/a21695833/The-Empyrean-Serie-The-Empyrean-Tome-2-Iron-Flame-Version-francaise-Poche-Rebecca-Yarros"
+          },
+          "quote": "Ça m’a donné envie de relire pleins de livres ce que j’avais perdu un peu ces derniers temps"
+        }
+      ]
+    }
+  ],
+  "rating_corrections": [
+    {
+      "_id": "3152",
+      "title": "La Dernière Allumette",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782253251033",
+      "previous_rating": "5",
+      "rating": "4.61",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/La-Derniere-Allumette/a21010578/avis",
+        "votes": 67,
+        "original": "4.61/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          2,
+          2,
+          8,
+          53
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "38",
+      "title": "Changer l’eau des fleurs",
+      "author_details": "Perrin, Valérie",
+      "isbn": "9782253238027",
+      "previous_rating": "5",
+      "rating": "4.77",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Changer-l-eau-des-fleurs/a13370597/avis",
+        "votes": 775,
+        "original": "4.77/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          7,
+          12,
+          14,
+          86,
+          656
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "2134",
+      "title": "Fourth Wing",
+      "author_details": "Yarros, Rebecca",
+      "isbn": "9782755681444",
+      "previous_rating": "5",
+      "rating": "4.93",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a21109665/The-Empyrean-Fourth-Wing-The-Empyrean-Tome-01-Rebecca-Yarros",
+        "votes": 45,
+        "original": "4.93/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          3,
+          42
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "2139",
+      "title": "Iron Flame",
+      "author_details": "Yarros, Rebecca",
+      "isbn": "9782755681505",
+      "previous_rating": "5",
+      "rating": "4.72",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a21695833/The-Empyrean-Serie-The-Empyrean-Tome-2-Iron-Flame-Version-francaise-Poche-Rebecca-Yarros",
+        "votes": 25,
+        "original": "4.72/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          2,
+          3,
+          20
+        ],
+        "checked_on": "2026-12-22"
+      }
+    }
   ]
 }
