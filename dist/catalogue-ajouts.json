@@ -1652,10 +1652,22 @@
       "title": "La Princesse des glaces",
       "author_details": "Läckberg, Camilla",
       "isbn": "9782742775477",
-      "quote": "Une suggestion de sa sélection pour voyager grâce aux livres.",
+      "quote": "Magdalena le recommande dans sa sélection de polars au suspense glacé.",
       "source": {
         "site": "Triple L de Mag",
-        "url": "https://www.instagram.com/p/DflybbwgBrE/?img_index=5",
+        "url": "https://www.instagram.com/p/DfAKkRxiNe4/?img_index=5",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "3484",
+      "title": "Un cri sous la glace",
+      "author_details": "Grebe, Camilla",
+      "isbn": "9782253092704",
+      "quote": "Magdalena le recommande dans sa sélection de polars au suspense glacé.",
+      "source": {
+        "site": "Triple L de Mag",
+        "url": "https://www.instagram.com/p/DfAKkRxiNe4/?img_index=5",
         "kind": "Conseil Instagram"
       }
     }
