@@ -1434,10 +1434,10 @@
       "title": "Nous qui avons connu Solange",
       "author_details": "Vareille, Marie",
       "isbn": "9782080476418",
-      "quote": "Elle apprécie les destins de femmes sur plusieurs générations et la réflexion sur la transmission.",
+      "quote": "« Des destins de femmes qui s’entremêlent dans une histoire aussi intime que bouleversante. »",
       "source": {
-        "site": "Triple L de Mag",
-        "url": "https://www.instagram.com/p/DgW0bm7iMyx/?img_index=3",
+        "site": "Mathilde Bouquine",
+        "url": "https://www.instagram.com/p/DhCdTF2DUTr/?img_index=3",
         "kind": "Conseil Instagram"
       }
     },
@@ -1860,6 +1860,18 @@
       "source": {
         "site": "Jerem’ Books",
         "url": "https://www.instagram.com/p/DhDqg8OAAwG/?img_index=5",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "137",
+      "title": "Fauves",
+      "author_details": "Da Costa, Mélissa",
+      "isbn": "9782226483546",
+      "quote": "« J'ai adoré découvrir l'univers du cirque, ainsi que celui de la communauté Tziganes. J'ai été fascinée par cette lecture. »",
+      "source": {
+        "site": "Julie · Les lectures de Julie et Anaïs (livre reçu de l’éditeur)",
+        "url": "https://www.instagram.com/p/DTqDz-ijN17/",
         "kind": "Conseil Instagram"
       }
     }
