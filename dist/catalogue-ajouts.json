@@ -2255,6 +2255,323 @@
           "quote": "J'ai toujours adoré le patinage artistique alors forcément ce livre a été mon préféré"
         }
       ]
+    },
+    {
+      "_id": "80",
+      "title": "Clément",
+      "author_details": "Lemire, Romain",
+      "isbn": "9782749185705",
+      "previous_notes": "Avis lecteur Fnac : « Une justesse inégalée pour raconter les horreurs subies... »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Marie A. · Cult",
+            "url": "https://cult.news/livres/clement-de-romain-lemire-vivre-en-existant/"
+          },
+          "quote": "Il y a des livres qui se lisent et d’autres avec qui on avance, on se relève."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Agnès B.",
+            "url": "https://www.fnac.com/Clement/a22491234/avis"
+          },
+          "quote": "Très belle écriture qui permet de continuer le récit avec des passages souvent violents qui nous interpellent."
+        }
+      ]
+    },
+    {
+      "_id": "81",
+      "title": "Méchante",
+      "author_details": "Sulpice, Karine",
+      "isbn": "9791034911714",
+      "previous_notes": "📰 Presse Libération\nUn conte noir et cruel construit autour d'un procès pour meurtre, avec un retournement de situation particulièrement brillant et machiavélique. Un récit qui joue habilement avec les certitudes du lecteur.\n\n📰 Presse K-libre\nUn roman cynique et bien construit, qui se lit avec plaisir. La critique souligne toutefois que les amateurs de romans noirs pourraient deviner assez tôt une partie de la solution.\n\n❤️ Avis libraire\nUn roman percutant, entre conte noir et chronique judiciaire, porté par un humour grinçant. La librairie apprécie particulièrement sa réflexion sur les frustrations, les rancœurs et la cruauté humaine.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Revue spécialisée",
+            "site": "Laurent G. · K-libre",
+            "url": "https://k-libre.fr/livre/mechante/"
+          },
+          "quote": "Enfin, cette lecture permettra aussi de ne plus regarder des faits divers de la même façon !"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Patricia M.",
+            "url": "https://www.fnac.com/Mechante/a22156107/avis"
+          },
+          "quote": "Chaque élément du procès nous fait avancer dans l’enquête mais sans jamais rendre le dénouement évident."
+        }
+      ]
+    },
+    {
+      "_id": "99",
+      "title": "Je suis Romane Monnier",
+      "author_details": "Vigan, Delphine de",
+      "isbn": "9782073113252",
+      "previous_notes": "Avis lecteur Fnac : « une histoire passionnante ancrée dans l'actualité »\n\nAvis lecteur Fnac : « Un beau roman de Delphine de Vigan. »\n\nAvis lecteur Fnac : « Quelle écriture magnifique.... »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Nathalie C. · Télérama",
+            "url": "https://www.telerama.fr/livre/je-suis-romane-monnier-le-roman-vertigineux-de-delphine-de-vigan-sur-nos-vies-a-l-ere-numerique_cri-7042334.php"
+          },
+          "quote": "Delphine de Vigan signe une critique fiévreuse et délicate de notre société archi connectée."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Caroline F.",
+            "url": "https://www.fnac.com/a21889796/Delphine-De-Vigan-Je-suis-Romane-Monnier"
+          },
+          "quote": "On retrouve dans ce nouveau roman toutes les qualités de l'autrice : une histoire passionnante ancrée dans l'actualité"
+        }
+      ]
+    },
+    {
+      "_id": "101",
+      "title": "Une unique lueur",
+      "author_details": "Vargas, Fred",
+      "isbn": "9782080160713",
+      "previous_notes": "Avis lecteur Fnac : « Vraiment dommage cette mise en page très visible. »\n\nAvis lecteur Fnac : « on retrouve l'atmosphère si attachante de l'équipe d'Adamsberg »\n\nAvis lecteur Fnac : « Retour réussi du commissaire Adamsberg »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Abel M. · Le Monde",
+            "url": "https://www.lemonde.fr/livres/article/2026/07/12/nerval-et-ancolies-le-commissaire-adamsberg-est-de-retour-dans-un-fred-vargas-de-la-plus-belle-eau_6722896_3260.html"
+          },
+          "quote": "Une unique lueur est tout simplement un Adamsberg, genre de polar à part, où les mots et l’érudition comptent autant que l’intrigue."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Alain R.",
+            "url": "https://www.fnac.com/Une-unique-lueur/a22583768/avis"
+          },
+          "quote": "Le nouveau roman de Fred Vargas est un vrai bonheur. On a bien du mal à abandonner sa lecture."
+        }
+      ]
+    },
+    {
+      "_id": "102",
+      "title": "Le Garçon éternel",
+      "author_details": "Loubry, Jérôme",
+      "isbn": "9782702190753",
+      "previous_notes": "Avis lecteur Fnac : « Apprécié pour ses intrigues... »\n\nAvis lecteur Fnac : « Très bon livre »\n\nAvis lecteur Fnac : « Je recommande la fnac »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Annabelle · Fnac Pontarlier",
+            "url": "https://www.fnac.com/a22030602/Jerome-Loubry-Le-Garcon-eternel"
+          },
+          "quote": "Des chapitres courts, une ambiance oppressante..vous ne lâcherez plus ce livre!"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Laurence W.",
+            "url": "https://www.fnac.com/Le-Garcon-eternel/a22030602/avis"
+          },
+          "quote": "Jérôme Loubry est un grand maître du thriller psychologique ! Il manipule ses lecteurs de bout en bout. Du grand art !"
+        }
+      ]
+    },
+    {
+      "_id": "105",
+      "title": "Ruptures",
+      "author_details": "Minier, Bernard",
+      "isbn": "9782374489513",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Bernard Minier confirme son talent pour construire des thrillers captivants. Avec Lucia Guerrero, il livre une intrigue moderne, rythmée et particulièrement efficace. »\n\n📰 Presse Le Point\n« Bernard Minier explore avec efficacité les dérives du monde contemporain dans un thriller à la mécanique parfaitement maîtrisée. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Revue spécialisée",
+            "site": "Charles-Edouard A. · Culture-Tops",
+            "url": "https://www.culture-tops.fr/critique-evenement/polars/ruptures"
+          },
+          "quote": "Les chapitres courts, les changements de points de vue et les rebondissements parfaitement dosés rendent la lecture particulièrement addictive."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Julien I.",
+            "url": "https://www.fnac.com/a22481738/Lucia-Ruptures-Bernard-Minier"
+          },
+          "quote": "Halletant et prenant comme toujours l'intrigue est rondement menée et le twist de fin plus que surprenant."
+        }
+      ]
+    },
+    {
+      "_id": "136",
+      "title": "Les belles promesses",
+      "author_details": "Lemaitre, Pierre",
+      "isbn": "9782702191477",
+      "previous_notes": "Avis lecteur Fnac : « Suite aussi captivante. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Yoann L. · Télérama",
+            "url": "https://www.telerama.fr/livre/les-belles-promesses-pierre-lemaitre-renoue-avec-le-polar-et-la-promesse-est-fichtrement-bien-tenue_cri-7042191.php"
+          },
+          "quote": "Ironie, suspense, retournement de situation… Encore un coup de maître pour le romancier."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Antoine M.",
+            "url": "https://www.fnac.com/a22141222/Pierre-Lemaitre-Les-Belles-Promesses"
+          },
+          "quote": "Les années glorieuses se terminent comme elles avaient commencé en termes de plaisir de lecture. Rien à redire sur ces différents tomes"
+        }
+      ]
+    },
+    {
+      "_id": "137",
+      "title": "Fauves",
+      "author_details": "Da Costa, Mélissa",
+      "isbn": "9782226483546",
+      "previous_notes": "Myriam, libraire Fnac : « Une magnifique découverte! »\n\nAvis lecteur Fnac : « Roman formidable à l’image de Mélissa DA COSTA »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Tiphaine S. · Le Monde",
+            "url": "https://www.lemonde.fr/livres/article/2026/02/05/fauves-de-melissa-da-costa-le-feuilleton-litteraire-de-tiphaine-samoyault_6665559_3260.html"
+          },
+          "quote": "L’histoire captive en n’étant qu’affrontements, succession de victoires et de défaites sur soi-même et sur les autres."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Ilaïs A.",
+            "url": "https://www.fnac.com/Fauves/a22014661/avis"
+          },
+          "quote": "Histoire convaincante et très sympa. On découvre l’univers du cirque d’une façon original."
+        }
+      ]
+    },
+    {
+      "_id": "3452",
+      "title": "La Rosa Perdida",
+      "author_details": "Laquieze, Christopher",
+      "isbn": "9782709675222",
+      "previous_notes": "Fabien, libraire Fnac : « \"La Rosa Perdida\" premier roman touchant et émouvant »\n\nAvis lecteur Fnac : « Un excellent premier roman. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Mohammed A. · Le Figaro littéraire",
+            "url": "https://www.lefigaro.fr/livres/la-rosa-perdida-de-christopher-laquieze-chronique-d-un-meurtre-annonce-20260225"
+          },
+          "quote": "On ne peut qu’être estomaqué par cette inventivité, ce style plein de verve."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Valerie S.",
+            "url": "https://www.fnac.com/a22124950/Christopher-Laquieze-La-Rosa-Perdida"
+          },
+          "quote": "Un excellent premier roman. Des personnages attachants dans une ambiance fantastique."
+        }
+      ]
+    },
+    {
+      "_id": "3485",
+      "title": "C’était ça ou mourir",
+      "author_details": "Orélien, Thélyson",
+      "isbn": "9782246847069",
+      "previous_notes": "Avis lecteur Fnac : « belle lecture pour les fêtes. »\n\nAvis lecteur Fnac : « C’est bien écrit »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Sean R. · Livres Hebdo",
+            "url": "https://www.livreshebdo.fr/article/thelyson-orelien-cetait-ca-ou-mourir-grasset"
+          },
+          "quote": "Dans C'était ça ou mourir, la poésie de la langue rédime l'horreur des faits sans jamais nous les faire oublier."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Catherine G.",
+            "url": "https://www.fnac.com/a23031614/Thelyson-Orelien-C-etait-ca-ou-mourir"
+          },
+          "quote": "Ce premier livre poétique avec humour sur fond de tragédie est inoubliable ."
+        }
+      ]
+    },
+    {
+      "_id": "3496",
+      "title": "Dans le ventre de Cornebidouille",
+      "author_details": "Bertrand, Pierre|Bonniol, Magali",
+      "isbn": "9782211348355",
+      "previous_notes": "❤️ Avis libraire Fnac\n« la sorcière la plus redoutée de l'heure du coucher » (extrait)\n\n💬 Avis lecteur Fnac\n« Livre très bien écrit pour les jeunes lecteurs » (extrait)\n\n💬 Avis lecteur Fnac\n« Notre fils de 5 ans a adoré » (extrait)",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "William · Fnac Orléans",
+            "url": "https://www.fnac.com/a22442443/Cornebidouille-Dans-le-ventre-de-Cornebidouille-Magali-Bonniol"
+          },
+          "quote": "Une nouvelle aventure de la sorcière la plus redoutée de l'heure du coucher !"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Stephanie G.",
+            "url": "https://www.fnac.com/Dans-le-ventre-de-Cornebidouille/a22442443/avis"
+          },
+          "quote": "Le duel entre Pierre et Cornebidouille continue, et les plans de la seconde ne peuvent toujours rien contre la malice du premier"
+        }
+      ]
+    },
+    {
+      "_id": "3557",
+      "title": "Un jour sans femme",
+      "author_details": "Colombani, Laetitia",
+      "isbn": "9782378804978",
+      "previous_notes": "Avis libraire Fnac : « Un roman engagé, poignant et porteur d'espoir. »\n\nAvis libraire Fnac : « l'auteur signe un livre hommage à la sororité. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Marine C. · Le Figaro littéraire",
+            "url": "https://www.lefigaro.fr/livres/un-jour-sans-femme-de-laetitia-colombani-la-colere-pacifique-des-heroines-du-monde-20260528"
+          },
+          "quote": "La romancière donne voix à des femmes en quête de paix et d’égalité qui, seules, sont vulnérables, mais réunies, deviennent invincibles."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Léa Th.",
+            "url": "https://www.fnac.com/Un-jour-sans-femme/a22580681/avis"
+          },
+          "quote": "Comme dans « La Tresse », un lien entre ces femmes existe et offre plein d’espoir pour l’avenir."
+        }
+      ]
+    },
+    {
+      "_id": "3560",
+      "title": "La coupe du monde de football",
+      "author_details": "Billioud, Jean-Michel",
+      "isbn": "9782215203742",
+      "previous_notes": "Conseil libraire Fnac — David, Reims Thillois : « Parfaitement adapté aux enfants et toujours richement illustré, vous saurez tout sur cette compétition mondiale. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "David · Fnac Reims Thillois",
+            "url": "https://www.fnac.com/a22724352/Jean-Michel-Billioud-La-coupe-du-monde-de-football"
+          },
+          "quote": "Parfaitement adapté aux enfants et toujours richement illustré, vous saurez tout sur cette compétition mondiale."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -2346,6 +2663,52 @@
           2,
           3,
           20
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "101",
+      "title": "Une unique lueur",
+      "author_details": "Vargas, Fred",
+      "isbn": "9782080160713",
+      "previous_rating": "5",
+      "rating": "4.7",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a22583768/Fred-Vargas-Une-unique-lueur",
+        "votes": 161,
+        "original": "4.7/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          2,
+          8,
+          22,
+          128
+        ],
+        "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "3496",
+      "title": "Dans le ventre de Cornebidouille",
+      "author_details": "Bertrand, Pierre|Bonniol, Magali",
+      "isbn": "9782211348355",
+      "previous_rating": "5",
+      "rating": "5",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Dans-le-ventre-de-Cornebidouille/a22442443/avis",
+        "votes": 11,
+        "original": "5/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          11
         ],
         "checked_on": "2026-12-22"
       }
