@@ -132,6 +132,39 @@ function editorialSource(entry) {
   try { return new URL(entry.url).protocol === 'https:' ? entry : null; } catch { return null; }
 }
 
+function catalogueIdentityMatches(row, entry) {
+  return row && row._id === entry._id && row.title === entry.title && row.author_details === entry.author_details && row.isbn === entry.isbn;
+}
+
+// Apply only explicitly documented reviews to an unchanged matching public catalogue row.
+// Recommendations are independent of press reviews and never replace them.
+function applyEditorialAdditions(rows, changes) {
+  const byRowId = new Map(rows.map(row => [row._id, row]));
+  const reviewSources = new Map(), recommendations = new Map();
+  for (const entry of Array.isArray(changes?.review_updates) ? changes.review_updates : []) {
+    const row = byRowId.get(entry._id);
+    const source = editorialSource(entry.source);
+    if (!catalogueIdentityMatches(row, entry) || !source || typeof source.kind !== 'string'
+        || typeof entry.previous_notes !== 'string' || row.notes !== entry.previous_notes
+        || typeof entry.notes !== 'string' || !entry.notes.trim()) continue;
+    row.notes = entry.notes;
+    reviewSources.set(row._id, source);
+  }
+  for (const entry of Array.isArray(changes?.recommendation_updates) ? changes.recommendation_updates : []) {
+    const row = byRowId.get(entry._id);
+    const source = editorialSource(entry.source);
+    if (!catalogueIdentityMatches(row, entry) || !source || typeof entry.quote !== 'string' || !entry.quote.trim()
+        || typeof source.kind !== 'string') continue;
+    const profile = editorialSource({ site: 'Instagram', url: entry.profile });
+    const list = recommendations.get(row._id) ?? [];
+    if (!list.some(item => item.source.url === source.url && item.quote === entry.quote)) {
+      list.push({ source, quote: entry.quote, profile });
+      recommendations.set(row._id, list);
+    }
+  }
+  return { reviewSources, recommendations };
+}
+
 function editorialSourceLink(source, label) {
   const link = element('a', '', label); link.href = source.url;
   link.target = '_blank'; link.rel = 'noopener noreferrer'; return link;
@@ -394,6 +427,19 @@ function openBook(id) {
     section.append(card);
     body.append(section);
   } else addTextSection(body, 'Les avis', book.reviews, 'Aucun avis renseigné pour le moment.', true);
+  if (book.recommendations?.length) {
+    const section = element('section', 'detail-section');
+    section.append(element('h3', '', 'Conseils de lecture'));
+    for (const { source, quote, profile } of book.recommendations) {
+      const card = element('div', 'review-paragraph');
+      const credit = element('strong', '', `${source.kind} · `);
+      credit.append(editorialSourceLink(source, source.site));
+      card.append(credit, element('br'), document.createTextNode(quote));
+      if (profile) card.append(element('br'), editorialSourceLink(profile, 'Retrouver sur Instagram'));
+      section.append(card);
+    }
+    body.append(section);
+  }
   if (!book.availability) body.append(element('p', 'detail-source', 'Pour connaître la disponibilité du livre, renseignez-vous à la bibliothèque.'));
   $('detail-content').replaceChildren(header, body); updateDetailSelection();
   const url = new URL(location.href); url.hash = `livre=${encodeURIComponent(id)}`; history.replaceState(null, '', url);
@@ -493,6 +539,7 @@ async function loadCatalogue() {
         if (row.isbn) followingISBN.add(row.isbn);
       }
     }
+    const editorial = applyEditorialAdditions(rows, changes);
     const yearsWithAdditions = { ...publicationData, books: { ...publicationData.books, ...changes?.years } };
     const coversWithAdditions = { ...coverData, books: { ...coverData.books, ...changes?.covers } };
     books = prepareBooks(rows, yearsWithAdditions, coversWithAdditions);
@@ -501,8 +548,9 @@ async function loadCatalogue() {
       const rawSourceRating = typeof rate?.original === 'string' ? rate.original.match(/^([\d.]+)\/(5|10|20)$/) : null;
       if (book.rating && rawSourceRating && Math.abs(book.rating - Number(rawSourceRating[1]) * 5 / Number(rawSourceRating[2])) < 0.00001
           && Number.isInteger(rate.votes) && rate.votes > 0) book.ratingSource = rate;
-      const review = editorialSource(changes?.review_sources?.[book.id]);
+      const review = editorial.reviewSources.get(book.id) ?? editorialSource(changes?.review_sources?.[book.id]);
       if (book.reviews && review) book.reviewSource = review;
+      if (editorial.recommendations.has(book.id)) book.recommendations = editorial.recommendations.get(book.id);
     }
     byId = new Map(books.map(book => [book.id, book]));
     for (const [isbn, notice] of Object.entries(changes?.availability ?? {})) {

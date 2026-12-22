@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-22",
   "additions": [
     {
       "_id": "3563",
@@ -787,12 +787,26 @@
     }
   },
   "rating_sources": {
+    "638": {
+      "site": "Goodreads",
+      "url": "https://www.goodreads.com/en/book/show/6287288-drager-over-kabul",
+      "votes": 118,
+      "original": "2.97/5",
+      "scope": "œuvre originale en danois"
+    },
     "1383": {
       "site": "Goodreads",
       "url": "https://www.goodreads.com/book/show/2751050-rainier-and-grace",
       "votes": 49,
       "original": "3.29/5",
       "scope": "œuvre, éditions confondues"
+    },
+    "1707": {
+      "site": "Goodreads",
+      "url": "https://www.goodreads.com/book/show/1616842.Crossing_by_Night",
+      "votes": 102,
+      "original": "3.65/5",
+      "scope": "œuvre originale en anglais, éditions confondues"
     },
     "2004": {
       "site": "Goodreads",
@@ -821,6 +835,13 @@
       "votes": 167,
       "original": "4/5",
       "scope": "œuvre, éditions confondues"
+    },
+    "2883": {
+      "site": "Goodreads",
+      "url": "https://www.goodreads.com/book/show/129939278-peak-performance-riders-by-samantha-alexander",
+      "votes": 34,
+      "original": "4/5",
+      "scope": "œuvre originale en anglais, tome 3"
     },
     "3094": {
       "site": "Livraddict",
@@ -1092,6 +1113,27 @@
       "author_details": "Company, Walt Disney",
       "isbn": "9782846346528",
       "rating": "3.85"
+    },
+    {
+      "_id": "638",
+      "title": "Les cerfs-volants",
+      "author_details": "Hesseldahl, Morten",
+      "isbn": "9782847201369",
+      "rating": "2.97"
+    },
+    {
+      "_id": "1707",
+      "title": "Code Cynthia",
+      "author_details": "Aaron, David",
+      "isbn": "9782714432056",
+      "rating": "3.65"
+    },
+    {
+      "_id": "2883",
+      "title": "Le défi",
+      "author_details": "Alexander, Samantha",
+      "isbn": "2081620332",
+      "rating": "4"
     }
   ],
   "availability": {
@@ -1099,5 +1141,178 @@
       "id": "public-9782080476418",
       "date": "2027-01-14"
     }
-  }
+  },
+  "review_updates": [
+    {
+      "_id": "3098",
+      "title": "Jojo & Paco jouent la samba",
+      "author_details": "Wilsdorf, Isabelle",
+      "isbn": "9782840558170",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue apprécie l’ambiance joyeuse et musicale des bêtises de Jojo et Paco, ainsi que les décors tropicaux qui donnent du charme à cet album.",
+      "notes": "📰 Revue spécialisée · J.P.M. · CNLJ–BnF\n« […] il y a quelque chose de musical et d’ensoleillé dans le récit des mille et une bêtises […] »",
+      "source": {
+        "site": "J.P.M. · CNLJ–BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4754.pdf#page=2",
+        "kind": "📰 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3099",
+      "title": "Jojo & Paco s’amusent au manège",
+      "author_details": "Wilsdorf, Isabelle",
+      "isbn": "9782847891836",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue trouve cette série animalière charmante et particulièrement souriante, avec des bêtises racontées avec entrain pour les plus jeunes lecteurs.",
+      "notes": "📰 Revue spécialisée · CNLJ–BnF\n« Le petit monde d’Isabelle Wilsdorf est l’un des plus souriants qui soit. »",
+      "source": {
+        "site": "CNLJ–BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_5194.pdf#page=1",
+        "kind": "📰 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3357",
+      "title": "La vie quotidienne au Moyen Âge",
+      "author_details": "Joly, Dominique",
+      "isbn": "9782070558773",
+      "previous_notes": "Critique Ricochet : « Une formule déjà éprouvée et qui fonctionne encore, pour tous les petits curieux. »",
+      "notes": "📰 Revue spécialisée · Ricochet\n« Une formule déjà éprouvée et qui fonctionne encore, pour tous les petits curieux. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/index.php/livres/la-vie-quotidienne-au-moyen-age",
+        "kind": "📰 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1424",
+      "title": "L’empreinte des choses cassées",
+      "author_details": "Gallois, Claire",
+      "isbn": "9782246744115",
+      "previous_notes": "📚 Avis de lecture Les Notes (synthèse)\nLes Notes juge ce discours de réception fictif mordant et chargé de dérision, mais trouve l’ensemble assez ennuyeux.",
+      "notes": "📚 Avis de bibliothécaires · Les Notes\n« C’est méchant, rempli de dérision et passablement ennuyeux. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/lempreinte-des-choses-cassees/",
+        "kind": "📚 Avis de bibliothécaires"
+      }
+    },
+    {
+      "_id": "1463",
+      "title": "Quelques nobles causes pour rébellions en panne",
+      "author_details": "Faye, Éric",
+      "isbn": "9782714307675",
+      "previous_notes": "📰 Presse Le Matricule des Anges (synthèse)\nLe Matricule des Anges apprécie ces nouvelles fantastiques sur l’identité et la modernité, notamment Des marchands du Temple. La revue aimerait toutefois que l’auteur s’affranchisse davantage des conventions du genre.",
+      "notes": "📰 Presse spécialisée · Benoît Broyart (Le Matricule des Anges)\n« Faye séduit à chaque fois, même si on aimerait qu’il oublie les conventions du fantastique pour nous emmener encore plus loin. »",
+      "source": {
+        "site": "Benoît Broyart (Le Matricule des Anges)",
+        "url": "https://lmda.net/2002-06-mat03942-quelques_nobles_causes",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "2850",
+      "title": "Le 397e éléphant blanc",
+      "author_details": "Guillot, René",
+      "isbn": "9782092831793",
+      "previous_notes": "📰 Critique CNLJ – BnF (synthèse)\nLa critique apprécie la poésie et le charme de cette fable, dont les images évoquent des rêves chargés de sens.",
+      "notes": "📰 Revue spécialisée · CNLJ–BnF\n« Il y a un grand charme dans cette fable dont les images s’imposent comme dans certains rêves pleins de sens. »",
+      "source": {
+        "site": "CNLJ–BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6308.pdf#page=1",
+        "kind": "📰 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "528",
+      "title": "Troubles au Caire",
+      "author_details": "Pearce, Michael",
+      "isbn": "9782264037428",
+      "previous_notes": "",
+      "notes": "📰 Presse · Publishers Weekly\n« Pearce deftly captures the intertwined political, cultural and religious tensions of his colorful locale and turbulent period. » (extrait en anglais)",
+      "source": {
+        "site": "Publishers Weekly",
+        "url": "https://www.publishersweekly.com/9780892964871",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1588",
+      "title": "Retour de croisade",
+      "author_details": "Eisner, Michael Alexander",
+      "isbn": "9782258060388",
+      "previous_notes": "",
+      "notes": "📰 Presse · Publishers Weekly\n« Meticulously researched and artfully told, this is a historical novel that illuminates as it entertains […] » (extrait en anglais)",
+      "source": {
+        "site": "Publishers Weekly",
+        "url": "https://www.publishersweekly.com/978-0-385-50281-8",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "263",
+      "title": "Le cavalier du désert",
+      "author_details": "Sutcliff, Rosemary",
+      "isbn": "9782258027473",
+      "previous_notes": "",
+      "notes": "📰 Presse · Publishers Weekly\n« Loyalty and friendship are the strong thread on which Sutcliffe strings her stirring narrative--most of it based on historical fact. » (extrait en anglais)",
+      "source": {
+        "site": "Publishers Weekly",
+        "url": "https://www.publishersweekly.com/9780340415184",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "638",
+      "title": "Les cerfs-volants",
+      "author_details": "Hesseldahl, Morten",
+      "isbn": "9782847201369",
+      "previous_notes": "📚 Avis de lecture Les Notes\n« une histoire où les rebondissements efficaces tiennent le lecteur en haleine. »",
+      "notes": "📚 Avis de bibliothécaires · Les Notes\n« […] une histoire où les rebondissements efficaces tiennent le lecteur en haleine. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/les-cerfs-volants/",
+        "kind": "📚 Avis de bibliothécaires"
+      }
+    },
+    {
+      "_id": "1707",
+      "title": "Code Cynthia",
+      "author_details": "Aaron, David",
+      "isbn": "9782714432056",
+      "previous_notes": "",
+      "notes": "📰 Revue spécialisée · Kirkus Reviews\n« Great fun, featuring one of the strongest, most appealing heroines in recent thrillerdom. » (extrait en anglais)",
+      "source": {
+        "site": "Kirkus Reviews",
+        "url": "https://www.kirkusreviews.com/book-reviews/david-aaron/crossing-by-night/",
+        "kind": "📰 Revue spécialisée"
+      }
+    }
+  ],
+  "recommendation_updates": [
+    {
+      "_id": "1570",
+      "title": "La Vérité sur l’Affaire Harry Quebert",
+      "author_details": "Dicker, Joël",
+      "isbn": "9782877068161",
+      "quote": "« J’avais tellement aimé ce livre, il était tellement dur à lâcher malgré son grand nombre de pages […] »",
+      "source": {
+        "site": "Triple L de Mag",
+        "url": "https://triplelbijoux.wordpress.com/2019/04/10/meme-dans-les-orties-aurelie-valognes/",
+        "kind": "Conseil lecture"
+      },
+      "profile": "https://www.instagram.com/triple_l_de_mag/"
+    },
+    {
+      "_id": "1606",
+      "title": "Le mystère Henri Pick",
+      "author_details": "Foenkinos, David",
+      "isbn": "9782070179497",
+      "quote": "« […] j’ai énormément aimé ce livre et je ne peux que vous le conseiller si vous ne l’avez pas encore lu ! »",
+      "source": {
+        "site": "Triple L de Mag",
+        "url": "https://triplelbijoux.wordpress.com/2019/05/12/le-mystere-henri-pick-david-foenkinos/",
+        "kind": "Conseil lecture"
+      },
+      "profile": "https://www.instagram.com/triple_l_de_mag/"
+    }
+  ]
 }
