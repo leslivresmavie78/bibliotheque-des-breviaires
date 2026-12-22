@@ -1313,6 +1313,19 @@
         "kind": "Conseil lecture"
       },
       "profile": "https://www.instagram.com/triple_l_de_mag/"
+    },
+    {
+      "_id": "963",
+      "title": "Les Assassins de l’aube",
+      "author_details": "Bussi, Michel",
+      "isbn": "9782258210608",
+      "quote": "Titre de la vidéo : « Mon livre préféré de l’année ? »",
+      "source": {
+        "site": "Triple L de Mag",
+        "url": "https://www.youtube.com/watch?v=k_A7NNk9yH0",
+        "kind": "Avis vidéo"
+      },
+      "profile": "https://www.instagram.com/triple_l_de_mag/"
     }
   ]
 }

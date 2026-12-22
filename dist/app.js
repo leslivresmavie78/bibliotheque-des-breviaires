@@ -435,6 +435,7 @@ function openBook(id) {
       const credit = element('strong', '', `${source.kind} · `);
       credit.append(editorialSourceLink(source, source.site));
       card.append(credit, element('br'), document.createTextNode(quote));
+      if (source.kind === 'Avis vidéo') card.append(element('br'), editorialSourceLink(source, 'Voir son avis en vidéo'));
       if (profile) card.append(element('br'), editorialSourceLink(profile, 'Retrouver sur Instagram'));
       section.append(card);
     }
