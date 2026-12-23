@@ -143,6 +143,13 @@ function catalogueIdentityMatches(row, entry) {
 // Recommendations are independent of press reviews and never replace them.
 function applyEditorialAdditions(rows, changes) {
   const byRowId = new Map(rows.map(row => [row._id, row]));
+  for (const entry of Array.isArray(changes?.summary_corrections) ? changes.summary_corrections : []) {
+    const row = byRowId.get(entry._id);
+    if (!catalogueIdentityMatches(row, entry) || typeof entry.previous_description !== 'string'
+      || row.description !== entry.previous_description || !editorialSource(entry.source)
+      || typeof entry.description !== 'string' || !entry.description.trim()) continue;
+    row.description = entry.description;
+  }
   const reviewSources = new Map(), recommendations = new Map(), reviewCards = new Map();
   for (const entry of Array.isArray(changes?.review_updates) ? changes.review_updates : []) {
     const row = byRowId.get(entry._id);

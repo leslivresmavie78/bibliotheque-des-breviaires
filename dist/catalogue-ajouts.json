@@ -431,12 +431,201 @@
       "year": 1994,
       "source": "https://books.google.com/books/about/Ghost_Beach.html?id=JqSJCwAAQBAJ"
     },
+    "3051": {
+      "isbn": "9782723495622",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2012,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879291-0&title=books.shueisha.co.jp"
+    },
+    "3052": {
+      "isbn": "9782723495615",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2012,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879272-9"
+    },
+    "3053": {
+      "isbn": "9782876952058",
+      "title": "Dragon Ball",
+      "author_details": "Toriyama, Akira",
+      "year": 1985,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-851831-2"
+    },
+    "3060": {
+      "isbn": "9782820333186",
+      "title": "Hungry Marie",
+      "author_details": "Tamura, Ryuhei",
+      "year": 2017,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08881179881179315501"
+    },
+    "3061": {
+      "isbn": "9782351421925",
+      "title": "Chocola et Vanilla",
+      "author_details": "Anno, Moyoko",
+      "year": 2005,
+      "source": "https://www.manga-news.com/index.php/manga-vo/Sugar-Sugar-Rune-jp/vol-3"
+    },
+    "3062": {
+      "isbn": "9782344001844",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2013,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879546-1&title=books.shueisha.co.jp"
+    },
+    "3064": {
+      "isbn": "9782505115441",
+      "title": "Les Yozakura passent à l’attaque",
+      "author_details": "Gondaira, Hitsuji",
+      "year": 2021,
+      "source": "https://books.shueisha.co.jp/items/contents.html?isbn=978-4-08-882663-9"
+    },
+    "3065": {
+      "isbn": "9782871296140",
+      "title": "Naruto",
+      "author_details": "Kishimoto, Masashi",
+      "year": 2001,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-873197-2"
+    },
+    "3066": {
+      "isbn": "9782871293156",
+      "title": "Détective Conan",
+      "author_details": "Aoyama, Gōshō",
+      "year": 1995,
+      "source": "https://shogakukan-comic.jp/book?isbn=9784091233745"
+    },
+    "3067": {
+      "isbn": "9782871291497",
+      "title": "Détective Conan",
+      "author_details": "Aoyama, Gōshō",
+      "year": 1995,
+      "source": "https://shogakukan-comic.jp/book?isbn=9784091233752"
+    },
+    "3068": {
+      "isbn": "9782351420195",
+      "title": "Fullmetal Alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "year": 2002,
+      "source": "https://store.jp.square-enix.com/estore/g/g9784757507913/"
+    },
+    "3069": {
+      "isbn": "9782351420416",
+      "title": "Fullmetal alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "year": 2003,
+      "source": "https://store.jp.square-enix.com/estore/g/g9784757508552/"
+    },
+    "3072": {
+      "isbn": "2351420187",
+      "title": "Fullmetal alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "year": 2002,
+      "source": "https://magazine.jp.square-enix.com/top/comics/detail/9784757506992/"
+    },
+    "3073": {
+      "isbn": "2351420179",
+      "title": "Fullmetal alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "year": 2002,
+      "source": "https://store.jp.square-enix.com/estore/g/g9784757506206/"
+    },
+    "3074": {
+      "isbn": "9782351421840",
+      "title": "Chocola et Vanilla",
+      "author_details": "Anno, Moyoko",
+      "year": 2004,
+      "source": "https://www.kodansha.co.jp/comic/products/0000035482"
+    },
+    "3075": {
+      "isbn": "9782351421833",
+      "title": "Chocola & Vanilla",
+      "author_details": "Anno, Moyoko",
+      "year": 2004,
+      "source": "https://www.kodansha.co.jp/comic/products/0000035447"
+    },
+    "3076": {
+      "isbn": "9782012041264",
+      "title": "Aventures sur Mesure Cluedo 04 - Madame Pervenche",
+      "author_details": "Leydier, Michel",
+      "year": 2013,
+      "source": "https://www.hachette.fr/livre/aventures-sur-mesure-cluedo-04-madame-pervenche-9782012041264/",
+      "evidence": "Date de parution  | 28/08/2013 ..."
+    },
+    "3078": {
+      "isbn": "9782011956521",
+      "title": "Qui a tué Madame Leblanc ?",
+      "author_details": "Quenot, Katherine",
+      "year": 2017,
+      "source": "https://www.bibliothequerose.com/livre/aventures-sur-mesure-cluedo-13-qui-tue-madame-leblanc-9782011956521/",
+      "evidence": "Date de parution  | 10/05/2017 ..."
+    },
+    "3080": {
+      "isbn": "9782012047938",
+      "title": "Le défunt mari",
+      "author_details": "Leydier, Michel",
+      "year": 2014,
+      "source": "https://www.bibliothequerose.com/livre/aventures-sur-mesure-cluedo-07-le-defunt-mari-9782012047938/",
+      "evidence": "Date de parution  | 24/09/2014"
+    },
     "3094": {
       "isbn": "",
       "title": "Le livre de la jungle",
       "author_details": "Kipling, Rudyard",
       "year": 1894,
       "source": "https://catalogue.bnf.fr/ark%3A/12148/cb121621071"
+    },
+    "3103": {
+      "isbn": "9782723484268",
+      "title": "L’Âge de cristal",
+      "author_details": "Neel, Julien",
+      "year": 2012,
+      "source": "https://www.planetebd.com/bd/glenat/lou/lou-t6/18018.html"
+    },
+    "3104": {
+      "isbn": "9782723442756",
+      "title": "Journal infime",
+      "author_details": "Neel, Julien",
+      "year": 2004,
+      "source": "https://www.bdbase.fr/bd/lou-neel-tome-1-journal-infime-9782298089875",
+      "evidence": "### Édition originale de 2004, Glénat"
+    },
+    "3105": {
+      "isbn": "9782723452526",
+      "title": "Le Cimetière des autobus",
+      "author_details": "Neel, Julien",
+      "year": 2006,
+      "source": "https://www.critiqueslibres.com/livre/12966-lou-tome-3-le-cimetiere-des-autobus-neel-julien"
+    },
+    "3106": {
+      "isbn": "9782723467889",
+      "title": "Laser ninja",
+      "author_details": "Neel, Julien",
+      "year": 2009,
+      "source": "https://www.bdbase.fr/bd/lou-neel-tome-5-laser-ninja-9782298033991",
+      "evidence": "### Édition originale de 2009, Glénat"
+    },
+    "3107": {
+      "isbn": "9782723458696",
+      "title": "Idylles",
+      "author_details": "Neel, Julien",
+      "year": 2007,
+      "source": "https://www.bandedessinee.info/Lou-Idylles-4-bd",
+      "evidence": "Idylles est le volume 4 de la série Lou ! par Julien Neel, paru en 2007. Selon nos informations, il n'en existe qu'une seule édition, publiée par Glénat. ..."
+    },
+    "3109": {
+      "isbn": "9782818930878",
+      "title": "C’est qui la best ?",
+      "author_details": "Cazenove, Christophe|Fenech, Philippe",
+      "year": 2014,
+      "source": "https://www.bandedessinee.info/Cops-Mes-C-est-qui-la-best-2-bd",
+      "evidence": "est le volume 2 de la série Cops (Mes) par Christophe Cazenove et Philippe Fenech, paru en 2014. Selon nos informations, il en existe 2 éditions, dont la principale est éditée par "
+    },
+    "3110": {
+      "isbn": "9782818924631",
+      "title": "Des copines à l’appel",
+      "author_details": "Cazenove, Christophe|Fenech, Philippe",
+      "year": 2013,
+      "source": "https://www.bdfugue.com/mes-cops-tome-1"
     },
     "3111": {
       "isbn": "2203001046",
@@ -445,6 +634,147 @@
       "year": 1936,
       "source": "https://catalogue.bnf.fr/ark%3A/12148/cb16135817x"
     },
+    "3112": {
+      "isbn": "9782203001169",
+      "title": "On a marché sur la Lune",
+      "author_details": "Hergé,",
+      "year": 1954,
+      "source": "https://www.bdphile.fr/album/bd/38693-les-aventures-de-tintin-17-on-a-marche-sur-la-lune",
+      "evidence": "#### Édition originale de 1954 ..."
+    },
+    "3113": {
+      "isbn": "9782203311022",
+      "title": "Destination New York",
+      "author_details": "Hergé,",
+      "year": 1951,
+      "source": "https://www.bdphile.fr/album/bd/135003-les-aventures-de-jo-zette-et-jocko-2-le-stratonef-h-22-2-destination-new-york",
+      "evidence": "#### Édition originale de 1951 ..."
+    },
+    "3114": {
+      "isbn": "9782203311046",
+      "title": "L’Éruption du Karamako",
+      "author_details": "Hergé,",
+      "year": 1952,
+      "source": "https://www.bdphile.fr/album/bd/201844-les-aventures-de-jo-zette-et-jocko-4-l-eruption-du-karamako",
+      "evidence": "#### Édition originale de 1952 ..."
+    },
+    "3115": {
+      "isbn": "2203001054",
+      "title": "L’Oreille cassée",
+      "author_details": "Hergé,",
+      "year": 1937,
+      "source": "https://www.casterman.com/web/index.php/Bande-dessinee/Catalogue/loreille-cassee-edition-noir-et-blanc-colorisee/9782203306783",
+      "evidence": "【turn613793319search2】 [wordlim: 200] Crawled: yesterday; D’abord paru en feuilleton dans Le Petit Vingtième entre décembre 1935 et février 1937, L’Oreille cassée paraît sous la fo"
+    },
+    "3116": {
+      "isbn": "2203001119",
+      "title": "Le trésor de Rackham le Rouge",
+      "author_details": "Hergé,",
+      "year": 1945,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb17700133k",
+      "evidence": "【turn561485655search0】 [wordlim: 200] Published: 12.0 years ago; Crawled: 4 months ago; Première édition : Belgique, Tournai, 1945 ..."
+    },
+    "3117": {
+      "isbn": "2203011416",
+      "title": "Les aventures de Tintin - Les sept boules de cristal",
+      "author_details": "Hergé,",
+      "year": 1948,
+      "source": "https://www.bdphile.fr/album/bd/81951-les-aventures-de-tintin-13-les-7-boules-de-cristal",
+      "evidence": "#### Édition originale de 1948 ..."
+    },
+    "3118": {
+      "isbn": "9782845653733",
+      "title": "Trolls de Troy",
+      "author_details": "Arleston, Christophe",
+      "year": 2002,
+      "source": "https://www.bdphile.fr/album/bd/30979-trolls-de-troy-6-trolls-dans-la-brume"
+    },
+    "3119": {
+      "isbn": "9782302046740",
+      "title": "L’héritage de Waha",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "year": 2015,
+      "source": "https://www.bandedessinee.info/Trolls-de-Troy-Heritage-de-Waha-L-20-bd"
+    },
+    "3120": {
+      "isbn": "9782302043206",
+      "title": "Pas de Noël pour le père Grommël",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "year": 2014,
+      "source": "https://www.bdphile.fr/album/bd/68712-trolls-de-troy-19-pas-de-nol-pour-le-pere-grommel",
+      "evidence": "#### Édition originale de décembre 2014 ..."
+    },
+    "3121": {
+      "isbn": "9782302036758",
+      "title": "Le Mont Rapace",
+      "author_details": "Arleston, Christophe|Tota, Ciro",
+      "year": 2014,
+      "source": "https://www.bdphile.fr/album/bd/63436-les-conquerants-de-troy-4-le-mont-rapace",
+      "evidence": "#### Édition originale d'octobre 2014 ..."
+    },
+    "3122": {
+      "isbn": "9782877645911",
+      "title": "Trolls de Troy",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "year": 1997,
+      "source": "https://www.bdphile.fr/album/bd/50627-trolls-de-troy-1-histoires-trolles",
+      "evidence": "#### Édition originale de septembre 1997 ..."
+    },
+    "3123": {
+      "isbn": "9782877647120",
+      "title": "Trolls de Troy",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "year": 1998,
+      "source": "https://www.bdbase.fr/bd/trolls-de-troy-tome-2-le-scalp-du-venerable-9782849468760"
+    },
+    "3124": {
+      "isbn": "9782845654822",
+      "title": "Plume de sage",
+      "author_details": "Arleston, Christophe",
+      "year": 2004,
+      "source": "https://www.bdphile.fr/album/bd/57345-trolls-de-troy-7-plume-de-sage",
+      "evidence": "#### Édition originale d'avril 2004 ..."
+    },
+    "3125": {
+      "isbn": "9782302002098",
+      "title": "Eckmül le bûcheron",
+      "author_details": "Arleston, Christophe|Tota, Ciro",
+      "year": 2008,
+      "source": "https://www.bdphile.fr/album/bd/127648-les-conquerants-de-troy-2-eckmul-le-bucheron",
+      "evidence": "#### Édition originale d'octobre 2008 ..."
+    },
+    "3126": {
+      "isbn": "9782800132624",
+      "title": "Qui a éteint la lumière ?",
+      "author_details": "Laudec, |Cauvin, Raoul",
+      "year": 2002,
+      "source": "https://www.bdphile.fr/album/bd/109656-cedric-17-qui-a-eteint-la-lumiere",
+      "evidence": "#### Édition originale de décembre 2002 ..."
+    },
+    "3127": {
+      "isbn": "9782800124551",
+      "title": "Cygne d’étang",
+      "author_details": "Laudec, |Cauvin, Raoul",
+      "year": 1997,
+      "source": "https://www.dupuis.com/catalogue/cygne-detang/",
+      "evidence": "  * Date de parution :06/08/1997"
+    },
+    "3128": {
+      "isbn": "9782800131023",
+      "title": "Avis de tempête",
+      "author_details": "Laudec, |Cauvin, Raoul",
+      "year": 2001,
+      "source": "https://www.bandedessinee.info/Cedric-Avis-de-tempete-15-bd",
+      "evidence": "Avis de tempête est le volume 15 de la série Cédric par Raoul Cauvin et Laudec, paru en 2001. Selon nos informations, il en existe 4 éditions, dont la principale est éditée par Dup"
+    },
+    "3131": {
+      "isbn": "9782800123776",
+      "title": "Pépé se mouille",
+      "author_details": "Cauvin, Raoul|Laudec,",
+      "year": 1994,
+      "source": "https://www.dupuis.com/cedric/bd/cedric-tome-7-pepe-se-mouille/295",
+      "evidence": "  * Date de parution : 02/03/1994"
+    },
     "3132": {
       "isbn": "9782800114644",
       "title": "La caravane",
@@ -452,12 +782,36 @@
       "year": 1964,
       "source": "https://www.dupuis.com/catalogue/la-caravane/"
     },
+    "3133": {
+      "isbn": "9782940012503",
+      "title": "Le pont sur le Mississippi",
+      "author_details": "Morris, |Fauche, Xavier|Léturgie, Jean",
+      "year": 1994,
+      "source": "https://www.bdphile.fr/album/bd/2569-lucky-luke-lucky-comics-dargaud-le-lombard-32-le-pont-sur-le-mississipi",
+      "evidence": "#### Édition originale de septembre 1994 ..."
+    },
+    "3134": {
+      "isbn": "9782940012954",
+      "title": "Le Klondike",
+      "author_details": "Morris, |Léturgie, Jean|Yann,",
+      "year": 1996,
+      "source": "https://www.bdphile.fr/album/bd/2567-lucky-luke-lucky-comics-dargaud-le-lombard-35-le-klondike",
+      "evidence": "#### Édition originale d'août 1996 ..."
+    },
     "3135": {
       "isbn": "9782205011449",
       "title": "Le fil qui chante",
       "author_details": "Morris, |Goscinny, René",
       "year": 1977,
       "source": "https://morriscomics.com/wp/bibliographie/"
+    },
+    "3136": {
+      "isbn": "9782940012770",
+      "title": "Belle Starr",
+      "author_details": "Fauche, Xavier|Morris,",
+      "year": 1995,
+      "source": "https://www.bdphile.fr/album/bd/2536-lucky-luke-lucky-comics-dargaud-le-lombard-34-belle-starr",
+      "evidence": "#### Édition originale d'août 1995"
     },
     "3137": {
       "isbn": "286497004X",
@@ -479,6 +833,14 @@
       "author_details": "Fabcaro, |Conrad, Didier",
       "year": 2025,
       "source": "https://www.hachette.fr/livre/asterix-asterix-en-lusitanie-ndeg41-9782017253709/"
+    },
+    "3143": {
+      "isbn": "9782012101449",
+      "title": "Astérix aux Jeux olympiques",
+      "author_details": "Goscinny, René|Uderzo, Albert",
+      "year": 1968,
+      "source": "https://www.institut-goscinny.org/bibliographie/asterix-aux-jeux-olympiques/",
+      "evidence": "Publication : 1968 (3ème trimestre) ..."
     },
     "3144": {
       "isbn": "9782723499774",
@@ -657,6 +1019,34 @@
     }
   },
   "covers": {
+    "3084": {
+      "_id": "3084",
+      "title": "Indiana Jones Jr et la croix de rubis",
+      "author_details": "McCay, William",
+      "isbn": "9782010188459",
+      "series_details": "Young Indiana Jones (8)",
+      "width": 294,
+      "height": 480,
+      "src": "book-covers/a18196fb1d1149680ea991f89fccbc5ad88db2affbc7d574097d8cc56a008d35.webp",
+      "sha256": "a18196fb1d1149680ea991f89fccbc5ad88db2affbc7d574097d8cc56a008d35",
+      "source": "https://www.chasse-aux-livres.fr/prix/2010188454/indiana-jones-jr-et-la-croix-de-rubis-william-mc-cay-9782010188459",
+      "image_source": "https://images.chasse-aux-livres.fr/zmx1/51P3X90GRTL._QL100_.jpg?width=500&height=500&quality=80",
+      "source_type": "bookseller"
+    },
+    "3091": {
+      "_id": "3091",
+      "title": "Le dragon qui éternuait",
+      "author_details": "West, Nick",
+      "isbn": "2010017331",
+      "series_details": "Alfred Hitchcock and The Three Investigators (14)",
+      "width": 432,
+      "height": 600,
+      "src": "book-covers/fcfeb2d29bf4b4503a4ea7ff46e2c34bb2b2f7492cae172514e674a254c54419.webp",
+      "sha256": "fcfeb2d29bf4b4503a4ea7ff46e2c34bb2b2f7492cae172514e674a254c54419",
+      "source": "https://www.livrenpoche.com/products/le-dragon-qui-eternuait",
+      "image_source": "https://www.livrenpoche.com/cdn/shop/files/0044670_0be1cdc8-7ae1-4b27-bb08-2dd77fcf0ad1.jpg?format=webp&v=1764731863&width=493",
+      "source_type": "bookseller"
+    },
     "3302": {
       "_id": "3302",
       "isbn": "9782070330539",
@@ -4624,6 +5014,286 @@
           "quote": "c'est le roman qui m'a fait découvrir Jules Verne et j'ai tout simplement adoré!"
         }
       ]
+    },
+    {
+      "_id": "3052",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723495615",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Sui Ishida maîtrise l'art de narrer les contes aussi noirs que poétiques. »\n\n💬 Avis lecteur Fnac\n« Très beau livre, de bonne qualité et les dessins sont magnifiques ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Louise · Fnac Paris - Bercy Village",
+            "url": "https://www.fnac.com/a5843662/Tokyo-Ghoul-Tome-01-Tokyo-Ghoul-Sui-Ishida"
+          },
+          "quote": "Shonen sombre truffé de références littéraires et philosophiques. Sui Ishida maîtrise l'art de narrer les contes aussi noirs que poétiques."
+        }
+      ]
+    },
+    {
+      "_id": "3055",
+      "title": "Train de nuit dans la voie lactée",
+      "author_details": "Kino, Hinata|Miyazawa, Kenji",
+      "isbn": "9782373492668",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice apprécie les jolies illustrations de cette adaptation en manga. Elle décrit une lecture apaisante, poétique et propice à la réflexion.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Sébastien D. · HistoireGeoBD",
+            "url": "https://www.histoiregeobd.com/bd-train-de-nuit-dans-la-voie-lactee-roman-de-kenji-miyazawa-en-manga/"
+          },
+          "quote": "Son trait délicat se déploie avec élégance, alliant un sens du détail exceptionnel au dynamisme narratif."
+        }
+      ]
+    },
+    {
+      "_id": "3058",
+      "title": "Roméo et Juliette",
+      "author_details": "Isakawa, Megumi|Shakespeare, William",
+      "isbn": "9782918857778",
+      "previous_notes": "💬 Avis lecteur Fnac\n« une version originale de ce grand classique »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Koiwai · Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/Romeo-et-Juliette-Les-classiques-en-manga"
+          },
+          "quote": "Beaucoup de choses sont occultées ou adoucies, l'auteure va à l'essentiel, pour faire de son livre une première approche réussie de l'oeuvre de Shakespeare."
+        }
+      ]
+    },
+    {
+      "_id": "3059",
+      "title": "La petite princesse Sara",
+      "author_details": "Nunobukuro, Azuki|Mihara, Tetsuya|Burnett, Frances Hodgson",
+      "isbn": "9782918857600",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Une très jolie adaptation en manga avant de découvrir le roman original. »\n\n💬 Avis lecteur Fnac\n« Les dessins sont incroyables et l'histoire est toujours aussi touchante qu'avant ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Koiwai · Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/Petite-princesse-Sara-la"
+          },
+          "quote": "Aux côtés des Trois Mousquetaires, La petite Princesse Sara inaugure très joliment la collection des Classiques en manga."
+        }
+      ]
+    },
+    {
+      "_id": "3063",
+      "title": "Deux ans de vacances",
+      "author_details": "Otani, Jiro|Verne, Jules",
+      "isbn": "9782373491463",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Une bonne façon de faire découvrir Jules Verne à nos enfants. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Koiwai · Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/Deux-ans-de-vacances"
+          },
+          "quote": "Son découpage et ses designs sont classiques, mais l'ensemble porte sans problème l'histoire grâce à un style clair et énergique."
+        }
+      ]
+    },
+    {
+      "_id": "3070",
+      "title": "Fruits basket : une corbeille de fruits",
+      "author_details": "Takaya, Natsuki",
+      "isbn": "284055948X",
+      "previous_notes": "❤️ Avis libraire Fnac\n« des personnages attachants, un peu de fantastique, de l'émotion, de l'humour... »\n\n💬 Avis lecteur Fnac\n« C'est vraiment une bouffée d'air frais ! C'est amusant, attendrissant. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Guillaume · Fnac Avignon - Le Pontet",
+            "url": "https://www.fnac.com/a1333537/Fruits-Basket-Tome-2-Fruits-Basket-Natsuki-Takaya"
+          },
+          "quote": "On se surprend à tourner les pages à toute vitesse et à sauter sur le suivant à peine on termine !"
+        }
+      ]
+    },
+    {
+      "_id": "3073",
+      "title": "Fullmetal alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "isbn": "2351420179",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Fullmetal Alchemist est un classique du Shonen, et sans conteste l'un des meilleurs! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Alexandra · Fnac Ajaccio Atrium",
+            "url": "https://www.fnac.com/a1673569/Fullmetal-Alchemist-Tome-1-Fullmetal-Alchemist-Hiromu-Arakawa"
+          },
+          "quote": "Arakawa Hiromu jongle ici entre fortes émotions et grands moments d'humour, un combo parfait pour ce manga d'exception!"
+        }
+      ]
+    },
+    {
+      "_id": "3104",
+      "title": "Journal infime",
+      "author_details": "Neel, Julien",
+      "isbn": "9782723442756",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Une BD pour grands et petits ! »\n\n❤️ Avis libraire Fnac\n« Un petit régal ! »\n\n💬 Avis lecteur Fnac\n« Super bd que j’ai adoré, je recommande »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "BD Sélection · Zoo",
+            "url": "https://zoolemag.com/album-bd/lou/290087-1-journal-infime/critiques/presse"
+          },
+          "quote": "Avec « Lou », Julien Neel réalise une série humoristique tendre et un brin mélancolique."
+        },
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Alexia · Fnac Thiais",
+            "url": "https://www.fnac.com/a1528807/Lou-Journal-infime-Tome-01-Lou-Julien-Neel"
+          },
+          "quote": "Lou est un incontournable d'une bonne bibliothèque. Une BD pour grands et petits !"
+        }
+      ]
+    },
+    {
+      "_id": "3105",
+      "title": "Le Cimetière des autobus",
+      "author_details": "Neel, Julien",
+      "isbn": "9782723452526",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Dans ce troisième tome Lou continue de nous livrer sa vie avec beaucoup d'humour »\n\n❤️ Avis libraire Fnac\n« Dans ce troisième tome Lou continue de nous livrer sa vie avec beaucoup d'humour, d'auto dérision et de fraicheur. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Solange · Fnac Aubervilliers",
+            "url": "https://www.fnac.com/a1814588/Lou-Le-cimetiere-des-autobus-Tome-03-Lou-Julien-Neel"
+          },
+          "quote": "Dans ce troisième tome Lou continue de nous livrer sa vie avec beaucoup d'humour, d'auto dérision et de fraicheur."
+        }
+      ]
+    },
+    {
+      "_id": "3112",
+      "title": "On a marché sur la Lune",
+      "author_details": "Hergé,",
+      "isbn": "9782203001169",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres\n« j’aime cette histoire dans une fusée, cette sorte de huis-clos… »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Emmanuel · Fnac Nantes",
+            "url": "https://www.fnac.com/a179534/Tintin-On-a-marche-sur-la-lune-Herge"
+          },
+          "quote": "Le final, tragique et grandiose, aura fait frissonner plus d'un Tintinophile !"
+        }
+      ]
+    },
+    {
+      "_id": "3139",
+      "title": "Astérix chez les Pictes",
+      "author_details": "Ferri, Jean-Yves|Conrad, Didier",
+      "isbn": "9782864972662",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Toujours un plaisir de lire ces BD ! »\n\n💬 Avis lecteur Fnac\n« le récit intéressant et le dessin fidèle. »\n\n💬 Avis lecteur Fnac\n« Super livre avec de très belles images »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "PlanèteBD · Zoo",
+            "url": "https://zoolemag.com/album-bd/asterix/201212-35-asterix-chez-les-pictes/critiques/presse"
+          },
+          "quote": "Le résultat très attendu est surprenant, les deux auteurs retrouvant l’esprit de la série originelle d'incroyable façon."
+        }
+      ]
+    },
+    {
+      "_id": "3141",
+      "title": "L’Iris blanc",
+      "author_details": "Fabcaro, |Conrad, Didier",
+      "isbn": "9782014001334",
+      "previous_notes": "Avis lecteur Fnac : « On retrouve la qualité des dessins »\nAvis lecteur Fnac : « vraiment très drôle et qui m’a beaucoup fait rire »\nAvis lecteur Fnac : « ce n'est plus les auteurs originaux »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Jean-Las D. · Le Mensuel",
+            "url": "https://www.le-mensuel.com/ok-asterix-le-gaulois-liris-blanc/"
+          },
+          "quote": "le nouveau scénariste, Fabcaro (de son vrai nom Fabrice Caro), s’impose comme le digne héritier de Goscinny."
+        }
+      ]
+    },
+    {
+      "_id": "3144",
+      "title": "Toxic affair",
+      "author_details": "Midam, |Patelin, |Adam,",
+      "isbn": "9782723499774",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn parent dont le fils adore cette série et souhaite en lire toute la collection.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Une Case en plus",
+            "url": "https://unecaseenplus.fr/game-over-13-la-critique/"
+          },
+          "quote": "Une nouvelle fois, le lecteur prend énormément de plaisir à découvrir les mésaventures du Petit Barbare qui se fait massacrer à tout va !"
+        }
+      ]
+    },
+    {
+      "_id": "3145",
+      "title": "Assassin’s Creed",
+      "author_details": "Golden, Christie|Cooper, Adam",
+      "isbn": "9782362312977",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Ce livre est sympa, mais il y a des mots difficiles à lire et à comprendre. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Lyra Do · Lirado",
+            "url": "https://www.lirado.fr/assassins-creed-christie-golden/"
+          },
+          "quote": "L’écriture, dans son ensemble, est très cinématographique et on s’immerge rapidement dans l’univers."
+        }
+      ]
+    },
+    {
+      "_id": "3146",
+      "title": "Labyrinthes",
+      "author_details": "Thilliez, Franck",
+      "isbn": "9782266332576",
+      "previous_notes": "Avis lecteur Fnac : « des rebondissements et des personnages attachants. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Karl · Fnac Nice",
+            "url": "https://www.fnac.com/a17866323/Franck-Thilliez-Labyrinthes"
+          },
+          "quote": "De retour dans cette histoire sans fin, vous ne saurez pas si vous avez des réponses ou de nouvelles questions."
+        }
+      ]
+    },
+    {
+      "_id": "3148",
+      "title": "La Dernière des Stanfield",
+      "author_details": "Lévy, Marc",
+      "isbn": "9782221157855",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Marc Levy nous offre un roman haletant »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Karine · Fnac Avignon - Le Pontet",
+            "url": "https://www.fnac.com/a10348702/Marc-Levy-La-Derniere-des-Stanfield"
+          },
+          "quote": "Marc Levy nous offre un roman haletant, entre enquête et secrets de famille, totalement addictif ! Vous ne le lâcherez pas !"
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -6810,6 +7480,828 @@
           14
         ],
         "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3148",
+      "title": "La Dernière des Stanfield",
+      "author_details": "Lévy, Marc",
+      "isbn": "9782221157855",
+      "previous_rating": "4.5",
+      "rating": "4.45",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10348702/Marc-Levy-La-Derniere-des-Stanfield",
+        "votes": 47,
+        "original": "4.45/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          5,
+          13,
+          28
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3146",
+      "title": "Labyrinthes",
+      "author_details": "Thilliez, Franck",
+      "isbn": "9782266332576",
+      "previous_rating": "4.5",
+      "rating": "4.70",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a17866323/Franck-Thilliez-Labyrinthes",
+        "votes": 103,
+        "original": "4.70/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          1,
+          2,
+          20,
+          79
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3143",
+      "title": "Astérix aux Jeux olympiques",
+      "author_details": "Goscinny, René|Uderzo, Albert",
+      "isbn": "9782012101449",
+      "previous_rating": "4.5",
+      "rating": "4.81",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1634246/Asterix-Tome-12-Asterix-Asterix-aux-jeux-Olympiques-Rene-Goscinny",
+        "votes": 75,
+        "original": "4.81/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          1,
+          9,
+          64
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3141",
+      "title": "L’Iris blanc",
+      "author_details": "Fabcaro, |Conrad, Didier",
+      "isbn": "9782014001334",
+      "previous_rating": "4.5",
+      "rating": "4.63",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a17632790/Asterix-Tome-40-Asterix-Fabcaro",
+        "votes": 1151,
+        "original": "4.63/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          11,
+          16,
+          60,
+          210,
+          854
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3140",
+      "title": "Astérix en Lusitanie",
+      "author_details": "Fabcaro, |Conrad, Didier",
+      "isbn": "9782017253709",
+      "previous_rating": "4.5",
+      "rating": "4.65",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a21443160/Asterix-Tome-41-Asterix-Asterix-en-Lusitanie-n-41-Rene-Goscinny",
+        "votes": 1330,
+        "original": "4.65/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          15,
+          18,
+          66,
+          219,
+          1012
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3139",
+      "title": "Astérix chez les Pictes",
+      "author_details": "Ferri, Jean-Yves|Conrad, Didier",
+      "isbn": "9782864972662",
+      "previous_rating": "4",
+      "rating": "3.92",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a5275524/Asterix-Tome-35-Asterix-Asterix-chez-les-Pictes-Rene-Goscinny",
+        "votes": 181,
+        "original": "3.92/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          13,
+          18,
+          25,
+          39,
+          86
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3138",
+      "title": "La Galère d’Obélix",
+      "author_details": "Uderzo, Albert",
+      "isbn": "9782864970965",
+      "previous_rating": "4.5",
+      "rating": "4.43",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a255286/Asterix-Tome-30-Asterix-La-Galere-d-Obelix-Rene-Goscinny",
+        "votes": 46,
+        "original": "4.43/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          1,
+          0,
+          7,
+          34
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3137",
+      "title": "L’Odyssée d’Astérix",
+      "author_details": "Goscinny, René|Uderzo, Albert",
+      "isbn": "286497004X",
+      "previous_rating": "4.5",
+      "rating": "4.87",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1532330/Asterix-Tome-26-Asterix-L-Odyssee-d-Asterix-Rene-Goscinny",
+        "votes": 30,
+        "original": "4.87/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          4,
+          26
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3124",
+      "title": "Plume de sage",
+      "author_details": "Arleston, Christophe",
+      "isbn": "9782845654822",
+      "previous_rating": "4.5",
+      "rating": "4.92",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1436738/Trolls-de-Troy-Plume-de-sage-Tome-07-Trolls-de-Troy-Jean-Louis-Mourier",
+        "votes": 13,
+        "original": "4.92/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          1,
+          12
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3120",
+      "title": "Pas de Noël pour le père Grommël",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "isbn": "9782302043206",
+      "previous_rating": "4.5",
+      "rating": "4.46",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7711714/Trolls-de-Troy-Pas-de-Nol-pour-le-pere-Grommel-Tome-19-Trolls-de-Troy-Christophe-Arleston",
+        "votes": 13,
+        "original": "4.46/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          0,
+          0,
+          3,
+          9
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3119",
+      "title": "L’héritage de Waha",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "isbn": "9782302046740",
+      "previous_rating": "4.5",
+      "rating": "3.45",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a8182569/Trolls-de-Troy-L-Heritage-de-Waha-Tome-20-Trolls-de-Troy-Christophe-Arleston",
+        "votes": 11,
+        "original": "3.45/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          2,
+          0,
+          3,
+          4
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3116",
+      "title": "Le trésor de Rackham le Rouge",
+      "author_details": "Hergé,",
+      "isbn": "2203001119",
+      "previous_rating": "4.5",
+      "rating": "4.89",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a103089/Tintin-Le-Tresor-de-Rackham-le-Rouge-Herge",
+        "votes": 57,
+        "original": "4.89/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          6,
+          51
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3115",
+      "title": "L’Oreille cassée",
+      "author_details": "Hergé,",
+      "isbn": "2203001054",
+      "previous_rating": "4.5",
+      "rating": "4.85",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a101784/Tintin-L-Oreille-cassee-Herge",
+        "votes": 39,
+        "original": "4.85/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          4,
+          34
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3114",
+      "title": "L’Éruption du Karamako",
+      "author_details": "Hergé,",
+      "isbn": "9782203311046",
+      "previous_rating": "4.5",
+      "rating": "4.60",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a100065/Jo-et-Zette-Le-rayon-du-mystere-2e-episode-L-Eruption-du-Karamako-Herge",
+        "votes": 10,
+        "original": "4.60/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          0,
+          0,
+          0,
+          9
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3112",
+      "title": "On a marché sur la Lune",
+      "author_details": "Hergé,",
+      "isbn": "9782203001169",
+      "previous_rating": "4.5",
+      "rating": "4.91",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a179534/Tintin-On-a-marche-sur-la-lune-Herge",
+        "votes": 55,
+        "original": "4.91/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          2,
+          1,
+          52
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3111",
+      "title": "Le lotus bleu",
+      "author_details": "Hergé,",
+      "isbn": "2203001046",
+      "previous_rating": "4.5",
+      "rating": "4.83",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a101212/Tintin-Le-Lotus-bleu-Herge",
+        "votes": 53,
+        "original": "4.83/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          2,
+          5,
+          46
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3107",
+      "title": "Idylles",
+      "author_details": "Neel, Julien",
+      "isbn": "9782723458696",
+      "previous_rating": "4.5",
+      "rating": "4.82",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1989136/Lou-Idylles-Tome-04-Lou-Julien-Neel",
+        "votes": 44,
+        "original": "4.82/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          0,
+          0,
+          4,
+          39
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3106",
+      "title": "Laser ninja",
+      "author_details": "Neel, Julien",
+      "isbn": "9782723467889",
+      "previous_rating": "4.5",
+      "rating": "4.55",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a2709960/Lou-Laser-Ninja-Tome-05-Lou-Julien-Neel",
+        "votes": 31,
+        "original": "4.55/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          0,
+          2,
+          2,
+          25
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3105",
+      "title": "Le Cimetière des autobus",
+      "author_details": "Neel, Julien",
+      "isbn": "9782723452526",
+      "previous_rating": "4.5",
+      "rating": "4.82",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1814588/Lou-Le-cimetiere-des-autobus-Tome-03-Lou-Julien-Neel",
+        "votes": 33,
+        "original": "4.82/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          6,
+          27
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3104",
+      "title": "Journal infime",
+      "author_details": "Neel, Julien",
+      "isbn": "9782723442756",
+      "previous_rating": "4.5",
+      "rating": "4.76",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1528807/Lou-Journal-infime-Tome-01-Lou-Julien-Neel",
+        "votes": 66,
+        "original": "4.76/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          3,
+          7,
+          55
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3103",
+      "title": "L’Âge de cristal",
+      "author_details": "Neel, Julien",
+      "isbn": "9782723484268",
+      "previous_rating": "2.5",
+      "rating": "2.55",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a4252856/Lou-L-Age-de-cristal-Tome-06-Lou-Julien-Neel",
+        "votes": 69,
+        "original": "2.55/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          35,
+          5,
+          4,
+          6,
+          19
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3074",
+      "title": "Chocola et Vanilla",
+      "author_details": "Anno, Moyoko",
+      "isbn": "9782351421840",
+      "previous_rating": "4.5",
+      "rating": "4.77",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1930636/Chocola-et-Vanilla-Tome-2-Tome-2-Chocola-et-Vanilla-Moyoco-Anno",
+        "votes": 13,
+        "original": "4.77/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          3,
+          10
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3073",
+      "title": "Fullmetal alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "isbn": "2351420179",
+      "previous_rating": "4.5",
+      "rating": "4.78",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1673569/Fullmetal-Alchemist-Tome-1-Fullmetal-Alchemist-Hiromu-Arakawa",
+        "votes": 23,
+        "original": "4.78/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          3,
+          19
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3072",
+      "title": "Fullmetal alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "isbn": "2351420187",
+      "previous_rating": "5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1673571/Fullmetal-Alchemist-Tome-2-Fullmetal-Alchemist-Hiromu-Arakawa",
+        "votes": 11,
+        "original": "5.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          11
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3070",
+      "title": "Fruits basket : une corbeille de fruits",
+      "author_details": "Takaya, Natsuki",
+      "isbn": "284055948X",
+      "previous_rating": "4.5",
+      "rating": "4.60",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1333537/Fruits-Basket-Tome-2-Fruits-Basket-Natsuki-Takaya",
+        "votes": 10,
+        "original": "4.60/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          0,
+          0,
+          0,
+          9
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3067",
+      "title": "Détective Conan",
+      "author_details": "Aoyama, Gōshō",
+      "isbn": "9782871291497",
+      "previous_rating": "4.5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a107718/Detective-Conan-Tome-5-Detective-Conan-Gosho-Aoyama",
+        "votes": 15,
+        "original": "5.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3066",
+      "title": "Détective Conan",
+      "author_details": "Aoyama, Gōshō",
+      "isbn": "9782871293156",
+      "previous_rating": "4.5",
+      "rating": "4.88",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1128048/Detective-Conan-Tome-4-Detective-Conan-Gosho-Aoyama",
+        "votes": 25,
+        "original": "4.88/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          3,
+          22
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3065",
+      "title": "Naruto",
+      "author_details": "Kishimoto, Masashi",
+      "isbn": "9782871296140",
+      "previous_rating": "4.5",
+      "rating": "4.92",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1509558/Naruto-Tome-10-Naruto-Masashi-Kishimoto",
+        "votes": 53,
+        "original": "4.92/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          2,
+          50
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3062",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344001844",
+      "previous_rating": "4.5",
+      "rating": "4.94",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7074704/Tokyo-Ghoul-Tome-07-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 18,
+        "original": "4.94/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          1,
+          17
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3053",
+      "title": "Dragon Ball",
+      "author_details": "Toriyama, Akira",
+      "isbn": "9782876952058",
+      "previous_rating": "4.5",
+      "rating": "4.78",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a253352/Dragon-Ball-Sangoku-Tome-01-Dragon-Ball-sens-francais-Akira-Toriyama",
+        "votes": 18,
+        "original": "4.78/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          2,
+          0,
+          16
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3052",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723495615",
+      "previous_rating": "4.5",
+      "rating": "4.79",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a5843662/Tokyo-Ghoul-Tome-01-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 48,
+        "original": "4.79/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          2,
+          0,
+          4,
+          42
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3051",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723495622",
+      "previous_rating": "4.5",
+      "rating": "4.86",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6154754/Tokyo-Ghoul-Tome-02-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 36,
+        "original": "4.86/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          3,
+          32
+        ],
+        "checked_on": "2026-12-23"
+      }
+    }
+  ],
+  "summary_corrections": [
+    {
+      "_id": "3081",
+      "title": "Valet de pique pour Mlle Rose",
+      "author_details": "Barféty, Elizabeth",
+      "isbn": "9782011810069",
+      "previous_description": "Une collection de livres dont vous êtes le héros dont chaque titre invite le lecteur à s'immerger dans l'univers d'un film, d'un jeu, d'un monde littéraire ou d'une série télévisée populaire. Les amateurs d'aventures sont ici invités à se glisser dans la peau d'un ancien enquêteur de police, qui s'est reconverti en garde du corps. C'est à ce titre qu'il accompagne mademoiselle Rose, une actrice coréenne de réputation mondiale, à une partie de poker privée qui se déroule dans le chalet suisse du Dr Lenoir.\n\nOr, ce dernier est assassiné avant même le début de la partie. Mais par qui? Monsieur Moutarde (ancien rugbyman), monsieur Violet (prodige de l'informatique), madame Leblanc (avocate spécialisée dans les affaires de meurtre), madame Pervenche (politicienne accomplie) ou monsieur Olive (séduisant homme d'affaires)? Sans oublier la jolie mademoiselle Rose... [SDM].",
+      "description": "Le docteur Lenoir organise une partie de poker dans son chalet des montagnes suisses. Tu incarnes le garde du corps de l’actrice Mademoiselle Rose. Mais le maître des lieux est retrouvé mort : à toi de choisir les pistes à suivre et de résoudre l’énigme.",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a8628739/Cluedo-Tome-10-Aventures-sur-mesure-Cluedo-10-Valet-de-pique-pour-Mademoiselle-Rose-Hasbro"
+      }
+    },
+    {
+      "_id": "3080",
+      "title": "Le défunt mari",
+      "author_details": "Leydier, Michel",
+      "isbn": "9782012047938",
+      "previous_description": "Une collection de livres dont vous êtes le héros dont chaque titre invite le lecteur à s'immerger dans l'univers d'un film, d'un jeu, d'un monde littéraire ou d'une série télévisée populaire. Les amateurs d'aventures sont ici invités à se glisser dans la peau du fan inconditionnel de la star de rock Rukko, dont le corps est retrouvé sans vie alors qu'il célèbre son mariage dans le château du docteur Lenoir.\n\nAu lecteur de découvrir qui est l'auteur du crime parmi les suspects : madame Leblanc (avocate assoiffée de justice dont la force de conviction et l'intégrité en font trembler plus d'un), madame Pervenche (politicienne), mademoiselle Rose (sublime jeune femme devant se battre pour prouver qu'elle est autre chose qu'une beauté) ou messieurs Moutarde (expert en arts martiaux), Olive (charmeur invétéré) et Violet (inventeur de renommée internationale). [SDM].",
+      "description": "Fan du chanteur Rukko, tu assistes à son mariage avec une célèbre actrice au château du docteur Lenoir. Lorsque la vedette est retrouvée morte, tes décisions vont déterminer le déroulement de l’enquête.",
+      "source": {
+        "site": "Bibliothèque Rose",
+        "url": "https://www.bibliothequerose.com/livre/aventures-sur-mesure-cluedo-07-le-defunt-mari-9782012047938/"
+      }
+    },
+    {
+      "_id": "3079",
+      "title": "Mademoiselle Rose",
+      "author_details": "Leydier, Michel",
+      "isbn": "9782012030893",
+      "previous_description": "Une collection de livres dont vous êtes le héros dont chaque titre invite le lecteur à s'immerger dans l'univers d'un film, d'un jeu, d'un monde littéraire ou d'une série télévisée populaire. Les amateurs d'aventures sont ici invités à se glisser dans la peau de mademoiselle Rose, une jeune actrice d'une grande beauté, afin de découvrir qui, de mesdames Pervenche (politicienne) et Leblanc (avocate) ou messieurs Olive (charmeur), Moutarde (expert en arts martiaux) et Violet (inventeur de renommée internationale), a assassiné (et avec quelle arme) le docteur Lenoir, qui avait invité tout le monde à une grande réception dans sa villa. [SDM].",
+      "description": "Glisse-toi dans le rôle de Mademoiselle Rose pour élucider la mort du docteur Lenoir. À chaque étape de cette enquête interactive, tes choix te conduisent vers de nouveaux indices et de nouvelles pistes.",
+      "source": {
+        "site": "Hachette",
+        "url": "https://www.hachette.fr/livre/aventures-sur-mesure-cluedo-02-mademoiselle-rose-9782012030893/"
+      }
+    },
+    {
+      "_id": "3067",
+      "title": "Détective Conan",
+      "author_details": "Aoyama, Gōshō",
+      "isbn": "9782871291497",
+      "previous_description": "Un manga publié dans son sens de lecture original, de droite à gauche. On retrouve le graphisme caractéristique et la violence habituelle.",
+      "description": "Une femme prétendant être la mère de Conan et un inconnu masqué surgissent dans sa vie. Ces personnages semblent liés à la mystérieuse organisation des hommes en noir. Conan tente de les suivre pour empêcher un nouveau crime.",
+      "source": {
+        "site": "Kana",
+        "url": "https://www.kana.fr/produit/detective-conan-t5/"
+      }
+    },
+    {
+      "_id": "3123",
+      "title": "Trolls de Troy",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "isbn": "9782877647120",
+      "previous_description": "Vous connaissez déjà Hébus, le célèbre troll de la série Lanfeust de troy...\n\nVous allez faire la connaissance de son grand-père, le troll Tedräm, dont les aventures se déroulent plusieurs générations avant celles de Lanfeust.\n\nAccompagné d'une jolie et jeune humaine sauvageonne élevée par les trolls. Teträm va défendre les siens contre les humains, qui tentent, grâce à leurs pouvoirs magiques, d'exterminer les trolls.\n\nAventures fantastiques, humour débridé, cette nouvelle série va séduire les amoureux du monde de Troy, grâce au talent extraordinaire de Jean-Louis Mourier.",
+      "description": "Après une attaque contre leur village, Waha et Teträm cherchent un cheveu du vénérable Rysta Fuquatou pour libérer les survivants. Leur aventure les conduit à Eckmül, où ils trouvent des alliés inattendus.",
+      "source": {
+        "site": "CDI du collège Félix Buhot",
+        "url": "https://applications.ac-normandie.fr/pmb/opac_clgFelixBuhot/index.php?id=129342&lvl=notice_display"
+      }
+    },
+    {
+      "_id": "3070",
+      "title": "Fruits basket : une corbeille de fruits",
+      "author_details": "Takaya, Natsuki",
+      "isbn": "284055948X",
+      "previous_description": "Tohru est une jeune fille farouchement indépendante. Orpheline de père et de mère, elle décide de vivre en autarcie totale et plante bientôt sa tente au milieu d'un terrain qu'elle croit n'appartenir à personne. Ce dernier est, en fait, la propriété des Sôma, riche famille qui vit à l'écart du monde. Suite à un glissement de terrain qui emporte le campement de Tohru, la jeune lycéenne est accueillie au sein de cette famille et partage bientôt son secret.\n\nChaque membre des Sôma a la particularité de se transformer subitement en animal d'un des signes du Zodiaque lorsqu'il subit un choc émotionnel. Et le moins que l'on puisse dire, c'est qu'avec l'arrivée de Tohru dans la famille, les émotions fortes sont au rendez-vous !",
+      "description": "Tohru vit désormais auprès de Yuki, Kyô et Shiguré, dont la famille est frappée d’une étrange malédiction liée aux animaux du zodiaque chinois. À l’occasion de la fête du lycée, elle rencontre deux autres membres de cette famille, et les liens entre les personnages se compliquent.",
+      "source": {
+        "site": "Bandedessinee.info",
+        "url": "https://www.bandedessinee.info/Fruits-basket-Fruits-basket-2-2-bd"
+      }
+    },
+    {
+      "_id": "3069",
+      "title": "Fullmetal alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "isbn": "9782351420416",
+      "previous_description": "Les deux frères Elric mènent une expérience d'alchimie interdite qui tourne mal : Edward perd un bras et Alphonse son corps, son esprit se retrouvant enfermé dans une armure. Ils se lancent alors à la recherche de la pierre philosophale qui leur permettra de retrouver leur état initial.",
+      "description": "Dans ce quatrième volume, Hughes, un proche de Mustang, s’approche d’une vérité dangereuse. Sa découverte pourrait bouleverser l’enquête des frères Elric. Mais parviendra-t-il à en informer son ami ?",
+      "source": {
+        "site": "Square Enix",
+        "url": "https://store.jp.square-enix.com/estore/g/g9784757508552/"
       }
     }
   ]
