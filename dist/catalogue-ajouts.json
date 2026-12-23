@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-23",
   "additions": [
     {
       "_id": "3563",
@@ -3079,6 +3079,172 @@
           "quote": "La romance est vraiment bien amené et les personnages sont attachants. Je recommande !"
         }
       ]
+    },
+    {
+      "_id": "79",
+      "title": "34 m2",
+      "author_details": "Mey, Louise",
+      "isbn": "9782702452769",
+      "previous_notes": "Benoit, libraire Fnac : « Le talent de Louise Mey fait mal »\n\nAvis lecteur Fnac : « J'ai pris du plaisir à le lire »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Isa · Hebdo25",
+            "url": "https://hebdo25.net/74918-2/"
+          },
+          "quote": "C’est là que réside la force du livre : ne pas raconter la fuite, mais tout ce qui vient après."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Yael L.",
+            "url": "https://www.fnac.com/34m2/a21123839/avis"
+          },
+          "quote": "Louise Mey, nous offre un roman court d'une tension extrême, nous donnant la chair de poule du début jusqu'au final ."
+        }
+      ]
+    },
+    {
+      "_id": "95",
+      "title": "Je voulais vivre",
+      "author_details": "Clermont-Tonnerre, Adélaïde de",
+      "isbn": "9782246831662",
+      "previous_notes": "Emilie, libraire Fnac : « le tout dans un style romanesque réussi »\n\nJulie, libraire Fnac : « Avec une plume addictive »\n\nAvis lecteur Fnac : « J'ai beaucoup apprécié ce roman. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Yasmine Y. · Télérama",
+            "url": "https://www.telerama.fr/livre/prix-renaudot-2025-avec-je-voulais-vivre-adelaide-de-clermont-tonnerre-rehabilite-la-sulfureuse-milady-5802_cri-7040956.php"
+          },
+          "quote": "Un roman haletant, emmené par un souffle épique."
+        },
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Anne · Fnac Bayonne",
+            "url": "https://www.fnac.com/a21615198/Adelaide-De-Clermont-Tonnerre-Je-voulais-vivre"
+          },
+          "quote": "J'ai été happée par ce roman qui valorise et humanise l'une des grandes antagonistes de l'histoire de la Littérature française."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Claire C.",
+            "url": "https://www.fnac.com/Je-voulais-vivre/a21615198/avis"
+          },
+          "quote": "Adélaïde Clermont-Tonnerre réhabilite Milady, femme passionnée et passionnante"
+        }
+      ]
+    },
+    {
+      "_id": "114",
+      "title": "Les petits tracas d’Eva",
+      "author_details": "Grynszpan, Eva",
+      "isbn": "9782095053574",
+      "previous_notes": "❤️ Bibliothèque des Bréviaires\nPetite histoire très drôle et jolies illustrations.",
+      "cards": [
+        {
+          "source": {
+            "kind": "❤️ Avis de la bibliothèque",
+            "site": "Bibliothèque des Bréviaires",
+            "url": "https://biblio-breviaires.github.io/#livre=114"
+          },
+          "quote": "Petite histoire très drôle et jolies illustrations."
+        },
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Soraya B. · Le Suricate",
+            "url": "https://www.lesuricate.org/les-petits-tracas-d-eva-la-maitresse-ecrabouillee/"
+          },
+          "quote": "Un récit qui se moque de la rigidité de certains enseignants tout en célébrant l’ingéniosité et la solidarité entre élèves."
+        },
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Imane · La Mouette Rieuse",
+            "url": "https://site.nathan.fr/livres/les-petits-tracas-deva-la-maitresse-ecrabouillee-une-histoire-qui-mele-humour-decale-et-situations-cocasses-du-quotidien-scolaire-des-7-ans-9782095053574.html"
+          },
+          "quote": "Je prends plaisir à le conseiller, les enfants sont toujours morts de rire quand je leur pitch le livre !"
+        }
+      ]
+    },
+    {
+      "_id": "133",
+      "title": "L’hiver de Volpiglio",
+      "author_details": "Hottois, Karen|Woignier, Julia",
+      "isbn": "9782492768958",
+      "previous_notes": "❤️ Bibliothèque des Bréviaires\nPetite histoire idéale avant d'aller se coucher.",
+      "cards": [
+        {
+          "source": {
+            "kind": "❤️ Avis de la bibliothèque",
+            "site": "Bibliothèque des Bréviaires",
+            "url": "https://biblio-breviaires.github.io/#livre=133"
+          },
+          "quote": "Petite histoire idéale avant d'aller se coucher."
+        },
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Hélène R. · Télérama",
+            "url": "https://www.telerama.fr/enfants/livre-pour-enfants-l-hiver-de-volpiglio-un-hymne-a-l-amitie-et-a-la-poesie-comme-remede-a-la-melancolie_cri-7043209.php"
+          },
+          "quote": "À mi-chemin entre le conte et le récit iniatique, un ouvrage d’une somptueuse douceur sur la beauté des états d’âme."
+        }
+      ]
+    },
+    {
+      "_id": "605",
+      "title": "La très catastrophique visite du zoo",
+      "author_details": "Dicker, Joël",
+      "isbn": "9782889730742",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Une histoire rocambolesque mais tellement drôle. Loin d'être une singerie, ce livre interroge sur notre regard sur le monde du handicap ! Ce livre a le mérite d'en rire, sans méchanceté et avec originalité. »\n\n💬 Avis lecteur\n« Facile à lire et passionnant jusqu'à la dernière ligne. »\n\n💬 Avis lecteur\n« Vraiment sympa comme histoire. J'ai pris plaisir à la lire, il y a cette intrigue qui va crescendo et on rigole souvent. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Lisbeth K. A. · Le Temps",
+            "url": "https://www.letemps.ch/culture/que-vaut-la-tres-catastrophique-visite-du-zoo-le-nouveau-livre-de-joel-dicker"
+          },
+          "quote": "Un roman populaire au point de pouvoir être lu par des enfants et des adultes, c’est le pari risqué, et réussi, de Joël Dicker."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Thomas H.",
+            "url": "https://www.fnac.com/La-Tres-Catastrophique-Visite-du-Zoo/a21123907/avis"
+          },
+          "quote": "Loin d'être une singerie, ce livre interroge sur notre regard sur le monde du handicap !"
+        }
+      ]
+    },
+    {
+      "_id": "1262",
+      "title": "Un avenir radieux",
+      "author_details": "Lemaitre, Pierre",
+      "isbn": "9782702183625",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Une fresque familiale toujours aussi captivante, où Pierre Lemaitre mêle avec brio suspense, émotion et reconstitution historique. »\n\n💬 Avis lecteur Fnac\n« Histoire familiale en 3 tomes pleine de rebondissements et beaucoup d'humour ! »\n\n💬 Avis lecteur Fnac\n« Très prenant, on ne lâche pas le livre. »\n\n💬 Avis lecteur Fnac\n« Génial comme toujours, Pierre Lemaitre est un génie. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Mohammed A. · Le Figaro littéraire",
+            "url": "https://www.lefigaro.fr/livres/mensonges-trahisons-et-trente-glorieuses-le-nouveau-roman-trepidant-de-pierre-lemaitre-20250119"
+          },
+          "quote": "Une véritable plongée dans les affres de la Guerre froide et la naissance d’un nouveau monde. Une grande réussite."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Isabelle S.",
+            "url": "https://www.fnac.com/a20939423/Pierre-Lemaitre-Un-avenir-radieux"
+          },
+          "quote": "J'apprécie toujours l'écriture de Pierre Lemaitre et sa façon de nous faire entrer dans l'univers et la psychologie de ses personnages."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -3471,6 +3637,75 @@
           9
         ],
         "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "_id": "95",
+      "title": "Je voulais vivre",
+      "author_details": "Clermont-Tonnerre, Adélaïde de",
+      "isbn": "9782246831662",
+      "previous_rating": "5",
+      "rating": "4.81",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a21615198/Adelaide-De-Clermont-Tonnerre-Je-voulais-vivre",
+        "votes": 88,
+        "original": "4.81/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          0,
+          2,
+          9,
+          76
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "605",
+      "title": "La très catastrophique visite du zoo",
+      "author_details": "Dicker, Joël",
+      "isbn": "9782889730742",
+      "previous_rating": "3.5",
+      "rating": "4.45",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/La-Tres-Catastrophique-Visite-du-Zoo/a21123907/avis",
+        "votes": 213,
+        "original": "4.45/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          12,
+          7,
+          15,
+          18,
+          161
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "1262",
+      "title": "Un avenir radieux",
+      "author_details": "Lemaitre, Pierre",
+      "isbn": "9782702183625",
+      "previous_rating": "5",
+      "rating": "4.76",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a20939423/Pierre-Lemaitre-Un-avenir-radieux",
+        "votes": 131,
+        "original": "4.76/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          7,
+          14,
+          109
+        ],
+        "checked_on": "2026-12-23"
       }
     }
   ]
