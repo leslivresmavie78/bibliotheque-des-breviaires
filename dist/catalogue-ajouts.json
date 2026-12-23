@@ -3919,6 +3919,201 @@
           "quote": "Auteur que je lis avec bonheur. Les intrigues sont prenantes et les personnages attachants. Je recommande"
         }
       ]
+    },
+    {
+      "_id": "3306",
+      "title": "L’œuf et les Schtroumpfs",
+      "author_details": "Peyo, |Delporte, Yvan",
+      "isbn": "2800101113",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Une histoire pleine d'humour, attendrissante » (extrait)\n\n💬 Avis lecteur Fnac\n« On retrouve l'humour des Schtroumpfs » (extrait)\n\n💬 Avis lecteur Fnac\n« C'est toujours un plaisir de relire cette bd » (extrait)",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Emmanuel · Fnac Nantes",
+            "url": "https://www.fnac.com/a148076/Les-Schtroumpfs-Tome-4-Tome-4-Les-Schtroumpfs-L-uf-et-les-Schtroumpfs-Peyo"
+          },
+          "quote": "Cela entraîne une joyeuse pagaille imaginée par le génial dessinateur Peyo."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Anne Marie · Fnac",
+            "url": "https://www.fnac.com/a148076/Les-Schtroumpfs-Tome-4-Tome-4-Les-Schtroumpfs-L-uf-et-les-Schtroumpfs-Peyo"
+          },
+          "quote": "Une histoire pleine d'humour, attendrissante, avec ce parler schtroumpf si drôle et asticieux"
+        }
+      ]
+    },
+    {
+      "_id": "3308",
+      "title": "Le Vieil Homme et la Mer / The Old Man and the Sea",
+      "author_details": "Hemingway, Ernest",
+      "isbn": "9782070420070",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres\n« Ce livre est une merveille. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "La Procure",
+            "url": "https://www.laprocure.com/product/294971/hemingway-ernest-le-vieil-homme-et-la-mer"
+          },
+          "quote": "Le Vieil Homme et la mer envoûte par la fascinante attraction de la mer qui se dessine peu à peu à travers ces pages."
+        }
+      ]
+    },
+    {
+      "_id": "3319",
+      "title": "La musique",
+      "author_details": "Billioud, Jean-Michel",
+      "isbn": "9782092553879",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre apprécié pour son côté interactif, qui correspond à ce que ce lecteur cherchait pour un enfant.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Ricochet",
+            "url": "https://www.ricochet-jeunes.org/livres/la-musique-0"
+          },
+          "quote": "Un livre qui peut être relu maintes fois pour y dénicher, à chaque reprise, de nouvelles informations."
+        }
+      ]
+    },
+    {
+      "_id": "3320",
+      "title": "Les rêves de Petit Cheval",
+      "author_details": "Sauerwein, Leigh|Fronty, Aurélia|Destours, Christine",
+      "isbn": "9782070613120",
+      "previous_notes": "💬 Avis lecteur Rakuten\n« Belle histoire poétique, très beaux morceaux choisis. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Avis de lecture",
+            "site": "Dana M. · Pianodoux",
+            "url": "https://pianodoux.com/les-reves-de-petit-cheval/"
+          },
+          "quote": "À travers l’histoire poétique d’un petit cheval racontée par la voix douce de Judith Birnbaum, l’auteur Leigh Sauerwein nous invite à réfléchir sur l’ambition."
+        }
+      ]
+    },
+    {
+      "_id": "3340",
+      "title": "Plus malin",
+      "author_details": "Ramos, Mario",
+      "isbn": "9782211203890",
+      "previous_notes": "❤️ Avis libraire Fnac\n« une aventure toujours autant délirante. » (extrait)\n\n❤️ Avis libraire Fnac\n« Un album qui nous promène dans les contes pour nous faire rire! » (extrait)\n\n❤️ Avis libraire Fnac\n« Mario Ramos au top de son art » (extrait)",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Avis de lecture",
+            "site": "Malika N. · Département de formation à l’enseignement, Université de Fribourg",
+            "url": "https://blog.unifr.ch/litteraturejeunesse/2025/01/13/le-plus-malin/"
+          },
+          "quote": "Le loup, pris au piège de sa propre chemise de nuit, devient carrément absurde et drôle."
+        }
+      ]
+    },
+    {
+      "_id": "3346",
+      "title": "Mon voyage dans la préhistoire",
+      "author_details": "Kitamura, Satoshi",
+      "isbn": "9782070614233",
+      "previous_notes": "📖 Avis de lecture Les Notes\n« Une histoire courte et rythmée pique la curiosité du jeune lecteur. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Les Notes",
+            "url": "https://www.les-notes.fr/analyse/mon-voyage-dans-la-prehistoire/"
+          },
+          "quote": "Entre documentaire et fiction un album soigné et visuel, enjolivé sur les pages de garde de dessins d’animaux, crayonnés et finement travaillés."
+        }
+      ]
+    },
+    {
+      "_id": "3347",
+      "title": "Les Indiens des plaines d’Amérique",
+      "author_details": "Piquemal, Michel",
+      "isbn": "9782732036991",
+      "previous_notes": "📖 Avis de lecture Ricochet\n« Un documentaire illustré enrichi d'une importante iconographie. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Ricochet",
+            "url": "https://www.ricochet-jeunes.org/index.php/livres/les-indiens-des-plaines-damerique"
+          },
+          "quote": "Un documentaire illustré enrichi d'une importante iconographie."
+        }
+      ]
+    },
+    {
+      "_id": "3353",
+      "title": "La guerre de 14-18 racontée aux enfants",
+      "author_details": "Godard, Philippe",
+      "isbn": "9782732462110",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres\n« L'excellente idée est d'aborder un point sur une double-page avec des illustrations généralement de bonne taille… »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Sophie P. · Ricochet",
+            "url": "https://www.ricochet-jeunes.org/livres/la-guerre-de-14-18-racontee-aux-enfants"
+          },
+          "quote": "Les informations données restent classiques, mais possèdent l'originalité d'être abordées selon un point de vue d'enfant (le principe de la collection) […]"
+        }
+      ]
+    },
+    {
+      "_id": "3357",
+      "title": "La vie quotidienne au Moyen Âge",
+      "author_details": "Joly, Dominique",
+      "isbn": "9782070558773",
+      "previous_notes": "Critique Ricochet : « Une formule déjà éprouvée et qui fonctionne encore, pour tous les petits curieux. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Ricochet",
+            "url": "https://www.ricochet-jeunes.org/index.php/livres/la-vie-quotidienne-au-moyen-age"
+          },
+          "quote": "Une formule déjà éprouvée et qui fonctionne encore, pour tous les petits curieux."
+        }
+      ]
+    },
+    {
+      "_id": "3377",
+      "title": "D’où vient l’eau du robinet ?",
+      "author_details": "Harel, Karine",
+      "isbn": "9782848012070",
+      "previous_notes": "Critique La Revue des livres pour enfants / BnF : « de nombreuses informations pertinentes bien à la portée des enfants. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Christine R. · La Revue des livres pour enfants (BnF)",
+            "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_7221.pdf#page=7"
+          },
+          "quote": "Les sujets sont traités largement et en profondeur avec de nombreuses informations pertinentes bien à la portée des enfants."
+        }
+      ]
+    },
+    {
+      "_id": "3379",
+      "title": "Il était une fois la forêt",
+      "author_details": "Grundmann, Emmanuelle|Ruoso, Cyril",
+      "isbn": "9782215055860",
+      "previous_notes": "📖 Avis de lecture CNLJ – BnF\n« Un texte dense et de belles photographies entrent dans le détail du quotidien des hommes et du milieu qui les abrite. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Christine R. · La Revue des livres pour enfants (BnF)",
+            "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_7890.pdf#page=2"
+          },
+          "quote": "Un texte dense et de belles photographies entrent dans le détail du quotidien des hommes et du milieu qui les abrite."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -5574,6 +5769,29 @@
           0,
           8,
           36
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3306",
+      "title": "L’œuf et les Schtroumpfs",
+      "author_details": "Peyo, |Delporte, Yvan",
+      "isbn": "2800101113",
+      "previous_rating": "5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a148076/Les-Schtroumpfs-Tome-4-Tome-4-Les-Schtroumpfs-L-uf-et-les-Schtroumpfs-Peyo",
+        "votes": 11,
+        "original": "5.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          11
         ],
         "checked_on": "2026-12-23"
       }
