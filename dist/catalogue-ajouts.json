@@ -3438,6 +3438,181 @@
           "quote": "Histoire sympa, vocabulaire en fin de livre et accès gratuit à l'audio. Top top top."
         }
       ]
+    },
+    {
+      "_id": "3552",
+      "title": "Atlas: L'Histoire de Pa Salt",
+      "author_details": "Riley, Lucinda|Whittaker, Harry",
+      "isbn": "9782253262398",
+      "previous_notes": "Avis libraire Fnac : « Aussi addictif que les autres volumes. »\n\nAvis lecteur Fnac : « On se laisse emporter par la narration. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur",
+            "site": "La constellation livresque de Cassiopée · Dolpo",
+            "url": "https://www.dolpo.fr/livre/lucinda-riley-les-sept-soeurs-tome-8-atlas-l-histoire-de-pa-salt"
+          },
+          "quote": "Voilà, j’ai fini le dernier tome de cette saga. Toutes les pièces du puzzle se sont emboîtées, les zones d’ombre se sont éclairées."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Laurent D.",
+            "url": "https://www.fnac.com/a20010588/Les-Sept-Soeurs-L-Histoire-de-Pa-Salt-Atlas-Les-sept-Soeurs-Tome-8-Lucinda-Riley"
+          },
+          "quote": "Un plaisir de connaître enfin la fin et la véritable histoire de Pa Salt."
+        }
+      ]
+    },
+    {
+      "_id": "3547",
+      "title": "Juste une ombre",
+      "author_details": "Giebel, Karine",
+      "isbn": "9782266238571",
+      "previous_notes": "Avis lecteur Fnac : « Un thriller captivant à la sauce Giebel. »\n\nAvis lecteur Fnac : « Une intrigue très prenante »\n\nAvis lecteur Fnac : « Le suspense et la manipulation à son paroxysme »",
+      "cards": [
+        {
+          "source": {
+            "kind": "❤️ Avis libraire",
+            "site": "Josette C. · Librairie Charlemagne",
+            "url": "https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/actualites/juste-une-ombre-karine-giebel-668"
+          },
+          "quote": "Nuits blanches en perspective pour un lecteur qui, le soir venu, n’oubliera pas de vérifier qu’il a bien fermé sa porte à clef."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "TOFPOLAR",
+            "url": "https://www.fnac.com/a5553976/Karine-Giebel-Juste-une-ombre"
+          },
+          "quote": "L'auteure confirme son talent pour cococter des intrigues angoissantes à souhait. A lire ou à dévorer."
+        }
+      ]
+    },
+    {
+      "_id": "3526",
+      "title": "La maison vide",
+      "author_details": "Mauvignier, Laurent",
+      "isbn": "9782707356741",
+      "previous_notes": "Avis lecteur Fnac : « C'est beaucoup plus qu'une simple histoire de famille. »\n\nAvis lecteur Fnac : « Un bon livre »\n\nAvis lecteur Fnac : « Très bon livre. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Raphaëlle L. · Le Monde",
+            "url": "https://www.lemonde.fr/culture/article/2025/11/04/le-prix-goncourt-est-decerne-a-laurent-mauvignier-pour-la-maison-vide_6651896_3246.html"
+          },
+          "quote": "Ses longues phrases à la beauté parfois hypnotisante et à l’inventivité remarquable lui permettent d’opérer des allers-retours à travers le temps et l’espace […]"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Evelyne P.",
+            "url": "https://www.fnac.com/a21604123/Laurent-Mauvignier-La-maison-vide"
+          },
+          "quote": "Je pense qu'il va me falloir du temps pour passer à autre chose après ce livre merveilleux de 744 pages."
+        }
+      ]
+    },
+    {
+      "_id": "3525",
+      "title": "La vie heureuse",
+      "author_details": "Foenkinos, David",
+      "isbn": "9782073096203",
+      "previous_notes": "Avis lecteur Fnac : « Super livre,merci beaucoup ... »\n\nAvis lecteur Fnac : « Une belle découverte ! »\n\nAvis lecteur Fnac : « J'ai aimé la façon d'écrire »",
+      "cards": [
+        {
+          "source": {
+            "kind": "❤️ Avis libraire",
+            "site": "Nathalie I. · Librairie Mots en marge",
+            "url": "https://www.pagedeslibraires.fr/livre/la-vie-heureuse-1"
+          },
+          "quote": "L’écriture de David Foenkinos va droit au but, c’est un roman qui se lit d’une traite, qui nous dérange autant qu’il nous divertit."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Marie J.",
+            "url": "https://www.fnac.com/a21238982/David-Foenkinos-La-vie-heureuse"
+          },
+          "quote": "David Foenkinos réussit une fois encore ce tour de force qui lui est propre : conjuguer légèreté et profondeur, sourire et mélancolie."
+        }
+      ]
+    },
+    {
+      "_id": "3524",
+      "title": "Chère Mamie",
+      "author_details": "Grimaldi, Virginie",
+      "isbn": "9782253100799",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Q'est ce que j'ai souri et ri en lisant ce livre. »\n\n💬 Avis lecteur Booknode\n« Une agréable lecture! J'avais besoin d'une lecture rapide et légère. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "❤️ Avis libraire",
+            "site": "Sandrine · Fnac Grenoble",
+            "url": "https://www.fnac.com/a12617198/Virginie-Grimaldi-Chere-Mamie"
+          },
+          "quote": "Q'est ce que j'ai souri et ri en lisant ce livre."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Mathilde B.",
+            "url": "https://www.fnac.com/a12617198/Virginie-Grimaldi-Chere-Mamie"
+          },
+          "quote": "Un condensé d'amour, de douceur et d'humour."
+        }
+      ]
+    },
+    {
+      "_id": "3509",
+      "title": "Le syndrome du spaghetti",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782266335218",
+      "previous_notes": "Avis libraire Fnac : « une superbe histoire sur le deuil et la reconstruction. »\n\nAvis lecteur Fnac : « Roman captivant. La lecture est facile. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "E. K. · La Revue des livres pour enfants (BnF)",
+            "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/critiques_romans_317.pdf#page=8"
+          },
+          "quote": "Mais ici la plume est tout sauf lisse et surprend joliment le lecteur par sa profondeur."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Céline L.",
+            "url": "https://www.fnac.com/a18792496/Marie-Vareille-Le-Syndrome-du-spaghetti"
+          },
+          "quote": "Comme toujours chez Marie Vareille on est embarqué dans une histoire qu’on ne lache plus avant de l’avoir finie."
+        }
+      ]
+    },
+    {
+      "_id": "3507",
+      "title": "La Chambre des merveilles",
+      "author_details": "Sandrel, Julien",
+      "isbn": "9782253074328",
+      "previous_notes": "📰 Presse Femme actuelle\n« Un petit bijou. » (extrait)\n\n📰 Presse Télématin\n« C’est absolument formidable » (extrait)",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Anne-Marie J.-N. · Culture-Tops",
+            "url": "https://www.culture-tops.fr/critique-evenement/romans/la-chambre-des-merveilles"
+          },
+          "quote": "C'est un roman extrêmement original, bourré d'idées saugrenues, de réparties inattendues, l'ensemble cimenté par un humour décapant."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Marie-Claire P.",
+            "url": "https://www.fnac.com/a13176971/Julien-Sandrel-La-Chambre-des-merveilles"
+          },
+          "quote": "Un sujet à la fois tellement personnel mais aussi tellement universel. Un drame qui peut toucher chacun d'entre nous !"
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -3943,6 +4118,719 @@
           0,
           1,
           34
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3557",
+      "title": "Un jour sans femme",
+      "author_details": "Colombani, Laetitia",
+      "isbn": "9782378804978",
+      "previous_rating": "4.5",
+      "rating": "4.79",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Un-jour-sans-femme/a22580681/avis",
+        "votes": 33,
+        "original": "4.79/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          5,
+          27
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3552",
+      "title": "Atlas: L'Histoire de Pa Salt",
+      "author_details": "Riley, Lucinda|Whittaker, Harry",
+      "isbn": "9782253262398",
+      "previous_rating": "4.5",
+      "rating": "4.77",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a20010588/Les-Sept-Soeurs-L-Histoire-de-Pa-Salt-Atlas-Les-sept-Soeurs-Tome-8-Lucinda-Riley",
+        "votes": 185,
+        "original": "4.77/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          2,
+          6,
+          20,
+          156
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3549",
+      "title": "Hush, Hush",
+      "author_details": "Fitzpatrick, Becca",
+      "isbn": "9782702434543",
+      "previous_rating": "4",
+      "rating": "4.40",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a2805250/Becca-Fitzpatrick-Hush-Hush",
+        "votes": 82,
+        "original": "4.40/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          1,
+          6,
+          18,
+          53
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3547",
+      "title": "Juste une ombre",
+      "author_details": "Giebel, Karine",
+      "isbn": "9782266238571",
+      "previous_rating": "4",
+      "rating": "4.51",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a5553976/Karine-Giebel-Juste-une-ombre",
+        "votes": 128,
+        "original": "4.51/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          4,
+          7,
+          29,
+          86
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3546",
+      "title": "Tempête rouge",
+      "author_details": "Clancy, Tom",
+      "isbn": "9782253054283",
+      "previous_rating": "4.5",
+      "rating": "4.78",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a137608/Tom-Clancy-Tempete-rouge",
+        "votes": 18,
+        "original": "4.78/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          2,
+          15
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3542",
+      "title": "Mortels trafics",
+      "author_details": "Pouchairet, Pierre",
+      "isbn": "9782213701394",
+      "previous_rating": "4",
+      "rating": "4.39",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a9981080/Pierre-Pouchairet-Mortels-trafics",
+        "votes": 38,
+        "original": "4.39/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          7,
+          9,
+          22
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3541",
+      "title": "Où es-tu maintenant ?",
+      "author_details": "Clark, Mary Higgins",
+      "isbn": "9782253125334",
+      "previous_rating": "4.5",
+      "rating": "4.54",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a2777245/Mary-Higgins-Clark-Ou-es-tu-maintenant",
+        "votes": 13,
+        "original": "4.54/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          4,
+          8
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3535",
+      "title": "Tout pour lui plaire !",
+      "author_details": "Cazenove, Christophe|Maury, William",
+      "isbn": "9782818925324",
+      "previous_rating": "4.5",
+      "rating": "4.88",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6391062/Les-Sisters-Tout-pour-lui-plaire-Tome-08-Les-Sisters-Christophe-Cazenove",
+        "votes": 25,
+        "original": "4.88/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          3,
+          22
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3532",
+      "title": "Eldorado",
+      "author_details": "Gaudé, Laurent",
+      "isbn": "9782330149666",
+      "previous_rating": "3.5",
+      "rating": "4.81",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a16004989/Laurent-Gaude-Eldorado",
+        "votes": 21,
+        "original": "4.81/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          2,
+          18
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3530",
+      "title": "Le Petit Prince",
+      "author_details": "de Saint-Exupéry, Antoine",
+      "isbn": "9782070612758",
+      "previous_rating": "4.5",
+      "rating": "4.81",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1956006/Le-Petit-Prince-Le-Petit-Prince-Antoine-de-Saint-Exupery",
+        "votes": 282,
+        "original": "4.81/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          8,
+          38,
+          236
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3529",
+      "title": "Un animal sauvage",
+      "author_details": "Dicker, Joël",
+      "isbn": "9782889730476",
+      "previous_rating": "4.5",
+      "rating": "4.50",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a19308438/Joel-Dicker-Un-animal-sauvage-Nouveaute-Joel-Dicker-2024",
+        "votes": 325,
+        "original": "4.50/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          11,
+          11,
+          20,
+          45,
+          238
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3527",
+      "title": "Malgré nous…",
+      "author_details": "Norton, Claire",
+      "isbn": "9782221216149",
+      "previous_rating": "4",
+      "rating": "4.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a13399210/Claire-Norton-Malgre-nous",
+        "votes": 28,
+        "original": "4.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          1,
+          0,
+          9,
+          14
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3526",
+      "title": "La maison vide",
+      "author_details": "Mauvignier, Laurent",
+      "isbn": "9782707356741",
+      "previous_rating": "4",
+      "rating": "4.68",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a21604123/Laurent-Mauvignier-La-maison-vide",
+        "votes": 297,
+        "original": "4.68/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          4,
+          16,
+          36,
+          237
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3525",
+      "title": "La vie heureuse",
+      "author_details": "Foenkinos, David",
+      "isbn": "9782073096203",
+      "previous_rating": "4.5",
+      "rating": "4.52",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a21238982/David-Foenkinos-La-vie-heureuse",
+        "votes": 79,
+        "original": "4.52/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          1,
+          4,
+          19,
+          53
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3524",
+      "title": "Chère Mamie",
+      "author_details": "Grimaldi, Virginie",
+      "isbn": "9782253100799",
+      "previous_rating": "4",
+      "rating": "4.39",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a12617198/Virginie-Grimaldi-Chere-Mamie",
+        "votes": 80,
+        "original": "4.39/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          5,
+          11,
+          12,
+          52
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3523",
+      "title": "D’autres printemps",
+      "author_details": "Grimaldi, Virginie",
+      "isbn": "9782080510655",
+      "previous_rating": "4.5",
+      "rating": "4.80",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a22744600/Virginie-Grimaldi-D-autres-printemps",
+        "votes": 65,
+        "original": "4.80/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          1,
+          1,
+          4,
+          58
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3518",
+      "title": "L’Île de Yule",
+      "author_details": "Gustawsson, Johana",
+      "isbn": "9782253245681",
+      "previous_rating": "4.5",
+      "rating": "4.91",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a18773337/Johana-Gustawsson-L-Ile-de-Yule",
+        "votes": 11,
+        "original": "4.91/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          1,
+          10
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3516",
+      "title": "L’insoumis",
+      "author_details": "Grisham, John",
+      "isbn": "9782253086512",
+      "previous_rating": "4",
+      "rating": "4.42",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10285954/John-Grisham-L-Insoumis",
+        "votes": 12,
+        "original": "4.42/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          0,
+          0,
+          3,
+          8
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3513",
+      "title": "Les wonderwomen aussi mettent une culotte gainante",
+      "author_details": "Mathou,",
+      "isbn": "9791090962149",
+      "previous_rating": "4.5",
+      "rating": "4.81",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a9293946/Mathou-Les-wonderwomen-aussi-mettent-une-culotte-gainante",
+        "votes": 31,
+        "original": "4.81/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          2,
+          2,
+          27
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3512",
+      "title": "Harry Potter à l’école des sorciers",
+      "author_details": "Rowling, J. K.",
+      "isbn": "9782075187541",
+      "previous_rating": "4.5",
+      "rating": "4.81",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a18335848/Harry-Potter-Edition-2023-Tome-1-Harry-Potter-a-l-ecole-des-sorciers-J-K-Rowling",
+        "votes": 102,
+        "original": "4.81/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          0,
+          1,
+          13,
+          87
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3511",
+      "title": "Lettre à ce prof qui a changé ma vie",
+      "author_details": "Malik, Abd al|Afanoukoe, Aline|Algoud, Albert|F., Anouk|Attal, Jérôme|Berling, Charles|Beuglet, Nicolas|Blandinières, Sophie|Bondoux, Anne-Laure|Bourdin, Françoise|Cali, |Darrieussecq, Marie|Diallo, Rokhaya|Frain, Irène|Giordano, Raphaelle|Guay de Bellissen, Héloïse|Giuliano, Serena|Jauffret, Marius|Jul, |Laurent, Caroline|Lévy, Marc|Lœvenbruck, Henri|Malzieu, Mathias|Martin-Lugand, Agnès|Mathieu, Nicolas|Midal, Fabrice|Minier, Bernard|Montaigu, Thibault de|Plantu, |Schovanec, Josef|Slocombe, Romain|Rosnay, Tatiana de|Pascal, Camille|Taubira, Christiane|Testud, Sylvie|Thilliez, Franck|Torreton, Philippe|Vidal, Séverine|Weber, Jacques|Werber, Bernard",
+      "isbn": "9782266317672",
+      "previous_rating": "4.5",
+      "rating": "4.73",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a15268851/Collectif-Lettre-a-ce-prof-qui-a-change-ma-vie-Enseigner-la-liberte",
+        "votes": 11,
+        "original": "4.73/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          1,
+          9
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3509",
+      "title": "Le syndrome du spaghetti",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782266335218",
+      "previous_rating": "4.5",
+      "rating": "4.52",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a18792496/Marie-Vareille-Le-Syndrome-du-spaghetti",
+        "votes": 54,
+        "original": "4.52/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          2,
+          3,
+          10,
+          38
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3507",
+      "title": "La Chambre des merveilles",
+      "author_details": "Sandrel, Julien",
+      "isbn": "9782253074328",
+      "previous_rating": "4.5",
+      "rating": "4.68",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a13176971/Julien-Sandrel-La-Chambre-des-merveilles",
+        "votes": 95,
+        "original": "4.68/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          1,
+          2,
+          11,
+          78
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3504",
+      "title": "Skidamarink",
+      "author_details": "Musso, Guillaume",
+      "isbn": "9782253934790",
+      "previous_rating": "4.5",
+      "rating": "4.64",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a16575358/Guillaume-Musso-Skidamarink",
+        "votes": 89,
+        "original": "4.64/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          0,
+          5,
+          14,
+          68
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3503",
+      "title": "La bibliothécaire d’Auschwitz",
+      "author_details": "Iturbe, Antonio G.",
+      "isbn": "9782290253991",
+      "previous_rating": "4.5",
+      "rating": "4.82",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a15877171/Antonio-G-Iturbe-La-bibliothecaire-d-Auschwitz",
+        "votes": 11,
+        "original": "4.82/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          0,
+          10
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3502",
+      "title": "La Sœur à la perle",
+      "author_details": "Riley, Lucinda",
+      "isbn": "9782253262350",
+      "previous_rating": "4.5",
+      "rating": "4.86",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a14341599/Les-Sept-Soeurs-Tome-4-La-Soeur-a-la-perle-Les-sept-Soeurs-Tome-4-Lucinda-Riley",
+        "votes": 218,
+        "original": "4.86/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          3,
+          24,
+          191
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3501",
+      "title": "La Sœur disparue",
+      "author_details": "Riley, Lucinda",
+      "isbn": "9782253262381",
+      "previous_rating": "4.5",
+      "rating": "4.84",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a16808396/Les-Sept-Soeurs-Tome-7-La-Soeur-disparue-Les-sept-Soeurs-Tome-7-Lucinda-Riley",
+        "votes": 195,
+        "original": "4.84/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          2,
+          24,
+          168
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3500",
+      "title": "La Sœur de la Lune",
+      "author_details": "Riley, Lucinda",
+      "isbn": "9782253262367",
+      "previous_rating": "4.5",
+      "rating": "4.87",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a14341588/Les-Sept-Soeurs-Tome-5-La-Soeur-de-la-lune-Les-sept-Soeurs-Tome-5-Lucinda-Riley",
+        "votes": 252,
+        "original": "4.87/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          2,
+          25,
+          224
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3499",
+      "title": "La Sœur de la tempête",
+      "author_details": "Riley, Lucinda",
+      "isbn": "9782253262336",
+      "previous_rating": "4.5",
+      "rating": "4.75",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a14341557/Les-Sept-Soeurs-Tome-2-La-Soeur-de-la-tempete-Les-sept-Soeurs-Tome-2-Lucinda-Riley",
+        "votes": 265,
+        "original": "4.75/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          5,
+          8,
+          36,
+          216
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3498",
+      "title": "La Sœur de l’ombre",
+      "author_details": "Riley, Lucinda",
+      "isbn": "9782253262343",
+      "previous_rating": "4.5",
+      "rating": "4.83",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a14341598/Les-Sept-Soeurs-Tome-3-La-Soeur-de-l-ombre-Les-sept-Soeurs-Tome-3-Lucinda-Riley",
+        "votes": 243,
+        "original": "4.83/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          2,
+          4,
+          27,
+          210
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3495",
+      "title": "Mon fils est Jeffrey Dahmer : La confession déchirante d’un père face à l’horreur",
+      "author_details": "Dahmer, Lionel",
+      "isbn": "9782017234555",
+      "previous_rating": "4.5",
+      "rating": "4.82",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a17763398/Lionel-Dahmer-Mon-fils-est-Jeffrey-Dahmer",
+        "votes": 11,
+        "original": "4.82/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          9
         ],
         "checked_on": "2026-12-23"
       }
