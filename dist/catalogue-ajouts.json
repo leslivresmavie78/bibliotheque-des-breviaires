@@ -2923,6 +2923,14 @@
       "cards": [
         {
           "source": {
+            "kind": "❤️ Avis libraire",
+            "site": "Murielle · Librairie Entre parenthèses (Le Progrès)",
+            "url": "https://www.leprogres.fr/actualite/2016/12/22/belley-pour-murielle-c-est-repose-toi-sur-moi-de-serge-joncour"
+          },
+          "quote": "Voilà une histoire de notre temps, qui nous fait du bien et donne envie d’aller jusqu’au bout."
+        },
+        {
+          "source": {
             "kind": "💬 Avis lecteur Fnac",
             "site": "nine",
             "url": "https://www.fnac.com/a10283217/Serge-Joncour-Repose-toi-sur-moi"
@@ -2945,6 +2953,14 @@
             "url": "https://www.telerama.fr/livres/lannonce,68333.php"
           },
           "quote": "Les sentiments se cachent derrière la description minutieuse des gestes. On pense à Raymond Depardon dans cette histoire portée par une écriture sensuelle et terrienne."
+        },
+        {
+          "source": {
+            "kind": "❤️ Avis libraire",
+            "site": "Élodie · La Procure Versailles",
+            "url": "https://www.laprocure.com/product/2022644/lafon-marie-helene-l-annonce"
+          },
+          "quote": "L’écriture poétique et âpre de Marie-Hélène Lafon nous saisit et nous fait plonger dans cette histoire d’amour fragile […]"
         }
       ]
     },
