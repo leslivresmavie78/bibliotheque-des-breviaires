@@ -3245,6 +3245,158 @@
           "quote": "J'apprécie toujours l'écriture de Pierre Lemaitre et sa façon de nous faire entrer dans l'univers et la psychologie de ses personnages."
         }
       ]
+    },
+    {
+      "_id": "3561",
+      "title": "Les étoiles brillent plus fort en hiver",
+      "author_details": "Jomain, Sophie",
+      "isbn": "9782368125519",
+      "previous_notes": "Avis libraire Fnac : « Une rencontre explosive pour une lecture géniale ! »\n\nAvis libraire Fnac : « Ce roman vous transporte dans l'esprit de Noël »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Aude · Fnac Croix-Blanche",
+            "url": "https://www.fnac.com/a14939239/Sophie-Jomain-Les-etoiles-brillent-plus-fort-en-hiver"
+          },
+          "quote": "Une rencontre explosive pour une lecture géniale !"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Stéphanie S.",
+            "url": "https://www.fnac.com/a14939239/Sophie-Jomain-Les-etoiles-brillent-plus-fort-en-hiver"
+          },
+          "quote": "Sophie Jomain nous présente ici des personnages drôles, touchants, crédibles et humains."
+        }
+      ]
+    },
+    {
+      "_id": "3562",
+      "title": "Le Pire des Noëls",
+      "author_details": "Collectif, |de l'imaginaire, La ligue",
+      "isbn": "9782253253075",
+      "previous_notes": "Avis libraire Fnac : « un 25 décembre sombre à souhait. »\n\nAvis libraire Fnac : « des noëls tournant au vinaigre de la pire des façons. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Gaëlle · Fnac Val d'Europe",
+            "url": "https://www.fnac.com/a20692227/La-Ligue-De-L-Imaginaire-Le-Pire-des-Noels"
+          },
+          "quote": "Si vous en avez marre des comédies romantiques de noël et que vous vous sentez une âme de Grinch, rien de tel que cette lecture !"
+        }
+      ]
+    },
+    {
+      "_id": "3563",
+      "title": "Crescendo",
+      "author_details": "Fitzpatrick, Becca",
+      "isbn": "9782702434550",
+      "previous_notes": "📰 Presse · Kirkus Reviews\n« […] this predictable, repetitive sequel […] » (extrait en anglais)",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Andrea J.",
+            "url": "https://www.fnac.com/a3403224/Becca-Fitzpatrick-Crescendo"
+          },
+          "quote": "Le récit nous tiens en haleine du début à la fin avec plein d'ombre et de mystère encore non élucidé ."
+        }
+      ]
+    },
+    {
+      "_id": "3564",
+      "title": "Et si… on (re)commençait",
+      "author_details": "Raoul, Yannick",
+      "isbn": "9791026298397",
+      "previous_notes": "",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse locale",
+            "site": "Versailles Magazine",
+            "url": "https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/Kiosque/Magazines_de_la_Ville/2022/Magazine_Versailles-Septembre_2022.pdf#page=60"
+          },
+          "quote": "un roman frais et moderne aux personnages sincères et foncièrement humains."
+        }
+      ]
+    },
+    {
+      "_id": "3566",
+      "title": "SchizophréniA : Ces petites choses qui peuvent nous rendre fous",
+      "author_details": "Raoul, Yannick",
+      "isbn": "9791026293071",
+      "previous_notes": "",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Sabrina Z.",
+            "url": "https://www.fnac.com/a16404994/Yannick-Raoul-SchizophreniA"
+          },
+          "quote": "Cela faisait bien longtemps que je n’avais pas lu un recueil de nouvelles et je dois dire que j’ai été captivée par chacune d’entre elles."
+        }
+      ]
+    },
+    {
+      "_id": "3568",
+      "title": "Ni mariée, ni enterrée : Partir (un jour)",
+      "author_details": "Colins, Katy|Brazon, Gaëlle",
+      "isbn": "9782280364355",
+      "previous_notes": "",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Booknode",
+            "site": "silver2208",
+            "url": "https://booknode.com/ni_mariee_ni_enterree_tome_1_partir_un_jour_02218653"
+          },
+          "quote": "l'histoire est à la fois très touchante et pleine d'humour et l'héroïne ne manque pas de peps."
+        }
+      ]
+    },
+    {
+      "_id": "3577",
+      "title": "De soie et de sang",
+      "author_details": "Qiu, Xiaolong|Gonzalez Batlle, Fanchita",
+      "isbn": "9782757809167",
+      "previous_notes": "📰 Presse · Publishers Weekly\n« Bringing 1990s Communist China alive, Qiu's masterful fifth Inspector Chen mystery […] » (extrait en anglais)",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Marianne · citation relayée par Liana Levi",
+            "url": "https://www.lianalevi.fr/catalogue/de-soie-et-de-sang/"
+          },
+          "quote": "Aussi désopilant qu’intelligent, De soie et de sang dresse un portrait sans concession de la Chine contemporaine. Passionnant."
+        }
+      ]
+    },
+    {
+      "_id": "3579",
+      "title": "Amelia",
+      "author_details": "McCreight, Kimberly",
+      "isbn": "9782253095095",
+      "previous_notes": "📰 Revue spécialisée · Sally T. (Bookreporter)\n« Debut novelist Kimberly McCreight carefully strips away the facades of her characters as they try to hide and squirm from the truth. » (extrait en anglais)",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "New York Times · citation relayée par Hauteville",
+            "url": "https://editions-hauteville.fr/catalogue/9782381222486-amelia/"
+          },
+          "quote": "Un roman noir captivant, avec assez de fausses pistes pour remplir le lac Michigan."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Aude",
+            "url": "https://www.fnac.com/Amelia/a9716353/avis"
+          },
+          "quote": "Une lecture captivante, une histoire contemporaine, un beau suspense plein d’émotions bref du mal à lâcher le livre avant la fin…"
+        }
+      ]
     }
   ],
   "rating_corrections": [
