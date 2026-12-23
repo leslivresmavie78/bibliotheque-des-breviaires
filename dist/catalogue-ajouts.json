@@ -321,6 +321,186 @@
     }
   ],
   "years": {
+    "1695": {
+      "isbn": "9782259228565",
+      "title": "Le Renouveau (1958-1962)",
+      "author_details": "Gaulle, Charles de",
+      "year": 1970,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb11986820s"
+    },
+    "1696": {
+      "isbn": "",
+      "title": "L’Effort (1962-...)",
+      "author_details": "Gaulle, Charles de",
+      "year": 1971,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb11986820s"
+    },
+    "2090": null,
+    "2093": {
+      "isbn": "OCLC:460662257",
+      "title": "L’art d’aimer",
+      "author_details": "Ovide,",
+      "period_label": "1 av. J.-C. à 2 ap. J.-C.",
+      "year_range": [
+        -1,
+        2
+      ],
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb120115844.public"
+    },
+    "2138": {
+      "isbn": "129428293X",
+      "title": "Les Femmes Savantes",
+      "author_details": "Molière,",
+      "year": 1672,
+      "source": "https://moliere21.cnrs.fr/les-femmes-savantes/"
+    },
+    "2361": {
+      "isbn": "9782382747513",
+      "title": "Vingt mille lieues sous les mers",
+      "author_details": "Verne, Jules",
+      "year": 1870,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb12100647x"
+    },
+    "2365": {
+      "isbn": "OCLC:459275441",
+      "title": "Le capitaine Fracasse",
+      "author_details": "Gautier, Théophile",
+      "year": 1863,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb180186660"
+    },
+    "2366": {
+      "isbn": "KBR:KBR0000208067",
+      "title": "Han d’Islande",
+      "author_details": "Hugo, Victor",
+      "year": 1823,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb18013139h"
+    },
+    "2614": {
+      "isbn": "9782070332687",
+      "title": "Défis fantastiques : La Citadelle du chaos",
+      "author_details": "Jackson, Steve",
+      "year": 1983,
+      "source": "https://ctlgs.org/c/books/edition/822392/the-citadel-of-chaos/"
+    },
+    "2695": {
+      "isbn": "9782070513413",
+      "title": "Le petit Nicolas a des ennuis",
+      "author_details": "Sempé, Jean-Jacques|Goscinny, René",
+      "year": 1964,
+      "source": "https://www.institut-goscinny.org/bibliographie/petit-nicolas-joachim-a-ennuis/"
+    },
+    "2862": {
+      "isbn": "OCLC:1010992711",
+      "title": "Le mystère de l’œil de rubis",
+      "author_details": "Quine, Caroline",
+      "year": 1957,
+      "source": "https://obnb.uk/p10661948-the-winking-ruby-mystery"
+    },
+    "2873": {
+      "isbn": "OCLC:300060314",
+      "title": "Bulle ou la voix de l’océan",
+      "author_details": "Fallet, René",
+      "year": 1978,
+      "source": "https://www.ricochet-jeunes.org/livres/bulle-ou-la-voix-de-locean"
+    },
+    "2874": {
+      "isbn": "9782261005314",
+      "title": "Les lettres de mon moulin",
+      "author_details": "Daudet, Alphonse",
+      "year": 1869,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb119575677"
+    },
+    "2875": {
+      "isbn": "",
+      "title": "Robinson Crusoé",
+      "author_details": "Defoe, Daniel",
+      "year": 1719,
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2091.pdf#page=1"
+    },
+    "2881": {
+      "isbn": "",
+      "title": "Michel chez les gardians",
+      "author_details": "Bayard, Georges",
+      "year": 1965,
+      "source": "https://www.bcucluj.ro/re/catalogold/cas/pdf/b/a/Bayard-Baye.pdf#page=27"
+    },
+    "2948": {
+      "isbn": "9782747038294",
+      "title": "Le fantôme de la plage",
+      "author_details": "Stine, R. L.",
+      "year": 1994,
+      "source": "https://books.google.com/books/about/Ghost_Beach.html?id=JqSJCwAAQBAJ"
+    },
+    "3094": {
+      "isbn": "",
+      "title": "Le livre de la jungle",
+      "author_details": "Kipling, Rudyard",
+      "year": 1894,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb121621071"
+    },
+    "3111": {
+      "isbn": "2203001046",
+      "title": "Le lotus bleu",
+      "author_details": "Hergé,",
+      "year": 1936,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb16135817x"
+    },
+    "3132": {
+      "isbn": "9782800114644",
+      "title": "La caravane",
+      "author_details": "Morris, |Goscinny, René",
+      "year": 1964,
+      "source": "https://www.dupuis.com/catalogue/la-caravane/"
+    },
+    "3135": {
+      "isbn": "9782205011449",
+      "title": "Le fil qui chante",
+      "author_details": "Morris, |Goscinny, René",
+      "year": 1977,
+      "source": "https://morriscomics.com/wp/bibliographie/"
+    },
+    "3137": {
+      "isbn": "286497004X",
+      "title": "L’Odyssée d’Astérix",
+      "author_details": "Goscinny, René|Uderzo, Albert",
+      "year": 1981,
+      "source": "https://www.institut-goscinny.org/bibliographie/lodyssee-dasterix/"
+    },
+    "3138": {
+      "isbn": "9782864970965",
+      "title": "La Galère d’Obélix",
+      "author_details": "Uderzo, Albert",
+      "year": 1996,
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb35849855x"
+    },
+    "3140": {
+      "isbn": "9782017253709",
+      "title": "Astérix en Lusitanie",
+      "author_details": "Fabcaro, |Conrad, Didier",
+      "year": 2025,
+      "source": "https://www.hachette.fr/livre/asterix-asterix-en-lusitanie-ndeg41-9782017253709/"
+    },
+    "3144": {
+      "isbn": "9782723499774",
+      "title": "Toxic affair",
+      "author_details": "Midam, |Patelin, |Adam,",
+      "year": 2015,
+      "source": "https://www.bandedessinee.info/Game-Over-Toxic-Affair-13-bd"
+    },
+    "3147": {
+      "isbn": "9782012012950",
+      "title": "Tentation",
+      "author_details": "Meyer, Stephenie",
+      "year": 2006,
+      "source": "https://www.hachettebookgroup.com/titles/stephenie-meyer/new-moon/9780316160193/"
+    },
+    "3203": {
+      "isbn": "9780266443537",
+      "title": "The Excellencie of a Free State",
+      "author_details": "Needham, Marchamont",
+      "year": 1656,
+      "source": "https://about.libertyfund.org/books/the-excellencie-of-a-free-state/"
+    },
     "3563": {
       "isbn": "9782702434550",
       "title": "Crescendo",
@@ -473,7 +653,7 @@
       "title": "Nous qui avons connu Solange",
       "author_details": "Vareille, Marie",
       "year": 2026,
-      "source": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001293893&titre_livre=Nous_qui_avons_connu_Solange"
+      "source": "https://www.livreshebdo.fr/livres/nous-qui-avons-connu-solange-flammarion-9782080476418"
     }
   },
   "covers": {

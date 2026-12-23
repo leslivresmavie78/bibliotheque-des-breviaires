@@ -249,7 +249,21 @@ const FRENCH_SERIES = Object.freeze({
 // Only editions verified against the publisher: no language label by default.
 const VERIFIED_ENGLISH = new Set(['9782818704516','9780385335522','9780307566638','9780451215772','0864924054','9781910200803','9780603574221','9780603574191','9781405279642','9781405279635','9781934824795','9781781688953','9781557048400','9782278068616','9781783442010','9780789429186','9780789439901','9780152058104']);
 
-export function prepareBooks(rows, publicationData = {}, coverData = {}) {
+// The catalogue date is separate from the first-publication year. A source
+// attached to an edition is evidence for its ISBN, not for each later printing.
+export function editionFor(row, data = {}) {
+  const entry = data?.books?.[row._id];
+  if (!Array.isArray(entry) || entry.length !== 6) return null;
+  const [isbn, title, author, year, source, kind] = entry;
+  if (isbn !== row.isbn || title !== row.title || author !== row.author_details
+      || !Number.isInteger(year) || year < 1900 || year > new Date().getFullYear()) return null;
+  if (kind === 'catalogue' && source === '') return { year, source: '', kind };
+  if (kind !== 'source' || typeof source !== 'string') return null;
+  try { if (new URL(source).protocol !== 'https:') return null; } catch { return null; }
+  return { year, source, kind };
+}
+
+export function prepareBooks(rows, publicationData = {}, coverData = {}, editionData = {}) {
   const ids = new Set();
   return rows.map(row => {
     if (!row._id || !row.title || ids.has(row._id)) throw new Error('Le catalogue contient un identifiant absent ou en double.');
@@ -280,6 +294,10 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}) {
     book.publicationYear = publication?.year ?? null;
     book.publicationLabel = publication ? publication.period_label ?? String(publication.year) : '';
     book.publicationSource = publication?.source || '';
+    const edition = editionFor(row, editionData);
+    book.editionYear = edition?.year ?? null;
+    book.editionSource = edition?.source || '';
+    book.editionKind = edition?.kind || '';
     book.cover = coverFor(row, book.publicationYear, coverData);
     book.families = familiesFor(category);
     book.search = normalize([book.title, row.author_details, ...authors, row.genre, book.series].join(' '));

@@ -1,5 +1,5 @@
 import { createAnalytics } from './analytics-core.js?v=compteur-anonyme-20261222';
-import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=filtre-instagram-20261222';
+import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=annees-edition-20261223';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=filtre-instagram-20261222';
 
 const $ = id => document.getElementById(id);
@@ -262,6 +262,7 @@ function makeCard(book) {
   information.append(element('p', 'book-author', book.authors.join(' · ')));
   if (book.availability) { const status = element('p', 'book-publication'); status.append(element('strong', '', book.availability)); information.append(status); }
   if (book.publicationLabel) information.append(element('p', 'book-publication', `${book.publicationYear === null ? 'Datation de l’œuvre' : 'Première parution connue'} : ${book.publicationLabel}`));
+  else if (book.editionYear !== null) information.append(element('p', 'book-publication', `${book.editionKind === 'source' ? 'Édition référencée' : 'Année au catalogue'} : ${book.editionYear}`));
   if (book.cover) {
     const coverRow = element('div', 'book-card-info has-cover'); coverRow.append(information);
     appendBookCover(coverRow, book); body.append(coverRow);
@@ -482,6 +483,15 @@ function openBook(id) {
     year.target = '_blank'; year.rel = 'noopener noreferrer'; year.setAttribute('aria-label', `Source de la première parution ${book.publicationLabel} (nouvel onglet)`);
     publication.append(year); information.append(publication);
   }
+  if (book.editionYear !== null && (book.editionKind === 'source' || book.publicationYear !== book.editionYear)) {
+    const edition = element('p', 'detail-publication', book.editionKind === 'source' ? 'Édition référencée : ' : 'Année au catalogue : ');
+    if (book.editionSource) {
+      const link = element('a', '', String(book.editionYear)); link.href = book.editionSource;
+      link.target = '_blank'; link.rel = 'noopener noreferrer'; link.setAttribute('aria-label', `Source de l’édition ${book.editionYear} (nouvel onglet)`);
+      edition.append(link);
+    } else edition.append(document.createTextNode(String(book.editionYear)));
+    information.append(edition);
+  }
   if (book.awards.length) information.append(awardBadge());
   const meta = element('div', 'detail-meta'); meta.append(ratingElement(book, true));
   information.append(meta);
@@ -602,7 +612,7 @@ async function loadCatalogue() {
   try {
     const response = await fetch(new URL('./catalogue.csv', import.meta.url), { cache: 'no-cache' });
     if (!response.ok) throw new Error(`Catalogue : ${response.status}`);
-    const [publicationData, coverData] = await Promise.all(['./publication-years.json', './book-covers.json'].map(path => fetch(new URL(path, import.meta.url), { cache: 'no-cache' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))));
+    const [publicationData, coverData, editionData] = await Promise.all(['./publication-years.json', './book-covers.json', './edition-years.json'].map(path => fetch(new URL(path, import.meta.url), { cache: 'no-cache' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))));
     const rows = parseCSV(await response.text());
     const changes = await fetch(new URL('./catalogue-ajouts.json', import.meta.url), { cache: 'no-cache' })
       .then(reply => reply.ok ? reply.json() : null).catch(() => null);
@@ -632,7 +642,7 @@ async function loadCatalogue() {
     const editorial = applyEditorialAdditions(rows, changes);
     const yearsWithAdditions = { ...publicationData, books: { ...publicationData.books, ...changes?.years } };
     const coversWithAdditions = { ...coverData, books: { ...coverData.books, ...changes?.covers } };
-    books = prepareBooks(rows, yearsWithAdditions, coversWithAdditions);
+    books = prepareBooks(rows, yearsWithAdditions, coversWithAdditions, editionData);
     for (const book of books) {
       const rate = correctedRatings.get(book.id) ?? editorialSource(changes?.rating_sources?.[book.id]);
       const rawSourceRating = typeof rate?.original === 'string' ? rate.original.match(/^([\d.]+)\/(5|10|20)$/) : null;
