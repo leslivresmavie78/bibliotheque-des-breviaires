@@ -3421,6 +3421,23 @@
           "quote": "Une lecture captivante, une histoire contemporaine, un beau suspense plein d’émotions bref du mal à lâcher le livre avant la fin…"
         }
       ]
+    },
+    {
+      "_id": "3570",
+      "title": "King Arthur",
+      "author_details": "Strickler, Benjamin",
+      "isbn": "9782818704516",
+      "previous_notes": "",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Julie T.",
+            "url": "https://www.fnac.com/a9195931/Collectif-Harrap-s-King-Arthur"
+          },
+          "quote": "Histoire sympa, vocabulaire en fin de livre et accès gratuit à l'audio. Top top top."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -3880,6 +3897,52 @@
           7,
           14,
           109
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3570",
+      "title": "King Arthur",
+      "author_details": "Strickler, Benjamin",
+      "isbn": "9782818704516",
+      "previous_rating": "",
+      "rating": "4.7",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a9195931/Collectif-Harrap-s-King-Arthur",
+        "votes": 10,
+        "original": "4.7/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          0,
+          0,
+          9
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "public-9782080476418",
+      "title": "Nous qui avons connu Solange",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782080476418",
+      "previous_rating": "",
+      "rating": "4.89",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a22471776/Marie-Vareille-Nous-qui-avons-connu-Solange",
+        "votes": 36,
+        "original": "4.89/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          0,
+          1,
+          34
         ],
         "checked_on": "2026-12-23"
       }
