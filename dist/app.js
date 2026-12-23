@@ -1,5 +1,5 @@
 import { createAnalytics } from './analytics-core.js?v=compteur-anonyme-20261222';
-import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=tomes-harmonises-20261223';
+import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=auteurs-groupes-20261223';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=filtre-instagram-20261222';
 
 const $ = id => document.getElementById(id);

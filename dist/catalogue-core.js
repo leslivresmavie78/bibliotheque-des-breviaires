@@ -76,7 +76,7 @@ function queryScore(book, query, authorOnly = false) {
   for (const token of query.tokens) {
     const cost = authorOnly ? bestWordCost(token, book.authorWords, query) : Math.min(
       bestWordCost(token, book.titleWords, query),
-      bestWordCost(token, book.authorWords, query) + 0.2,
+      bestWordCost(token, book.authorWords, query) + (query.tokens.length === 1 && book.authorSurnameWords?.includes(token) ? 0.05 : 0.2),
       bestWordCost(token, book.otherWords, query) + 0.7
     );
     if (!Number.isFinite(cost)) return Infinity;
@@ -303,6 +303,12 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}, edition
     book.search = normalize([book.title, row.title, row.author_details, ...authors, row.genre, book.series].join(' '));
     book.titleWords = [...new Set(words([book.title, row.title].join(' ')))]; book.titleKey = searchKey(book.title);
     book.authorWords = [...new Set(words([row.author_details, ...authors].join(' ')))]; book.authorKey = searchKey(authors.join(' '));
+    // Les catalogues saisissent les noms sous la forme « Nom, Prénom ».
+    // Un nom exact prime sur un prénom ou un simple thème/prix homonyme.
+    book.authorSurnameWords = [...new Set(row.author_details.split('|').flatMap(value => {
+      const trimmed = value.trim(), comma = trimmed.indexOf(',');
+      return comma >= 0 ? words(trimmed.slice(0, comma)) : words(trimmed).length === 1 ? words(trimmed) : [];
+    }))];
     book.otherWords = [...new Set(words([row.genre, book.series, book.isbn, ...book.awards].join(' ')))];
     return book;
   });
@@ -354,6 +360,14 @@ export function filterBooks(books, state, selected) {
     if (state.sort === 'author') return collator.compare(a.sortAuthor || '', b.sortAuthor || '') || collator.compare(a.title, b.title);
     if (state.sort !== 'title') {
       if (query && left.score !== right.score) return left.score - right.score;
+      if (query?.tokens.length === 1) {
+        const token = query.tokens[0], exactAuthorA = a.authorWords.includes(token), exactAuthorB = b.authorWords.includes(token);
+        if (exactAuthorA !== exactAuthorB) return exactAuthorA ? -1 : 1;
+        if (exactAuthorA && exactAuthorB) {
+          const grouped = collator.compare(a.sortAuthor || '', b.sortAuthor || '');
+          if (grouped) return grouped;
+        }
+      }
       const dateDifference = (b.addedAt ?? -Infinity) - (a.addedAt ?? -Infinity);
       if (dateDifference && Number.isFinite(dateDifference)) return dateDifference;
       if (a.addedAt === null && b.addedAt !== null) return 1;
