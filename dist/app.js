@@ -1,5 +1,5 @@
 import { createAnalytics } from './analytics-core.js?v=compteur-anonyme-20261222';
-import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=annees-edition-20261223';
+import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=tomes-harmonises-20261223';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=filtre-instagram-20261222';
 
 const $ = id => document.getElementById(id);
@@ -149,6 +149,13 @@ function applyEditorialAdditions(rows, changes) {
       || row.description !== entry.previous_description || !editorialSource(entry.source)
       || typeof entry.description !== 'string' || !entry.description.trim()) continue;
     row.description = entry.description;
+  }
+  // Présentation uniquement : l'identité bibliographique originale reste inchangée pour les sources et couvertures.
+  for (const entry of Array.isArray(changes?.display_titles) ? changes.display_titles : []) {
+    const row = byRowId.get(entry._id);
+    if (!catalogueIdentityMatches(row, entry) || !editorialSource(entry.source)
+      || typeof entry.display_title !== 'string' || !entry.display_title.trim()) continue;
+    row.display_title = entry.display_title.trim();
   }
   const reviewSources = new Map(), recommendations = new Map(), reviewCards = new Map();
   for (const entry of Array.isArray(changes?.review_updates) ? changes.review_updates : []) {

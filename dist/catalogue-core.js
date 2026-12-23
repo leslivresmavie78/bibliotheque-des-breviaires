@@ -281,7 +281,7 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}, edition
     const audience = editorialAge ? audienceFor(category, null) : audienceFor(category, minAge);
     const ratingNumber = Number((row.rating || '').replace(',', '.'));
     const rating = Number.isFinite(ratingNumber) && ratingNumber > 0 && ratingNumber <= 5 ? ratingNumber : null;
-    const book = { id: row._id, title: row.title, authors, sortAuthor: row.author_details.split('|')[0], category, age, minAge, audience, themes, rating, series: FRENCH_SERIES[row.isbn] || row.series_details || '', language: VERIFIED_ENGLISH.has(row.isbn) ? 'en' : '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
+    const book = { id: row._id, title: row.display_title || row.title, authors, sortAuthor: row.author_details.split('|')[0], category, age, minAge, audience, themes, rating, series: FRENCH_SERIES[row.isbn] || row.series_details || '', language: VERIFIED_ENGLISH.has(row.isbn) ? 'en' : '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
     const noel = noel2026Recommendation(book.isbn);
     if (noel) {
       // Le conseil mis à jour n’altère pas le rayon du livre.
@@ -300,8 +300,8 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}, edition
     book.editionKind = edition?.kind || '';
     book.cover = coverFor(row, book.publicationYear, coverData);
     book.families = familiesFor(category);
-    book.search = normalize([book.title, row.author_details, ...authors, row.genre, book.series].join(' '));
-    book.titleWords = [...new Set(words(book.title))]; book.titleKey = searchKey(book.title);
+    book.search = normalize([book.title, row.title, row.author_details, ...authors, row.genre, book.series].join(' '));
+    book.titleWords = [...new Set(words([book.title, row.title].join(' ')))]; book.titleKey = searchKey(book.title);
     book.authorWords = [...new Set(words([row.author_details, ...authors].join(' ')))]; book.authorKey = searchKey(authors.join(' '));
     book.otherWords = [...new Set(words([row.genre, book.series, book.isbn, ...book.awards].join(' ')))];
     return book;

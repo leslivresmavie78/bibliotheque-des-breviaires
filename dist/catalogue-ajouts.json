@@ -863,6 +863,15 @@
       "year": 1656,
       "source": "https://about.libertyfund.org/books/the-excellencie-of-a-free-state/"
     },
+    "3295": {
+      "isbn": "9782253010609",
+      "title": "Les Misérables II",
+      "author_details": "Hugo, Victor",
+      "year": 1862,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb13516296h",
+      "checked_on": "2026-12-23",
+      "context": "Première parution de l’œuvre complète, le tome 2 appartient au découpage d’une édition ultérieure."
+    },
     "3563": {
       "isbn": "9782702434550",
       "title": "Crescendo",
@@ -8302,6 +8311,41 @@
       "source": {
         "site": "Square Enix",
         "url": "https://store.jp.square-enix.com/estore/g/g9784757508552/"
+      }
+    }
+  ],
+  "display_titles": [
+    {
+      "_id": "3296",
+      "title": "Les Misérables",
+      "author_details": "Hugo, Victor",
+      "isbn": "9782253096337",
+      "display_title": "Les Misérables – Tome 1",
+      "source": {
+        "site": "Le Livre de Poche",
+        "url": "https://www.livredepoche.com/livre/les-miserables-les-miserables-tome-1-9782253096337/"
+      }
+    },
+    {
+      "_id": "3295",
+      "title": "Les Misérables II",
+      "author_details": "Hugo, Victor",
+      "isbn": "9782253010609",
+      "display_title": "Les Misérables – Tome 2",
+      "source": {
+        "site": "Recyclivre",
+        "url": "https://www.recyclivre.com/boutique/produit/livre/9782253010609-les-miserables-tome-2/7033ee18-4f75-4bd0-8c89-8eed195f2340"
+      }
+    },
+    {
+      "_id": "3294",
+      "title": "Les Misérables 3",
+      "author_details": "Hugo, Victor",
+      "isbn": "9782253010418",
+      "display_title": "Les Misérables – Tome 3",
+      "source": {
+        "site": "Decitre",
+        "url": "https://www.decitre.fr/livres/les-miserables-9782253010418.html"
       }
     }
   ]
