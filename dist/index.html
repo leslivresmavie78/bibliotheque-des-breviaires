@@ -112,6 +112,10 @@
 #analytics-settings { margin: 0 auto 24px; padding: 0 16px; max-width: 760px; color: #233740; box-sizing: border-box; }
 #analytics-settings summary { cursor: pointer; text-decoration: underline; width: fit-content; }
 #analytics-settings p { margin: 8px 0; line-height: 1.45; }
+#analytics-choice { max-height: 80vh; max-height: 80dvh; overflow-y: auto; }
+#analytics-choice .analytics-choice-note { margin: 6px 0; font-size: .85rem; }
+.analytics-more { margin-top: 6px; font-size: .88rem; }
+.analytics-more summary { cursor: pointer; text-decoration: underline; width: fit-content; }
 @media print { #analytics-choice, #analytics-settings { display: none !important; } }
 </style>
 </head>
@@ -289,16 +293,25 @@
   <footer class="site-footer"><div><strong>Bibliothèque des Bréviaires</strong><span>ASLB · Le plaisir de lire, tout près de chez vous.</span><div class="footer-brand-marks"><img src="./logo-aslb.webp" width="36" height="36" alt="Logo de l’ASLB"><img src="./logo-bibliotheque.webp" width="40" height="40" alt="Logo de la bibliothèque des Bréviaires"></div></div><p><a id="footer-permanences" href="#permanences">Horaires et permanences</a><br><a href="mailto:bibliotheque.breviaires@gmail.com" aria-label="Écrire à la bibliothèque">Nous écrire</a><br><span id="footer-adhesion">Emprunt gratuit si vous êtes adhérent à l’ASLB.</span><br><a href="https://aslb.jimdofree.com/sections-pr%C3%A9-inscriptions/">S’inscrire à l’ASLB</a><br><span id="footer-dons">Nous acceptons les dons de livres récents et en très bon état, à déposer pendant nos permanences.</span><br><span id="catalogue-date">Les livres sont à retrouver lors de votre visite.</span></p></footer>
   <details id="analytics-settings" hidden>
     <summary>Confidentialité et statistiques</summary>
-    <p>L’ASLB utilise son compteur agrégé uniquement avec votre accord pour compter les ouvertures de l’appli, les clics sur ses rubriques et les fiches de livres, et les recherches qui correspondent exactement à un titre ou à un ISBN du catalogue. Le texte saisi et les listes personnelles ne sont pas envoyés.</p>
-    <p>Aucun cookie de suivi ni profil visiteur. Le compteur ne conserve que des totaux par jour et par rubrique ou livre. Aucune adresse IP, identité, liste personnelle ou recherche brute n’y est stockée. Les hébergeurs techniques (Sites d’OpenAI et Cloudflare) peuvent traiter les données nécessaires à la connexion. Le tableau des résultats est privé. Les totaux de plus d’un an sont purgés lors du prochain comptage.</p>
-    <p>Votre choix reste sur cet appareil pendant six mois. Vous pouvez le modifier ici à tout moment. <a href="mailto:bibliotheque.breviaires@gmail.com">Contacter la bibliothèque</a>.</p>
+    <p>Nous comptons anonymement les visites et les livres recherchés ou consultés pour orienter nos prochains achats.</p>
     <div class="analytics-actions"><button type="button" class="secondary-button" data-analytics-choice="no">Refuser</button><button type="button" class="secondary-button" data-analytics-choice="yes">Accepter</button></div>
     <p id="analytics-status" role="status"></p>
+    <details class="analytics-more"><summary>En savoir plus</summary>
+    <p>Pour orienter les prochains achats et améliorer le catalogue, l’ASLB utilise son compteur agrégé uniquement avec votre accord pour compter les ouvertures de l’appli, les clics sur ses rubriques et les fiches de livres, et les recherches qui correspondent exactement à un titre ou à un ISBN du catalogue. Le texte saisi et les listes personnelles ne sont pas envoyés.</p>
+    <p>Aucun cookie de suivi ni profil visiteur. Le compteur ne conserve que des totaux par jour et par rubrique ou livre. Aucune adresse IP, identité, liste personnelle ou recherche brute n’y est stockée. Les hébergeurs techniques (Sites d’OpenAI et Cloudflare) peuvent traiter les données nécessaires à la connexion. Le tableau des résultats est privé. Les totaux de plus d’un an sont purgés lors du prochain comptage.</p>
+    <p>Votre choix reste sur cet appareil pendant six mois. Vous pouvez le modifier ici à tout moment. <a href="mailto:bibliotheque.breviaires@gmail.com">Contacter la bibliothèque</a>.</p>
+    </details>
   </details>
   <aside id="analytics-choice" role="region" aria-labelledby="analytics-choice-title" hidden>
-    <strong id="analytics-choice-title">Des statistiques, seulement si vous le souhaitez</strong>
-    <p>Pour améliorer le catalogue, la bibliothèque peut compter les visites, les clics et les recherches de livres reconnues, sans profil visiteur. Vous pouvez refuser sans rien perdre et changer d’avis en bas de page.</p>
+    <strong id="analytics-choice-title">Statistiques de la bibliothèque (ASLB)</strong>
+    <p>Nous comptons anonymement les visites et les livres recherchés ou consultés pour orienter nos prochains achats.</p>
     <div class="analytics-actions"><button type="button" class="secondary-button" data-analytics-choice="no">Refuser</button><button type="button" class="secondary-button" data-analytics-choice="yes">Accepter</button></div>
+    <p class="analytics-choice-note">Accès identique quel que soit votre choix.</p>
+    <details class="analytics-more"><summary>En savoir plus</summary>
+    <p>Pour orienter les prochains achats et améliorer le catalogue, l’ASLB utilise son compteur agrégé uniquement avec votre accord pour compter les ouvertures de l’appli, les clics sur ses rubriques et les fiches de livres, et les recherches qui correspondent exactement à un titre ou à un ISBN du catalogue. Le texte saisi et les listes personnelles ne sont pas envoyés.</p>
+    <p>Aucun cookie de suivi ni profil visiteur. Le compteur ne conserve que des totaux par jour et par rubrique ou livre. Aucune adresse IP, identité, liste personnelle ou recherche brute n’y est stockée. Les hébergeurs techniques (Sites d’OpenAI et Cloudflare) peuvent traiter les données nécessaires à la connexion. Le tableau des résultats est privé. Les totaux de plus d’un an sont purgés lors du prochain comptage.</p>
+    <p>Votre choix reste sur cet appareil pendant six mois. Vous pouvez le modifier ici à tout moment. <a href="mailto:bibliotheque.breviaires@gmail.com">Contacter la bibliothèque</a>.</p>
+    </details>
   </aside>
 
   <dialog id="book-dialog" aria-labelledby="detail-title"><button type="button" class="dialog-close" id="close-dialog" aria-label="Fermer la fiche"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Fermer</span></button><div id="detail-content"></div></dialog>
