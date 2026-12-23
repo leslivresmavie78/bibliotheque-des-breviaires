@@ -477,6 +477,20 @@
     }
   },
   "covers": {
+    "3302": {
+      "_id": "3302",
+      "isbn": "9782070330539",
+      "title": "Histoire de Sindbad le marin",
+      "author_details": "orale, Tradition",
+      "series_details": "",
+      "width": 280,
+      "height": 477,
+      "src": "book-covers/5d15c9fb2c651ca8a81588ccb1a077e1a13c77d53bacb752e8a3b57cfbe2dfb2.webp",
+      "sha256": "5d15c9fb2c651ca8a81588ccb1a077e1a13c77d53bacb752e8a3b57cfbe2dfb2",
+      "source": "https://www.ammareal.fr/livre/161180-histoire-de-sindbad-le-marin",
+      "image_source": "https://static.ammareal.fr/covers/book/QjAwOE80VVpTNg/histoire-de-sindbad-le-marin.webp",
+      "source_type": "bookseller"
+    },
     "3563": {
       "_id": "3563",
       "isbn": "9782702434550",
@@ -4126,6 +4140,310 @@
           "quote": "Un texte dense et de belles photographies entrent dans le détail du quotidien des hommes et du milieu qui les abrite."
         }
       ]
+    },
+    {
+      "_id": "3154",
+      "title": "Né sous une bonne étoile",
+      "author_details": "Valognes, Aurélie",
+      "isbn": "9782253100478",
+      "previous_notes": "Caroline, libraire Fnac : « alliant humour et coups de griffes »\n\nAvis lecteur Fnac : « Un libre touchant »\n\nAvis lecteur Fnac : « Très belle écriture qui a influencé ma lecture! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur",
+            "site": "Marie T. · Le Parisien",
+            "url": "https://www.leparisien.fr/culture-loisirs/livres/nouveau-roman-d-aurelie-valognes-les-lecteurs-mitiges-04-03-2020-8272272.php"
+          },
+          "quote": "C'est un bijou. C'est le livre que j'aurais voulu lire au collège."
+        }
+      ]
+    },
+    {
+      "_id": "3155",
+      "title": "Au petit bonheur la chance",
+      "author_details": "Valognes, Aurélie",
+      "isbn": "9782253074304",
+      "previous_notes": "💬 Avis lecteur\n« Ce roman est une véritable bulle de tendresse. »\n\n💬 Avis lecteur\n« Très bon livre, facile à lire dans un moment de détente. »\n\n💬 Avis lecteur\n« Lecture fraîche. J’ai passé un très bon moment, on s’attache facilement aux personnages. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur",
+            "site": "Anne-Sophie · 20 Minutes",
+            "url": "https://www.20minutes.fr/arts-stars/livres/2237207-20180322-petit-bonheur-chance-aurelie-valognes-decouvrez-avis-communaute-lecteurs"
+          },
+          "quote": "Oui, on retrouve dans ce nouveau roman le même esprit subtil et délicat qui peut faire doucement sourire tout comme rire aux éclats."
+        }
+      ]
+    },
+    {
+      "_id": "3162",
+      "title": "Layla",
+      "author_details": "Hoover, Colleen",
+      "isbn": "9782755662887",
+      "previous_notes": "Noya, libraire Fnac : « Beaucoup de suspens et de révélations à prévoir »\n\nAvis lecteur Fnac : « J'adore cette autrice. »\n\nAvis lecteur Fnac : « Très belle histoire »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Noya · Fnac Morteau",
+            "url": "https://www.fnac.com/a17155472/Colleen-Hoover-Layla"
+          },
+          "quote": "L'auteure se tourne vers un genre qu'on n'a pas trop l'habitude de la voir écrire : un mélange de paranormal et de romance."
+        }
+      ]
+    },
+    {
+      "_id": "3174",
+      "title": "Un automne pour te pardonner",
+      "author_details": "Moncomble, Morgane",
+      "isbn": "9782755671193",
+      "previous_notes": "Avis lecteur Fnac : « Une histoire si délicieuse je recommande tellement. »\n\nAvis lecteur Fnac : « J’adore ce livre »\n\nAvis lecteur Fnac : « j'ai apprécié le roman »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Laurine · Librairie Le Chat Botté",
+            "url": "https://www.librairielechatbotte.com/chat/books/un-automne-pour-te-pardonner/"
+          },
+          "quote": "En conclusion, cette lecture reste une romance très bien dosée, mais atypique car elle tire son originalité des retournements de situation extrêmement efficaces."
+        }
+      ]
+    },
+    {
+      "_id": "3178",
+      "title": "Les Fiancés de l’hiver",
+      "author_details": "Dabos, Christelle",
+      "isbn": "9782070582617",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nUn roman bien écrit et bien mené, même si cette lectrice n’a pas été transportée. Elle le conseille surtout à ceux qui aiment les mondes étranges et mystérieux.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Bibliothèque",
+            "site": "Julien · Bibliothèque UT2J",
+            "url": "https://bibliotheques.univ-tlse2.fr/accueil-bibliotheques/actualites/les-fiances-de-lhiver"
+          },
+          "quote": "Le contraste entre la vulnérabilité d’Ophélie et la brutalité de son nouvel environnement crée une tension captivante."
+        }
+      ]
+    },
+    {
+      "_id": "3185",
+      "title": "Le temps des sorcières",
+      "author_details": "Harrow, Alix E.",
+      "isbn": "9782253243755",
+      "previous_notes": "Mahaut, libraire Fnac : « Une superbe histoire de sorcellerie »\n\nAvis lecteur Fnac : « histoire bien écrit et couverture jolie »\n\nAvis lecteur Fnac : « Très bien ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Claire C. · Decitre Part-Dieu",
+            "url": "https://www.decitre.fr/livres/le-temps-des-sorcieres-9782253243755.html"
+          },
+          "quote": "Roman d’apprentissage, livre de sociologie, formidable récit d’aventures, Le Temps des Sorcières réussit à être captivant de bout en bout !"
+        }
+      ]
+    },
+    {
+      "_id": "3189",
+      "title": "Le temps est assassin",
+      "author_details": "Bussi, Michel",
+      "isbn": "9782266274180",
+      "previous_notes": "📰 Presse Femme Actuelle\n« Magnifique, tout simplement. »\n\n📰 Presse Le Parisien\n« Une bombe. »\n\n💬 Avis lecteur Fnac\n« Passionnant ! Un livre que l'on ne veut pas lâcher ! »\n\n💬 Avis lecteur Fnac\n« Très bien écrit. Un très bon thriller. Tout est parfait. »\n\n💬 Avis lecteur Fnac\n« Émouvant. Livre plein d'émotion. Une histoire de famille... »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Culture-Tops",
+            "url": "https://www.culture-tops.fr/critique-evenement/romans/le-temps-est-assassin"
+          },
+          "quote": "Pas le temps de s’ennuyer avec Michel Bussi. À chaque fin de chapitre ou presque, l’histoire rebondit."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Christelle E. · Fnac",
+            "url": "https://www.fnac.com/a10430036/Michel-Bussi-Le-temps-est-assassin"
+          },
+          "quote": "Un livre que l'on ne veut pas lâcher !"
+        }
+      ]
+    },
+    {
+      "_id": "3197",
+      "title": "La vie est facile, ne t’inquiète pas",
+      "author_details": "Martin-Lugand, Agnès",
+      "isbn": "9782749923864",
+      "previous_notes": "❤️ Avis libraire Fnac\n« l'auteur nous offre une suite poignante et un point final »\n\n❤️ Avis libraire Fnac\n« Une belle histoire, admirablement racontée. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Sylvie T. · Decitre Part-Dieu",
+            "url": "https://www.decitre.fr/livres/la-vie-est-facile-ne-t-inquiete-pas-9782266300896.html"
+          },
+          "quote": "Comme dans le premier tome de cette histoire, on veut aller au bout, on ne le lâche pas, on veut savoir!"
+        }
+      ]
+    },
+    {
+      "_id": "3205",
+      "title": "Où vont les larmes quand elles sèchent",
+      "author_details": "Beaulieu, Baptiste",
+      "isbn": "9782487891067",
+      "previous_notes": "📰 Presse Le Monde\nUn roman inspiré de l’activité de soignant de Baptiste Beaulieu, qui raconte « avec humour et poésie » les liens avec ses patients.\n\n💬 Avis lecteur Fnac\n« L’humanité au cœur de la médecine, ça fait du bien ! »\n\n💬 Avis lecteur Fnac\n« Doux, touchant, rigolo, se lit facilement... c’est un grand oui ce livre ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Marcus D. · Numerama",
+            "url": "https://www.numerama.com/pop-culture/1533462-baptiste-beaulieu-livre-le-roman-quon-attendait-sur-la-medecine.html"
+          },
+          "quote": "Son roman se fait témoignage romanesque. Il apaise autant qu’il exprime des souffrances et des colères."
+        }
+      ]
+    },
+    {
+      "_id": "3209",
+      "title": "Blizzard",
+      "author_details": "Vingtras, Marie",
+      "isbn": "9782757894972",
+      "previous_notes": "📰 Presse Le Figaro\n« Avec une maîtrise rare, un souffle pour le moins lyrique, Marie Vingtras nous donne une histoire forte, peuplée d’êtres solitaires, violents, en quête de rédemption. »\n\n❤️ Avis libraire Espace Culturel\n« Un roman choral comme un coup de poing, on retient son souffle jusqu'au bout. Un suspens croissant, un huis clos à ciel ouvert. À lire ! »\n\n❤️ Avis libraire Les Paresseux\n« Petit à petit le blizzard se dissipe et dévoile les mystères de chacun des personnages à tour de rôle. Une histoire à couper le souffle qu’on ne lâche pas ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Librairie Les Paresseux",
+            "url": "https://librairie-lesparesseux.fr/produit/blizzard-m-vingtras/"
+          },
+          "quote": "Petit à petit le blizzard se dissipe et dévoile les mystères de chacun des personnages à tour de rôle."
+        }
+      ]
+    },
+    {
+      "_id": "3226",
+      "title": "L’enfant perdue",
+      "author_details": "Ferrante, Elena",
+      "isbn": "9782072699313",
+      "previous_notes": "💬 Avis lecteur Fnac\n« J’ai littéralement dévoré les quatre volumes de ‘Amie prodigieuse”. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Fabienne P. · Télérama",
+            "url": "https://www.telerama.fr/livres/lenfant-perdue,n5443004.php"
+          },
+          "quote": "On ne veut croire que ce soit l’ultime épisode de leurs destinées."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Didier F. · Fnac",
+            "url": "https://www.fnac.com/a10966619/L-amie-Prodigieuse-Maturite-vieillesse-Tome-4-L-enfant-perdue-Elena-Ferrante"
+          },
+          "quote": "super voyage Napolitain à travers 60 ans d'histoire de l Italie et le destin de deux petites filles indispensables l'une à l'autre"
+        }
+      ]
+    },
+    {
+      "_id": "3227",
+      "title": "Celle qui fuit et celle qui reste",
+      "author_details": "Ferrante, Elena",
+      "isbn": "9782070178407",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres\n« l’auteure possède un réel talent pour rendre l’ordinaire captivant. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Nadine D. · Le Cercle littéraire Fnac",
+            "url": "https://leclaireur.fnac.com/article/cp33690-elena-ferrante-celle-qui-fuit-et-celle-qui-reste-a-lheure-des-choix/"
+          },
+          "quote": "Ce qui est exceptionnel dans ce roman, comme dans les précédents, c’est cette extraordinaire capacité à rendre tout cela si réel, si vivant."
+        }
+      ]
+    },
+    {
+      "_id": "3228",
+      "title": "Le nouveau nom",
+      "author_details": "Ferrante, Elena",
+      "isbn": "9782072693144",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Ces romans sont captivants. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Armelle P. · Decitre Annecy",
+            "url": "https://www.decitre.fr/livres/l-amie-prodigieuse-tome-2-le-nouveau-nom-9782072693144.html"
+          },
+          "quote": "On dévore ce roman riche en personnages typés et en événements."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Sylvie L. · Fnac",
+            "url": "https://www.fnac.com/a10136833/L-amie-Prodigieuse-Jeunesse-Tome-2-Le-nouveau-nom-Elena-Ferrante"
+          },
+          "quote": "Ces romans sont captivants. L'écriture fluide et dynamique employée y est pour beaucoup."
+        }
+      ]
+    },
+    {
+      "_id": "3229",
+      "title": "L’amie prodigieuse",
+      "author_details": "Ferrante, Elena",
+      "isbn": "9782070466122",
+      "previous_notes": "💬 Avis lecteur Fnac\n« J’ai adoré l’histoire d’amitié de ces deux filles ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Nadine D. · Le Cercle littéraire Fnac",
+            "url": "https://leclaireur.fnac.com/article/cp32019-lamie-prodigieuse-delena-ferrante-vivre-a-naples-dans-les-annees-50/"
+          },
+          "quote": "C’est un roman grouillant de vie, la vie d’un quartier pauvre de Naples dans les années 50."
+        }
+      ]
+    },
+    {
+      "_id": "3292",
+      "title": "Un sac de billes",
+      "author_details": "Joffo, Joseph",
+      "isbn": "9782253029496",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Un roman captivant et émouvant. »\n\n💬 Avis lecteur Fnac\n« Une histoire touchante de deux enfants pendant la seconde guerre mondiale. »\n\n❤️ Avis libraire Fnac\n« Un roman captivant et émouvant. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Marion · Fnac Lannion",
+            "url": "https://www.fnac.com/a186987/Joseph-Joffo-Un-sac-de-billes"
+          },
+          "quote": "Un roman captivant et émouvant."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Matthieu V. · Fnac",
+            "url": "https://www.fnac.com/a186987/Joseph-Joffo-Un-sac-de-billes"
+          },
+          "quote": "Ce livre m’a fait voyager au temps de la guerre à travers les yeux d’un enfant. Je recommande vraiment !"
+        }
+      ]
+    },
+    {
+      "_id": "3300",
+      "title": "Michel Strogoff",
+      "author_details": "Verne, Jules",
+      "isbn": "9782253005865",
+      "previous_notes": "💬 Avis lecteur Fnac\n« c'est le roman qui m'a fait découvrir Jules Verne et j'ai tout simplement adoré! »\n\n💬 Avis lecteur Fnac\n« Emotion et émerveillement surgissent à la lecture de cette épopée. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Femina · Fnac",
+            "url": "https://www.fnac.com/a257827/Jules-Verne-Michel-Strogoff"
+          },
+          "quote": "c'est le roman qui m'a fait découvrir Jules Verne et j'ai tout simplement adoré!"
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -5804,6 +6122,512 @@
           0,
           0,
           11
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3151",
+      "title": "Onyx Storm",
+      "author_details": "Yarros, Rebecca",
+      "isbn": "9791042905231",
+      "previous_rating": "4",
+      "rating": "4.89",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a22448548/The-Empyrean-The-Empyrean-Tome-3-The-Empyrean-Tome-03-Rebecca-Yarros",
+        "votes": 19,
+        "original": "4.89/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          17
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3153",
+      "title": "Minute papillon",
+      "author_details": "Valognes, Aurélie",
+      "isbn": "9782253073178",
+      "previous_rating": "4",
+      "rating": "4.53",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a11290532/Aurelie-Valognes-Minute-papillon",
+        "votes": 118,
+        "original": "4.53/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          2,
+          5,
+          32,
+          77
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3154",
+      "title": "Né sous une bonne étoile",
+      "author_details": "Valognes, Aurélie",
+      "isbn": "9782253100478",
+      "previous_rating": "4",
+      "rating": "4.65",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a15626035/Aurelie-Valognes-Ne-sous-une-bonne-etoile",
+        "votes": 82,
+        "original": "4.65/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          3,
+          5,
+          10,
+          64
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3155",
+      "title": "Au petit bonheur la chance",
+      "author_details": "Valognes, Aurélie",
+      "isbn": "9782253074304",
+      "previous_rating": "4",
+      "rating": "4.71",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a13176902/Aurelie-Valognes-Au-petit-bonheur-la-chance",
+        "votes": 103,
+        "original": "4.71/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          1,
+          1,
+          21,
+          79
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3159",
+      "title": "Maia",
+      "author_details": "Riley, Lucinda",
+      "isbn": "9782253262329",
+      "previous_rating": "4.5",
+      "rating": "4.77",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a14341556/Les-Sept-Soeurs-Tome-1-Maia-Les-sept-Soeurs-Tome-1-Lucinda-Riley",
+        "votes": 297,
+        "original": "4.77/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          1,
+          4,
+          46,
+          243
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3162",
+      "title": "Layla",
+      "author_details": "Hoover, Colleen",
+      "isbn": "9782755662887",
+      "previous_rating": "4.5",
+      "rating": "4.58",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a17155472/Colleen-Hoover-Layla",
+        "votes": 31,
+        "original": "4.58/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          0,
+          1,
+          3,
+          25
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3174",
+      "title": "Un automne pour te pardonner",
+      "author_details": "Moncomble, Morgane",
+      "isbn": "9782755671193",
+      "previous_rating": "4.5",
+      "rating": "4.76",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a20883291/Seasons-Un-automne-pour-te-pardonner-Morgane-Moncomble",
+        "votes": 99,
+        "original": "4.76/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          3,
+          15,
+          80
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3188",
+      "title": "Une belle vie",
+      "author_details": "Grimaldi, Virginie",
+      "isbn": "9782253248385",
+      "previous_rating": "4.5",
+      "rating": "4.75",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a20010405/Virginie-Grimaldi-Une-belle-vie",
+        "votes": 99,
+        "original": "4.75/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          5,
+          12,
+          81
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3189",
+      "title": "Le temps est assassin",
+      "author_details": "Bussi, Michel",
+      "isbn": "9782266274180",
+      "previous_rating": "4.5",
+      "rating": "4.27",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10430036/Michel-Bussi-Le-temps-est-assassin",
+        "votes": 121,
+        "original": "4.27/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          6,
+          3,
+          11,
+          33,
+          68
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3192",
+      "title": "Nevernight : Les grands jeux",
+      "author_details": "Kristoff, Jay",
+      "isbn": "9782290364321",
+      "previous_rating": "4.5",
+      "rating": "4.77",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a17574212/Nevernight-Les-grands-jeux-Tome-2-Nevernight-Jay-Kristoff",
+        "votes": 13,
+        "original": "4.77/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          3,
+          10
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3195",
+      "title": "La Femme de ménage",
+      "author_details": "McFadden, Freida",
+      "isbn": "9782290391174",
+      "previous_rating": "4",
+      "rating": "4.69",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a18316787/Freida-McFadden-La-femme-de-menage",
+        "votes": 1369,
+        "original": "4.69/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          20,
+          16,
+          56,
+          178,
+          1099
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3197",
+      "title": "La vie est facile, ne t’inquiète pas",
+      "author_details": "Martin-Lugand, Agnès",
+      "isbn": "9782749923864",
+      "previous_rating": "4.5",
+      "rating": "4.84",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7975023/Agnes-Martin-Lugand-La-vie-est-facile-ne-t-inquiete-pas",
+        "votes": 25,
+        "original": "4.84/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          4,
+          21
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3209",
+      "title": "Blizzard",
+      "author_details": "Vingtras, Marie",
+      "isbn": "9782757894972",
+      "previous_rating": "4",
+      "rating": "4.18",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a17006372/Marie-Vingtras-Blizzard",
+        "votes": 56,
+        "original": "4.18/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          2,
+          9,
+          14,
+          29
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3211",
+      "title": "Là où tu iras j’irai",
+      "author_details": "Vareille, Marie",
+      "isbn": "9782253073055",
+      "previous_rating": "4.5",
+      "rating": "4.58",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a11282895/Marie-Vareille-La-ou-tu-iras-j-irai",
+        "votes": 19,
+        "original": "4.58/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          6,
+          12
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3226",
+      "title": "L’enfant perdue",
+      "author_details": "Ferrante, Elena",
+      "isbn": "9782072699313",
+      "previous_rating": "4.5",
+      "rating": "4.75",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10966619/L-amie-Prodigieuse-Maturite-vieillesse-Tome-4-L-enfant-perdue-Elena-Ferrante",
+        "votes": 116,
+        "original": "4.75/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          0,
+          3,
+          15,
+          96
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3227",
+      "title": "Celle qui fuit et celle qui reste",
+      "author_details": "Ferrante, Elena",
+      "isbn": "9782070178407",
+      "previous_rating": "4.5",
+      "rating": "4.64",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10159553/Elena-Ferrante-Celle-qui-fuit-et-celle-qui-reste",
+        "votes": 64,
+        "original": "4.64/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          1,
+          2,
+          12,
+          48
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3228",
+      "title": "Le nouveau nom",
+      "author_details": "Ferrante, Elena",
+      "isbn": "9782072693144",
+      "previous_rating": "4.5",
+      "rating": "4.65",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10136833/L-amie-Prodigieuse-Jeunesse-Tome-2-Le-nouveau-nom-Elena-Ferrante",
+        "votes": 194,
+        "original": "4.65/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          2,
+          12,
+          33,
+          146
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3229",
+      "title": "L’amie prodigieuse",
+      "author_details": "Ferrante, Elena",
+      "isbn": "9782070466122",
+      "previous_rating": "4.5",
+      "rating": "4.48",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a9152619/L-amie-Prodigieuse-Enfance-adolescence-Tome-1-L-amie-prodigieuse-Elena-Ferrante",
+        "votes": 245,
+        "original": "4.48/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          5,
+          8,
+          9,
+          65,
+          158
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3292",
+      "title": "Un sac de billes",
+      "author_details": "Joffo, Joseph",
+      "isbn": "9782253029496",
+      "previous_rating": "4.5",
+      "rating": "4.75",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a186987/Joseph-Joffo-Un-sac-de-billes",
+        "votes": 99,
+        "original": "4.75/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          2,
+          21,
+          76
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3296",
+      "title": "Les Misérables",
+      "author_details": "Hugo, Victor",
+      "isbn": "9782253096337",
+      "previous_rating": "4.5",
+      "rating": "4.19",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a287124/Victor-Hugo-Les-Miserables-Les-Miserables-Tome-1",
+        "votes": 26,
+        "original": "4.19/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          3,
+          1,
+          2,
+          18
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3299",
+      "title": "Le tour du monde en 80 jours",
+      "author_details": "Verne, Jules",
+      "isbn": "9782253012696",
+      "previous_rating": "4.5",
+      "rating": "4.79",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a30732/Jules-Verne-Le-Tour-du-monde-en-80-jours",
+        "votes": 53,
+        "original": "4.79/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          2,
+          4,
+          46
+        ],
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "_id": "3300",
+      "title": "Michel Strogoff",
+      "author_details": "Verne, Jules",
+      "isbn": "9782253005865",
+      "previous_rating": "4",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a257827/Jules-Verne-Michel-Strogoff",
+        "votes": 14,
+        "original": "5.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          14
         ],
         "checked_on": "2026-12-23"
       }
