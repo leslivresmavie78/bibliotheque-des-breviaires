@@ -2018,6 +2018,78 @@
         "url": "https://www.instagram.com/reel/Db6KKfNRX-v/",
         "kind": "Conseil Instagram"
       }
+    },
+    {
+      "_id": "80",
+      "title": "Clément",
+      "author_details": "Lemire, Romain",
+      "isbn": "9782749185705",
+      "quote": "François Morel recommande la lecture de Clément. Avertissement : contenu sensible.",
+      "source": {
+        "site": "François Morel · France Inter",
+        "url": "https://www.instagram.com/reel/DXBidzTEejw/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "80",
+      "title": "Clément",
+      "author_details": "Lemire, Romain",
+      "isbn": "9782749185705",
+      "quote": "Romain Lemire explique son choix de raconter l’inceste « à hauteur d’enfant ». Avertissement : contenu sensible.",
+      "source": {
+        "site": "Romain Lemire · France Inter",
+        "url": "https://www.instagram.com/reel/DYAK08Ul-iM/",
+        "kind": "Entretien avec l’auteur"
+      }
+    },
+    {
+      "_id": "3526",
+      "title": "La maison vide",
+      "author_details": "Mauvignier, Laurent",
+      "isbn": "9782707356741",
+      "quote": "Laurent Mauvignier présente La maison vide dans La Grande Librairie. Le roman a reçu le prix Goncourt 2025.",
+      "source": {
+        "site": "Laurent Mauvignier · La Grande Librairie",
+        "url": "https://www.instagram.com/reel/DQokcMJDdNv/",
+        "kind": "Entretien avec l’auteur"
+      }
+    },
+    {
+      "_id": "81",
+      "title": "Méchante",
+      "author_details": "Sulpice, Karine",
+      "isbn": "9791034911714",
+      "quote": "« Il est rare qu’une morte s’avère la plus vivante des narratrices. »",
+      "source": {
+        "site": "Céline B.",
+        "url": "https://www.instagram.com/p/DgLBFuFCB79/?img_index=2",
+        "kind": "Avis écrit sur Instagram"
+      }
+    },
+    {
+      "_id": "99",
+      "title": "Je suis Romane Monnier",
+      "author_details": "Vigan, Delphine de",
+      "isbn": "9782073113252",
+      "quote": "Delphine de Vigan évoque son roman Je suis Romane Monnier et le rôle du smartphone dans nos vies.",
+      "source": {
+        "site": "Delphine de Vigan · Brut. Book",
+        "url": "https://www.instagram.com/reel/DThlznslMR6/",
+        "kind": "Entretien avec l’autrice"
+      }
+    },
+    {
+      "_id": "101",
+      "title": "Une unique lueur",
+      "author_details": "Vargas, Fred",
+      "isbn": "9782080160713",
+      "quote": "« Enfin le grand retour de Fred Vargas avec \"Une unique lueur\" et on la retrouve à son meilleur. J'ai adoré !! »",
+      "source": {
+        "site": "Ma Libraire Bien-Aimée",
+        "url": "https://www.instagram.com/reel/DXgMmu9jLFh/",
+        "kind": "Conseil Instagram"
+      }
     }
   ],
   "review_cards": [
