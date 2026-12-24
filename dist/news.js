@@ -67,7 +67,9 @@ async function initNews() {
   function setView(archives, focus = false) {
     const club = location.hash === '#club-lecture';
     const params = new URLSearchParams(location.search);
-    const catalogueParams = ['q','author','genre','public','age','rating','award','year','reviews','instagram','noel2026','selection','sort'].some(key => params.has(key));
+    const catalogueParams = ['q','author','genre','public','age','rating','award','year'].some(key => (params.get(key) || '').trim()) ||
+      ['reviews','instagram','noel2026','selection'].some(key => params.get(key) === '1') ||
+      ['title','author','rating'].includes(params.get('sort'));
     const home = ['#accueil','#home-title'].includes(location.hash) || (!location.hash && !catalogueParams);
     const permanences = location.hash === '#permanences';
     $('home-view').hidden = !home;
@@ -289,7 +291,12 @@ async function initNews() {
     if (nextArchive !== archiveSignature) { archiveSignature = nextArchive; renderFeatured(); renderArchives(); }
   }
 
-  $('home-nav').addEventListener('click', () => { if (location.hash !== '#accueil') setHash('accueil', true); setView(false,true); });
+  $('home-nav').addEventListener('click', () => {
+    // The home link must remain the canonical entry point, free of old search filters.
+    const url = new URL(location.href); url.search = ''; url.hash = '';
+    if (url.href !== location.href) history.pushState(null, '', url);
+    setView(false, true); window.scrollTo({top: 0, behavior: 'instant'});
+  });
   $('publications-nav').addEventListener('click', () => { if (location.hash !== '#selections') setHash('selections', true); setView(true, true); });
   const showPermanences = () => { if (location.hash !== '#permanences') setHash('permanences', true); setView(false, true); };
   $('permanences-nav').addEventListener('click', showPermanences);

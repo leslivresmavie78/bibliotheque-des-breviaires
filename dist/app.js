@@ -100,6 +100,8 @@ function stateFromURL() {
 }
 
 function syncURL() {
+  // Rendering the catalogue in the background must not put stale filters on the home URL.
+  if (!$('home-view').hidden && !$('book-dialog').open) return;
   const url = new URL(location.href); url.search = '';
   for (const key of ['q', 'author', 'genre', 'rating', 'award', 'year']) if (state[key]) url.searchParams.set(key, state[key]);
   if (state.audience) url.searchParams.set('public', state.audience);
