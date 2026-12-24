@@ -249,8 +249,8 @@ async function initNews() {
       const heading = node(expanded ? 'h2' : 'h3', 'home-feature-title', latest.title.replace(/^[^\p{L}\p{N}]+/u,''));
       const date = node('p', 'home-feature-date', new Intl.DateTimeFormat('fr-FR',{dateStyle:'long',timeZone:'Europe/Paris'}).format(new Date(latest.starts_at)));
       target.append(kicker, heading, date);
-      if (latest.summary || latest.intro || latest.lead) target.append(node('p','home-feature-summary',latest.summary || latest.intro || latest.lead));
-      if(expanded && latest.summary && latest.intro) target.append(node('p','home-feature-intro',latest.intro));
+      if (latest.intro) target.append(node('p','home-feature-intro',latest.intro));
+      else if (latest.summary || latest.lead) target.append(node('p','home-feature-summary',latest.summary || latest.lead));
       const row = node('div','home-book-row');
       for (const reference of latest.books.filter(book=>book.id)) {
         const book = homeBooks.get(String(reference.id));

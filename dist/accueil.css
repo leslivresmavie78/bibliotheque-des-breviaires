@@ -84,3 +84,5 @@ html[data-library-season="valentine"] .site-header .brand .library-season-valent
 .home-notice h2{font-size:1.28rem;margin:0 0 3px}
 #news-latest-notice{margin:0 0 22px}
 @media(max-width:720px){.site-header .header-inner .main-nav :is(#home-nav,#catalogue-nav,#publications-nav,#club-nav,#permanences-nav,#selection-nav){padding:13px 0 15px}}
+
+.home-feature-intro{white-space:pre-line;line-height:1.55;margin:9px 0 16px!important;color:#173846}
