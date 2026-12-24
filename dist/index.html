@@ -13,9 +13,9 @@
   <link rel="stylesheet" href="./news.css?v=5">
   <link rel="stylesheet" href="./ergonomie.css?v=7">
   <meta id="analytics-config" content="https://reception-anonyme-biblio.basicmyrtle2.chatgpt.site/collect">
-  <script type="module" src="./app.js?v=auteurs-groupes-20261223"></script>
+  <script type="module" src="./app.js?v=accueil-20261224"></script>
   <link rel="stylesheet" href="./permanences.css?v=9">
-  <script type="module" src="./news.js?v=permanences9"></script>
+  <script type="module" src="./news.js?v=accueil-20261224"></script>
   <script>
     (() => {
       // Minuit heure de Paris : UTC+1 en décembre et janvier.
@@ -118,9 +118,10 @@
 .analytics-more summary { cursor: pointer; text-decoration: underline; width: fit-content; }
 @media print { #analytics-choice, #analytics-settings { display: none !important; } }
 </style>
+<link rel="stylesheet" href="./accueil.css?v=20261224">
 </head>
 <body>
-  <a class="skip-link" href="#results">Aller aux livres</a>
+  <a class="skip-link" href="#home-title">Aller au contenu</a>
   <header class="site-header">
     <div class="library-season-garland" aria-hidden="true">
       <svg height="22" width="100%" aria-hidden="true" focusable="false">
@@ -155,10 +156,11 @@
     <div class="header-inner">
       <a class="brand" href="./" aria-label="Bibliothèque des Bréviaires, accueil">
         <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 10c-4-3-10-3-15-1v23c5-2 11-2 15 1 4-3 10-3 15-1V9c-5-2-11-2-15 1Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M20 10v23M10 15c2-.5 4-.4 6 .3M10 20c2-.5 4-.4 6 .3M25 15c2-.7 4-.8 6-.3M25 20c2-.7 4-.8 6-.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-        <span><strong>Bibliothèque</strong><span>des Bréviaires</span><small class="library-season-greeting"><b class="library-season-star" aria-hidden="true">✦</b> Bonne année 2027 ! <b class="library-season-star" aria-hidden="true">✦</b></small><small class="library-season-valentine">Bonne Saint-Valentin !</small></span>
+        <span><strong>Bibliothèque</strong><span>des Bréviaires</span><small class="brand-tagline">Le plaisir de lire, tout près de chez vous.</small><small class="library-season-greeting"><b class="library-season-star" aria-hidden="true">✦</b> Bonne année 2027 ! <b class="library-season-star" aria-hidden="true">✦</b></small><small class="library-season-valentine">Bonne Saint-Valentin !</small></span>
       </a>
       <nav class="main-nav" aria-label="Navigation principale">
-        <button type="button" class="nav-item active" id="catalogue-nav" aria-pressed="true">Le catalogue</button>
+        <button type="button" class="nav-item active" id="home-nav" aria-pressed="true">Accueil</button>
+        <button type="button" class="nav-item" id="catalogue-nav" aria-pressed="false">Le catalogue</button>
         <button type="button" class="nav-item" id="publications-nav" aria-pressed="false">À la une</button>
         <button type="button" class="nav-item" id="club-nav" aria-pressed="false">Club de lecture</button>
         <button type="button" class="nav-item" id="permanences-nav" aria-pressed="false">Permanences</button>
@@ -168,7 +170,33 @@
   </header>
 
   <main class="page-shell">
-    <div id="catalogue-view">
+    <section id="home-view" class="biblio-home" aria-labelledby="home-title">
+    <div class="home-welcome">
+      <div>
+        <p class="home-eyebrow">Bienvenue à la bibliothèque</p>
+        <h1 id="home-title" tabindex="-1">Le plaisir de lire, tout près de chez vous.</h1>
+        <p class="home-lead">Choisissez un livre pour découvrir son résumé et ses avis.</p>
+        <form action="./#catalogue" method="get" class="home-search" role="search">
+          <label for="home-search-input" class="home-sr">Rechercher un titre, un auteur ou un thème</label>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="home-search-input" name="q" placeholder="Titre, auteur ou thème…" type="search"><button class="primary-button" type="submit">Rechercher</button>
+        </form>
+        <a class="home-text-link" id="home-explore" href="#catalogue">Explorer les livres du catalogue</a>
+      </div>
+      <aside class="home-opening"><p class="home-eyebrow">Prochaine permanence</p><p id="home-opening-date" class="home-opening-date">Les horaires se préparent…</p><p id="home-opening-time" class="home-opening-time"></p><p id="home-opening-hosts"></p><a class="home-text-link" href="#permanences">Voir les prochaines ouvertures</a></aside>
+    </div>
+    <section id="home-news-latest" class="home-notice" hidden></section>
+    <section class="home-section" aria-labelledby="home-latest-title">
+      <div class="home-section-head"><div><p class="home-eyebrow">À la une</p><h2 id="home-latest-title">Nos dernières recommandations</h2></div><a class="home-text-link" href="#selections">Toutes les communications</a></div>
+      <div id="home-featured"></div>
+      <a class="secondary-button" href="#selections">Voir la dernière com’ et les archives</a>
+    </section>
+    <div class="home-shortcuts">
+      <a href="#club-lecture" class="home-shortcut"><span aria-hidden="true">📖</span><div><h3>Club de lecture</h3><p>Les Bréviaires à la page</p></div></a>
+      <a href="#permanences" class="home-shortcut"><span aria-hidden="true">📅</span><div><h3>Permanences</h3><p>Les prochaines ouvertures</p></div></a>
+    </div>
+    </section>
+    <div id="catalogue-view" hidden>
     <section class="intro" aria-labelledby="page-title">
       <div class="intro-copy">
         <h1 id="page-title">Trouver un livre</h1>
@@ -225,7 +253,11 @@
     <section id="publications-view" class="publications-view" aria-labelledby="publications-title" hidden>
       <header class="publications-header">
         <h1 id="publications-title" tabindex="-1">À la une</h1>
+        <p>Retrouvez les livres de notre dernière communication, puis toutes nos sélections et nos coups de cœur.</p>
       </header>
+      <section id="news-latest-notice" class="home-notice" hidden></section>
+      <section id="news-featured" class="home-section" aria-label="Dernière communication publiée" hidden></section>
+      <h2 class="home-archive-heading">Les archives</h2>
       <details id="publication-search-panel" class="publication-search-panel">
         <summary><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span id="publication-search-label">Rechercher</span></summary>
       <form id="publication-search-form" class="publication-search" role="search" aria-label="Rechercher une communication"><label for="publication-search">Rechercher une communication</label><div><input id="publication-search" type="search" placeholder="Un livre, un auteur, un thème…" autocomplete="off"><button type="submit" class="primary-button">Rechercher</button><button type="button" id="clear-publication-search" class="secondary-button" hidden>Effacer la recherche</button></div></form>

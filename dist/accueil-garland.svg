@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48">
+<defs>
+ <radialGradient id="warm"><stop stop-color="#fff5c3"/><stop offset=".24" stop-color="#ffd985"/><stop offset=".53" stop-color="#ffc65b" stop-opacity=".35"/><stop offset="1" stop-color="#ffc65b" stop-opacity="0"/></radialGradient>
+ <radialGradient id="red"><stop stop-color="#fff0d6"/><stop offset=".3" stop-color="#fa9a7f"/><stop offset="1" stop-color="#f27363" stop-opacity="0"/></radialGradient>
+ <g id="sprig" fill="none" stroke-linecap="round">
+ <path d="M0 0Q15 4 38 17" stroke="#90bba4" stroke-width="1.5"/>
+ <path d="M9 3 6 14 M12 4 5 0 M15 6 12 18 M19 8 12 0 M22 10 18 23 M25 12 21 3 M29 14 27 24 M33 16 32 7 M35 16 39 22" stroke="#2e755c" stroke-width="2.6"/>
+ <path d="M8 3 4 9 M15 6 12 14 M20 9 16 16 M23 10 24 2 M28 13 25 21 M32 15 36 8 M35 16 39 18" stroke="#83b49a" stroke-width="1.3"/>
+ </g>
+</defs>
+<path d="M-12 9Q38 28 75 13T150 9 225 13 312 9" stroke="#234f43" stroke-width="7" stroke-linecap="round" fill="none"/>
+<g opacity=".97">
+<use href="#sprig" transform="translate(-8 4) rotate(12)"/>
+<use href="#sprig" transform="translate(30 12) rotate(155)"/>
+<use href="#sprig" transform="translate(27 11) rotate(18)"/>
+<use href="#sprig" transform="translate(60 16) rotate(155)"/>
+<use href="#sprig" transform="translate(59 9) rotate(-8)"/>
+<use href="#sprig" transform="translate(91 13) rotate(170)"/>
+<use href="#sprig" transform="translate(91 6) rotate(11)"/>
+<use href="#sprig" transform="translate(126 9) rotate(155)"/>
+<use href="#sprig" transform="translate(126 7) rotate(13)"/>
+<use href="#sprig" transform="translate(161 11) rotate(165)"/>
+<use href="#sprig" transform="translate(160 10) rotate(14)"/>
+<use href="#sprig" transform="translate(195 15) rotate(155)"/>
+<use href="#sprig" transform="translate(193 10) rotate(4)"/>
+<use href="#sprig" transform="translate(227 15) rotate(163)"/>
+<use href="#sprig" transform="translate(227 8) rotate(10)"/>
+<use href="#sprig" transform="translate(262 9) rotate(153)"/>
+<use href="#sprig" transform="translate(261 6) rotate(15)"/>
+<use href="#sprig" transform="translate(295 12) rotate(163)"/>
+</g>
+<path d="M0 8Q25 37 50 12T100 14 150 10 200 17 250 10 300 8" stroke="#aa9b76" stroke-width="1.3" fill="none"/>
+<g>
+<circle cx="25" cy="27" r="13" fill="url(#warm)"/><circle cx="25" cy="27" r="3.6" fill="#ffe5a0"/><rect x="22.9" y="21" width="4.2" height="3" rx="1" fill="#968c63"/>
+<circle cx="75" cy="7" r="10" fill="url(#red)"/><circle cx="75" cy="7" r="3.2" fill="#ffb298"/>
+<circle cx="125" cy="25" r="14" fill="url(#warm)"/><circle cx="125" cy="25" r="4" fill="#ffe7a4"/><rect x="123" y="19" width="4" height="3" rx="1" fill="#968c63"/>
+<circle cx="175" cy="9" r="10" fill="url(#warm)"/><circle cx="175" cy="9" r="3.1" fill="#fff1ce"/>
+<circle cx="225" cy="25" r="13" fill="url(#red)"/><circle cx="225" cy="25" r="3.7" fill="#ffaf8e"/><rect x="223" y="19" width="4" height="3" rx="1" fill="#968c63"/>
+<circle cx="275" cy="8" r="12" fill="url(#warm)"/><circle cx="275" cy="8" r="3.7" fill="#ffe5a0"/>
+</g>
+<g fill="#e1b870" opacity=".8"><circle cx="55" cy="16" r="2"/><circle cx="59" cy="13" r="1.8"/><circle cx="145" cy="15" r="2"/><circle cx="145" cy="19" r="1.5"/><circle cx="244" cy="14" r="2"/></g>
+</svg>

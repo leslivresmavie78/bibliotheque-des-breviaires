@@ -61,20 +61,26 @@ async function initNews() {
   const dialog = $('news-dialog'), content = $('news-content');
   if (!dialog || !content) return;
   let publications = [], returnFocus = null, returnHash = '', archiveCategory = 'all', loaded = false;
-  let openedId = null, archiveSignature = '', unavailable = false, archiveQuery = '', archiveDebounce;
+  let homeBooks = new Map(), latestId = '', openedId = null, archiveSignature = '', unavailable = false, archiveQuery = '', archiveDebounce;
   const returnOrigins = new Map();
 
   function setView(archives, focus = false) {
     const club = location.hash === '#club-lecture';
+    const params = new URLSearchParams(location.search);
+    const catalogueParams = ['q','author','genre','public','age','rating','award','year','reviews','instagram','noel2026','selection','sort'].some(key => params.has(key));
+    const home = ['#accueil','#home-title'].includes(location.hash) || (!location.hash && !catalogueParams);
     const permanences = location.hash === '#permanences';
-    $('catalogue-view').hidden = archives || club || permanences; $('publications-view').hidden = !archives || club || permanences;
+    $('home-view').hidden = !home;
+    $('home-nav').classList.toggle('active', home);
+    $('home-nav').setAttribute('aria-pressed', String(home));
+    $('catalogue-view').hidden = home || archives || club || permanences; $('publications-view').hidden = !archives || club || permanences;
     $('publications-nav').classList.toggle('active', archives && !club);
     $('publications-nav').setAttribute('aria-pressed', String(archives && !club));
     setClubView(club);
     setPermanencesView(permanences);
     document.dispatchEvent(new Event('catalogue-view-change'));
-    const title = permanences ? 'permanences-title' : club ? 'club-title' : 'publications-title';
-    document.querySelector('.skip-link').href = permanences ? '#permanences' : club ? '#club-title' : archives ? '#publications-title' : '#results';
+    const title = home ? 'home-title' : permanences ? 'permanences-title' : club ? 'club-title' : 'publications-title';
+    document.querySelector('.skip-link').href = home ? '#home-title' : permanences ? '#permanences' : club ? '#club-title' : archives ? '#publications-title' : '#results';
     if (focus) $(title).focus({ preventScroll: true });
   }
 
@@ -94,10 +100,16 @@ async function initNews() {
       for (const match of value.matchAll(/https:\/\/[^\s<>]+/g)) {
         const url = match[0].replace(/[),.;!?]+$/, '');
         paragraph.append(document.createTextNode(value.slice(start, match.index)));
-        const label = externalLinkLabel(url);
-        const link = node('a', '', label); link.href = url;
-        link.target = '_blank'; link.rel = 'noopener noreferrer';
-        link.setAttribute('aria-label', `${label} (nouvel onglet)`);
+        const internal = new URL(url).hostname === 'biblio-breviaires.github.io';
+        const destination = new URL(url);
+        const label = internal ? (destination.hash.startsWith('#livre=') ? 'Voir la fiche du livre' : 'Voir les livres dans notre catalogue') : externalLinkLabel(url);
+        const link = node('a', '', label);
+        if (internal) {
+          link.href = destination.search ? './'+destination.search+destination.hash : destination.hash || '#catalogue';
+          if (destination.hash.startsWith('#livre=')) link.addEventListener('click', () => { if(dialog.open) {setView(false);dialog.close();} });
+        } else {
+          link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.setAttribute('aria-label', label+' (nouvel onglet)');
+        }
         paragraph.append(link); start = match.index + url.length;
       }
       paragraph.append(document.createTextNode(value.slice(start))); target.append(paragraph);
@@ -108,7 +120,7 @@ async function initNews() {
     if (openedId === publication.id && dialog.open) return;
     if (!dialog.open) {
       returnFocus = document.activeElement;
-      returnHash = !rememberLocation && returnOrigins.has(publication.id) ? returnOrigins.get(publication.id) : $('catalogue-view').hidden ? '#selections' : '';
+      returnHash = !rememberLocation && returnOrigins.has(publication.id) ? returnOrigins.get(publication.id) : !$('home-view').hidden ? '#accueil' : $('catalogue-view').hidden ? '#selections' : '#catalogue';
       returnOrigins.set(publication.id, returnHash);
     }
     openedId = publication.id;
@@ -166,14 +178,6 @@ async function initNews() {
         link.addEventListener('click', () => { setView(false); dialog.close(); });
         actions.append(link);
       }
-      try {
-        const external = new URL(book.booknode);
-        if (external.protocol === 'https:' && external.hostname === 'booknode.com') {
-          const booknode = node('a', 'news-booknode', 'Lire sur Booknode');
-          booknode.href = external.href; booknode.target = '_blank'; booknode.rel = 'noopener noreferrer';
-          booknode.setAttribute('aria-label', `Booknode : ${book.title} (nouvel onglet)`); actions.append(booknode);
-        }
-      } catch { /* Un lien externe manquant ou incorrect ne masque pas la sélection. */ }
       section.append(actions); body.append(section);
     }
     paragraph(body, 'news-outro', publication.outro); paragraph(body, 'news-signoff', publication.venue); paragraph(body, 'news-signoff', publication.signoff);
@@ -189,7 +193,7 @@ async function initNews() {
       if (!loaded) return;
       let id; try { id = decodeURIComponent(location.hash.slice('#actualite='.length)); } catch { id = ''; }
       const publication = publishedPublications(publications).find(item => item.id === id);
-      if (publication) showPublication(publication, false);
+      if (publication) { setView(true); showPublication(publication, false); }
       else {
         if (dialog.open) dialog.close();
         setView(true); $('publications-empty').hidden = false;
@@ -198,11 +202,11 @@ async function initNews() {
       return;
     }
     if (dialog.open) dialog.close();
-    setView(['#selections', '#publications-title', '#club-lecture'].includes(location.hash));
+    setView(['#selections', '#a-la-une', '#publications-title', '#club-lecture'].includes(location.hash));
   }
 
   function renderArchives() {
-    const visible = filterPublications(publications, archiveCategory, Date.now(), archiveQuery), fragment = document.createDocumentFragment();
+    const visible = filterPublications(publications, archiveCategory, Date.now(), archiveQuery).filter(publication => publication.id !== latestId || archiveQuery.trim() || archiveCategory !== 'all'), fragment = document.createDocumentFragment();
     for (const publication of visible) {
       const article = node('article', 'publication-row'), copy = node('div', 'publication-copy');
       const category = publicationCategory(publication);
@@ -223,17 +227,75 @@ async function initNews() {
     for (const button of $('publication-filters').querySelectorAll('button')) button.setAttribute('aria-pressed', String(button.dataset.category === archiveCategory));
   }
 
+  function renderFeatured() {
+    // Select the latest published communication, using the existing editorial visibility rules.
+    const published = publishedPublications(publications);
+    const newest = published[0];
+    const latest = published.find(p => Array.isArray(p.books) && p.books.some(book => book.id));
+    if (!latest) return;
+    latestId = latest.id;
+    for(const id of ['home-news-latest','news-latest-notice']){
+      const notice = $(id); notice.hidden = !newest || newest.id === latest.id;
+      notice.replaceChildren();
+      if(!notice.hidden){
+        notice.append(node('p','home-eyebrow','Dernière actualité'),node('h2','',newest.title),node('p','home-feature-date',new Intl.DateTimeFormat('fr-FR',{dateStyle:'long',timeZone:'Europe/Paris'}).format(new Date(newest.starts_at))));
+        paragraph(notice,'home-feature-summary',newest.summary || newest.intro || newest.lead);
+        const link=node('a','home-text-link','Lire la communication');link.href='#actualite='+encodeURIComponent(newest.id);notice.append(link);
+      }
+    }
+    function populate(target, expanded) {
+      target.replaceChildren();
+      const kicker = node('p', 'home-eyebrow', expanded ? 'Dernière sélection de livres' : (CATEGORY_LABELS[publicationCategory(latest)] || 'Sélection'));
+      const heading = node(expanded ? 'h2' : 'h3', 'home-feature-title', latest.title.replace(/^[^\p{L}\p{N}]+/u,''));
+      const date = node('p', 'home-feature-date', new Intl.DateTimeFormat('fr-FR',{dateStyle:'long',timeZone:'Europe/Paris'}).format(new Date(latest.starts_at)));
+      target.append(kicker, heading, date);
+      if (latest.summary || latest.intro || latest.lead) target.append(node('p','home-feature-summary',latest.summary || latest.intro || latest.lead));
+      if(expanded && latest.summary && latest.intro) target.append(node('p','home-feature-intro',latest.intro));
+      const row = node('div','home-book-row');
+      for (const reference of latest.books.filter(book=>book.id)) {
+        const book = homeBooks.get(String(reference.id));
+        const card = node('article','home-book');
+        const cover = node('div','home-cover');
+        if (book?.cover?.src) {
+          const image=node('img'); image.src=book.cover.src; image.alt='Couverture de '+reference.title; image.loading='lazy'; image.decoding='async';
+          image.addEventListener('error',()=>{image.remove(); cover.hidden=true; card.classList.add('home-no-cover')},{once:true}); cover.append(image);
+        } else {cover.hidden=true;card.classList.add('home-no-cover')}
+        const copy=node('div','home-book-copy');copy.append(node('h3','',reference.title),node('p','home-book-author',reference.author || book?.authors?.join(' · ') || ''));
+        if (expanded && reference.text) copy.append(node('p','home-book-text',reference.text));
+        const link=node('a',expanded?'primary-button':'home-text-link','Voir la fiche');link.href='#livre='+encodeURIComponent(reference.id);
+        link.setAttribute('aria-label','Voir la fiche : '+reference.title);copy.append(link);card.append(cover,copy);row.append(card);
+      }
+      target.append(row);
+      if(expanded){const details=node('details','home-full-com'), summary=node('summary','','Lire la communication complète');details.append(summary);if(latest.archive_only)details.append(node('p','news-archive-note','Archive : les rendez-vous et horaires de ce message se rapportent à sa date de publication.'));if(typeof latest.body==='string')archiveText(details,latest.body);else{if(latest.intro)paragraph(details,'',latest.intro);for(const book of latest.books){details.append(node('h3','',book.title));paragraph(details,'',book.text);}paragraph(details,'',latest.outro);paragraph(details,'',latest.signoff);}const link=node('a','home-text-link','Voir la communication et ses illustrations');link.href='#actualite='+encodeURIComponent(latest.id);details.append(link);target.append(details);}
+    }
+    populate($('home-featured'),false);populate($('news-featured'),true);$('news-featured').hidden=false;
+  }
+  document.addEventListener('home-books-ready',event=>{homeBooks = new Map(event.detail.map(book=>[String(book.id),book])); if(loaded)renderFeatured();});
+  async function renderNextOpening(){
+    try {
+      const r=await fetch(new URL('./permanences.json',import.meta.url),{cache:'no-cache'});if(!r.ok)throw Error();
+      const data=await r.json(), today=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+      const slot=(data.slots||[]).filter(s=>s.status==='open'&&s.date>=today).sort((a,b)=>a.date.localeCompare(b.date))[0];if(!slot)throw Error();
+      const d=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}).format(new Date(slot.date+'T12:00:00Z'));
+      const fmt=t=>{const [h,m]=t.split(':');return Number(h)+' h'+(m==='00'?'':' '+m)};
+      $('home-opening-date').textContent=d.charAt(0).toUpperCase()+d.slice(1);
+      $('home-opening-time').textContent=fmt(slot.start)+' – '+fmt(slot.end);
+      $('home-opening-hosts').textContent=slot.volunteers?.length?'Venez rencontrer '+new Intl.ListFormat('fr-FR').format(slot.volunteers)+'.':'';
+    } catch { $('home-opening-date').textContent='Consultez le calendrier des ouvertures.'; }
+  }
+  renderNextOpening();
   function refreshPublications() {
     const nextArchive = publishedPublications(publications).map(publication => publication.id).join('|');
-    if (nextArchive !== archiveSignature) { archiveSignature = nextArchive; renderArchives(); }
+    if (nextArchive !== archiveSignature) { archiveSignature = nextArchive; renderFeatured(); renderArchives(); }
   }
 
+  $('home-nav').addEventListener('click', () => { if (location.hash !== '#accueil') setHash('accueil', true); setView(false,true); });
   $('publications-nav').addEventListener('click', () => { if (location.hash !== '#selections') setHash('selections', true); setView(true, true); });
   const showPermanences = () => { if (location.hash !== '#permanences') setHash('permanences', true); setView(false, true); };
   $('permanences-nav').addEventListener('click', showPermanences);
   $('footer-permanences').addEventListener('click', event => { if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return; event.preventDefault(); showPermanences(); $('permanences').scrollIntoView(); });
   $('club-nav').addEventListener('click', () => { if (location.hash !== '#club-lecture') setHash('club-lecture', true); setView(false, true); });
-  document.addEventListener('show-catalogue', () => { setHash(''); setView(false); });
+  document.addEventListener('show-catalogue', () => { setHash('catalogue'); setView(false); });
   $('publication-filters').addEventListener('click', event => {
     const button = event.target.closest('button[data-category]'); if (!button) return;
     archiveCategory = button.dataset.category; renderArchives();

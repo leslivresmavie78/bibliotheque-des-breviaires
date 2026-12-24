@@ -566,7 +566,7 @@ function bookURL(book) {
 
 function finishClose() {
   document.body.classList.remove('dialog-open'); activeBook = null;
-  if (location.hash.startsWith('#livre=')) { const url = new URL(location.href); url.hash = ''; history.replaceState(null, '', url); }
+  if (location.hash.startsWith('#livre=')) { const url = new URL(location.href); url.hash = $('catalogue-view').hidden ? '#selections' : '#catalogue'; history.replaceState(null, '', url); }
   const nextFocus = restoreFocus?.isConnected && restoreFocus.getClientRects().length ? restoreFocus : $('catalogue-view').hidden ? $('publications-title') : $('search');
   if (!document.querySelector('dialog[open]')) nextFocus?.focus({ preventScroll: true });
 }
@@ -698,6 +698,9 @@ async function loadCatalogue() {
     for (const value of [...new Set(books.map(book => book.publicationYear).filter(year => year !== null))].sort((a, b) => b - a)) { const option = element('option', '', String(value)); option.value = String(value); yearOptions.append(option); }
     const unknownYear = element('option', '', 'Année non renseignée'); unknownYear.value = 'unknown'; yearOptions.append(unknownYear); $('year').replaceChildren(yearOptions);
     state = stateFromURL(); syncControls(); ready = true; render();
+    $('home-explore').textContent = 'Explorer les ' + numberFormat.format(books.length) + ' livres du catalogue';
+    // Share only the public catalogue data necessary for the highlighted books.
+    document.dispatchEvent(new CustomEvent('home-books-ready', {detail: books.map(({id,title,authors,cover,summary}) => ({id,title,authors,cover,summary}))}));
     if (location.hash.startsWith('#livre=')) { const id = decodeURIComponent(location.hash.slice(7)); if (byId.has(id)) openBook(id); else notify('Ce livre ne figure plus dans le catalogue.'); }
     fetch(new URL('./catalogue-meta.json', import.meta.url), { cache: 'no-cache' }).then(response => response.ok ? response.json() : null).then(metadata => {
       const publicationDate = changes?.updated_on || metadata?.imported_on;
