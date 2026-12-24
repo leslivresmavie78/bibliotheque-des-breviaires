@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-24",
   "additions": [
     {
       "_id": "3563",
@@ -430,6 +430,391 @@
       "author_details": "Stine, R. L.",
       "year": 1994,
       "source": "https://books.google.com/books/about/Ghost_Beach.html?id=JqSJCwAAQBAJ"
+    },
+    "2951": {
+      "isbn": "9782747034524",
+      "title": "Un film d’horreur",
+      "author_details": "Stine, R. L.",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL3283474M/Fright_Camp"
+    },
+    "2952": {
+      "isbn": "9782747036863",
+      "title": "La maison des morts",
+      "author_details": "Stine, R. L.",
+      "year": 1992,
+      "source": "https://books.google.com/books?id=Asl0VCoBDu0C"
+    },
+    "2953": {
+      "isbn": "9782747028462",
+      "title": "Le cri du masque hanté",
+      "author_details": "Stine, R. L.",
+      "year": 2008,
+      "source": "https://obnb.uk/p14589896-the-scream-of-the-haunted-mask"
+    },
+    "2954": {
+      "isbn": "9782747033107",
+      "title": "Le jumeau diabolique",
+      "author_details": "Stine, R. L.",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL3283472M/I_Am_Your_Evil_Twin"
+    },
+    "2991": {
+      "isbn": "9782700210132",
+      "title": "Superman contre CE2",
+      "author_details": "Missonnier, Catherine",
+      "year": 1989,
+      "source": "https://ricochet-jeunes.org/node/407288"
+    },
+    "2997": {
+      "isbn": "9782227729254",
+      "title": "Le fantôme d’à côté",
+      "author_details": "Stine, R. L.",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL1166974M/The_Ghost_Next_Door"
+    },
+    "2998": {
+      "isbn": "9782227729049",
+      "title": "Prisonniers du miroir",
+      "author_details": "Stine, R. L.",
+      "year": 1993,
+      "source": "https://gc.wyldcatalog.org/Record/a206479"
+    },
+    "2999": {
+      "isbn": "9782747033046",
+      "title": "Rue maudite",
+      "author_details": "Stine, R. L.",
+      "year": 1995,
+      "source": "https://openlibrary.org/books/OL24548109M/A_Shocker_on_Shock_Street"
+    },
+    "3000": {
+      "isbn": "9782227738232",
+      "title": "Abominables bonshommes de neige",
+      "author_details": "Stine, R. L.",
+      "year": 1997,
+      "source": "https://www.rif.org/literacy-central/book/goosebumps-beware-snowman"
+    },
+    "3001": {
+      "isbn": "9782227738331",
+      "title": "Sang de monstre",
+      "author_details": "Stine, R. L.",
+      "year": 1992,
+      "source": "https://books.google.com/books/about/Monster_Blood.html?id=93rsnHoEr2gC"
+    },
+    "3002": {
+      "isbn": "9782227729315",
+      "title": "La colère de la momie",
+      "author_details": "Stine, R. L.",
+      "year": 1994,
+      "source": "https://ci.nii.ac.jp/ncid/BA29411714"
+    },
+    "3003": {
+      "isbn": "9782747004282",
+      "title": "Le fantôme du miroir",
+      "author_details": "Stine, R. L.",
+      "year": 2000,
+      "source": "https://books.google.com/books/about/Ghost_in_the_Mirror.html?id=JJaIGwAACAAJ"
+    },
+    "3004": {
+      "isbn": "9782747001168",
+      "title": "La nuit des disparitions",
+      "author_details": "Stine, R. L.",
+      "year": 1996,
+      "source": "https://catalog.metrolibrary.org/Record/CARL0001149465"
+    },
+    "3005": {
+      "isbn": "9782227729322",
+      "title": "Souhaits dangereux",
+      "author_details": "Stine, R. L.",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL1165389M/Be_Careful_What_You_Wish_For..."
+    },
+    "3006": {
+      "isbn": "9782227729582",
+      "title": "La Colo de la peur, numéro 10",
+      "author_details": "Stine, R. L.",
+      "year": 1993,
+      "source": "https://openlibrary.org/works/OL72351W/Welcome_to_Camp_Nightmare?edition=lecampdelapeur0000stin"
+    },
+    "3007": {
+      "isbn": "9782227729377",
+      "title": "Méfiez-vous des abeilles !",
+      "author_details": "Stine, R. L.",
+      "year": 1994,
+      "source": "https://gc.wyldcatalog.org/Record/a394129"
+    },
+    "3008": {
+      "isbn": "9782227729087",
+      "title": "Le fantôme de la plage",
+      "author_details": "Stine, R. L.",
+      "year": 1994,
+      "source": "https://books.google.com/books/about/Ghost_Beach.html?id=JqSJCwAAQBAJ"
+    },
+    "3009": {
+      "isbn": "9782747002721",
+      "title": "L’école hantée",
+      "author_details": "Stine, R. L.",
+      "year": 1997,
+      "source": "https://search.worldcat.org/title/1035371108"
+    },
+    "3012": {
+      "isbn": "9782747031998",
+      "title": "Fausse note à Venise",
+      "author_details": "Korman, Gordon",
+      "year": 2008,
+      "source": "https://www.scholastic.com/press_09022008_CP.htm"
+    },
+    "3014": {
+      "isbn": "9782747002479",
+      "title": "Leçons de piano et pièges mortels",
+      "author_details": "Stine, R. L.",
+      "year": 1993,
+      "source": "https://search.worldcat.org/title/1005150609"
+    },
+    "3015": {
+      "isbn": "9782227729100",
+      "title": "Baignade interdite",
+      "author_details": "Stine, R. L.",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL1205333M/Deep_Trouble"
+    },
+    "3016": {
+      "isbn": "9782227729124",
+      "title": "Le loup-garou des marécages",
+      "author_details": "Stine, R. L.",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL1172326M/The_Werewolf_of_Fever_Swamp"
+    },
+    "3017": {
+      "isbn": "9782747002806",
+      "title": "Le manoir de la terreur",
+      "author_details": "Stine, R. L.",
+      "year": 1999,
+      "source": "https://openlibrary.org/books/OL3283192M/Jekyll_and_Heidi"
+    },
+    "3018": {
+      "isbn": "9782227738683",
+      "title": "Danger, chat méchant !",
+      "author_details": "Stine, R. L.",
+      "year": 1998,
+      "source": "https://openlibrary.org/works/OL7961017W/Cry_of_the_Cat"
+    },
+    "3019": {
+      "isbn": "9782747032551",
+      "title": "Expédition en Égypte",
+      "author_details": "Watson, Jude",
+      "year": 2009,
+      "source": "https://www.scholastic.com/newsroom/all-news/press-release/the-39-clues--one-ultimate-challenge--who-will-succeed--final-ti.html"
+    },
+    "3020": {
+      "isbn": "9782747030298",
+      "title": "L’énigme des catacombes",
+      "author_details": "Riordan, Rick",
+      "year": 2008,
+      "source": "https://www.scholastic.com/newsroom/all-news/press-release/worldwide-hunt-for-the-39-clues-continues-today-with-release-of-.html"
+    },
+    "3021": {
+      "isbn": "9782747032568",
+      "title": "Les 39 clés : Mystère au Kremlin",
+      "author_details": "Carman, Patrick",
+      "year": 2009,
+      "source": "https://www.scholastic.com/newsroom/all-news/press-release/the-39-clues--one-ultimate-challenge--who-will-succeed--final-ti.html"
+    },
+    "3022": {
+      "isbn": "9782226323279",
+      "title": "Un week-end extra",
+      "author_details": "Ravier, Fabrice",
+      "year": 2016,
+      "source": "https://www.decitre.fr/livres/les-blagues-de-toto-un-week-end-extra-9782226323279.html"
+    },
+    "3023": {
+      "isbn": "9782747018340",
+      "title": "La Cabane magique : La Vallée des dinosaures",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1992,
+      "source": "https://www.penguinrandomhouse.com/books/125113/dinosaurs-before-dark-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3024": {
+      "isbn": "9782747018364",
+      "title": "Le Secret de la pyramide",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1993,
+      "source": "https://www.penguinrandomhouse.com/books/125139/mummies-in-the-morning-by-mary-pope-osborne-ilustrated-by-sal-murdocca/"
+    },
+    "3025": {
+      "isbn": "9782747018395",
+      "title": "Le Sorcier de la préhistoire",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1996,
+      "source": "https://www.penguinrandomhouse.com/books/125150/sunset-of-the-sabertooth-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3026": {
+      "isbn": "9782092537596",
+      "title": "Araminta Spookie : Ma maison hantée",
+      "author_details": "Sage, Angie",
+      "year": 2006,
+      "source": "https://catalog.wake.gov/Record/458139"
+    },
+    "3027": {
+      "isbn": "9782747018456",
+      "title": "Sauvés par les dauphins",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1997,
+      "source": "https://www.penguinrandomhouse.com/books/125152/dolphins-at-daybreak-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3028": {
+      "isbn": "9782747018524",
+      "title": "Au secours des kangourous",
+      "author_details": "Osborne, Mary Pope",
+      "year": 2000,
+      "source": "https://www.penguinrandomhouse.com/books/125116/dingoes-at-dinnertime-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3029": {
+      "isbn": "9782747018371",
+      "title": "Le Trésor des pirates",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1994,
+      "source": "https://www.penguinrandomhouse.com/books/125147/pirates-past-noon-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3030": {
+      "isbn": "9782747018388",
+      "title": "Sur le fleuve Amazone",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1995,
+      "source": "https://www.penguinrandomhouse.com/books/125149/afternoon-on-the-amazon-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3031": {
+      "isbn": "9782747018401",
+      "title": "Le voyage sur la Lune",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1996,
+      "source": "https://www.penguinrandomhouse.com/books/125151/midnight-on-the-moon-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3032": {
+      "isbn": "9782747049993",
+      "title": "Houdini le magicien",
+      "author_details": "Osborne, Mary Pope",
+      "year": 2013,
+      "source": "https://www.penguinrandomhouse.com/books/220310/hurry-up-houdini-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3033": {
+      "isbn": "9782227745025",
+      "title": "Le petit livre pour dire non à la violence",
+      "author_details": "Saint-Mars, Dominique de|Bloch, Serge",
+      "year": 1998,
+      "source": "https://cdi-saint-exupery-eguzon.fr/pmb/opac_css/index.php?id=365&lvl=coll_see"
+    },
+    "3034": {
+      "isbn": "9782227745018",
+      "title": "Le petit livre pour dire non à l’intolérance et au racisme",
+      "author_details": "Dutheil, Florence|Fellner, Henri",
+      "year": 1998,
+      "source": "https://www.chasse-aux-livres.fr/prix/2227745010/le-petit-livre-pour-dire-non-a-l-intolerance-et-au-racisme-henri-fellner-9782227745018"
+    },
+    "3035": {
+      "isbn": "9782747018463",
+      "title": "Les chevaux de la ville fantôme",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1997,
+      "source": "https://www.penguinrandomhouse.com/books/125103/ghost-town-at-sundown-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "3037": {
+      "isbn": "9782723488525",
+      "title": "Romance dawn",
+      "author_details": "Oda, Eiichiro",
+      "year": 1997,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-872509-3"
+    },
+    "3038": {
+      "isbn": "9782723489898",
+      "title": "Luffy versus la bande à Baggy !!",
+      "author_details": "Oda, Eiichiro",
+      "year": 1998,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-872544-4"
+    },
+    "3039": {
+      "isbn": "9782871294146",
+      "title": "Naruto",
+      "author_details": "Kishimoto, Masashi",
+      "year": 2000,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-872840-7"
+    },
+    "3040": {
+      "isbn": "9782344006474",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2014,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879807-3"
+    },
+    "3041": {
+      "isbn": "9782344006580",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2014,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879809-7"
+    },
+    "3042": {
+      "isbn": "9782344008997",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2014,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879859-2"
+    },
+    "3043": {
+      "isbn": "9782344010266",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2014,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890031-5"
+    },
+    "3044": {
+      "isbn": "9782344009130",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2014,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879887-5"
+    },
+    "3045": {
+      "isbn": "9782723498296",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2012,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879420-4"
+    },
+    "3046": {
+      "isbn": "9782723499354",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2012,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879478-5"
+    },
+    "3047": {
+      "isbn": "9782723499361",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2013,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879498-3"
+    },
+    "3048": {
+      "isbn": "9782344004258",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2013,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879613-0"
+    },
+    "3049": {
+      "isbn": "9782344004951",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2013,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879652-9"
+    },
+    "3050": {
+      "isbn": "9782723498289",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "year": 2012,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-879357-3"
     },
     "3051": {
       "isbn": "9782723495622",
@@ -1028,6 +1413,24 @@
     }
   },
   "covers": {
+    "2972": {
+      "_id": "2972",
+      "isbn": "9782010023828",
+      "title": "Le divorce en 10 leçons",
+      "author_details": "Gorny, Violette",
+      "series_details": "",
+      "src": "book-covers/791e8a77a3057c075ab2d54b7f6ae1e74735c28624f287f3113b0c928fa24a1e.jpg",
+      "width": 1000,
+      "height": 1437,
+      "sha256": "791e8a77a3057c075ab2d54b7f6ae1e74735c28624f287f3113b0c928fa24a1e",
+      "checked_on": "2026-12-24",
+      "source_type": "unverified",
+      "source": "https://images.epagine.fr/828/9782010023828_1_75.jpg",
+      "image_source": "https://images.epagine.fr/828/9782010023828_1_75.jpg",
+      "cover_isbn": "9782010023828",
+      "research_year": 2026,
+      "identity_evidence": "ISBN historiquement réattribué à deux livres. Visuel contrôlé le 24/12/2026 : il représente Violetta mon journal, tome 1, non Le divorce en 10 leçons. Image masquée en attendant contrôle de l'exemplaire."
+    },
     "3084": {
       "_id": "3084",
       "title": "Indiana Jones Jr et la croix de rubis",
@@ -5303,6 +5706,176 @@
           "quote": "Marc Levy nous offre un roman haletant, entre enquête et secrets de famille, totalement addictif ! Vous ne le lâcherez pas !"
         }
       ]
+    },
+    {
+      "_id": "3050",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723498289",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Le manga est captivant et l'univers est incroyable »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Takato · Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/Tokyo-ghoul/vol-3"
+          },
+          "quote": "Tokyo Ghoul s’est présentée efficacement jusque-là, sans vraiment tomber dans le cliché absolu."
+        }
+      ]
+    },
+    {
+      "_id": "3049",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344004951",
+      "previous_notes": "📰 Presse Manga News\n« Toute cette progression, menée de manière très habile à travers deux personnages phares, reste néanmoins passionnante et chaque chapitre a quelque chose à nous dire. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Takato · Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/Tokyo-ghoul/vol-9"
+          },
+          "quote": "Toute cette progression, menée de manière très habile à travers deux personnages phares, reste néanmoins passionnante et chaque chapitre a quelque chose à nous dire."
+        }
+      ]
+    },
+    {
+      "_id": "3048",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344004258",
+      "previous_notes": "Lecteur Booknode : « Je l'ai trouvé assez pénible à lire. »\n\nLecteur Booknode : « Au final encore un tome avec de bonnes scènes d'actions, bien dark à souhait »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/Tokyo-ghoul/vol-8"
+          },
+          "quote": "Tokyo Ghoul conserve alors une part de suspense et concernant le scénario, on se doute que Sui Ishida n’a pas fini de nous étonner."
+        }
+      ]
+    },
+    {
+      "_id": "3042",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344008997",
+      "previous_notes": "📰 Presse Manga News\n« Concernant Ken, ce dernier devient même très touchant, notamment par son face à face avec deux personnages clefs de l’histoire… »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Takato · Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/Tokyo-ghoul/vol-12"
+          },
+          "quote": "Difficile en tout cas de bouder son plaisir à la lecture de ce tome et de cacher son impatience quant à la suite de l’œuvre."
+        }
+      ]
+    },
+    {
+      "_id": "3040",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344006474",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne série récemment découverte, que ce lecteur recommande aux curieux.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Takato · Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/Tokyo-ghoul/vol-10"
+          },
+          "quote": "la dernière double page est époustouflante et prouve le talent de l’auteur qui sait manier le spectaculaire."
+        }
+      ]
+    },
+    {
+      "_id": "3039",
+      "title": "Naruto",
+      "author_details": "Kishimoto, Masashi",
+      "isbn": "9782871294146",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Un manga plein d’action et d’humour à la renommée mondiale ! »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Fnac",
+            "url": "https://www.fnac.com/a1281224/Naruto-Tome-1-Naruto-Tome-1-avec-Sticker-euro-Masashi-Kishimoto"
+          },
+          "quote": "Il y a de l'action, beaucoup d'humour, une vraie fantaisie."
+        }
+      ]
+    },
+    {
+      "_id": "3038",
+      "title": "Luffy versus la bande à Baggy !!",
+      "author_details": "Oda, Eiichiro",
+      "isbn": "9782723489898",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn manga vivement recommandé par ce lecteur pour son humour, son aventure et la place accordée au respect des autres.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/One-piece-Edition-originale/vol-2"
+          },
+          "quote": "Après seulement deux volumes, l’auteur semble trouver ses marques, ce qui se constate par un trait qui gagne en précisions."
+        }
+      ]
+    },
+    {
+      "_id": "3037",
+      "title": "Romance dawn",
+      "author_details": "Oda, Eiichiro",
+      "isbn": "9782723488525",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Il procure émotions et frisson, avec des personnages qui évoluent à chaque tome et des ennemis charismatiques. »\n\n❤️ Avis libraire Fnac\n« Je me suis attaché au fur à mesure à chaque personnage, »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Manga-news",
+            "url": "https://www.manga-news.com/index.php/manga/critique/One-piece-Edition-originale/vol-1"
+          },
+          "quote": "One Piece, c'est une immense fresque […] que tout amateur de récit d'action ou plus généralement de manga shônen doit avoir lue."
+        }
+      ]
+    },
+    {
+      "_id": "3036",
+      "title": "La pire meilleure journée de ma vie",
+      "author_details": "Ben Kemoun, Hubert",
+      "isbn": "9782700238006",
+      "previous_notes": "📚 Avis de lecture Ricochet (synthèse)\nRicochet apprécie le comique des situations et l’énergie de ce roman. La pression autour du spectacle et les déboires amoureux de Lucile débouchent sur une leçon de vie simple et heureuse.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Danielle B. · Ricochet",
+            "url": "https://www.ricochet-jeunes.org/livres/la-pire-meilleure-journee-de-ma-vie"
+          },
+          "quote": "Les situations, […] sont traitées de façon comique dans un roman vitaminé qui délivre une belle leçon d’humanité, modeste et heureuse."
+        }
+      ]
+    },
+    {
+      "_id": "3026",
+      "title": "Araminta Spookie : Ma maison hantée",
+      "author_details": "Sage, Angie",
+      "isbn": "9782092537596",
+      "previous_notes": "💬 Avis libraire Fnac\n« Cette nouvelle série, écrite par l'auteur de \"Magyk\", est pleine d'humour. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Ricochet",
+            "url": "https://ricochet-jeunes.org/livres/araminta-spookie-tome-1-ma-maison-hantee"
+          },
+          "quote": "Si elle est très maligne, elle ne s’attarde cependant pas sur ses sentiments : nous restons toujours dans l’action et le rire."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -8226,6 +8799,282 @@
         ],
         "checked_on": "2026-12-23"
       }
+    },
+    {
+      "_id": "3049",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344004951",
+      "previous_rating": "4.5",
+      "rating": "4.50",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7781406/Tokyo-Ghoul-Tome-09-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 12,
+        "original": "4.50/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          3,
+          0,
+          9
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3048",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344004258",
+      "previous_rating": "4.5",
+      "rating": "4.92",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7486328/Tokyo-Ghoul-Tome-08-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 12,
+        "original": "4.92/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          1,
+          11
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3050",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723498289",
+      "previous_rating": "4.5",
+      "rating": "4.88",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6516296/Tokyo-Ghoul-Tome-03-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 25,
+        "original": "4.88/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          3,
+          22
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3047",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723499361",
+      "previous_rating": "5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7074676/Tokyo-Ghoul-Tome-06-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 12,
+        "original": "5.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3043",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344010266",
+      "previous_rating": "4.5",
+      "rating": "4.93",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a8852640/Tokyo-Ghoul-Tome-14-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 15,
+        "original": "4.93/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          1,
+          14
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3046",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723499354",
+      "previous_rating": "4.5",
+      "rating": "4.63",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6741429/Tokyo-Ghoul-Tome-05-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 19,
+        "original": "4.63/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          5,
+          13
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3045",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723498296",
+      "previous_rating": "4.5",
+      "rating": "4.94",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6516336/Tokyo-Ghoul-Tome-04-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 16,
+        "original": "4.94/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          1,
+          15
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3042",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344008997",
+      "previous_rating": "4.5",
+      "rating": "4.85",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a8235755/Tokyo-Ghoul-Tome-12-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 13,
+        "original": "4.85/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          11
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3040",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344006474",
+      "previous_rating": "4.5",
+      "rating": "4.92",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7828319/Tokyo-Ghoul-Tome-10-Tokyo-Ghoul-Sui-Ishida",
+        "votes": 13,
+        "original": "4.92/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          1,
+          12
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3039",
+      "title": "Naruto",
+      "author_details": "Kishimoto, Masashi",
+      "isbn": "9782871294146",
+      "previous_rating": "4.5",
+      "rating": "4.84",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1281224/Naruto-Tome-1-Naruto-Tome-1-avec-Sticker-euro-Masashi-Kishimoto",
+        "votes": 188,
+        "original": "4.84/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          1,
+          2,
+          15,
+          168
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3038",
+      "title": "Luffy versus la bande à Baggy !!",
+      "author_details": "Oda, Eiichiro",
+      "isbn": "9782723489898",
+      "previous_rating": "4.5",
+      "rating": "4.91",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a5843685/One-Piece-Luffy-versus-la-bande-a-Baggy-Tome-02-One-Piece-Edition-originale-Eiichiro-Oda",
+        "votes": 161,
+        "original": "4.91/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          14,
+          147
+        ],
+        "checked_on": "2026-12-24"
+      }
+    },
+    {
+      "_id": "3037",
+      "title": "Romance dawn",
+      "author_details": "Oda, Eiichiro",
+      "isbn": "9782723488525",
+      "previous_rating": "4.5",
+      "rating": "4.86",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a5843684/One-Piece-A-l-aube-d-une-grande-aventure-Tome-01-One-Piece-Edition-originale-Eiichiro-Oda",
+        "votes": 206,
+        "original": "4.86/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          0,
+          25,
+          180
+        ],
+        "checked_on": "2026-12-24"
+      }
     }
   ],
   "summary_corrections": [
@@ -8312,6 +9161,42 @@
         "site": "Square Enix",
         "url": "https://store.jp.square-enix.com/estore/g/g9784757508552/"
       }
+    },
+    {
+      "_id": "3049",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344004951",
+      "previous_description": "A Tokyo, sévissent des goules, monstres cannibales se dissimulant parmi les humains pour mieux s'en nourrir. Etudiant timide, Ken Kaneki est plus intéressé par la jolie fille qui partage ses goûts pour la lecture que par ces affaires sordides, jusqu'au jour où il se fait attaquer par l'une de ces fameuses créatures. Mortellement blessé, il survit grâce à la greffe des organes de son agresseur... Remis de son opération, il réalise peu à peu qu'il est devenu incapable de se nourrir comme avant et commence à ressentir un appétit suspect envers ses congénères.\n\nC'est le début d'une descente aux enfers pour Kaneki, devenu malgré lui un hybride mi-humain, mi-goule. Tokyo Ghoul a pris la suite de Gantz pour devenir le titre phare du magazine Young Jump de Shueisha. Sui Ishida, qui signe là sa première œuvre, instille le malaise par une description minutieuse des nouvelles sensations qui assaillent le héros et les transcendent par des scènes d'action explosives et magnifiques. Prenant à contre-pied les récentes productions sur les zombies, Tokyo Ghoul nous présente une vision inversée du combat de l'humanité contre ses prédateurs. [payot.ch]",
+      "description": "Six mois après la bataille d’Aogiri, les inspecteurs du CCG ont vu leur organisation évoluer. Kotaro Amon se voit confier une nouvelle recrue, tandis que Ken, éloigné de l’Antique, enquête avec Shu et Banjo sur le passé de Lize. Leurs pistes convergent.",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7781406/Tokyo-Ghoul-Tome-09-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3045",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723498296",
+      "previous_description": "A Tokyo, sévissent des goules, monstres cannibales se dissimulant parmi les humains pour mieux s'en nourrir. Etudiant timide, Ken Kaneki est plus intéressé par la jolie fille qui partage ses goûts pour la lecture que par ces affaires sordides, jusqu'au jour où il se fait attaquer par l'une de ces fameuses créatures. Mortellement blessé, il survit grâce à la greffe des organes de son agresseur... Remis de son opération, il réalise peu à peu qu'il est devenu incapable de se nourrir comme avant et commence à ressentir un appétit suspect envers ses congénères.\n\nC'est le début d'une descente aux enfers pour Kaneki, devenu malgré lui un hybride mi-humain, mi-goule. Tokyo Ghoul a pris la suite de Gantz pour devenir le titre phare du magazine Young Jump de Shueisha. Sui Ishida, qui signe là sa première œuvre, instille le malaise par une description minutieuse des nouvelles sensations qui assaillent le héros et les transcendent par des scènes d'action explosives et magnifiques. Prenant à contre-pied les récentes productions sur les zombies, Tokyo Ghoul nous présente une vision inversée du combat de l'humanité contre ses prédateurs. [payot.ch]",
+      "description": "Après son affrontement avec un inspecteur du CCG, Ken mesure peu à peu les conséquences de sa transformation. Au café l’Antique, il rencontre Shu Tsukiyama, une goule qui se fait appeler le Gourmet et semble très intéressée par lui.",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6516336/Tokyo-Ghoul-Tome-04-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3041",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344006580",
+      "previous_description": "A Tokyo, sévissent des goules, monstres cannibales se dissimulant parmi les humains pour mieux s'en nourrir. Etudiant timide, Ken Kaneki est plus intéressé par la jolie fille qui partage ses goûts pour la lecture que par ces affaires sordides, jusqu'au jour où il se fait attaquer par l'une de ces fameuses créatures. Mortellement blessé, il survit grâce à la greffe des organes de son agresseur... Remis de son opération, il réalise peu à peu qu'il est devenu incapable de se nourrir comme avant et commence à ressentir un appétit suspect envers ses congénères.\n\nC'est le début d'une descente aux enfers pour Kaneki, devenu malgré lui un hybride mi-humain, mi-goule. Tokyo Ghoul a pris la suite de Gantz pour devenir le titre phare du magazine Young Jump de Shueisha. Sui Ishida, qui signe là sa première œuvre, instille le malaise par une description minutieuse des nouvelles sensations qui assaillent le héros et les transcendent par des scènes d'action explosives et magnifiques. Prenant à contre-pied les récentes productions sur les zombies, Tokyo Ghoul nous présente une vision inversée du combat de l'humanité contre ses prédateurs. [payot.ch]",
+      "description": "Ken découvre plusieurs vérités qui ébranlent sa confiance dans ceux qui l’entourent. Alors que les goules et les inspecteurs du CCG s’affrontent autour du repaire du docteur Kano, sa nature de goule menace de prendre le dessus.",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7965735/Tokyo-Ghoul-Tome-11-Tokyo-Ghoul-Sui-Ishida"
+      }
     }
   ],
   "display_titles": [
@@ -8346,6 +9231,193 @@
       "source": {
         "site": "Decitre",
         "url": "https://www.decitre.fr/livres/les-miserables-9782253010418.html"
+      }
+    },
+    {
+      "_id": "3040",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344006474",
+      "display_title": "Tokyo Ghoul – Tome 10",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7828319/Tokyo-Ghoul-Tome-10-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3041",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344006580",
+      "display_title": "Tokyo Ghoul – Tome 11",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7965735/Tokyo-Ghoul-Tome-11-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3042",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344008997",
+      "display_title": "Tokyo Ghoul – Tome 12",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a8235755/Tokyo-Ghoul-Tome-12-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3043",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344010266",
+      "display_title": "Tokyo Ghoul – Tome 14",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a8852640/Tokyo-Ghoul-Tome-14-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3044",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344009130",
+      "display_title": "Tokyo Ghoul – Tome 13",
+      "source": {
+        "site": "Glénat",
+        "url": "https://www.glenat.com/glenat-manga/tokyo-ghoul-tome-13-9782344009130/"
+      }
+    },
+    {
+      "_id": "3045",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723498296",
+      "display_title": "Tokyo Ghoul – Tome 4",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6516336/Tokyo-Ghoul-Tome-04-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3046",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723499354",
+      "display_title": "Tokyo Ghoul – Tome 5",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6741429/Tokyo-Ghoul-Tome-05-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3047",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723499361",
+      "display_title": "Tokyo Ghoul – Tome 6",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7074676/Tokyo-Ghoul-Tome-06-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3048",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344004258",
+      "display_title": "Tokyo Ghoul – Tome 8",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7486328/Tokyo-Ghoul-Tome-08-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3049",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344004951",
+      "display_title": "Tokyo Ghoul – Tome 9",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7781406/Tokyo-Ghoul-Tome-09-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3050",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723498289",
+      "display_title": "Tokyo Ghoul – Tome 3",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a6516296/Tokyo-Ghoul-Tome-03-Tokyo-Ghoul-Sui-Ishida"
+      }
+    },
+    {
+      "_id": "3051",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723495622",
+      "display_title": "Tokyo Ghoul – Tome 2",
+      "source": {
+        "site": "Glénat",
+        "url": "https://www.glenat.com/glenat-manga/tokyo-ghoul-tome-02-9782723495622/"
+      }
+    },
+    {
+      "_id": "3052",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782723495615",
+      "display_title": "Tokyo Ghoul – Tome 1",
+      "source": {
+        "site": "Glénat",
+        "url": "https://www.glenat.com/glenat-manga/tokyo-ghoul-tome-01-9782723495615/"
+      }
+    },
+    {
+      "_id": "3062",
+      "title": "Tokyo Ghoul",
+      "author_details": "Ishida, Sui",
+      "isbn": "9782344001844",
+      "display_title": "Tokyo Ghoul – Tome 7",
+      "source": {
+        "site": "Glénat",
+        "url": "https://www.glenat.com/glenat-manga/tokyo-ghoul-tome-07-9782344001844/"
+      }
+    },
+    {
+      "_id": "3039",
+      "title": "Naruto",
+      "author_details": "Kishimoto, Masashi",
+      "isbn": "9782871294146",
+      "display_title": "Naruto – Tome 1",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1281224/Naruto-Tome-1-Naruto-Tome-1-avec-Sticker-euro-Masashi-Kishimoto"
+      }
+    },
+    {
+      "_id": "3038",
+      "title": "Luffy versus la bande à Baggy !!",
+      "author_details": "Oda, Eiichiro",
+      "isbn": "9782723489898",
+      "display_title": "One Piece – Tome 2 : Luffy versus la bande à Baggy !!",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a5843685/One-Piece-Luffy-versus-la-bande-a-Baggy-Tome-02-One-Piece-Edition-originale-Eiichiro-Oda"
+      }
+    },
+    {
+      "_id": "3037",
+      "title": "Romance dawn",
+      "author_details": "Oda, Eiichiro",
+      "isbn": "9782723488525",
+      "display_title": "One Piece – Tome 1 : À l’aube d’une grande aventure",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a5843684/One-Piece-A-l-aube-d-une-grande-aventure-Tome-01-One-Piece-Edition-originale-Eiichiro-Oda"
       }
     }
   ]
