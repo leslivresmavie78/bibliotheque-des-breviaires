@@ -628,7 +628,10 @@ async function loadCatalogue() {
     if (!response.ok) throw new Error(`Catalogue : ${response.status}`);
     const [publicationData, coverData, editionData] = await Promise.all(['./publication-years.json', './book-covers.json', './edition-years.json'].map(path => fetch(new URL(path, import.meta.url), { cache: 'no-cache' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))));
     const rows = parseCSV(await response.text());
-    const changes = await fetch(new URL('./catalogue-ajouts.json', import.meta.url), { cache: 'no-cache' })
+    // Avoid a stale edge-cache response after an editorial deployment.
+    const manifestURL = new URL('./catalogue-ajouts.json', import.meta.url);
+    manifestURL.searchParams.set('v', Math.floor(Date.now() / 300000).toString());
+    const changes = await fetch(manifestURL, { cache: 'no-cache' })
       .then(reply => reply.ok ? reply.json() : null).catch(() => null);
     if (changes && Array.isArray(changes.updates) && Array.isArray(changes.additions)) {
       const byRowId = new Map(rows.map(row => [row._id, row]));
