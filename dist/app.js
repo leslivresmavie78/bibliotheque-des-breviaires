@@ -187,7 +187,7 @@ function applyEditorialAdditions(rows, changes) {
       const header = part.split(/\r?\n/)[0];
       if (/synth[èe]se/i.test(header)) return false;
       if (/^(?:[💬📰📚📖❤️]+\s*)?(?:Avis|Presse|Critique)/u.test(header)
-        && !/[«“"]/.test(part) && /\b(?:[Ll]e lecteur|[Ll]a lectrice|[Uu]n lecteur|[Uu]ne lectrice|[Ll]es lecteurs|[Ll]a critique|[Ll]e critique)\b/.test(part)) return false;
+        && !/[«“"]/.test(part) && /\b(?:[Ll]e lecteur|[Ll]a lectrice|[Uu]n lecteur|[Uu]ne lectrice|[Ll]es lecteurs|[Ll]a critique|[Ll]e critique|(?:[Uu]n parent|[Uu]ne mère|[Uu]n père|[Uu]ne maman|[Uu]n papa)\s+(?:raconte|explique|indique|précise|signale|dit|témoigne|souligne|mentionne))\b/.test(part)) return false;
       return true;
     }).join('\n\n').trim();
     if (row.notes !== before) reviewSources.delete(row._id);
