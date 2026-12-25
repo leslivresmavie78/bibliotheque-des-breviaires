@@ -362,120 +362,142 @@ const QUIZ_QUESTIONS = [
 // Editions by calendar month, Paris timezone. Extend with verified catalogue IDs only.
 const QUIZ_MONTHS = {
   "2027-01": {
-    "theme": "Place aux nouveautés",
-    "questions": [
-      {
-        "id": "public-9782080476418",
-        "title": "Nous qui avons connu Solange",
-        "answers": [
-          "Virginie Grimaldi",
-          "Marie Vareille",
-          "Mélissa Da Costa"
-        ],
-        "correct": 1
-      },
-      {
-        "id": "3557",
-        "title": "Un jour sans femme",
-        "answers": [
-          "Agnès Martin-Lugand",
-          "Delphine de Vigan",
-          "Laetitia Colombani"
-        ],
-        "correct": 2
-      },
-      {
-        "id": "3523",
-        "title": "D’autres printemps",
-        "answers": [
-          "Mélissa Da Costa",
-          "Virginie Grimaldi",
-          "Marie Vareille"
-        ],
-        "correct": 1
-      },
-      {
-        "id": "3452",
-        "title": "La Rosa Perdida",
-        "answers": [
-          "Romain Lemire",
-          "Christopher Laquieze",
-          "Pierre Lemaitre"
-        ],
-        "correct": 1
-      },
-      {
-        "id": "137",
-        "title": "Fauves",
-        "answers": [
-          "Marie Vareille",
-          "Leïla Slimani",
-          "Mélissa Da Costa"
-        ],
-        "correct": 2
-      },
-      {
-        "id": "136",
-        "title": "Les belles promesses",
-        "answers": [
-          "Pierre Lemaitre",
-          "Joël Dicker",
-          "David Foenkinos"
-        ],
-        "correct": 0
-      },
-      {
-        "id": "105",
-        "title": "Ruptures",
-        "answers": [
-          "Fred Vargas",
-          "Bernard Minier",
-          "Franck Thilliez"
-        ],
-        "correct": 1
-      },
-      {
-        "id": "101",
-        "title": "Une unique lueur",
-        "answers": [
-          "Karine Giebel",
-          "Michel Bussi",
-          "Fred Vargas"
-        ],
-        "correct": 2
-      },
-      {
-        "id": "99",
-        "title": "Je suis Romane Monnier",
-        "answers": [
-          "Annie Ernaux",
-          "Delphine de Vigan",
-          "Virginie Grimaldi"
-        ],
-        "correct": 1
-      },
-      {
-        "id": "81",
-        "title": "Méchante",
-        "answers": [
-          "Karine Sulpice",
-          "Marie Vareille",
-          "Nathacha Appanah"
-        ],
-        "correct": 0
-      },
-      {
-        "id": "80",
-        "title": "Clément",
-        "answers": [
-          "Éric Chacour",
-          "Jean-Baptiste Andrea",
-          "Romain Lemire"
-        ],
-        "correct": 2
-      }
-    ]
-  },
+  "theme": "Les livres qu’on connaît… ou presque !",
+  "questions": [
+    {
+      "id": "3296",
+      "title": "Les Misérables",
+      "author": "Victor Hugo",
+      "question": "Dans quel roman suit-on le destin de Jean Valjean ?",
+      "answers": [
+        "Notre-Dame de Paris",
+        "Les Misérables",
+        "Le Comte de Monte-Cristo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "3530",
+      "title": "Le Petit Prince",
+      "author": "Antoine de Saint-Exupéry",
+      "question": "Quel héros veille sur une rose, sur sa toute petite planète ?",
+      "answers": [
+        "Peter Pan",
+        "Pinocchio",
+        "Le Petit Prince"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "2565",
+      "title": "Charlie et la chocolaterie",
+      "author": "Roald Dahl",
+      "question": "Dans quel livre un ticket d’or ouvre les portes d’une incroyable fabrique de chocolat ?",
+      "answers": [
+        "Charlie et la chocolaterie",
+        "Le Petit Nicolas",
+        "Matilda"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "1580",
+      "title": "Le Nom de la rose",
+      "author": "Umberto Eco",
+      "question": "Dans quel roman un moine mène-t-il l’enquête dans une abbaye médiévale ?",
+      "answers": [
+        "Le Grand Meaulnes",
+        "Le Nom de la rose",
+        "Les Piliers de la Terre"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "2523",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "question": "Laquelle des sœurs Brontë a écrit Jane Eyre ?",
+      "answers": [
+        "Anne",
+        "Emily",
+        "Charlotte"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "2894",
+      "title": "Fantastique Maître Renard",
+      "author": "Roald Dahl",
+      "question": "Quel personnage de Roald Dahl tient tête à trois fermiers ?",
+      "answers": [
+        "Maître Renard",
+        "Charlie Bucket",
+        "Matilda"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "1475",
+      "title": "L’Amant",
+      "author": "Marguerite Duras",
+      "question": "Quel roman de Marguerite Duras évoque la jeunesse d’une Française en Indochine ?",
+      "answers": [
+        "Moderato cantabile",
+        "L’Amant",
+        "India Song"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "1713",
+      "title": "Veiller sur elle",
+      "author": "Jean-Baptiste Andrea",
+      "question": "Dans quel roman suit-on Mimo, un apprenti sculpteur, et Viola Orsini ?",
+      "answers": [
+        "La Délicatesse",
+        "La Vie heureuse",
+        "Veiller sur elle"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "1887",
+      "title": "Ce que je sais de toi",
+      "author": "Éric Chacour",
+      "question": "Dans quel pays se déroule une grande partie du roman Ce que je sais de toi ?",
+      "answers": [
+        "Égypte",
+        "Italie",
+        "Maroc"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "355",
+      "title": "L’Art de perdre",
+      "author": "Alice Zeniter",
+      "question": "Quel roman raconte l’histoire de trois générations d’une famille d’origine algérienne ?",
+      "answers": [
+        "Les Gens heureux lisent et boivent du café",
+        "L’Art de perdre",
+        "D’autres printemps"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "3293",
+      "title": "Le Grand Meaulnes",
+      "author": "Alain-Fournier",
+      "question": "Qui est l’auteur du Grand Meaulnes ?",
+      "answers": [
+        "Marcel Pagnol",
+        "Marcel Proust",
+        "Alain-Fournier"
+      ],
+      "correct": 2
+    }
+  ]
+},
   "2027-02": {
     "theme": "Romance · On se laisse charmer",
     "questions": [
@@ -590,8 +612,8 @@ function initLiteraryQuiz() {
     }
     answered=false;const q=questions[index];
     root.append(make('p','quiz-progress','Question '+(index+1)+' / '+questions.length+' · '+score+' bonne'+(score===1?'':'s')+' réponse'+(score===1?'':'s')));
-    const heading=make('h3','quiz-question','Qui a écrit « '+q.title+' » ?');heading.tabIndex=-1;root.append(heading);
-    const choices=make('div','quiz-choices');choices.setAttribute('role','group');choices.setAttribute('aria-label','Choisissez un auteur');
+    const heading=make('h3','quiz-question',q.question || 'Qui a écrit « '+q.title+' » ?');heading.tabIndex=-1;root.append(heading);
+    const choices=make('div','quiz-choices');choices.setAttribute('role','group');choices.setAttribute('aria-label','Choisissez une réponse');
     q.answers.forEach((name,i)=>{const b=make('button','quiz-choice',name);b.type='button';b.addEventListener('click',event=>{if(!event.isTrusted)trustedGame=false;answer(i,choices);});choices.append(b);});
     root.append(choices);heading.focus({preventScroll:true});
   }
@@ -601,7 +623,7 @@ function initLiteraryQuiz() {
     const result=make('section','quiz-feedback');result.setAttribute('aria-live','polite');result.append(make('p','quiz-feedback-text',correct?'Bonne réponse !':'La bonne réponse est : '+q.answers[q.correct]+'.'));
     const record=books.get(q.id), cover=record?.cover?.src || q.cover;
     const card=make('div','quiz-book');if(cover){const image=make('img');image.src=cover;image.alt='Couverture de '+q.title;image.loading='lazy';image.addEventListener('error',()=>image.remove(),{once:true});card.append(image);}
-    const label=make('div','quiz-book-copy');label.append(make('strong','',q.title),make('p','',q.answers[q.correct]));
+    const label=make('div','quiz-book-copy');label.append(make('strong','',q.title),make('p','',q.author || q.answers[q.correct]));
     const link=make('a','home-text-link','Voir ce livre dans notre catalogue');link.href='#livre='+encodeURIComponent(q.id);link.setAttribute('aria-label','Voir la fiche de '+q.title);label.append(link);card.append(label);result.append(card);
     const next=make('button','primary-button',index+1===questions.length?'Voir mon résultat':'Question suivante');next.type='button';next.addEventListener('click',event=>{if(next.disabled)return;next.disabled=true; if(!event.isTrusted)trustedGame=false;index++;render();});result.append(next);root.append(result);next.focus({preventScroll:true});
   }
