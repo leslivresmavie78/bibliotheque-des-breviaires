@@ -15,7 +15,7 @@
   <meta id="analytics-config" content="https://reception-anonyme-biblio.basicmyrtle2.chatgpt.site/collect">
   <script type="module" src="./app.js?v=avis-authentiques-20261225"></script>
   <link rel="stylesheet" href="./permanences.css?v=9">
-  <script type="module" src="./news.js?v=accueil-entree-20261224"></script>
+  <script type="module" src="./news.js?v=bienfaits-lecture-20261225"></script>
   <script>
     (() => {
       // Minuit heure de Paris : UTC+1 en décembre et janvier.
@@ -118,7 +118,7 @@
 .analytics-more summary { cursor: pointer; text-decoration: underline; width: fit-content; }
 @media print { #analytics-choice, #analytics-settings { display: none !important; } }
 </style>
-<link rel="stylesheet" href="./accueil.css?v=accroche-noel-20261224">
+<link rel="stylesheet" href="./accueil.css?v=bienfaits-lecture-20261225">
 </head>
 <body>
   <a class="skip-link" href="#home-title">Aller au contenu</a>
@@ -193,6 +193,7 @@
     </section>
     <div class="home-shortcuts">
       <a href="#club-lecture" class="home-shortcut"><span aria-hidden="true">📖</span><div><h3>Club de lecture</h3><p>Les Bréviaires à la page</p></div></a>
+      <a href="#bienfaits-lecture" class="home-shortcut"><span aria-hidden="true">🌿</span><div><h3>Les bienfaits de la lecture</h3><p>Pourquoi lire nous fait du bien</p></div></a>
       <a href="#permanences" class="home-shortcut"><span aria-hidden="true">📅</span><div><h3>Permanences</h3><p>Les prochaines ouvertures</p></div></a>
     </div>
     </section>
@@ -257,6 +258,20 @@
       </header>
       <section id="news-latest-notice" class="home-notice" hidden></section>
       <section id="news-featured" class="home-section" aria-label="Dernière communication publiée" hidden></section>
+      <section id="bienfaits-lecture" class="reading-benefits" aria-labelledby="bienfaits-title">
+        <details id="bienfaits-panel">
+          <summary><span class="reading-kicker">À découvrir</span><h2 id="bienfaits-title">Les bienfaits de la lecture</h2><span class="reading-intro">Lire pour s’évader, apprendre et mieux comprendre les autres. Des articles et des ressources pour tous les âges.</span></summary>
+          <div class="reading-articles">
+            <article class="reading-article"><p class="reading-source">Centre national du livre</p><h3><a href="https://centrenationaldulivre.fr/actualites/le-cnl-et-les-editions-fleurus-publient-un-depliant-de-sensibilisation-aux-bienfaits-de" target="_blank" rel="noopener noreferrer">Réveillez votre cerveau, lisez ! <span aria-hidden="true">↗</span></a></h3><p>Mémoire, attention, imagination : un dépliant conçu par la neuropsychologue Sylvie Chokron, pour petits et grands.</p></article>
+            <article class="reading-article"><p class="reading-source">Commission européenne · CORDIS</p><h3><a href="https://cordis.europa.eu/article/id/468346-just-read-it-doesn-t-matter-what-or-how-or-at-what-age/fr" target="_blank" rel="noopener noreferrer">À vos livres ! Peu importe ce que vous lisez, comment ou à quel âge. <span aria-hidden="true">↗</span></a></h3><p>Des recherches explorent les liens entre lecture-plaisir, bien-être, apprentissages et sociabilité.</p></article>
+            <article class="reading-article"><p class="reading-source">Naître et grandir</p><h3><a href="https://naitreetgrandir.com/fr/etape/1_3_ans/langage/fiche.aspx?doc=ik-naitre-grandir-enfant-importance-lecture-lire" target="_blank" rel="noopener noreferrer">L’importance de la lecture <span aria-hidden="true">↗</span></a></h3><p>Dès le plus jeune âge, les histoires partagées favorisent le langage, la curiosité et la complicité en famille.</p></article>
+            <article class="reading-article"><p class="reading-source">Fondation Alzheimer</p><h3><a href="https://www.fondation-alzheimer.org/journee-mondiale-du-livre-lire-un-plaisir-et-un-allie-pour-le-cerveau/" target="_blank" rel="noopener noreferrer">Lire, un plaisir… et un allié pour le cerveau <span aria-hidden="true">↗</span></a></h3><p>La lecture sollicite plusieurs fonctions mentales : mémoire, attention, langage et imagination.</p></article>
+            <article class="reading-article"><p class="reading-source">Université McMaster</p><h3><a href="https://www.mcmastervieillissementoptimal.org/blog/detail/blog/2020/03/25/lire-pour-s-%C3%A9chapper-de-l-isolement" target="_blank" rel="noopener noreferrer">Lire pour s’échapper de l’isolement <span aria-hidden="true">↗</span></a></h3><p>Une synthèse de recherches sur la lecture-plaisir, la détente et les liens sociaux chez les adultes.</p></article>
+            <article class="reading-article"><p class="reading-source">Ministère de l’Éducation nationale</p><h3><a href="https://www.education.gouv.fr/en-vacances-je-lis-aussi-467535" target="_blank" rel="noopener noreferrer">En vacances, je lis aussi ! <span aria-hidden="true">↗</span></a></h3><p>Des conseils pour encourager les enfants et les adolescents à lire ou à écouter les livres qui leur plaisent.</p></article>
+            <article class="reading-article"><p class="reading-source">Association Valentin Haüy</p><h3><a href="https://www.avh.asso.fr/nos-solutions/livre-pour-malvoyant-comparatif-et-guide-des-formats-adaptes" target="_blank" rel="noopener noreferrer">Lire autrement : des formats adaptés <span aria-hidden="true">↗</span></a></h3><p>Gros caractères, livres audio et braille : des solutions pour profiter des livres même quand la lecture imprimée est difficile.</p></article>
+          </div>
+        </details>
+      </section>
       <h2 class="home-archive-heading">Les archives</h2>
       <details id="publication-search-panel" class="publication-search-panel">
         <summary><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span id="publication-search-label">Rechercher</span></summary>

@@ -204,7 +204,11 @@ async function initNews() {
       return;
     }
     if (dialog.open) dialog.close();
-    setView(['#selections', '#a-la-une', '#publications-title', '#club-lecture'].includes(location.hash));
+    setView(['#selections', '#a-la-une', '#publications-title', '#club-lecture', '#bienfaits-lecture'].includes(location.hash));
+    if (location.hash === '#bienfaits-lecture') {
+      $('bienfaits-panel').open = true;
+      requestAnimationFrame(() => $('bienfaits-lecture').scrollIntoView({block:'start'}));
+    }
   }
 
   function renderArchives() {
