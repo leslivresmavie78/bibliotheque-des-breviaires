@@ -362,139 +362,137 @@ const QUIZ_QUESTIONS = [
 // Editions by calendar month, Paris timezone. Extend with verified catalogue IDs only.
 const QUIZ_MONTHS = {
   "2027-01": {
-  "theme": "Les livres qu’on connaît… ou presque !",
+  "theme": "Et si on parlait lecture ?",
   "questions": [
     {
-      "id": "3296",
-      "title": "Les Misérables",
-      "author": "Victor Hugo",
-      "question": "Dans quel roman suit-on le destin de Jean Valjean ?",
+      "key": "books",
+      "question": "En moyenne, combien de livres un Français de 15 ans et plus a-t-il lu en un an, selon le baromètre 2025 ?",
       "answers": [
-        "Notre-Dame de Paris",
-        "Les Misérables",
-        "Le Comte de Monte-Cristo"
+        "6 livres",
+        "18 livres",
+        "35 livres"
       ],
-      "correct": 1
+      "correct": 1,
+      "explanation": "18 livres (contre 22 en 2023), papier et numérique, y compris les BD et mangas. 26 % des répondants ont lu 20 livres ou plus ; les grands lecteurs tirent donc la moyenne vers le haut. Les lectures professionnelles et celles faites aux enfants sont exclues.",
+      "source": "https://centrenationaldulivre.fr/sites/default/files/2025-04/Barom%C3%A8tre%20Les%20Fran%C3%A7ais%20et%20la%20lecture%20Rapport%20complet%202025-04-08%20OK.pdf#page=13",
+      "sourceName": "CNL / Ipsos, 2025, p. 13"
     },
     {
-      "id": "3530",
-      "title": "Le Petit Prince",
-      "author": "Antoine de Saint-Exupéry",
-      "question": "Quel héros veille sur une rose, sur sa toute petite planète ?",
+      "key": "minutes",
+      "question": "Combien de temps les Français consacrent-ils en moyenne à la lecture de livres chaque jour ?",
       "answers": [
-        "Peter Pan",
-        "Pinocchio",
-        "Le Petit Prince"
+        "31 minutes",
+        "1 heure",
+        "10 minutes"
       ],
-      "correct": 2
+      "correct": 0,
+      "explanation": "31 minutes par jour en 2025, soit 3 h 40 par semaine. C’est 10 minutes de moins qu’en 2023.",
+      "source": "https://centrenationaldulivre.fr/donnees-cles/les-francais-et-la-lecture-en-2025",
+      "sourceName": "CNL / Ipsos, 2025, p. 32"
     },
     {
-      "id": "2565",
-      "title": "Charlie et la chocolaterie",
-      "author": "Roald Dahl",
-      "question": "Dans quel livre un ticket d’or ouvre les portes d’une incroyable fabrique de chocolat ?",
+      "key": "genre",
+      "question": "Quel est le genre de livres le plus lu en France ?",
       "answers": [
-        "Charlie et la chocolaterie",
-        "Le Petit Nicolas",
-        "Matilda"
+        "La bande dessinée",
+        "Les livres pratiques",
+        "Le roman"
       ],
-      "correct": 0
+      "correct": 2,
+      "explanation": "Le roman arrive en tête : sept Français interrogés sur dix disent en avoir lu dans l’année.",
+      "source": "https://centrenationaldulivre.fr/donnees-cles/les-francais-et-la-lecture-en-2025",
+      "sourceName": "CNL / Ipsos, 2025"
     },
     {
-      "id": "1580",
-      "title": "Le Nom de la rose",
-      "author": "Umberto Eco",
-      "question": "Dans quel roman un moine mène-t-il l’enquête dans une abbaye médiévale ?",
+      "key": "audio",
+      "question": "Quelle proportion des Français dit avoir déjà écouté un livre audio ?",
       "answers": [
-        "Le Grand Meaulnes",
-        "Le Nom de la rose",
-        "Les Piliers de la Terre"
+        "12 %",
+        "32 %",
+        "70 %"
       ],
-      "correct": 1
+      "correct": 1,
+      "explanation": "32 % en 2025, contre 18 % en 2017. On peut entrer dans une histoire de différentes façons !",
+      "source": "https://centrenationaldulivre.fr/donnees-cles/les-francais-et-la-lecture-en-2025",
+      "sourceName": "CNL / Ipsos, 2025"
     },
     {
-      "id": "2523",
-      "title": "Jane Eyre",
-      "author": "Charlotte Brontë",
-      "question": "Laquelle des sœurs Brontë a écrit Jane Eyre ?",
+      "key": "quarter",
+      "question": "Combien de minutes de lecture quotidienne le Centre national du livre encourage-t-il avec son rendez-vous national ?",
       "answers": [
-        "Anne",
-        "Emily",
-        "Charlotte"
+        "5 minutes",
+        "15 minutes",
+        "1 heure"
       ],
-      "correct": 2
+      "correct": 1,
+      "explanation": "15 minutes, ou davantage si l’envie est là. Le prochain Quart d’heure de lecture national est fixé au 9 mars 2027.",
+      "source": "https://centrenationaldulivre.fr/actualites/prenons-le-temps-de-lire-la-6e-edition-du-quart-d-heure-de-lecture-national-aura-lieu-le",
+      "sourceName": "CNL, Quart d’heure de lecture 2027"
     },
     {
-      "id": "2894",
-      "title": "Fantastique Maître Renard",
-      "author": "Roald Dahl",
-      "question": "Quel personnage de Roald Dahl tient tête à trois fermiers ?",
+      "key": "stress",
+      "question": "Dans une étude de 2009 sur des étudiants en santé, combien de temps a duré la séance de lecture testée pour réduire des signes physiques de stress ?",
       "answers": [
-        "Maître Renard",
-        "Charlie Bucket",
-        "Matilda"
+        "2 minutes",
+        "3 heures",
+        "30 minutes"
       ],
-      "correct": 0
+      "correct": 2,
+      "explanation": "30 minutes. Chez les 22 étudiants volontaires, la pression artérielle et le rythme cardiaque ont baissé après la séance. C’est un petit essai, pas une durée minimale garantie pour tout le monde.",
+      "source": "https://shu.elsevierpure.com/en/publications/stress-management-strategies-for-students-the-immediate-effects-o/",
+      "sourceName": "Rizzolo et coll., 2009, Seton Hall University"
     },
     {
-      "id": "1475",
-      "title": "L’Amant",
-      "author": "Marguerite Duras",
-      "question": "Quel roman de Marguerite Duras évoque la jeunesse d’une Française en Indochine ?",
+      "key": "brain",
+      "question": "La lecture peut notamment exercer quelle capacité ?",
       "answers": [
-        "Moderato cantabile",
-        "L’Amant",
-        "India Song"
+        "L’empathie",
+        "L’équilibre sur un pied",
+        "La vision nocturne"
       ],
-      "correct": 1
+      "correct": 0,
+      "explanation": "L’empathie : se plonger dans les expériences des personnages peut aider à comprendre le point de vue d’autrui. C’est l’un des bienfaits présentés par la neuropsychologue Sylvie Chokron.",
+      "source": "https://centrenationaldulivre.fr/reveillez-votre-cerveau-lisez-le-depliant-propose-par-le-cnl-et-fleurus",
+      "sourceName": "CNL / Fleurus, Sylvie Chokron, 2026"
     },
     {
-      "id": "1713",
-      "title": "Veiller sur elle",
-      "author": "Jean-Baptiste Andrea",
-      "question": "Dans quel roman suit-on Mimo, un apprenti sculpteur, et Viola Orsini ?",
+      "key": "readers",
+      "question": "En 2025, quelle part des Français de 15 ans et plus déclare avoir lu au moins un livre en un an ?",
       "answers": [
-        "La Délicatesse",
-        "La Vie heureuse",
-        "Veiller sur elle"
+        "87 %",
+        "45 %",
+        "60 %"
       ],
-      "correct": 2
+      "correct": 0,
+      "explanation": "87 %. Les livres papier et numériques sont pris en compte, pas les lectures professionnelles ou les livres lus aux enfants.",
+      "source": "https://centrenationaldulivre.fr/donnees-cles/les-francais-et-la-lecture-en-2025",
+      "sourceName": "CNL / Ipsos, 2025, p. 13"
     },
     {
-      "id": "1887",
-      "title": "Ce que je sais de toi",
-      "author": "Éric Chacour",
-      "question": "Dans quel pays se déroule une grande partie du roman Ce que je sais de toi ?",
+      "key": "screens",
+      "question": "En moyenne, combien de temps par semaine les Français passent-ils devant des écrans hors lecture numérique, études et travail ?",
       "answers": [
-        "Égypte",
-        "Italie",
-        "Maroc"
+        "8 h",
+        "12 h",
+        "23 h 27"
       ],
-      "correct": 0
+      "correct": 2,
+      "explanation": "23 h 27 par semaine, contre 3 h 40 passées à lire des livres, selon l’enquête de 2025.",
+      "source": "https://centrenationaldulivre.fr/donnees-cles/les-francais-et-la-lecture-en-2025",
+      "sourceName": "CNL / Ipsos, 2025"
     },
     {
-      "id": "355",
-      "title": "L’Art de perdre",
-      "author": "Alice Zeniter",
-      "question": "Quel roman raconte l’histoire de trois générations d’une famille d’origine algérienne ?",
+      "key": "distraction",
+      "question": "Quelle proportion des lecteurs dit faire autre chose en même temps qu’elle lit ?",
       "answers": [
-        "Les Gens heureux lisent et boivent du café",
-        "L’Art de perdre",
-        "D’autres printemps"
+        "5 %",
+        "27 %",
+        "80 %"
       ],
-      "correct": 1
-    },
-    {
-      "id": "3293",
-      "title": "Le Grand Meaulnes",
-      "author": "Alain-Fournier",
-      "question": "Qui est l’auteur du Grand Meaulnes ?",
-      "answers": [
-        "Marcel Pagnol",
-        "Marcel Proust",
-        "Alain-Fournier"
-      ],
-      "correct": 2
+      "correct": 1,
+      "explanation": "27 %, notamment envoyer des messages ou consulter les réseaux sociaux. Une petite pause sans notifications peut être une belle façon de retrouver le fil d’une histoire.",
+      "source": "https://centrenationaldulivre.fr/donnees-cles/les-francais-et-la-lecture-en-2025",
+      "sourceName": "CNL / Ipsos, 2025"
     }
   ]
 },
@@ -591,16 +589,16 @@ function initLiteraryQuiz() {
   let books = new Map(), questions = [], index = 0, score = 0, answered = false, started=false, gameMonth='', finished=false, trustedGame=false;
   const theme=document.getElementById('quiz-theme');
   const edition=()=>QUIZ_MONTHS[quizMonth()];
-  function updateTheme(){if(!started&&theme)theme.textContent=edition()?edition().theme+' · Six questions, six découvertes dans nos rayons.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';}
+  function updateTheme(){if(!started&&theme)theme.textContent=edition()?edition().theme+' · Six questions pour découvrir la lecture autrement.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';}
   updateTheme();
   const make = (tag, cls, text) => {const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
   function start(event) {
     // All questions correspond to a verified catalogue ID; rotate between the twelve.
-    const active=edition(); const pool=(active?.questions || QUIZ_QUESTIONS).filter(q=>!books.size || books.has(q.id));
+    const active=edition(); const pool=(active?.questions || QUIZ_QUESTIONS).filter(q=>q.source || !books.size || books.has(q.id));
     if(!pool.length){root.replaceChildren(make('p','','Le quiz se prépare. Réessayez dans un instant.'));return;}
     const shuffled=pool.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
     questions=shuffled.slice(0,6);index=0;score=0;gameMonth=quizMonth(); started=true;finished=false;trustedGame=event?.isTrusted===true;
-    if(theme)theme.textContent=active?active.theme+' · Six questions, six découvertes dans nos rayons.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';
+    if(theme)theme.textContent=active?active.theme+' · Six questions pour découvrir la lecture autrement.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';
     if(trustedGame)document.dispatchEvent(new CustomEvent('quiz-metric',{detail:{phase:'start',month:gameMonth}}));render();
   }
   function render() {
@@ -621,10 +619,16 @@ function initLiteraryQuiz() {
     if(answered)return;answered=true;const q=questions[index],correct=i===q.correct;if(correct)score++;
     [...choices.children].forEach((b,j)=>{b.disabled=true;if(j===q.correct)b.classList.add('quiz-correct');else if(j===i)b.classList.add('quiz-wrong');});
     const result=make('section','quiz-feedback');result.setAttribute('aria-live','polite');result.append(make('p','quiz-feedback-text',correct?'Bonne réponse !':'La bonne réponse est : '+q.answers[q.correct]+'.'));
+    if(q.source){
+      result.append(make('p','',q.explanation));
+      const source=make('a','home-text-link','Source : '+q.sourceName);source.href=q.source;source.target='_blank';source.rel='noopener noreferrer';result.append(source);
+      const more=make('p','');const benefits=make('a','home-text-link','Découvrir les bienfaits de la lecture');benefits.href='#bienfaits-lecture';more.append(benefits);result.append(more);
+    }else{
     const record=books.get(q.id), cover=record?.cover?.src || q.cover;
     const card=make('div','quiz-book');if(cover){const image=make('img');image.src=cover;image.alt='Couverture de '+q.title;image.loading='lazy';image.addEventListener('error',()=>image.remove(),{once:true});card.append(image);}
     const label=make('div','quiz-book-copy');label.append(make('strong','',q.title),make('p','',q.author || q.answers[q.correct]));
     const link=make('a','home-text-link','Voir ce livre dans notre catalogue');link.href='#livre='+encodeURIComponent(q.id);link.setAttribute('aria-label','Voir la fiche de '+q.title);label.append(link);card.append(label);result.append(card);
+    }
     const next=make('button','primary-button',index+1===questions.length?'Voir mon résultat':'Question suivante');next.type='button';next.addEventListener('click',event=>{if(next.disabled)return;next.disabled=true; if(!event.isTrusted)trustedGame=false;index++;render();});result.append(next);root.append(result);next.focus({preventScroll:true});
   }
   document.addEventListener('home-books-ready',e=>{books=new Map(e.detail.map(b=>[String(b.id),b]));const button=document.getElementById('quiz-start');if(button)button.disabled=false;});
