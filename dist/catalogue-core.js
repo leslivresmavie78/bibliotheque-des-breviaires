@@ -243,6 +243,7 @@ export function coverFor(row, publicationYear, data) {
 
 // Localized series for these exact French editions; keep import UUIDs outside the public site.
 const FRENCH_SERIES = Object.freeze({
+  '9782330057923': 'Joona Linna (5)', // Salomonsson Agency: Stalker (#5), 2014.
   '9782742771905': 'Le Mec de la tombe d’à côté (1)',
   '9782226192073': 'Geronimo Stilton (47)',
 });
