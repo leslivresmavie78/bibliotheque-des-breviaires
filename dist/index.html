@@ -13,9 +13,9 @@
   <link rel="stylesheet" href="./news.css?v=5">
   <link rel="stylesheet" href="./ergonomie.css?v=7">
   <meta id="analytics-config" content="https://reception-anonyme-biblio.basicmyrtle2.chatgpt.site/collect">
-  <script type="module" src="./app.js?v=quiz-mensuel-20261225"></script>
+  <script type="module" src="./app.js?v=quiz-archives-20261225"></script>
   <link rel="stylesheet" href="./permanences.css?v=9">
-  <script type="module" src="./news.js?v=quiz-mensuel-20261225"></script>
+  <script type="module" src="./news.js?v=quiz-archives-20261225"></script>
   <script>
     (() => {
       // Minuit heure de Paris : UTC+1 en décembre et janvier.
@@ -118,7 +118,7 @@
 .analytics-more summary { cursor: pointer; text-decoration: underline; width: fit-content; }
 @media print { #analytics-choice, #analytics-settings { display: none !important; } }
 </style>
-<link rel="stylesheet" href="./accueil.css?v=quiz-mensuel-20261225">
+<link rel="stylesheet" href="./accueil.css?v=quiz-archives-20261225">
 </head>
 <body>
   <a class="skip-link" href="#home-title">Aller au contenu</a>
@@ -295,6 +295,7 @@
           <summary><span class="reading-kicker">À vous de jouer !</span><h2 id="quiz-title" tabindex="-1">Quiz littéraires</h2><span class="reading-intro" id="quiz-theme">Connaissez-vous les auteurs de nos livres ? À vous de jouer et de découvrir la lecture autrement.</span></summary>
           <div id="quiz-game" class="quiz-game"><h3>Testez vos connaissances !</h3><p>À chaque réponse, découvrez une information vérifiée sur la lecture ou un livre de notre catalogue.</p><button id="quiz-start" class="primary-button" type="button" disabled>Jouer au quiz</button></div>
         </details>
+        <details id="quiz-archives" class="quiz-archive" hidden><summary><h2>Les anciens quiz</h2><span class="reading-intro">Retrouvez les défis des mois précédents et rejouez à votre rythme.</span></summary><div id="quiz-archive-list" class="quiz-archive-list" role="group" aria-label="Quiz archivés"></div></details>
       </section>
   <section id="club-view" class="club-view" aria-labelledby="club-title" hidden>
     <header class="club-header">

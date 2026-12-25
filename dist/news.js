@@ -634,17 +634,33 @@ function initLiteraryQuiz() {
   if (!panel || !root) return;
   let books = new Map(), questions = [], index = 0, score = 0, answered = false, started=false, gameMonth='', finished=false, trustedGame=false;
   const theme=document.getElementById('quiz-theme');
+  const archives=document.getElementById('quiz-archives'),archiveList=document.getElementById('quiz-archive-list');
+  let selectedArchive=null,quizReady=false;
   const edition=()=>{const now=new Date(),month=quizMonth(now);const day=Number(new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',day:'numeric'}).format(now));return month==='2027-01'&&day<2?undefined:QUIZ_MONTHS[month];};
   function updateTheme(){if(!started&&theme)theme.textContent=edition()?edition().theme+' · '+(edition().questionCount||6)+' questions pour jouer.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';}
   updateTheme();
   const make = (tag, cls, text) => {const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
-  function start(event) {
-    // All questions correspond to a verified catalogue ID; rotate between the twelve.
-    const active=edition(); const pool=(active?.questions || QUIZ_QUESTIONS).filter(q=>q.source || !books.size || books.has(q.id));
+  const currentKey=()=>!edition()&&quizMonth()==='2027-01'?'2026-12':quizMonth();
+  const archiveMonths=()=>['2026-12',...Object.keys(QUIZ_MONTHS)].filter((m,i,a)=>a.indexOf(m)===i && m<currentKey()).sort().reverse();
+  const archiveEdition=m=>m==='2026-12'?{theme:'Le quiz découverte',questions:QUIZ_QUESTIONS,questionCount:6}:QUIZ_MONTHS[m];
+  const monthLabel=m=>new Intl.DateTimeFormat('fr-FR',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-01T00:00:00Z'));
+  function renderArchives(){
+    if(!archives||!archiveList)return;
+    const past=archiveMonths();archives.hidden=!past.length;
+    archiveList.replaceChildren();
+    if(selectedArchive){const current=make('button','quiz-choice','Jouer au quiz du mois');current.type='button';current.disabled=!quizReady;current.addEventListener('click',e=>start(e,null));archiveList.append(current);}
+    for(const month of past){const e=archiveEdition(month);if(!e)continue;
+      const button=make('button','quiz-choice',monthLabel(month)+' · '+e.theme);button.type='button';button.disabled=!quizReady;button.setAttribute('aria-label','Rejouer : '+monthLabel(month)+' — '+e.theme);button.addEventListener('click',event=>start(event,month));archiveList.append(button);
+    }
+  }
+  function start(event, archivedMonth=null) {
+    selectedArchive=archiveMonths().includes(archivedMonth)?archivedMonth:null;
+    const active=selectedArchive?archiveEdition(selectedArchive):edition(); const pool=(active?.questions || QUIZ_QUESTIONS).filter(q=>q.source || !books.size || books.has(q.id));
     if(!pool.length){root.replaceChildren(make('p','','Le quiz se prépare. Réessayez dans un instant.'));return;}
     const shuffled=pool.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
-    questions=shuffled.slice(0,active?.questionCount||6);index=0;score=0;gameMonth=(!active&&quizMonth()==='2027-01')?'2026-12':quizMonth(); started=true;finished=false;trustedGame=event?.isTrusted===true;
-    if(theme)theme.textContent=active?active.theme+' · '+(active.questionCount||6)+' questions pour jouer.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';
+    questions=shuffled.slice(0,active?.questionCount||6);index=0;score=0;gameMonth=selectedArchive||currentKey(); started=true;finished=false;trustedGame=event?.isTrusted===true;
+    if(theme)theme.textContent=(selectedArchive?'Archive · '+monthLabel(selectedArchive)+' · ':'')+(active?active.theme+' · '+(active.questionCount||6)+' questions pour jouer.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.');
+    renderArchives();
     if(trustedGame)document.dispatchEvent(new CustomEvent('quiz-metric',{detail:{phase:'start',month:gameMonth}}));render();
   }
   function render() {
@@ -652,7 +668,7 @@ function initLiteraryQuiz() {
     if(index>=questions.length){
       if(!finished){finished=true; if(trustedGame)document.dispatchEvent(new CustomEvent('quiz-metric',{detail:{phase:'complete',month:gameMonth}}));}
       root.append(make('p','quiz-progress','Résultat'),make('h3','quiz-score',score+' / '+questions.length),make('p','quiz-feedback-text',score===questions.length?'Bravo, un sans-faute !':'Bravo ! De nouvelles lectures vous attendent.'));
-      let again=make('button','primary-button','Rejouer');again.type='button';again.addEventListener('click',start);root.append(again);again.focus({preventScroll:true});return;
+      let again=make('button','primary-button','Rejouer');again.type='button';again.addEventListener('click',event=>start(event,selectedArchive));root.append(again);again.focus({preventScroll:true});return;
     }
     answered=false;const q=questions[index];
     root.append(make('p','quiz-progress','Question '+(index+1)+' / '+questions.length+' · '+score+' bonne'+(score===1?'':'s')+' réponse'+(score===1?'':'s')));
@@ -678,9 +694,10 @@ function initLiteraryQuiz() {
     }
     const next=make('button','primary-button',index+1===questions.length?'Voir mon résultat':'Question suivante');next.type='button';next.addEventListener('click',event=>{if(next.disabled)return;next.disabled=true; if(!event.isTrusted)trustedGame=false;index++;render();});result.append(next);root.append(result);next.focus({preventScroll:true});
   }
-  document.addEventListener('home-books-ready',e=>{books=new Map(e.detail.map(b=>[String(b.id),b]));const button=document.getElementById('quiz-start');if(button)button.disabled=false;});
+  document.addEventListener('home-books-ready',e=>{books=new Map(e.detail.map(b=>[String(b.id),b]));const button=document.getElementById('quiz-start');if(button)button.disabled=false;quizReady=true;renderArchives();});
   document.getElementById('quiz-start').addEventListener('click',start);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateTheme();});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden){updateTheme();renderArchives();}});
+  renderArchives();
 }
 
 if (typeof document !== 'undefined') {initLiteraryQuiz();initNews();}

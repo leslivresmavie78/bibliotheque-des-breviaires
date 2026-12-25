@@ -126,3 +126,5 @@ html[data-library-season="valentine"] .site-header .brand .library-season-valent
 @media(max-width:600px){.quiz-game{padding:4px 16px 18px}.quiz-feedback{padding:12px}.quiz-book{gap:10px}}
 
 .quiz-view{width:min(100%,760px);margin:26px auto 34px}.quiz-view[hidden]{display:none!important}.quiz-view .quiz-game{max-width:none}
+
+.quiz-archive{border-top:1px solid #cfdee3}.quiz-archive[hidden]{display:none!important}.quiz-archive-list{display:grid;gap:8px;padding:0 22px 22px}.quiz-archive-list .quiz-choice{width:100%;text-align:left}.quiz-archive summary h2{font-size:clamp(1.05rem,3vw,1.3rem)}@media(max-width:600px){.quiz-archive-list{padding:0 16px 18px}}
