@@ -66,6 +66,7 @@ async function initNews() {
 
   function setView(archives, focus = false) {
     const club = location.hash === '#club-lecture';
+    const quiz = location.hash === '#quiz-litteraire';
     const params = new URLSearchParams(location.search);
     const catalogueParams = ['q','author','genre','public','age','rating','award','year'].some(key => (params.get(key) || '').trim()) ||
       ['reviews','instagram','noel2026','selection'].some(key => params.get(key) === '1') ||
@@ -75,14 +76,15 @@ async function initNews() {
     $('home-view').hidden = !home;
     $('home-nav').classList.toggle('active', home);
     $('home-nav').setAttribute('aria-pressed', String(home));
-    $('catalogue-view').hidden = home || archives || club || permanences; $('publications-view').hidden = !archives || club || permanences;
-    $('publications-nav').classList.toggle('active', archives && !club);
-    $('publications-nav').setAttribute('aria-pressed', String(archives && !club));
+    $('catalogue-view').hidden = home || archives || club || permanences || quiz; $('publications-view').hidden = !archives || club || permanences || quiz;
+    $('quiz-litteraire').hidden = !quiz; $('quiz-nav').classList.toggle('active',quiz); $('quiz-nav').setAttribute('aria-pressed',String(quiz));
+    $('publications-nav').classList.toggle('active', archives && !club && !quiz);
+    $('publications-nav').setAttribute('aria-pressed', String(archives && !club && !quiz));
     setClubView(club);
     setPermanencesView(permanences);
     document.dispatchEvent(new Event('catalogue-view-change'));
-    const title = home ? 'home-title' : permanences ? 'permanences-title' : club ? 'club-title' : 'publications-title';
-    document.querySelector('.skip-link').href = home ? '#home-title' : permanences ? '#permanences' : club ? '#club-title' : archives ? '#publications-title' : '#results';
+    const title = home ? 'home-title' : permanences ? 'permanences-title' : club ? 'club-title' : quiz ? 'quiz-title' : 'publications-title';
+    document.querySelector('.skip-link').href = home ? '#home-title' : permanences ? '#permanences' : club ? '#club-title' : quiz ? '#quiz-title' : archives ? '#publications-title' : '#results';
     if (focus) $(title).focus({ preventScroll: true });
   }
 
@@ -205,6 +207,7 @@ async function initNews() {
     }
     if (dialog.open) dialog.close();
     setView(['#selections', '#a-la-une', '#publications-title', '#club-lecture', '#bienfaits-lecture'].includes(location.hash));
+    if(location.hash === "#quiz-litteraire"){ $("quiz-panel").open=true;requestAnimationFrame(()=>$("quiz-litteraire").scrollIntoView({block:"start"})); }
     if (location.hash === '#bienfaits-lecture') {
       $('bienfaits-panel').open = true;
       requestAnimationFrame(() => $('bienfaits-lecture').scrollIntoView({block:'start'}));
@@ -305,6 +308,7 @@ async function initNews() {
   const showPermanences = () => { if (location.hash !== '#permanences') setHash('permanences', true); setView(false, true); };
   $('permanences-nav').addEventListener('click', showPermanences);
   $('footer-permanences').addEventListener('click', event => { if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return; event.preventDefault(); showPermanences(); $('permanences').scrollIntoView(); });
+  $('quiz-nav').addEventListener('click', () => { if (location.hash !== '#quiz-litteraire') setHash('quiz-litteraire',true); setView(false,true); });
   $('club-nav').addEventListener('click', () => { if (location.hash !== '#club-lecture') setHash('club-lecture', true); setView(false, true); });
   document.addEventListener('show-catalogue', () => { setHash('catalogue'); setView(false); });
   $('publication-filters').addEventListener('click', event => {
@@ -340,4 +344,270 @@ async function initNews() {
   setInterval(refreshPublications, 60000);
 }
 
-if (typeof document !== 'undefined') initNews();
+const QUIZ_QUESTIONS = [
+  {id:'2523',cover:"book-covers/5995757a1b1a1566a11d2e7a34444390c4603f56ea022517c287abcc4a384838.jpg",title:'Jane Eyre',answers:['Emily Brontë','Charlotte Brontë','Mary Shelley'],correct:1},
+  {id:'3530',cover:"book-covers/690255f4f02a548915b5bebd4309d8b310d0761dfb64c8792a77023f68daba62.jpg",title:'Le Petit Prince',answers:['Jules Verne','Marcel Pagnol','Antoine de Saint-Exupéry'],correct:2},
+  {id:'1475',cover:"book-covers/45a9891a5afbdfbe52fc2c7e2005b23bac6d6501ec2a73e6c698f26eebbe7845.jpg",title:'L’Amant',answers:['Marguerite Duras','Françoise Sagan','Annie Ernaux'],correct:0},
+  {id:'1580',cover:"book-covers/8fbe71627cccbe0671392157437f44dce67b562f88b381a6ecb2ca4b60fc7c25.jpg",title:'Le Nom de la rose',answers:['Italo Calvino','Umberto Eco','Dino Buzzati'],correct:1},
+  {id:'3293',cover:"book-covers/f0371b881c7058361311c0e3cccc04da92b1ddbfc743c1a59645d30d1e6041a8.jpg",title:'Le Grand Meaulnes',answers:['Alain-Fournier','Louis Aragon','Marcel Proust'],correct:0},
+  {id:'2565',cover:"book-covers/98f1b1671966a3d6cb193730b237a924164e58b63bc56e147d73b256d283489b.jpg",title:'Charlie et la chocolaterie',answers:['Michael Morpurgo','David Walliams','Roald Dahl'],correct:2},
+  {id:'1713',cover:"book-covers/7d3a3d6104b07d084cba2cdd020acd87bf47039799c7fd495ac27df0d7ab1dfb.jpg",title:'Veiller sur elle',answers:['Pierre Lemaitre','Jean-Baptiste Andrea','David Foenkinos'],correct:1},
+  {id:'1887',cover:"book-covers/d73bc6f9327098d8ddb72f52649c8845af3278b09a8d73108d44e142a79c4235.jpg",title:'Ce que je sais de toi',answers:['Éric Chacour','Gaël Faye','Laurent Gounelle'],correct:0},
+  {id:'1735',cover:"book-covers/1ac4ee5c6bfa95fcb35f3351342272b28febd801cdb09309978d6fea97d0e67a.jpg",title:'La Nuit au cœur',answers:['Leïla Slimani','Maylis de Kerangal','Nathacha Appanah'],correct:2},
+  {id:'355',cover:"book-covers/e0b6ed8067f3581e078ae95ae22834d74a6c4f6dd44eaa8f068a2a451b393ff2.jpg",title:'L’Art de perdre',answers:['Alice Zeniter','Delphine de Vigan','Marie Vareille'],correct:0},
+  {id:'3523',cover:"book-cover-9782080510655.jpg",title:'D’autres printemps',answers:['Agnès Martin-Lugand','Virginie Grimaldi','Mélissa Da Costa'],correct:1},
+  {id:'2894',cover:"book-covers/7433cf3c22a1b8a1139350c2e745d31618f1a0d5be3f4ddbb580894fb237171d.jpg",title:'Fantastique Maître Renard',answers:['René Goscinny','Lewis Carroll','Roald Dahl'],correct:2}
+];
+
+// Editions by calendar month, Paris timezone. Extend with verified catalogue IDs only.
+const QUIZ_MONTHS = {
+  "2027-01": {
+    "theme": "Place aux nouveautés",
+    "questions": [
+      {
+        "id": "public-9782080476418",
+        "title": "Nous qui avons connu Solange",
+        "answers": [
+          "Virginie Grimaldi",
+          "Marie Vareille",
+          "Mélissa Da Costa"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3557",
+        "title": "Un jour sans femme",
+        "answers": [
+          "Agnès Martin-Lugand",
+          "Delphine de Vigan",
+          "Laetitia Colombani"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "3523",
+        "title": "D’autres printemps",
+        "answers": [
+          "Mélissa Da Costa",
+          "Virginie Grimaldi",
+          "Marie Vareille"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3452",
+        "title": "La Rosa Perdida",
+        "answers": [
+          "Romain Lemire",
+          "Christopher Laquieze",
+          "Pierre Lemaitre"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "137",
+        "title": "Fauves",
+        "answers": [
+          "Marie Vareille",
+          "Leïla Slimani",
+          "Mélissa Da Costa"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "136",
+        "title": "Les belles promesses",
+        "answers": [
+          "Pierre Lemaitre",
+          "Joël Dicker",
+          "David Foenkinos"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "105",
+        "title": "Ruptures",
+        "answers": [
+          "Fred Vargas",
+          "Bernard Minier",
+          "Franck Thilliez"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "101",
+        "title": "Une unique lueur",
+        "answers": [
+          "Karine Giebel",
+          "Michel Bussi",
+          "Fred Vargas"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "99",
+        "title": "Je suis Romane Monnier",
+        "answers": [
+          "Annie Ernaux",
+          "Delphine de Vigan",
+          "Virginie Grimaldi"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "81",
+        "title": "Méchante",
+        "answers": [
+          "Karine Sulpice",
+          "Marie Vareille",
+          "Nathacha Appanah"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "80",
+        "title": "Clément",
+        "answers": [
+          "Éric Chacour",
+          "Jean-Baptiste Andrea",
+          "Romain Lemire"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  "2027-02": {
+    "theme": "Romance · On se laisse charmer",
+    "questions": [
+      {
+        "id": "3561",
+        "title": "Les étoiles brillent plus fort en hiver",
+        "answers": [
+          "Morgane Moncomble",
+          "Sophie Jomain",
+          "Colleen Hoover"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3549",
+        "title": "Hush, Hush",
+        "answers": [
+          "Becca Fitzpatrick",
+          "Rebecca Yarros",
+          "Jennifer L. Armentrout"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "3538",
+        "title": "Un hiver pour te résister",
+        "answers": [
+          "Sophie Jomain",
+          "Virginie Grimaldi",
+          "Morgane Moncomble"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "3162",
+        "title": "Layla",
+        "answers": [
+          "Colleen Hoover",
+          "Agnès Martin-Lugand",
+          "Rebecca Yarros"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2134",
+        "title": "Fourth Wing",
+        "answers": [
+          "Becca Fitzpatrick",
+          "Rebecca Yarros",
+          "Jennifer L. Armentrout"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "2136",
+        "title": "Le sang et la cendre",
+        "answers": [
+          "Rebecca Yarros",
+          "Sophie Jomain",
+          "Jennifer L. Armentrout"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "3537",
+        "title": "Un printemps pour te succomber",
+        "answers": [
+          "Colleen Hoover",
+          "Becca Fitzpatrick",
+          "Morgane Moncomble"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "3563",
+        "title": "Crescendo",
+        "answers": [
+          "Sophie Jomain",
+          "Becca Fitzpatrick",
+          "Jennifer L. Armentrout"
+        ],
+        "correct": 1
+      }
+    ]
+  }
+};
+function quizMonth(date=new Date()){const parts=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit'}).formatToParts(date);return parts.find(p=>p.type==='year').value+'-'+parts.find(p=>p.type==='month').value;}
+function initLiteraryQuiz() {
+  const panel = document.getElementById('quiz-panel'), root = document.getElementById('quiz-game');
+  if (!panel || !root) return;
+  let books = new Map(), questions = [], index = 0, score = 0, answered = false, started=false, gameMonth='', finished=false, trustedGame=false;
+  const theme=document.getElementById('quiz-theme');
+  const edition=()=>QUIZ_MONTHS[quizMonth()];
+  function updateTheme(){if(!started&&theme)theme.textContent=edition()?edition().theme+' · Six questions, six découvertes dans nos rayons.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';}
+  updateTheme();
+  const make = (tag, cls, text) => {const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
+  function start(event) {
+    // All questions correspond to a verified catalogue ID; rotate between the twelve.
+    const active=edition(); const pool=(active?.questions || QUIZ_QUESTIONS).filter(q=>!books.size || books.has(q.id));
+    if(!pool.length){root.replaceChildren(make('p','','Le quiz se prépare. Réessayez dans un instant.'));return;}
+    const shuffled=pool.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
+    questions=shuffled.slice(0,6);index=0;score=0;gameMonth=quizMonth(); started=true;finished=false;trustedGame=event?.isTrusted===true;
+    if(theme)theme.textContent=active?active.theme+' · Six questions, six découvertes dans nos rayons.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';
+    if(trustedGame)document.dispatchEvent(new CustomEvent('quiz-metric',{detail:{phase:'start',month:gameMonth}}));render();
+  }
+  function render() {
+    root.replaceChildren();
+    if(index>=questions.length){
+      if(!finished){finished=true; if(trustedGame)document.dispatchEvent(new CustomEvent('quiz-metric',{detail:{phase:'complete',month:gameMonth}}));}
+      root.append(make('p','quiz-progress','Résultat'),make('h3','quiz-score',score+' / '+questions.length),make('p','quiz-feedback-text',score===questions.length?'Bravo, un sans-faute !':'Bravo ! De nouvelles lectures vous attendent.'));
+      let again=make('button','primary-button','Rejouer');again.type='button';again.addEventListener('click',start);root.append(again);again.focus({preventScroll:true});return;
+    }
+    answered=false;const q=questions[index];
+    root.append(make('p','quiz-progress','Question '+(index+1)+' / '+questions.length+' · '+score+' bonne'+(score===1?'':'s')+' réponse'+(score===1?'':'s')));
+    const heading=make('h3','quiz-question','Qui a écrit « '+q.title+' » ?');heading.tabIndex=-1;root.append(heading);
+    const choices=make('div','quiz-choices');choices.setAttribute('role','group');choices.setAttribute('aria-label','Choisissez un auteur');
+    q.answers.forEach((name,i)=>{const b=make('button','quiz-choice',name);b.type='button';b.addEventListener('click',event=>{if(!event.isTrusted)trustedGame=false;answer(i,choices);});choices.append(b);});
+    root.append(choices);heading.focus({preventScroll:true});
+  }
+  function answer(i,choices) {
+    if(answered)return;answered=true;const q=questions[index],correct=i===q.correct;if(correct)score++;
+    [...choices.children].forEach((b,j)=>{b.disabled=true;if(j===q.correct)b.classList.add('quiz-correct');else if(j===i)b.classList.add('quiz-wrong');});
+    const result=make('section','quiz-feedback');result.setAttribute('aria-live','polite');result.append(make('p','quiz-feedback-text',correct?'Bonne réponse !':'La bonne réponse est : '+q.answers[q.correct]+'.'));
+    const record=books.get(q.id), cover=record?.cover?.src || q.cover;
+    const card=make('div','quiz-book');if(cover){const image=make('img');image.src=cover;image.alt='Couverture de '+q.title;image.loading='lazy';image.addEventListener('error',()=>image.remove(),{once:true});card.append(image);}
+    const label=make('div','quiz-book-copy');label.append(make('strong','',q.title),make('p','',q.answers[q.correct]));
+    const link=make('a','home-text-link','Voir ce livre dans notre catalogue');link.href='#livre='+encodeURIComponent(q.id);link.setAttribute('aria-label','Voir la fiche de '+q.title);label.append(link);card.append(label);result.append(card);
+    const next=make('button','primary-button',index+1===questions.length?'Voir mon résultat':'Question suivante');next.type='button';next.addEventListener('click',event=>{if(next.disabled)return;next.disabled=true; if(!event.isTrusted)trustedGame=false;index++;render();});result.append(next);root.append(result);next.focus({preventScroll:true});
+  }
+  document.addEventListener('home-books-ready',e=>{books=new Map(e.detail.map(b=>[String(b.id),b]));const button=document.getElementById('quiz-start');if(button)button.disabled=false;});
+  document.getElementById('quiz-start').addEventListener('click',start);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateTheme();});
+}
+
+if (typeof document !== 'undefined') {initLiteraryQuiz();initNews();}

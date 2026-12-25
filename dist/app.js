@@ -1,4 +1,4 @@
-import { createAnalytics } from './analytics-core.js?v=compteur-anonyme-20261222';
+import { createAnalytics } from './analytics-core.js?v=quiz-mensuel-20261225';
 import { noel2026Match, parseCSV, prepareBooks, normalize, filterBooks, searchCatalogue, awardOptions, LITERARY_AWARDS, FAMILIES, AUDIENCES, AGE_RANGES } from './catalogue-core.js?v=auteurs-groupes-20261223';
 import { activeCriteria, withoutCriterion } from './ui-core.js?v=filtre-instagram-20261222';
 
@@ -34,6 +34,7 @@ function setUpAnalytics() {
   for (const [id, label] of [['catalogue-nav','catalogue'],['publications-nav','actualites'],['club-nav','club'],['permanences-nav','permanences'],['selection-nav','liste']]) {
     $(id)?.addEventListener('click', event => { if (event.isTrusted) analytics.nav(label); });
   }
+  document.addEventListener('quiz-metric',event=>analytics.quiz(event.detail?.phase,event.detail?.month));
   refresh();
   analytics.page();
 }

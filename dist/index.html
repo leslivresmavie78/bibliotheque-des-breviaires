@@ -13,9 +13,9 @@
   <link rel="stylesheet" href="./news.css?v=5">
   <link rel="stylesheet" href="./ergonomie.css?v=7">
   <meta id="analytics-config" content="https://reception-anonyme-biblio.basicmyrtle2.chatgpt.site/collect">
-  <script type="module" src="./app.js?v=avis-authentiques-20261225"></script>
+  <script type="module" src="./app.js?v=quiz-mensuel-20261225"></script>
   <link rel="stylesheet" href="./permanences.css?v=9">
-  <script type="module" src="./news.js?v=bienfaits-lecture-20261225"></script>
+  <script type="module" src="./news.js?v=quiz-mensuel-20261225"></script>
   <script>
     (() => {
       // Minuit heure de Paris : UTC+1 en décembre et janvier.
@@ -118,7 +118,7 @@
 .analytics-more summary { cursor: pointer; text-decoration: underline; width: fit-content; }
 @media print { #analytics-choice, #analytics-settings { display: none !important; } }
 </style>
-<link rel="stylesheet" href="./accueil.css?v=bienfaits-lecture-20261225">
+<link rel="stylesheet" href="./accueil.css?v=quiz-mensuel-20261225">
 </head>
 <body>
   <a class="skip-link" href="#home-title">Aller au contenu</a>
@@ -162,6 +162,7 @@
         <button type="button" class="nav-item active" id="home-nav" aria-pressed="true">Accueil</button>
         <button type="button" class="nav-item" id="catalogue-nav" aria-pressed="false">Le catalogue</button>
         <button type="button" class="nav-item" id="publications-nav" aria-pressed="false">À la une</button>
+        <button type="button" class="nav-item" id="quiz-nav" aria-pressed="false">Quiz</button>
         <button type="button" class="nav-item" id="club-nav" aria-pressed="false">Club de lecture</button>
         <button type="button" class="nav-item" id="permanences-nav" aria-pressed="false">Permanences</button>
         <button type="button" class="nav-item selection-nav" id="selection-nav" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M6 4h12v17l-6-4-6 4V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span id="selection-label">Ma liste</span><span class="count-pill" id="selection-count">0</span></button>
@@ -194,6 +195,7 @@
     <div class="home-shortcuts">
       <a href="#club-lecture" class="home-shortcut"><span aria-hidden="true">📖</span><div><h3>Club de lecture</h3><p>Les Bréviaires à la page</p></div></a>
       <a href="#bienfaits-lecture" class="home-shortcut"><span aria-hidden="true">🌿</span><div><h3>Les bienfaits de la lecture</h3><p>Pourquoi lire nous fait du bien</p></div></a>
+      <a href="#quiz-litteraire" class="home-shortcut"><span aria-hidden="true">❓</span><div><h3>Quiz littéraires</h3><p>Jouez et découvrez nos livres !</p></div></a>
       <a href="#permanences" class="home-shortcut"><span aria-hidden="true">📅</span><div><h3>Permanences</h3><p>Les prochaines ouvertures</p></div></a>
     </div>
     </section>
@@ -272,6 +274,7 @@
           </div>
         </details>
       </section>
+      
       <h2 class="home-archive-heading">Les archives</h2>
       <details id="publication-search-panel" class="publication-search-panel">
         <summary><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span id="publication-search-label">Rechercher</span></summary>
@@ -287,6 +290,12 @@
       <div id="publications-list" class="publications-list"></div>
       <p id="publications-empty" class="publications-empty" hidden>Aucune communication dans cette rubrique pour le moment.</p>
     </section>
+  <section id="quiz-litteraire" class="reading-benefits quiz-view" hidden aria-labelledby="quiz-title">
+        <details id="quiz-panel" open>
+          <summary><span class="reading-kicker">À vous de jouer !</span><h2 id="quiz-title" tabindex="-1">Quiz littéraires</h2><span class="reading-intro" id="quiz-theme">Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.</span></summary>
+          <div id="quiz-game" class="quiz-game"><h3>Qui a écrit ça ?</h3><p>Toutes les réponses vous mènent à un livre de notre catalogue.</p><button id="quiz-start" class="primary-button" type="button" disabled>Jouer au quiz</button></div>
+        </details>
+      </section>
   <section id="club-view" class="club-view" aria-labelledby="club-title" hidden>
     <header class="club-header">
       <h1 id="club-title" tabindex="-1">Club de lecture</h1>
@@ -340,23 +349,23 @@
   <footer class="site-footer"><div><strong>Bibliothèque des Bréviaires</strong><span>ASLB · Le plaisir de lire, tout près de chez vous.</span><div class="footer-brand-marks"><img src="./logo-aslb.webp" width="36" height="36" alt="Logo de l’ASLB"><img src="./logo-bibliotheque.webp" width="40" height="40" alt="Logo de la bibliothèque des Bréviaires"></div></div><p><a id="footer-permanences" href="#permanences">Horaires et permanences</a><br><a href="mailto:bibliotheque.breviaires@gmail.com" aria-label="Écrire à la bibliothèque">Nous écrire</a><br><span id="footer-adhesion">Emprunt gratuit si vous êtes adhérent à l’ASLB.</span><br><a href="https://aslb.jimdofree.com/sections-pr%C3%A9-inscriptions/">S’inscrire à l’ASLB</a><br><span id="footer-dons">Nous acceptons les dons de livres récents et en très bon état, à déposer pendant nos permanences.</span><br><span id="catalogue-date">Les livres sont à retrouver lors de votre visite.</span></p></footer>
   <details id="analytics-settings" hidden>
     <summary>Confidentialité et statistiques</summary>
-    <p>Nous comptons anonymement les visites et les livres recherchés ou consultés pour orienter nos prochains achats.</p>
+    <p>Nous comptons anonymement les visites, les livres recherchés ou consultés et les parties de quiz pour améliorer le site et orienter nos achats.</p>
     <div class="analytics-actions"><button type="button" class="secondary-button" data-analytics-choice="no">Refuser</button><button type="button" class="secondary-button" data-analytics-choice="yes">Accepter</button></div>
     <p id="analytics-status" role="status"></p>
     <details class="analytics-more"><summary>En savoir plus</summary>
-    <p>Pour orienter les prochains achats et améliorer le catalogue, l’ASLB utilise son compteur agrégé uniquement avec votre accord pour compter les ouvertures de l’appli, les clics sur ses rubriques et les fiches de livres, et les recherches qui correspondent exactement à un titre ou à un ISBN du catalogue. Le texte saisi et les listes personnelles ne sont pas envoyés.</p>
-    <p>Aucun cookie de suivi ni profil visiteur. Le compteur ne conserve que des totaux par jour et par rubrique ou livre. Aucune adresse IP, identité, liste personnelle ou recherche brute n’y est stockée. Les hébergeurs techniques (Sites d’OpenAI et Cloudflare) peuvent traiter les données nécessaires à la connexion. Le tableau des résultats est privé. Les totaux de plus d’un an sont purgés lors du prochain comptage.</p>
+    <p>Pour orienter les prochains achats et améliorer le catalogue, l’ASLB utilise son compteur agrégé uniquement avec votre accord pour compter les ouvertures de l’appli, les clics sur ses rubriques et les fiches de livres, et les recherches qui correspondent exactement à un titre ou à un ISBN du catalogue, et le nombre de parties de quiz commencées et terminées, par édition mensuelle. Les réponses et les scores ne sont pas transmis. Le texte saisi et les listes personnelles ne sont pas envoyés.</p>
+    <p>Aucun cookie de suivi ni profil visiteur. Le compteur ne conserve que des totaux par jour et par rubrique, livre ou mois du quiz. Aucune adresse IP, identité, liste personnelle ou recherche brute n’y est stockée. Les hébergeurs techniques (Sites d’OpenAI et Cloudflare) peuvent traiter les données nécessaires à la connexion. Le tableau des résultats est privé. Les totaux de plus d’un an sont purgés lors du prochain comptage.</p>
     <p>Votre choix reste sur cet appareil pendant six mois. Vous pouvez le modifier ici à tout moment. <a href="mailto:bibliotheque.breviaires@gmail.com">Contacter la bibliothèque</a>.</p>
     </details>
   </details>
   <aside id="analytics-choice" role="region" aria-labelledby="analytics-choice-title" hidden>
     <strong id="analytics-choice-title">Statistiques de la bibliothèque (ASLB)</strong>
-    <p>Nous comptons anonymement les visites et les livres recherchés ou consultés pour orienter nos prochains achats.</p>
+    <p>Nous comptons anonymement les visites, les livres recherchés ou consultés et les parties de quiz pour améliorer le site et orienter nos achats.</p>
     <div class="analytics-actions"><button type="button" class="secondary-button" data-analytics-choice="no">Refuser</button><button type="button" class="secondary-button" data-analytics-choice="yes">Accepter</button></div>
     <p class="analytics-choice-note">Accès identique quel que soit votre choix.</p>
     <details class="analytics-more"><summary>En savoir plus</summary>
-    <p>Pour orienter les prochains achats et améliorer le catalogue, l’ASLB utilise son compteur agrégé uniquement avec votre accord pour compter les ouvertures de l’appli, les clics sur ses rubriques et les fiches de livres, et les recherches qui correspondent exactement à un titre ou à un ISBN du catalogue. Le texte saisi et les listes personnelles ne sont pas envoyés.</p>
-    <p>Aucun cookie de suivi ni profil visiteur. Le compteur ne conserve que des totaux par jour et par rubrique ou livre. Aucune adresse IP, identité, liste personnelle ou recherche brute n’y est stockée. Les hébergeurs techniques (Sites d’OpenAI et Cloudflare) peuvent traiter les données nécessaires à la connexion. Le tableau des résultats est privé. Les totaux de plus d’un an sont purgés lors du prochain comptage.</p>
+    <p>Pour orienter les prochains achats et améliorer le catalogue, l’ASLB utilise son compteur agrégé uniquement avec votre accord pour compter les ouvertures de l’appli, les clics sur ses rubriques et les fiches de livres, et les recherches qui correspondent exactement à un titre ou à un ISBN du catalogue, et le nombre de parties de quiz commencées et terminées, par édition mensuelle. Les réponses et les scores ne sont pas transmis. Le texte saisi et les listes personnelles ne sont pas envoyés.</p>
+    <p>Aucun cookie de suivi ni profil visiteur. Le compteur ne conserve que des totaux par jour et par rubrique, livre ou mois du quiz. Aucune adresse IP, identité, liste personnelle ou recherche brute n’y est stockée. Les hébergeurs techniques (Sites d’OpenAI et Cloudflare) peuvent traiter les données nécessaires à la connexion. Le tableau des résultats est privé. Les totaux de plus d’un an sont purgés lors du prochain comptage.</p>
     <p>Votre choix reste sur cet appareil pendant six mois. Vous pouvez le modifier ici à tout moment. <a href="mailto:bibliotheque.breviaires@gmail.com">Contacter la bibliothèque</a>.</p>
     </details>
   </aside>
