@@ -363,6 +363,7 @@ const QUIZ_QUESTIONS = [
 const QUIZ_MONTHS = {
   "2027-01": {
   "theme": "Et si on parlait lecture ?",
+  "questionCount": 10,
   "questions": [
     {
       "key": "books",
@@ -497,90 +498,135 @@ const QUIZ_MONTHS = {
   ]
 },
   "2027-02": {
-    "theme": "Romance · On se laisse charmer",
-    "questions": [
-      {
-        "id": "3561",
-        "title": "Les étoiles brillent plus fort en hiver",
-        "answers": [
-          "Morgane Moncomble",
-          "Sophie Jomain",
-          "Colleen Hoover"
-        ],
-        "correct": 1
-      },
-      {
-        "id": "3549",
-        "title": "Hush, Hush",
-        "answers": [
-          "Becca Fitzpatrick",
-          "Rebecca Yarros",
-          "Jennifer L. Armentrout"
-        ],
-        "correct": 0
-      },
-      {
-        "id": "3538",
-        "title": "Un hiver pour te résister",
-        "answers": [
-          "Sophie Jomain",
-          "Virginie Grimaldi",
-          "Morgane Moncomble"
-        ],
-        "correct": 2
-      },
-      {
-        "id": "3162",
-        "title": "Layla",
-        "answers": [
-          "Colleen Hoover",
-          "Agnès Martin-Lugand",
-          "Rebecca Yarros"
-        ],
-        "correct": 0
-      },
-      {
-        "id": "2134",
-        "title": "Fourth Wing",
-        "answers": [
-          "Becca Fitzpatrick",
-          "Rebecca Yarros",
-          "Jennifer L. Armentrout"
-        ],
-        "correct": 1
-      },
-      {
-        "id": "2136",
-        "title": "Le sang et la cendre",
-        "answers": [
-          "Rebecca Yarros",
-          "Sophie Jomain",
-          "Jennifer L. Armentrout"
-        ],
-        "correct": 2
-      },
-      {
-        "id": "3537",
-        "title": "Un printemps pour te succomber",
-        "answers": [
-          "Colleen Hoover",
-          "Becca Fitzpatrick",
-          "Morgane Moncomble"
-        ],
-        "correct": 2
-      },
-      {
-        "id": "3563",
-        "title": "Crescendo",
-        "answers": [
-          "Sophie Jomain",
-          "Becca Fitzpatrick",
-          "Jennifer L. Armentrout"
-        ],
-        "correct": 1
-      }
-    ]
-  }
+  "theme": "Romance · On se laisse charmer",
+  "questionCount": 10,
+  "questions": [
+    {
+      "id": "1827",
+      "title": "Orgueil et Préjugé",
+      "author": "Jane Austen",
+      "question": "Quel est le nom du héros dont Elizabeth Bennet doit apprendre à dépasser ses préjugés ?",
+      "answers": [
+        "M. Rochester",
+        "M. Darcy",
+        "Heathcliff"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "2523",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "question": "Dans quel roman une jeune gouvernante tombe-t-elle amoureuse de M. Rochester ?",
+      "answers": [
+        "Jane Eyre",
+        "La Petite Fadette",
+        "Orgueil et Préjugés"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "444",
+      "title": "La Petite Fadette",
+      "author": "George Sand",
+      "question": "Qui a écrit l’histoire d’amour entre Fadette et Landry ?",
+      "answers": [
+        "Colette",
+        "Marguerite Duras",
+        "George Sand"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "2015",
+      "title": "Cyrano de Bergerac",
+      "author": "Edmond Rostand",
+      "question": "Qui a écrit ces mots sur le baiser : « Un point rose qu’on met sur l’i du verbe aimer » ?",
+      "answers": [
+        "Victor Hugo",
+        "Edmond Rostand",
+        "Alfred de Musset"
+      ],
+      "correct": 1,
+      "quoteSource": "https://fr.wikisource.org/wiki/Page:Rostand_-_Cyrano_de_Bergerac.djvu/125",
+      "quoteNote": "Cyrano de Bergerac, acte III, scène du balcon. Retrouvez le texte original."
+    },
+    {
+      "id": "3058",
+      "title": "Roméo et Juliette (adaptation manga)",
+      "author": "William Shakespeare (adaptation : Megumi Isakawa)",
+      "question": "Qui a écrit : « La fleur que nous nommons la rose, sentirait tout aussi bon sous un autre nom » ?",
+      "answers": [
+        "William Shakespeare",
+        "Jane Austen",
+        "Edmond Rostand"
+      ],
+      "correct": 0,
+      "quoteSource": "https://fr.wikisource.org/wiki/Rom%C3%A9o_et_Juliette/Traduction_Mont%C3%A9gut%2C_1872",
+      "quoteNote": "Roméo et Juliette, acte II, traduction Émile Montégut (1872). L’adaptation manga est dans nos rayons."
+    },
+    {
+      "id": "1159",
+      "title": "Et si c’était vrai...",
+      "author": "Marc Lévy",
+      "question": "Dans quel roman un homme découvre-t-il une mystérieuse jeune femme dans le placard de son nouvel appartement ?",
+      "answers": [
+        "Sauve-moi",
+        "La Fille de papier",
+        "Et si c’était vrai..."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "732",
+      "title": "Le Mec de la tombe d’à côté",
+      "author": "Katarina Mazetti",
+      "question": "Où Désirée, bibliothécaire, et Benny, agriculteur, se rencontrent-ils ?",
+      "answers": [
+        "Dans un café",
+        "Au cimetière",
+        "Dans un train"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "1638",
+      "title": "Quand souffle le vent du nord",
+      "author": "Daniel Glattauer",
+      "question": "Dans quel roman un courriel envoyé à la mauvaise personne déclenche-t-il une histoire d’amour ?",
+      "answers": [
+        "Quand souffle le vent du nord",
+        "Un hiver pour te résister",
+        "The Deal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "3506",
+      "title": "The Deal",
+      "author": "Elle Kennedy",
+      "question": "Quel sport pratique Garrett, qui demande à Hannah de l’aider pour ses examens dans The Deal ?",
+      "answers": [
+        "Rugby",
+        "Basket",
+        "Hockey sur glace"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "3538",
+      "title": "Un hiver pour te résister",
+      "author": "Morgane Moncomble",
+      "question": "Dans quelle discipline Lily et Orion doivent-ils faire équipe ?",
+      "answers": [
+        "Tennis",
+        "Patinage artistique",
+        "Danse classique"
+      ],
+      "correct": 1
+    }
+  ]
+}
 };
 function quizMonth(date=new Date()){const parts=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit'}).formatToParts(date);return parts.find(p=>p.type==='year').value+'-'+parts.find(p=>p.type==='month').value;}
 function initLiteraryQuiz() {
@@ -588,8 +634,8 @@ function initLiteraryQuiz() {
   if (!panel || !root) return;
   let books = new Map(), questions = [], index = 0, score = 0, answered = false, started=false, gameMonth='', finished=false, trustedGame=false;
   const theme=document.getElementById('quiz-theme');
-  const edition=()=>QUIZ_MONTHS[quizMonth()];
-  function updateTheme(){if(!started&&theme)theme.textContent=edition()?edition().theme+' · Six questions pour découvrir la lecture autrement.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';}
+  const edition=()=>{const now=new Date(),month=quizMonth(now);const day=Number(new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',day:'numeric'}).format(now));return month==='2027-01'&&day<2?undefined:QUIZ_MONTHS[month];};
+  function updateTheme(){if(!started&&theme)theme.textContent=edition()?edition().theme+' · '+(edition().questionCount||6)+' questions pour jouer.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';}
   updateTheme();
   const make = (tag, cls, text) => {const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
   function start(event) {
@@ -597,8 +643,8 @@ function initLiteraryQuiz() {
     const active=edition(); const pool=(active?.questions || QUIZ_QUESTIONS).filter(q=>q.source || !books.size || books.has(q.id));
     if(!pool.length){root.replaceChildren(make('p','','Le quiz se prépare. Réessayez dans un instant.'));return;}
     const shuffled=pool.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
-    questions=shuffled.slice(0,6);index=0;score=0;gameMonth=quizMonth(); started=true;finished=false;trustedGame=event?.isTrusted===true;
-    if(theme)theme.textContent=active?active.theme+' · Six questions pour découvrir la lecture autrement.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';
+    questions=shuffled.slice(0,active?.questionCount||6);index=0;score=0;gameMonth=(!active&&quizMonth()==='2027-01')?'2026-12':quizMonth(); started=true;finished=false;trustedGame=event?.isTrusted===true;
+    if(theme)theme.textContent=active?active.theme+' · '+(active.questionCount||6)+' questions pour jouer.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';
     if(trustedGame)document.dispatchEvent(new CustomEvent('quiz-metric',{detail:{phase:'start',month:gameMonth}}));render();
   }
   function render() {
@@ -628,6 +674,7 @@ function initLiteraryQuiz() {
     const card=make('div','quiz-book');if(cover){const image=make('img');image.src=cover;image.alt='Couverture de '+q.title;image.loading='lazy';image.addEventListener('error',()=>image.remove(),{once:true});card.append(image);}
     const label=make('div','quiz-book-copy');label.append(make('strong','',q.title),make('p','',q.author || q.answers[q.correct]));
     const link=make('a','home-text-link','Voir ce livre dans notre catalogue');link.href='#livre='+encodeURIComponent(q.id);link.setAttribute('aria-label','Voir la fiche de '+q.title);label.append(link);card.append(label);result.append(card);
+    if(q.quoteSource){if(q.quoteNote)result.append(make('p','',q.quoteNote));const quote=make('a','home-text-link','Voir la citation dans son texte original');quote.href=q.quoteSource;quote.target='_blank';quote.rel='noopener noreferrer';result.append(quote);}
     }
     const next=make('button','primary-button',index+1===questions.length?'Voir mon résultat':'Question suivante');next.type='button';next.addEventListener('click',event=>{if(next.disabled)return;next.disabled=true; if(!event.isTrusted)trustedGame=false;index++;render();});result.append(next);root.append(result);next.focus({preventScroll:true});
   }
