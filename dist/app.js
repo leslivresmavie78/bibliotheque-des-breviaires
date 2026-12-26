@@ -629,7 +629,7 @@ async function loadCatalogue() {
   try {
     const response = await fetch(new URL('./catalogue.csv', import.meta.url), { cache: 'no-cache' });
     if (!response.ok) throw new Error(`Catalogue : ${response.status}`);
-    const [publicationData, coverData, editionData] = await Promise.all(['./publication-years.json', './book-covers.json', './edition-years.json'].map(path => fetch(new URL(path, import.meta.url), { cache: 'no-cache' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))));
+    const [publicationData, coverData, editionData, withdrawalsData] = await Promise.all(['./publication-years.json', './book-covers.json', './edition-years.json', './withdrawals.json'].map(path => fetch(new URL(path, import.meta.url), { cache: 'no-cache' }).then(response => response.ok ? response.json() : {}).catch(() => ({}))));
     const rows = parseCSV(await response.text());
     // Avoid a stale edge-cache response after an editorial deployment.
     const manifestURL = new URL('./catalogue-ajouts.json', import.meta.url);
@@ -657,6 +657,12 @@ async function loadCatalogue() {
         rows.push(row); byRowId.set(row._id, row);
         if (row.isbn) followingISBN.add(row.isbn);
       }
+    }
+    // Retraits physiques confirmés par la bibliothèque, sans effacer l'historique de la notice.
+    const withdrawals = new Map([...(changes?.withdrawals ?? []), ...(withdrawalsData?.books ?? [])].map(entry => [String(entry._id), entry]));
+    for (let i = rows.length - 1; i >= 0; i--) {
+      const row = rows[i], retired = withdrawals.get(String(row._id));
+      if (retired && row.isbn === retired.isbn && row.title === retired.title && row.author_details === retired.author_details) rows.splice(i, 1);
     }
     const correctedRatings = applyRatingCorrections(rows, changes);
     const editorial = applyEditorialAdditions(rows, changes);
