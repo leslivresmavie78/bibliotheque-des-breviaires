@@ -45,6 +45,7 @@ const numberFormat = new Intl.NumberFormat('fr-FR');
 const ratingFormat = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });
 const defaults = () => ({ q: '', author: '', genre: '', audience: '', age: '', rating: '', award: '', year: '', reviews: false, instagram: false, noel2026: false, selection: false, sort: 'recent' });
 let state = defaults(), browseState = null, books = [], byId = new Map(), filtered = [], page = 1, ready = false;
+let featuredArrivalRank = new Map();
 let selected = new Set(), debounce, toastTimer, activeBook = null, loading = false, restoreFocus = null, searchNotice = '';
 
 function element(tag, className, text) {
@@ -367,10 +368,13 @@ function render(resultBooks) {
     $('age-help').textContent = `Âge minimum indiqué : ${ageLabel}. Les fiches sans âge précis ne sont pas incluses.`;
   }
   filtered = resultBooks || filterBooks(books, state, selected);
-  const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE)); page = Math.min(Math.max(page, 1), pages);
+  const featuredMode = featuredArrivalRank.size && !state.selection && !state.q.trim() && state.sort === 'recent';
+  if (featuredMode) filtered = [...filtered].sort((a,b) => (featuredArrivalRank.get(a.isbn) ?? Infinity) - (featuredArrivalRank.get(b.isbn) ?? Infinity) || 0);
+  const pageSize = featuredMode && !filterCount && !state.noel2026 ? Math.max(PAGE_SIZE, featuredArrivalRank.size) : PAGE_SIZE;
+  const pages = Math.max(1, Math.ceil(filtered.length / pageSize)); page = Math.min(Math.max(page, 1), pages);
   $('results-count').textContent = `${numberFormat.format(filtered.length)} livre${filtered.length > 1 ? 's' : ''}${state.selection ? ' dans ma liste' : ''}`;
   const fragment = document.createDocumentFragment();
-  for (const book of filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)) fragment.append(makeCard(book));
+  for (const book of filtered.slice((page - 1) * pageSize, page * pageSize)) fragment.append(makeCard(book));
   $('book-grid').replaceChildren(fragment); $('book-grid').setAttribute('aria-busy', 'false');
   $('empty-state').hidden = filtered.length !== 0;
   const selectionEmpty = state.selection && !count;
@@ -695,6 +699,27 @@ async function loadCatalogue() {
       const label = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'Europe/Paris' }).format(date);
       for (const book of copies) book.availability = `Disponible à partir du ${label} à la Bibliothèque des Bréviaires`;
       if (!byId.has(notice.id)) byId.set(notice.id, copies[0]);
+    }
+    // Priorité éditoriale de la rentrée, distincte de la date réelle d'arrivée.
+    const featured = changes?.featured_arrivals;
+    const todayParis = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Paris', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+    featuredArrivalRank = new Map();
+    if (featured && Array.isArray(featured.isbns) && /^\d{4}-\d{2}-\d{2}$/.test(featured.until) && todayParis <= featured.until) {
+      const available = new Set(books.map(b=>b.isbn));
+      for (const isbn of featured.isbns) if (available.has(isbn) && !featuredArrivalRank.has(isbn)) featuredArrivalRank.set(isbn,featuredArrivalRank.size);
+    }
+    const homeRentree = $('home-rentree');
+    if (homeRentree) {
+      homeRentree.hidden = !featuredArrivalRank.size;
+      const preview = $('home-rentree-books'); preview.replaceChildren();
+      for (const isbn of [...featuredArrivalRank.keys()].slice(0,4)) {
+        const book=books.find(b=>b.isbn===isbn); if (!book) continue;
+        const link=element('a','rentree-preview-book'); link.href='#livre='+encodeURIComponent(book.id);
+        if(book.cover) {const image=element('img'); image.src=book.cover.src; image.alt='Couverture de '+book.title; image.width=book.cover.width; image.height=book.cover.height; image.loading='lazy'; link.append(image);}
+        link.append(element('strong','',book.title),element('span','',book.authors.join(' · '))); preview.append(link);
+      }
+      $('home-rentree-link').textContent='Voir les '+featuredArrivalRank.size+' nouveautés de la rentrée';
+      $('home-rentree-link').addEventListener('click',()=>{if(ready) resetCatalogue();});
     }
     selected = new Set([...selected].filter(id => byId.has(id)));
     const authors = [...new Set(books.flatMap(book => book.authors))].sort(new Intl.Collator('fr', { sensitivity: 'base' }).compare);

@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="./news.css?v=5">
   <link rel="stylesheet" href="./ergonomie.css?v=7">
   <meta id="analytics-config" content="https://reception-anonyme-biblio.basicmyrtle2.chatgpt.site/collect">
-  <script type="module" src="./app.js?v=rentree-arrivees-20261226"></script>
+  <script type="module" src="./app.js?v=rentree-adultes-jeunesse-20261226"></script>
   <link rel="stylesheet" href="./permanences.css?v=9">
   <script type="module" src="./news.js?v=quiz-archives-20261225"></script>
   <script>
@@ -119,6 +119,10 @@
 @media print { #analytics-choice, #analytics-settings { display: none !important; } }
 </style>
 <link rel="stylesheet" href="./accueil.css?v=quiz-archives-20261225">
+
+<style>
+#home-rentree[hidden]{display:none!important}.rentree-preview-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:12px 0 16px}.rentree-preview-book{display:flex;flex-direction:column;align-items:flex-start;color:inherit;text-decoration:none;background:#fff;border:1px solid #d5e3e9;border-radius:8px;padding:10px;gap:6px;min-width:0}.rentree-preview-book img{width:100%;height:160px;object-fit:contain;display:block}.rentree-preview-book strong{font-size:.92rem;line-height:1.3}.rentree-preview-book span{font-size:.84rem;color:#506871}.rentree-preview-book:hover strong{text-decoration:underline}@media(max-width:600px){.rentree-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.rentree-preview-book img{height:130px}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#home-title">Aller au contenu</a>
@@ -186,6 +190,11 @@
       </div>
       <aside class="home-opening"><p class="home-eyebrow">Prochaine permanence</p><p id="home-opening-date" class="home-opening-date">Les horaires se préparent…</p><p id="home-opening-time" class="home-opening-time"></p><p id="home-opening-hosts"></p><a class="home-text-link" href="#permanences">Voir les prochaines ouvertures</a></aside>
     </div>
+    <section id="home-rentree" class="home-section" aria-labelledby="home-rentree-title" hidden>
+      <div class="home-section-head"><div><p class="home-eyebrow">Nouveautés ⭐</p><h2 id="home-rentree-title">La rentrée littéraire</h2><p>À découvrir en priorité : romans, polars, essais, romances et livres jeunesse.</p></div></div>
+      <div id="home-rentree-books" class="rentree-preview-grid"></div>
+      <a class="primary-button" href="#catalogue" id="home-rentree-link">Voir les nouveautés de la rentrée</a>
+    </section>
     <section id="home-news-latest" class="home-notice" hidden></section>
     <section class="home-section" aria-labelledby="home-latest-title">
       <div class="home-section-head"><div><p class="home-eyebrow">À la une</p><h2 id="home-latest-title">Nos dernières recommandations</h2></div><a class="home-text-link" href="#selections">Toutes les communications</a></div>
