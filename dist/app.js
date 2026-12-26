@@ -147,6 +147,15 @@ function catalogueIdentityMatches(row, entry) {
 // Recommendations are independent of press reviews and never replace them.
 function applyEditorialAdditions(rows, changes) {
   const byRowId = new Map(rows.map(row => [row._id, row]));
+  // Append only an age recommendation sourced from the exact edition; preserve the genre and themes.
+  for (const entry of Array.isArray(changes?.age_corrections) ? changes.age_corrections : []) {
+    const row = byRowId.get(entry._id);
+    if (!catalogueIdentityMatches(row, entry) || row.genre !== entry.previous_genre || !editorialSource(entry.source)
+      || typeof entry.age !== 'string' || !/^(?:Dès la naissance|À partir de (?:[1-9]|1[0-8]) ans?)(?: \(conseil de lecture\))?$/.test(entry.age)
+      || row.genre.split('|').some(part => /^(?:d[eè]s|[aà] partir de)\s+(?:\d|la naissance)/i.test(part.trim()))) continue;
+    const [category, ...themes] = row.genre.split('|');
+    row.genre = [category.trim(), entry.age, ...themes.map(x => x.trim())].join(' | ');
+  }
   for (const entry of Array.isArray(changes?.summary_corrections) ? changes.summary_corrections : []) {
     const row = byRowId.get(entry._id);
     if (!catalogueIdentityMatches(row, entry) || typeof entry.previous_description !== 'string'
