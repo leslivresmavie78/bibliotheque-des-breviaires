@@ -641,6 +641,9 @@ async function loadCatalogue() {
       for (const update of changes.updates) {
         const row = byRowId.get(update._id);
         if (row && typeof update.series_details === 'string') row.series_details = update.series_details;
+        // A public arrival-date override is allowed only for a fully identified edition.
+        if (row && row.isbn === update.isbn && row.title === update.title && row.author_details === update.author_details
+          && typeof update.date_added === 'string' && /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(update.date_added)) row.date_added = update.date_added;
       }
       for (const entry of Array.isArray(changes.rating_updates) ? changes.rating_updates : []) {
         const row = byRowId.get(entry._id);
