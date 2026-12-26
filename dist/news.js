@@ -283,16 +283,21 @@ async function initNews() {
   async function renderNextOpening(){
     try {
       const r=await fetch(new URL('./permanences.json',import.meta.url),{cache:'no-cache'});if(!r.ok)throw Error();
-      const data=await r.json(), today=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-      const slot=(data.slots||[]).filter(s=>s.status==='open'&&s.date>=today).sort((a,b)=>a.date.localeCompare(b.date))[0];if(!slot)throw Error();
+      const data=await r.json();
+      const parts=Object.fromEntries(new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
+      const today=parts.year+'-'+parts.month+'-'+parts.day, time=parts.hour+':'+parts.minute;
+      const slot=(data.slots||[]).filter(s=>s.status==='open'&&(s.date>today||(s.date===today&&s.end>time))).sort((a,b)=>a.date.localeCompare(b.date)||(a.start||'').localeCompare(b.start||''))[0];if(!slot)throw Error();
       const d=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}).format(new Date(slot.date+'T12:00:00Z'));
       const fmt=t=>{const [h,m]=t.split(':');return Number(h)+' h'+(m==='00'?'':' '+m)};
       $('home-opening-date').textContent=d.charAt(0).toUpperCase()+d.slice(1);
       $('home-opening-time').textContent=fmt(slot.start)+' – '+fmt(slot.end);
       $('home-opening-hosts').textContent=slot.volunteers?.length?'Venez rencontrer '+new Intl.ListFormat('fr-FR').format(slot.volunteers)+'.':'';
-    } catch { $('home-opening-date').textContent='Consultez le calendrier des ouvertures.'; }
+    } catch { $('home-opening-date').textContent='Consultez le calendrier des ouvertures.';$('home-opening-time').textContent='';$('home-opening-hosts').textContent=''; }
   }
   renderNextOpening();
+  // Refresh while the home remains open, including after the closing hour.
+  window.setInterval(()=>{if(!document.hidden && !$('home-view').hidden)renderNextOpening();},60000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderNextOpening();});
   function refreshPublications() {
     const nextArchive = publishedPublications(publications).map(publication => publication.id).join('|');
     if (nextArchive !== archiveSignature) { archiveSignature = nextArchive; renderFeatured(); renderArchives(); }
