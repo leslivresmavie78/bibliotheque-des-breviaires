@@ -24455,6 +24455,167 @@
         ],
         "checked_on": "2026-12-26"
       }
+    },
+    {
+      "_id": "2133",
+      "title": "La Couronne d’os dorés",
+      "author_details": "Armentrout, Jennifer L.",
+      "isbn": "9782290379523",
+      "previous_rating": "5",
+      "rating": "4.74",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a20047504/Le-Sang-Et-La-Cendre-La-Couronne-d-os-dores-Tome-3-Le-sang-et-la-cendre-Jennifer-L-Armentrout",
+        "votes": 19,
+        "original": "4.74/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          5,
+          14
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "2137",
+      "title": "Un royaume de chair et de feu",
+      "author_details": "Armentrout, Jennifer L.",
+      "isbn": "9782290379547",
+      "previous_rating": "5",
+      "rating": "4.78",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a18183491/Le-Sang-et-la-Cendre-Un-royaume-de-chair-et-de-feu-Tome-2-Le-sang-et-la-cendre-Jennifer-L-Armentrout",
+        "votes": 23,
+        "original": "4.78/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          3,
+          19
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "1013",
+      "title": "Les Montagnes hallucinées – Intégrale illustrée",
+      "author_details": "Lovecraft, Howard Phillips",
+      "isbn": "9791028116910",
+      "previous_rating": "5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a18332673/Les-Montagnes-hallucinees-Les-Montagnes-hallucinees-illustree-L-integrale-Howard-Phillips-Lovecraft",
+        "votes": 10,
+        "original": "5.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "2136",
+      "title": "Le sang et la cendre",
+      "author_details": "Armentrout, Jennifer L.",
+      "isbn": "9782290379554",
+      "previous_rating": "5",
+      "rating": "4.89",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a17101910/Le-Sang-et-la-Cendre-Tome-1-Le-sang-et-la-cendre-Jennifer-L-Armentrout",
+        "votes": 37,
+        "original": "4.89/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          2,
+          34
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "2395",
+      "title": "Cherub - Mission 14 : L’ange gardien",
+      "author_details": "Muchamore, Robert",
+      "isbn": "9782203207370",
+      "previous_rating": "5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7644457/Cherub-Edition-2019-Tome-14-Cherub-Mission-14-L-ange-gardien-Robert-Muchamore",
+        "votes": 10,
+        "original": "5.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "100",
+      "title": "Je débute le crochet avec So Croch",
+      "author_details": "Clesse, Marie",
+      "isbn": "9782317025280",
+      "previous_rating": "5",
+      "rating": "4.91",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a14770743/Marie-Clesse-Je-debute-le-crochet",
+        "votes": 22,
+        "original": "4.91/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          20
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "94",
+      "title": "Une année à la campagne",
+      "author_details": "Hubbell, Sue",
+      "isbn": "9782072851032",
+      "previous_rating": "5",
+      "rating": "4.78",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a182420/Sue-Hubbell-Une-annee-a-la-campagne",
+        "votes": 18,
+        "original": "4.78/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          4,
+          14
+        ],
+        "checked_on": "2026-12-27"
+      }
     }
   ],
   "summary_corrections": [
@@ -26363,6 +26524,17 @@
       "source": {
         "site": "Glénat",
         "url": "https://www.glenat.com/glenat-jeunesse/chi-poche-tome-10-9782344007181/"
+      }
+    },
+    {
+      "_id": "1654",
+      "isbn": "9782235016858",
+      "title": "Trente mille jours",
+      "author_details": "Genevoix, Maurice",
+      "display_title": "Lorelei / Trente mille jours",
+      "source": {
+        "site": "BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb34901682j"
       }
     }
   ],
