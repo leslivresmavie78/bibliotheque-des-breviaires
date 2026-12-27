@@ -4565,6 +4565,13 @@
       "year": 2000,
       "source": "https://www.hachettebookgroup.com/titles/nicci-french/beneath-the-skin/9780892967261/"
     },
+    "1677": {
+      "isbn": "9782738215161",
+      "title": "Napoléon",
+      "author_details": "Gallo, Max",
+      "year": 1997,
+      "source": "https://www.librest.com/livres/napoleon--vol--4--l-immortel-de-sainte-helene--1812-1821-max-gallo_0-1010244_9782221083604.html"
+    },
     "1681": {
       "isbn": "9782221067406",
       "title": "L’énigme Jean Moulin",
@@ -5781,6 +5788,13 @@
       "year": 1984,
       "source": "https://openlibrary.org/works/OL24422055W"
     },
+    "2493": {
+      "isbn": "9782013225298",
+      "title": "Le cheval sans tête",
+      "author_details": "Berna, Paul",
+      "year": 1955,
+      "source": "https://books.google.com/books/about/Le_cheval_sans_t%C3%AAte.html?id=M7MH0AEACAAJ"
+    },
     "2501": {
       "isbn": "9782010165054",
       "title": "L’enfant transparent",
@@ -5892,6 +5906,13 @@
       "author_details": "Fine, Anne",
       "year": 2013,
       "source": "https://openlibrary.org/works/OL17477690W"
+    },
+    "2605": {
+      "isbn": "9782010179495",
+      "title": "La Tue-Mouche",
+      "author_details": "Malineau, Jean-Hugues",
+      "year": 1992,
+      "source": "https://www.ricochet-jeunes.org/index.php/livres/la-tue-mouche"
     },
     "2614": {
       "isbn": "9782070332687",
@@ -6026,6 +6047,13 @@
       "year": 1999,
       "source": "https://openlibrary.org/works/OL42746W"
     },
+    "2766": {
+      "isbn": "9782211035033",
+      "title": "La Sixième",
+      "author_details": "Morgenstern, Susie",
+      "year": 1984,
+      "source": "https://susiemorgenstern.com/les-livres/la-sixieme/"
+    },
     "2776": {
       "isbn": "9782081644564",
       "title": "Double Meurtre à l’abbaye",
@@ -6040,12 +6068,26 @@
       "year": 1868,
       "source": "https://wwws.loc.gov/exhibits/books-that-shaped-america/1850-to-1900.html"
     },
+    "2781": {
+      "isbn": "9782013213486",
+      "title": "Le pays des 36 000 volontés",
+      "author_details": "Maurois, André",
+      "year": 1928,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb324333115"
+    },
     "2791": {
       "isbn": "9782211050418",
       "title": "La longue marche des dindes",
       "author_details": "Karr, Kathleen",
       "year": 1998,
       "source": "https://openlibrary.org/works/OL9166129W"
+    },
+    "2816": {
+      "isbn": "9782070332298",
+      "title": "Le vieil homme et la mer",
+      "author_details": "Hemingway, Ernest",
+      "year": 1952,
+      "source": "https://www.loc.gov/exhibits/america-reads/1950-to-2009.html"
     },
     "2820": {
       "isbn": "9782266200066",
@@ -6060,6 +6102,20 @@
       "author_details": "Hall, Willis",
       "year": 1978,
       "source": "https://openlibrary.org/works/OL11278597W"
+    },
+    "2828": {
+      "isbn": "9782070330119",
+      "title": "Les malheurs de Sophie",
+      "author_details": "Ségur, Sophie de",
+      "year": 1858,
+      "source": "https://gallica.bnf.fr/accueil/fr/html/la-comtesse-de-segur-1799-1874"
+    },
+    "2831": {
+      "isbn": "9782012095717",
+      "title": "L’Île du Crâne",
+      "author_details": "Horowitz, Anthony",
+      "year": 1988,
+      "source": "https://natlib.govt.nz/records/21885198"
     },
     "2859": {
       "isbn": "9780152058104",
@@ -6207,6 +6263,13 @@
       "author_details": "Jones, Diana Wynne",
       "year": 1977,
       "source": "https://openlibrary.org/works/OL60091W"
+    },
+    "2920": {
+      "isbn": "9782070538874",
+      "title": "Comment Wang-Fô fut sauvé",
+      "author_details": "Yourcenar, Marguerite",
+      "year": 1936,
+      "source": "https://nuxeo.edel.univ-poitiers.fr/nuxeo/site/esupversions/33d196f5-8637-4e24-a16c-7fc7f3fe0a0f#page=41"
     },
     "2921": {
       "isbn": "9782266068741",
@@ -7102,6 +7165,27 @@
       "year": 2015,
       "source": "https://www.glenat.com/glenat-jeunesse/chi-poche-tome-10-9782344007181/"
     },
+    "3289": {
+      "isbn": "9782253004882",
+      "title": "Le Petit Chose",
+      "author_details": "Daudet, Alphonse",
+      "year": 1868,
+      "source": "https://gallica.bnf.fr/accueil/fr/html/le-tour-de-france-des-classiques-de-la-litterature"
+    },
+    "3290": {
+      "isbn": "9782253005681",
+      "title": "Contes du lundi",
+      "author_details": "Daudet, Alphonse",
+      "year": 1873,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb303026361"
+    },
+    "3291": {
+      "isbn": "9782010144301",
+      "title": "Aventures prodigieuses de Tartarin de Tarascon",
+      "author_details": "Daudet, Alphonse",
+      "year": 1872,
+      "source": "https://gallica.bnf.fr/selections/fr/html/feuilletons-dans-la-presse-les-annees-1870"
+    },
     "3295": {
       "isbn": "9782253010609",
       "title": "Les Misérables II",
@@ -7110,6 +7194,27 @@
       "source": "https://catalogue.bnf.fr/ark:/12148/cb13516296h",
       "checked_on": "2026-12-23",
       "context": "Première parution de l’œuvre complète, le tome 2 appartient au découpage d’une édition ultérieure."
+    },
+    "3304": {
+      "isbn": "9782010147746",
+      "title": "Poil de Carotte",
+      "author_details": "Renard, Jules",
+      "year": 1894,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb16688716x"
+    },
+    "3309": {
+      "isbn": "9782253007838",
+      "title": "Jacquou le croquant",
+      "author_details": "Le Roy, Eugène",
+      "year": 1899,
+      "source": "https://www.larousse.fr/encyclopedie/oeuvre/Jacquou_le_Croquant/125499"
+    },
+    "3487": {
+      "isbn": "9782070339952",
+      "title": "La brave Anna",
+      "author_details": "Stein, Gertrude",
+      "year": 1909,
+      "source": "https://wwnorton.co.uk/books/9780393979039-three-lives-and-q-e-d"
     },
     "3563": {
       "isbn": "9782702434550",
@@ -7642,104 +7747,6 @@
       "author_details": "Da Costa, Mélissa",
       "year": 2021,
       "source": "https://www.albin-michel.fr/je-revenais-des-autres-9782226456120"
-    },
-    "1677": {
-      "isbn": "9782738215161",
-      "title": "Napoléon",
-      "author_details": "Gallo, Max",
-      "year": 1997,
-      "source": "https://www.librest.com/livres/napoleon--vol--4--l-immortel-de-sainte-helene--1812-1821-max-gallo_0-1010244_9782221083604.html"
-    },
-    "2493": {
-      "isbn": "9782013225298",
-      "title": "Le cheval sans tête",
-      "author_details": "Berna, Paul",
-      "year": 1955,
-      "source": "https://books.google.com/books/about/Le_cheval_sans_t%C3%AAte.html?id=M7MH0AEACAAJ"
-    },
-    "2605": {
-      "isbn": "9782010179495",
-      "title": "La Tue-Mouche",
-      "author_details": "Malineau, Jean-Hugues",
-      "year": 1992,
-      "source": "https://www.ricochet-jeunes.org/index.php/livres/la-tue-mouche"
-    },
-    "2766": {
-      "isbn": "9782211035033",
-      "title": "La Sixième",
-      "author_details": "Morgenstern, Susie",
-      "year": 1984,
-      "source": "https://susiemorgenstern.com/les-livres/la-sixieme/"
-    },
-    "2781": {
-      "isbn": "9782013213486",
-      "title": "Le pays des 36 000 volontés",
-      "author_details": "Maurois, André",
-      "year": 1928,
-      "source": "https://catalogue.bnf.fr/ark:/12148/cb324333115"
-    },
-    "2816": {
-      "isbn": "9782070332298",
-      "title": "Le vieil homme et la mer",
-      "author_details": "Hemingway, Ernest",
-      "year": 1952,
-      "source": "https://www.loc.gov/exhibits/america-reads/1950-to-2009.html"
-    },
-    "2828": {
-      "isbn": "9782070330119",
-      "title": "Les malheurs de Sophie",
-      "author_details": "Ségur, Sophie de",
-      "year": 1858,
-      "source": "https://gallica.bnf.fr/accueil/fr/html/la-comtesse-de-segur-1799-1874"
-    },
-    "2831": {
-      "isbn": "9782012095717",
-      "title": "L’Île du Crâne",
-      "author_details": "Horowitz, Anthony",
-      "year": 1988,
-      "source": "https://natlib.govt.nz/records/21885198"
-    },
-    "2920": {
-      "isbn": "9782070538874",
-      "title": "Comment Wang-Fô fut sauvé",
-      "author_details": "Yourcenar, Marguerite",
-      "year": 1936,
-      "source": "https://nuxeo.edel.univ-poitiers.fr/nuxeo/site/esupversions/33d196f5-8637-4e24-a16c-7fc7f3fe0a0f#page=41"
-    },
-    "3289": {
-      "isbn": "9782253004882",
-      "title": "Le Petit Chose",
-      "author_details": "Daudet, Alphonse",
-      "year": 1868,
-      "source": "https://gallica.bnf.fr/accueil/fr/html/le-tour-de-france-des-classiques-de-la-litterature"
-    },
-    "3290": {
-      "isbn": "9782253005681",
-      "title": "Contes du lundi",
-      "author_details": "Daudet, Alphonse",
-      "year": 1873,
-      "source": "https://catalogue.bnf.fr/ark:/12148/cb303026361"
-    },
-    "3291": {
-      "isbn": "9782010144301",
-      "title": "Aventures prodigieuses de Tartarin de Tarascon",
-      "author_details": "Daudet, Alphonse",
-      "year": 1872,
-      "source": "https://gallica.bnf.fr/selections/fr/html/feuilletons-dans-la-presse-les-annees-1870"
-    },
-    "3304": {
-      "isbn": "9782010147746",
-      "title": "Poil de Carotte",
-      "author_details": "Renard, Jules",
-      "year": 1894,
-      "source": "https://catalogue.bnf.fr/ark:/12148/cb16688716x"
-    },
-    "3309": {
-      "isbn": "9782253007838",
-      "title": "Jacquou le croquant",
-      "author_details": "Le Roy, Eugène",
-      "year": 1899,
-      "source": "https://www.larousse.fr/encyclopedie/oeuvre/Jacquou_le_Croquant/125499"
     }
   },
   "covers": {
