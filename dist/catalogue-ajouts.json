@@ -1190,6 +1190,20 @@
       "genre": "Roman contemporain adulte | Reconstruction • Amitié • Montagne",
       "date_added": "2026-12-26 18:45:13",
       "literary_awards": ""
+    },
+    {
+      "_id": "public-solotareff-vie-secrete-foret",
+      "title": "La vie secrète de la forêt",
+      "author_details": "Solotareff, Grégoire",
+      "isbn": "",
+      "rating": "",
+      "series_details": "",
+      "pages": "",
+      "description": "Au fil des saisons, les animaux et les lutins de la forêt connaissent des aventures, des disputes, des amitiés et des histoires d’amour. Des sorcières viennent parfois troubler ce petit monde.",
+      "notes": "",
+      "genre": "Contes jeunesse | À partir de 8 ans | Forêt • Animaux • Humour",
+      "date_added": "2026-12-27 16:16:21",
+      "literary_awards": ""
     }
   ],
   "updates": [
@@ -4565,6 +4579,13 @@
       "year": 2000,
       "source": "https://www.hachettebookgroup.com/titles/nicci-french/beneath-the-skin/9780892967261/"
     },
+    "1677": {
+      "isbn": "9782738215161",
+      "title": "Napoléon",
+      "author_details": "Gallo, Max",
+      "year": 1997,
+      "source": "https://www.librest.com/livres/napoleon--vol--4--l-immortel-de-sainte-helene--1812-1821-max-gallo_0-1010244_9782221083604.html"
+    },
     "1681": {
       "isbn": "9782221067406",
       "title": "L’énigme Jean Moulin",
@@ -5781,6 +5802,13 @@
       "year": 1984,
       "source": "https://openlibrary.org/works/OL24422055W"
     },
+    "2493": {
+      "isbn": "9782013225298",
+      "title": "Le cheval sans tête",
+      "author_details": "Berna, Paul",
+      "year": 1955,
+      "source": "https://books.google.com/books/about/Le_cheval_sans_t%C3%AAte.html?id=M7MH0AEACAAJ"
+    },
     "2501": {
       "isbn": "9782010165054",
       "title": "L’enfant transparent",
@@ -5886,12 +5914,26 @@
       "year": 1991,
       "source": "https://openlibrary.org/works/OL69301W"
     },
+    "2584": {
+      "isbn": "9782747034173",
+      "title": "La dent de vampire",
+      "author_details": "Donbavand, Tommy",
+      "year": 2008,
+      "source": "https://library.wasatchcounty.gov/Record/130201"
+    },
     "2596": {
       "isbn": "9782211212137",
       "title": "Le chat assassin s’en va",
       "author_details": "Fine, Anne",
       "year": 2013,
       "source": "https://openlibrary.org/works/OL17477690W"
+    },
+    "2605": {
+      "isbn": "9782010179495",
+      "title": "La Tue-Mouche",
+      "author_details": "Malineau, Jean-Hugues",
+      "year": 1992,
+      "source": "https://www.ricochet-jeunes.org/index.php/livres/la-tue-mouche"
     },
     "2614": {
       "isbn": "9782070332687",
@@ -6026,6 +6068,13 @@
       "year": 1999,
       "source": "https://openlibrary.org/works/OL42746W"
     },
+    "2766": {
+      "isbn": "9782211035033",
+      "title": "La Sixième",
+      "author_details": "Morgenstern, Susie",
+      "year": 1984,
+      "source": "https://susiemorgenstern.com/les-livres/la-sixieme/"
+    },
     "2776": {
       "isbn": "9782081644564",
       "title": "Double Meurtre à l’abbaye",
@@ -6040,12 +6089,26 @@
       "year": 1868,
       "source": "https://wwws.loc.gov/exhibits/books-that-shaped-america/1850-to-1900.html"
     },
+    "2781": {
+      "isbn": "9782013213486",
+      "title": "Le pays des 36 000 volontés",
+      "author_details": "Maurois, André",
+      "year": 1928,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb324333115"
+    },
     "2791": {
       "isbn": "9782211050418",
       "title": "La longue marche des dindes",
       "author_details": "Karr, Kathleen",
       "year": 1998,
       "source": "https://openlibrary.org/works/OL9166129W"
+    },
+    "2816": {
+      "isbn": "9782070332298",
+      "title": "Le vieil homme et la mer",
+      "author_details": "Hemingway, Ernest",
+      "year": 1952,
+      "source": "https://www.loc.gov/exhibits/america-reads/1950-to-2009.html"
     },
     "2820": {
       "isbn": "9782266200066",
@@ -6060,6 +6123,20 @@
       "author_details": "Hall, Willis",
       "year": 1978,
       "source": "https://openlibrary.org/works/OL11278597W"
+    },
+    "2828": {
+      "isbn": "9782070330119",
+      "title": "Les malheurs de Sophie",
+      "author_details": "Ségur, Sophie de",
+      "year": 1858,
+      "source": "https://gallica.bnf.fr/accueil/fr/html/la-comtesse-de-segur-1799-1874"
+    },
+    "2831": {
+      "isbn": "9782012095717",
+      "title": "L’Île du Crâne",
+      "author_details": "Horowitz, Anthony",
+      "year": 1988,
+      "source": "https://natlib.govt.nz/records/21885198"
     },
     "2859": {
       "isbn": "9780152058104",
@@ -6207,6 +6284,13 @@
       "author_details": "Jones, Diana Wynne",
       "year": 1977,
       "source": "https://openlibrary.org/works/OL60091W"
+    },
+    "2920": {
+      "isbn": "9782070538874",
+      "title": "Comment Wang-Fô fut sauvé",
+      "author_details": "Yourcenar, Marguerite",
+      "year": 1936,
+      "source": "https://nuxeo.edel.univ-poitiers.fr/nuxeo/site/esupversions/33d196f5-8637-4e24-a16c-7fc7f3fe0a0f#page=41"
     },
     "2921": {
       "isbn": "9782266068741",
@@ -7102,6 +7186,27 @@
       "year": 2015,
       "source": "https://www.glenat.com/glenat-jeunesse/chi-poche-tome-10-9782344007181/"
     },
+    "3289": {
+      "isbn": "9782253004882",
+      "title": "Le Petit Chose",
+      "author_details": "Daudet, Alphonse",
+      "year": 1868,
+      "source": "https://gallica.bnf.fr/accueil/fr/html/le-tour-de-france-des-classiques-de-la-litterature"
+    },
+    "3290": {
+      "isbn": "9782253005681",
+      "title": "Contes du lundi",
+      "author_details": "Daudet, Alphonse",
+      "year": 1873,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb303026361"
+    },
+    "3291": {
+      "isbn": "9782010144301",
+      "title": "Aventures prodigieuses de Tartarin de Tarascon",
+      "author_details": "Daudet, Alphonse",
+      "year": 1872,
+      "source": "https://gallica.bnf.fr/selections/fr/html/feuilletons-dans-la-presse-les-annees-1870"
+    },
     "3295": {
       "isbn": "9782253010609",
       "title": "Les Misérables II",
@@ -7110,6 +7215,27 @@
       "source": "https://catalogue.bnf.fr/ark:/12148/cb13516296h",
       "checked_on": "2026-12-23",
       "context": "Première parution de l’œuvre complète, le tome 2 appartient au découpage d’une édition ultérieure."
+    },
+    "3304": {
+      "isbn": "9782010147746",
+      "title": "Poil de Carotte",
+      "author_details": "Renard, Jules",
+      "year": 1894,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb16688716x"
+    },
+    "3309": {
+      "isbn": "9782253007838",
+      "title": "Jacquou le croquant",
+      "author_details": "Le Roy, Eugène",
+      "year": 1899,
+      "source": "https://www.larousse.fr/encyclopedie/oeuvre/Jacquou_le_Croquant/125499"
+    },
+    "3487": {
+      "isbn": "9782070339952",
+      "title": "La brave Anna",
+      "author_details": "Stein, Gertrude",
+      "year": 1909,
+      "source": "https://wwnorton.co.uk/books/9780393979039-three-lives-and-q-e-d"
     },
     "3563": {
       "isbn": "9782702434550",
@@ -7642,6 +7768,27 @@
       "author_details": "Da Costa, Mélissa",
       "year": 2021,
       "source": "https://www.albin-michel.fr/je-revenais-des-autres-9782226456120"
+    },
+    "75": {
+      "isbn": "9791027602001",
+      "title": "Moi, super-héros !",
+      "author_details": "Bloch, Serge",
+      "year": 2016,
+      "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/bloch_serge.pdf#page=4"
+    },
+    "public-solotareff-vie-secrete-foret": {
+      "isbn": "",
+      "title": "La vie secrète de la forêt",
+      "author_details": "Solotareff, Grégoire",
+      "year": 2019,
+      "source": "https://www.ecoledesloisirs.fr/livre/la-vie-secrete-de-la-foret-9782211304511"
+    },
+    "2479": {
+      "isbn": "",
+      "title": "100 % Boys - Trucs et astuces pour les aventuriers",
+      "author_details": "oliver, Martin",
+      "year": 2013,
+      "source": "https://www.livrenpoche.com/fr-be/products/livre-100-boys-trucs-et-astuces-pour-les-aventuriers"
     }
   },
   "covers": {
@@ -9465,6 +9612,85 @@
       "source": "https://www.mollat.com/livres/2586679/melissa-da-costa-je-revenais-des-autres",
       "image_source": "https://images.epagine.fr/138/9782253936138_1_75.jpg",
       "checked_on": "2026-12-26"
+    },
+    "75": {
+      "_id": "75",
+      "isbn": "9791027602001",
+      "title": "Moi, super-héros !",
+      "author_details": "Bloch, Serge",
+      "series_details": "La vraie vie de Toto (6)",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/42e3e6ea9474b4caf4ca9a0f57054079e7c5edc8de33314afb15a22a85318109.jpg",
+      "sha256": "42e3e6ea9474b4caf4ca9a0f57054079e7c5edc8de33314afb15a22a85318109",
+      "source_type": "reader",
+      "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/bloch_serge.pdf#page=4",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/42e3e6ea9474b4caf4ca9a0f57054079e7c5edc8de33314afb15a22a85318109.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "public-solotareff-vie-secrete-foret": {
+      "_id": "public-solotareff-vie-secrete-foret",
+      "isbn": "",
+      "title": "La vie secrète de la forêt",
+      "author_details": "Solotareff, Grégoire",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/e5369c3c8bc7064b45f0de71ee7791c9c222aecd142ecd3097c57875dd26ca40.jpg",
+      "sha256": "e5369c3c8bc7064b45f0de71ee7791c9c222aecd142ecd3097c57875dd26ca40",
+      "source_type": "reader",
+      "source": "https://www.ecoledesloisirs.fr/livre/la-vie-secrete-de-la-foret-9782211304511",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/e5369c3c8bc7064b45f0de71ee7791c9c222aecd142ecd3097c57875dd26ca40.jpg",
+      "checked_on": "2026-12-27",
+      "cover_isbn": "9782211304511"
+    },
+    "2479": {
+      "_id": "2479",
+      "isbn": "",
+      "title": "100 % Boys - Trucs et astuces pour les aventuriers",
+      "author_details": "oliver, Martin",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/0f9ff4b01f636a66e67fd0e63dd7839cad614f279da44f06e855ee7fe2c4f6d2.jpg",
+      "sha256": "0f9ff4b01f636a66e67fd0e63dd7839cad614f279da44f06e855ee7fe2c4f6d2",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/0f9ff4b01f636a66e67fd0e63dd7839cad614f279da44f06e855ee7fe2c4f6d2.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/0f9ff4b01f636a66e67fd0e63dd7839cad614f279da44f06e855ee7fe2c4f6d2.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "681": {
+      "_id": "681",
+      "isbn": "",
+      "title": "Mrs McGinty est morte",
+      "author_details": "Christie, Agatha",
+      "series_details": "Hercule Poirot",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc.jpg",
+      "sha256": "6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "1947": {
+      "_id": "1947",
+      "isbn": "",
+      "title": "Bonbons, caramels et chocolats",
+      "author_details": "Parques,",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg",
+      "sha256": "5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg",
+      "checked_on": "2026-12-27"
     }
   },
   "rating_sources": {
@@ -11009,6 +11235,150 @@
         "site": "Léa Grandin · @lea.grandin",
         "url": "https://www.instagram.com/reel/DCOkADhshL4/",
         "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "1461",
+      "isbn": "9782070363735",
+      "title": "La promesse de l’aube",
+      "author_details": "Gary, Romain",
+      "quote": "Christopher Laquieze présente La Promesse de l’aube, la lecture de son book club.",
+      "source": {
+        "site": "Christopher Laquieze · @chris.laquieze",
+        "url": "https://www.instagram.com/reel/DH-uonSSGpt/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782226480811",
+      "isbn": "9782226480811",
+      "title": "Tokyorama",
+      "author_details": "Grangé, Jean-Christophe",
+      "quote": "Ma Libraire Bien-Aimée recommande Tokyorama dans sa chronique « Votre thriller du week-end ».",
+      "source": {
+        "site": "Ma Libraire Bien-Aimée · @malibraire",
+        "url": "https://www.instagram.com/reel/DghEPxgMUVD/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782265160170",
+      "isbn": "9782265160170",
+      "title": "La Route du diable",
+      "author_details": "Thilliez, Franck (alias Caleb Traskman)",
+      "quote": "« Ma lecture horrifique la plus addictive de cette année »",
+      "source": {
+        "site": "Ode C. · @ode.c_",
+        "url": "https://www.instagram.com/reel/Ddg4JnpI4NW/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9791042902018",
+      "isbn": "9791042902018",
+      "title": "Inheritance, tome 2 : La Vengeance de la veuve noire",
+      "author_details": "Moncomble, Morgane",
+      "quote": "« Mais purée je me régale !!! »",
+      "source": {
+        "site": "Lola Nomadlife · @lola_nomadlife",
+        "url": "https://www.instagram.com/reel/DdLYgyIM3MS/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782073139900",
+      "isbn": "9782073139900",
+      "title": "Un si beau couple",
+      "author_details": "Wolfe, Leslie",
+      "quote": "« Un thriller psychologique très efficace ! »",
+      "source": {
+        "site": "Steffdepikiti · @steffdepikiti",
+        "url": "https://www.instagram.com/reel/DbQpcxjivj8/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782226486349",
+      "isbn": "9782226486349",
+      "title": "Au bord du monde",
+      "author_details": "Werber, Bernard",
+      "quote": "« C’est tellement bien construit qu’à la fin de ma lecture, j’en venais presque à douter que la Terre soit ronde… »",
+      "source": {
+        "site": "Le Monde de Côme · @lemondedecome",
+        "url": "https://www.instagram.com/reel/Df5EtvNxgiY/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782073161925",
+      "isbn": "9782073161925",
+      "title": "La Solitude des professeurs est infinie",
+      "author_details": "Haenel, Yannick",
+      "quote": "« Insuffler de la poésie dans la vie comme Romain Gary y glissait de l’humour, c’est désamorcer le réel et le rendre plus supportable. »",
+      "source": {
+        "site": "Martin Boujol · @la.nuit.sera.mots",
+        "url": "https://www.instagram.com/reel/DfNO7cFtJEv/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "431",
+      "isbn": "9782070393459",
+      "title": "Le Choix de Sophie",
+      "author_details": "Styron, William",
+      "quote": "Il recommande ce magnifique classique et souligne la force de ses personnages.",
+      "source": {
+        "site": "Martin Boujol · YouTube, La nuit sera mots",
+        "url": "https://www.youtube.com/watch?v=MgHhNv_mO5g&t=1348s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1550",
+      "isbn": "9782743664060",
+      "title": "Le Rêve du jaguar",
+      "author_details": "Bonnefoy, Miguel",
+      "quote": "« Un de mes gros coups de cœur de l’année. »",
+      "source": {
+        "site": "Martin Boujol · YouTube, La nuit sera mots",
+        "url": "https://www.youtube.com/watch?v=MgHhNv_mO5g&t=1435s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1116",
+      "isbn": "9782073061041",
+      "title": "L’Ami du Prince",
+      "author_details": "Jaeglé, Marianne",
+      "quote": "« C’est un livre qui m’a beaucoup impressionné que j’ai lu d’une traite. »",
+      "source": {
+        "site": "Martin Boujol · YouTube, La nuit sera mots",
+        "url": "https://www.youtube.com/watch?v=MgHhNv_mO5g&t=2367s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1461",
+      "isbn": "9782070363735",
+      "title": "La promesse de l’aube",
+      "author_details": "Gary, Romain",
+      "quote": "Martin Boujol raconte le choc de sa lecture, dans cet entretien sur cinq livres qui l’ont transformé.",
+      "source": {
+        "site": "Martin Boujol · YouTube, Métamorphose",
+        "url": "https://www.youtube.com/watch?v=WB5xiHponE8&t=764s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1869",
+      "isbn": "9782072844812",
+      "title": "En attendant Bojangles",
+      "author_details": "Bourdeaut, Olivier",
+      "quote": "Martin Boujol évoque ce roman parmi les cinq livres qui ont changé sa vie.",
+      "source": {
+        "site": "Martin Boujol · YouTube, Métamorphose",
+        "url": "https://www.youtube.com/watch?v=WB5xiHponE8&t=1860s",
+        "kind": "Avis vidéo"
       }
     }
   ],
@@ -17263,6 +17633,31 @@
             "url": "https://www.actusf.com/detail-d-un-article/Le-secret-de-l-epouvanteur"
           },
           "quote": "Ce livre est excellent, depuis les débuts de la série je trouve que Delaney s'améliore à chaque tome"
+        }
+      ]
+    },
+    {
+      "_id": "1461",
+      "title": "La promesse de l’aube",
+      "author_details": "Gary, Romain",
+      "isbn": "9782070363735",
+      "previous_notes": "❤️ Avis libraire Fnac\n« …texte du coup de cœur… »\n\n📰 Presse Le Monde\n« …avis de presse… »\n\n💬 Avis lecteur Fnac\n« …avis lecteur… »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "La Procure",
+            "url": "https://www.laprocure.com/product/306366/gary-romain-la-promesse-de-l-aube"
+          },
+          "quote": "Quel élan dans ce récit de l’amour démesuré d’une mère, extravagante et possessive, pour son fils…"
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Aziz E. · Fnac",
+            "url": "https://www.fnac.com/La-promesse-de-l-aube/a167541/avis"
+          },
+          "quote": "Je conseille vivement la lecture de ce roman magnifique."
         }
       ]
     }
@@ -25101,6 +25496,30 @@
         "site": "Hatier / Distribution HMH",
         "url": "https://distributionhmh.com/livre/ratus-chez-le-coiffeur/"
       }
+    },
+    {
+      "_id": "2255",
+      "isbn": "9782871422457",
+      "title": "Le loup conteur",
+      "author_details": "Bloom, Becky|Biet, Pascal",
+      "previous_description": "Cet ensemble interdisciplinaire sur la thématique du loup vise à développer les principales compétences travaillées en maternelle en langue écrite, mathématiques et éveil à travers un ensemble d'activités pédagogiques à partir et en prolongement de 2 ouvrages",
+      "description": "Un loup arrive dans une ferme. À sa grande surprise, les animaux ne s’intéressent pas à lui : ils sont plongés dans leurs livres. Vexé, le loup décide d’apprendre à lire, lui aussi…",
+      "source": {
+        "site": "Mijade (catalogue éditeur, résumé reformulé)",
+        "url": "https://www.mijade.be/jeunesse/images/pg_telechargements/Catalogue%20PM%202017.pdf#page=6"
+      }
+    },
+    {
+      "_id": "1947",
+      "isbn": "",
+      "title": "Bonbons, caramels et chocolats",
+      "author_details": "Parques,",
+      "previous_description": "",
+      "description": "Recueil publié par Arcueil Animation, réunissant sept nouvelles de sept auteurs : La comptine, Assortiment, www.serge-duroc.com, Arrêtez le chimique, tout de suite, La vie en cabane, Papiers de bonbons et Sous les pavés, le sucre.",
+      "source": {
+        "site": "Sommaire de l’exemplaire examiné à la bibliothèque",
+        "url": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg"
+      }
     }
   ],
   "display_titles": [
@@ -26730,6 +27149,73 @@
       "source": {
         "site": "BnF",
         "url": "https://catalogue.bnf.fr/ark:/12148/cb34901682j"
+      }
+    },
+    {
+      "_id": "1677",
+      "isbn": "9782738215161",
+      "title": "Napoléon",
+      "author_details": "Gallo, Max",
+      "display_title": "Napoléon, tome 4 : L’Immortel de Sainte-Hélène (1812–1821)",
+      "source": {
+        "site": "BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb37713400k"
+      }
+    },
+    {
+      "_id": "1952",
+      "isbn": "2724239911",
+      "title": "Les Cendres de la gloire",
+      "author_details": "Carrière, Jean",
+      "display_title": "Les Cendres de la gloire ou le Prix d’un Goncourt",
+      "source": {
+        "site": "BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb34989911f"
+      }
+    },
+    {
+      "_id": "1988",
+      "isbn": "9782868046444",
+      "title": "Un médium avec nous",
+      "author_details": "Derlich, Didier",
+      "display_title": "Un médium avec vous",
+      "source": {
+        "site": "BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb350137107"
+      }
+    },
+    {
+      "_id": "2119",
+      "isbn": "9782070531530",
+      "title": "Hollywood",
+      "author_details": "Bosséno, Christian-Marc|Gerstenkorn, Jacques",
+      "display_title": "Hollywood, l’usine à rêves",
+      "source": {
+        "site": "Gallimard",
+        "url": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Decouvertes-Gallimard/Arts/Hollywood"
+      }
+    },
+    {
+      "_id": "681",
+      "isbn": "",
+      "title": "Mrs McGinty est morte",
+      "author_details": "Christie, Agatha",
+      "display_title": "Mrs Mac Ginty est morte",
+      "source": {
+        "site": "Couverture de l’exemplaire de la bibliothèque",
+        "url": "https://biblio-breviaires.github.io/book-covers/6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc.jpg"
+      }
+    },
+    {
+      "_id": "1947",
+      "isbn": "",
+      "title": "Bonbons, caramels et chocolats",
+      "author_details": "Parques,",
+      "display_title": "Bonbons, caramels et chocolats",
+      "display_authors": "Parques, Erik-Cécile|Bonnaire, Marie-Cécile|Chaine, Guy|Hilaire, Bruno|Sordet, Hélène|Serrie, Florence|Lelay, Sylvie",
+      "source": {
+        "site": "Sommaire de l’exemplaire examiné à la bibliothèque",
+        "url": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg"
       }
     }
   ],

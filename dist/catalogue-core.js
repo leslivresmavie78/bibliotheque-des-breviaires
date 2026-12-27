@@ -231,13 +231,18 @@ export function coverFor(row, publicationYear, data) {
   if (![entry.width, entry.height].every(value => Number.isInteger(value) && value > 0 && value <= 4096)) return null;
   const localImage = data.schema_version === 2 && /^[a-f0-9]{64}$/.test(entry.sha256) && ['jpg', 'png', 'webp'].some(extension => entry.src === `book-covers/${entry.sha256}.${extension}`);
   const recovered = localImage && entry.source_type === 'bookcatalogue';
+  // A photograph of the actual library copy is valid even when it predates ISBNs.
+  const physical = localImage && entry.source_type === 'library-photo' && entry.physical_verified === true
+    && entry._id === row._id && entry.series_details === row.series_details
+    && Math.min(entry.width, entry.height) >= 180 && Math.max(entry.width, entry.height) >= 280
+    && entry.source === `https://biblio-breviaires.github.io/${entry.src}` && entry.image_source === entry.source;
   let researched = false;
   const identifiedEdition = /^(?:\d{13}|\d{9}[\dXx])$/.test(row.isbn) || (row.isbn === '' || /^OCLC:\d+$/.test(row.isbn)) && /^\d{13}$/.test(entry.cover_isbn);
   if (localImage && ['publisher', 'bookseller', 'institution', 'reader'].includes(entry.source_type) && entry._id === row._id && entry.series_details === row.series_details && identifiedEdition && Math.min(entry.width, entry.height) >= 180 && Math.max(entry.width, entry.height) >= 280) {
     try { researched = [entry.source, entry.image_source].every(source => new URL(source).protocol === 'https:'); } catch { /* An incomplete source does not provide a cover. */ }
   }
   const trial = (data.schema_version === 2 || data.cohort_year === 2026) && entry.source_type === undefined && publicationYear === 2026 && /^\d{13}$/.test(row.isbn) && entry.src === `book-cover-${row.isbn}.jpg` && entry.height > entry.width;
-  if (!recovered && !researched && !trial) return null;
+  if (!recovered && !researched && !trial && !physical) return null;
   return entry;
 }
 
@@ -269,7 +274,8 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}, edition
   return rows.map(row => {
     if (!row._id || !row.title || ids.has(row._id)) throw new Error('Le catalogue contient un identifiant absent ou en double.');
     ids.add(row._id);
-    const authors = row.author_details.split('|').map(x => x.trim()).filter(Boolean).map(displayAuthor);
+    const authorDisplay = row.display_authors || row.author_details;
+    const authors = authorDisplay.split('|').map(x => x.trim()).filter(Boolean).map(displayAuthor);
     const genreParts = row.genre.split('|').map(x => x.trim()).filter(Boolean);
     const category = genreParts.shift() || 'Genre non renseigné';
     const age = genreParts.find(x => /^(?:d[eè]s|[aà]\s+partir\s+de)\s+(?:\d|la\s+naissance\b)/i.test(x)) || '';
@@ -282,7 +288,7 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}, edition
     const audience = editorialAge ? audienceFor(category, null) : audienceFor(category, minAge);
     const ratingNumber = Number((row.rating || '').replace(',', '.'));
     const rating = Number.isFinite(ratingNumber) && ratingNumber > 0 && ratingNumber <= 5 ? ratingNumber : null;
-    const book = { id: row._id, title: row.display_title || row.title, authors, sortAuthor: row.author_details.split('|')[0], category, age, minAge, audience, themes, rating, series: FRENCH_SERIES[row.isbn] || row.series_details || '', language: VERIFIED_ENGLISH.has(row.isbn) ? 'en' : '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
+    const book = { id: row._id, title: row.display_title || row.title, authors, sortAuthor: authorDisplay.split('|')[0], category, age, minAge, audience, themes, rating, series: FRENCH_SERIES[row.isbn] || row.series_details || '', language: VERIFIED_ENGLISH.has(row.isbn) ? 'en' : '', pages: /^\d+$/.test(row.pages) && Number(row.pages) > 0 ? Number(row.pages) : null, summary: row.description || '', reviews: row.notes || '', isbn: row.isbn || '', addedAt: parseAddedAt(row.date_added), awards: (row.literary_awards || '').split(/\r?\n/).map(value => value.trim()).filter(Boolean) };
     const noel = noel2026Recommendation(book.isbn);
     if (noel) {
       // Le conseil mis à jour n’altère pas le rayon du livre.
@@ -306,7 +312,7 @@ export function prepareBooks(rows, publicationData = {}, coverData = {}, edition
     book.authorWords = [...new Set(words([row.author_details, ...authors].join(' ')))]; book.authorKey = searchKey(authors.join(' '));
     // Les catalogues saisissent les noms sous la forme « Nom, Prénom ».
     // Un nom exact prime sur un prénom ou un simple thème/prix homonyme.
-    book.authorSurnameWords = [...new Set(row.author_details.split('|').flatMap(value => {
+    book.authorSurnameWords = [...new Set(authorDisplay.split('|').flatMap(value => {
       const trimmed = value.trim(), comma = trimmed.indexOf(',');
       return comma >= 0 ? words(trimmed.slice(0, comma)) : words(trimmed).length === 1 ? words(trimmed) : [];
     }))];

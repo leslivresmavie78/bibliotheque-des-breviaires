@@ -7782,6 +7782,13 @@
       "author_details": "Solotareff, Grégoire",
       "year": 2019,
       "source": "https://www.ecoledesloisirs.fr/livre/la-vie-secrete-de-la-foret-9782211304511"
+    },
+    "2479": {
+      "isbn": "",
+      "title": "100 % Boys - Trucs et astuces pour les aventuriers",
+      "author_details": "oliver, Martin",
+      "year": 2013,
+      "source": "https://www.livrenpoche.com/fr-be/products/livre-100-boys-trucs-et-astuces-pour-les-aventuriers"
     }
   },
   "covers": {
@@ -9636,6 +9643,54 @@
       "image_source": "https://biblio-breviaires.github.io/book-covers/e5369c3c8bc7064b45f0de71ee7791c9c222aecd142ecd3097c57875dd26ca40.jpg",
       "checked_on": "2026-12-27",
       "cover_isbn": "9782211304511"
+    },
+    "2479": {
+      "_id": "2479",
+      "isbn": "",
+      "title": "100 % Boys - Trucs et astuces pour les aventuriers",
+      "author_details": "oliver, Martin",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/0f9ff4b01f636a66e67fd0e63dd7839cad614f279da44f06e855ee7fe2c4f6d2.jpg",
+      "sha256": "0f9ff4b01f636a66e67fd0e63dd7839cad614f279da44f06e855ee7fe2c4f6d2",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/0f9ff4b01f636a66e67fd0e63dd7839cad614f279da44f06e855ee7fe2c4f6d2.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/0f9ff4b01f636a66e67fd0e63dd7839cad614f279da44f06e855ee7fe2c4f6d2.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "681": {
+      "_id": "681",
+      "isbn": "",
+      "title": "Mrs McGinty est morte",
+      "author_details": "Christie, Agatha",
+      "series_details": "Hercule Poirot",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc.jpg",
+      "sha256": "6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "1947": {
+      "_id": "1947",
+      "isbn": "",
+      "title": "Bonbons, caramels et chocolats",
+      "author_details": "Parques,",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg",
+      "sha256": "5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg",
+      "checked_on": "2026-12-27"
     }
   },
   "rating_sources": {
@@ -25453,6 +25508,18 @@
         "site": "Mijade (catalogue éditeur, résumé reformulé)",
         "url": "https://www.mijade.be/jeunesse/images/pg_telechargements/Catalogue%20PM%202017.pdf#page=6"
       }
+    },
+    {
+      "_id": "1947",
+      "isbn": "",
+      "title": "Bonbons, caramels et chocolats",
+      "author_details": "Parques,",
+      "previous_description": "",
+      "description": "Recueil publié par Arcueil Animation, réunissant sept nouvelles de sept auteurs : La comptine, Assortiment, www.serge-duroc.com, Arrêtez le chimique, tout de suite, La vie en cabane, Papiers de bonbons et Sous les pavés, le sucre.",
+      "source": {
+        "site": "Sommaire de l’exemplaire examiné à la bibliothèque",
+        "url": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg"
+      }
     }
   ],
   "display_titles": [
@@ -27126,6 +27193,29 @@
       "source": {
         "site": "Gallimard",
         "url": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Decouvertes-Gallimard/Arts/Hollywood"
+      }
+    },
+    {
+      "_id": "681",
+      "isbn": "",
+      "title": "Mrs McGinty est morte",
+      "author_details": "Christie, Agatha",
+      "display_title": "Mrs Mac Ginty est morte",
+      "source": {
+        "site": "Couverture de l’exemplaire de la bibliothèque",
+        "url": "https://biblio-breviaires.github.io/book-covers/6b85bc9e0f25a7259b25e316cd88531532253a3539fadd1b00367f6041737fdc.jpg"
+      }
+    },
+    {
+      "_id": "1947",
+      "isbn": "",
+      "title": "Bonbons, caramels et chocolats",
+      "author_details": "Parques,",
+      "display_title": "Bonbons, caramels et chocolats",
+      "display_authors": "Parques, Erik-Cécile|Bonnaire, Marie-Cécile|Chaine, Guy|Hilaire, Bruno|Sordet, Hélène|Serrie, Florence|Lelay, Sylvie",
+      "source": {
+        "site": "Sommaire de l’exemplaire examiné à la bibliothèque",
+        "url": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg"
       }
     }
   ],

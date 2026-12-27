@@ -169,6 +169,7 @@ function applyEditorialAdditions(rows, changes) {
     if (!catalogueIdentityMatches(row, entry) || !editorialSource(entry.source)
       || typeof entry.display_title !== 'string' || !entry.display_title.trim()) continue;
     row.display_title = entry.display_title.trim();
+    if (typeof entry.display_authors === 'string' && entry.display_authors.trim()) row.display_authors = entry.display_authors.trim();
   }
   const reviewSources = new Map(), recommendations = new Map(), reviewCards = new Map();
   for (const entry of Array.isArray(changes?.review_updates) ? changes.review_updates : []) {
