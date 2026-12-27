@@ -7656,6 +7656,90 @@
       "author_details": "Berna, Paul",
       "year": 1955,
       "source": "https://books.google.com/books/about/Le_cheval_sans_t%C3%AAte.html?id=M7MH0AEACAAJ"
+    },
+    "2605": {
+      "isbn": "9782010179495",
+      "title": "La Tue-Mouche",
+      "author_details": "Malineau, Jean-Hugues",
+      "year": 1992,
+      "source": "https://www.ricochet-jeunes.org/index.php/livres/la-tue-mouche"
+    },
+    "2766": {
+      "isbn": "9782211035033",
+      "title": "La Sixième",
+      "author_details": "Morgenstern, Susie",
+      "year": 1984,
+      "source": "https://susiemorgenstern.com/les-livres/la-sixieme/"
+    },
+    "2781": {
+      "isbn": "9782013213486",
+      "title": "Le pays des 36 000 volontés",
+      "author_details": "Maurois, André",
+      "year": 1928,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb324333115"
+    },
+    "2816": {
+      "isbn": "9782070332298",
+      "title": "Le vieil homme et la mer",
+      "author_details": "Hemingway, Ernest",
+      "year": 1952,
+      "source": "https://www.loc.gov/exhibits/america-reads/1950-to-2009.html"
+    },
+    "2828": {
+      "isbn": "9782070330119",
+      "title": "Les malheurs de Sophie",
+      "author_details": "Ségur, Sophie de",
+      "year": 1858,
+      "source": "https://gallica.bnf.fr/accueil/fr/html/la-comtesse-de-segur-1799-1874"
+    },
+    "2831": {
+      "isbn": "9782012095717",
+      "title": "L’Île du Crâne",
+      "author_details": "Horowitz, Anthony",
+      "year": 1988,
+      "source": "https://natlib.govt.nz/records/21885198"
+    },
+    "2920": {
+      "isbn": "9782070538874",
+      "title": "Comment Wang-Fô fut sauvé",
+      "author_details": "Yourcenar, Marguerite",
+      "year": 1936,
+      "source": "https://nuxeo.edel.univ-poitiers.fr/nuxeo/site/esupversions/33d196f5-8637-4e24-a16c-7fc7f3fe0a0f#page=41"
+    },
+    "3289": {
+      "isbn": "9782253004882",
+      "title": "Le Petit Chose",
+      "author_details": "Daudet, Alphonse",
+      "year": 1868,
+      "source": "https://gallica.bnf.fr/accueil/fr/html/le-tour-de-france-des-classiques-de-la-litterature"
+    },
+    "3290": {
+      "isbn": "9782253005681",
+      "title": "Contes du lundi",
+      "author_details": "Daudet, Alphonse",
+      "year": 1873,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb303026361"
+    },
+    "3291": {
+      "isbn": "9782010144301",
+      "title": "Aventures prodigieuses de Tartarin de Tarascon",
+      "author_details": "Daudet, Alphonse",
+      "year": 1872,
+      "source": "https://gallica.bnf.fr/selections/fr/html/feuilletons-dans-la-presse-les-annees-1870"
+    },
+    "3304": {
+      "isbn": "9782010147746",
+      "title": "Poil de Carotte",
+      "author_details": "Renard, Jules",
+      "year": 1894,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb16688716x"
+    },
+    "3309": {
+      "isbn": "9782253007838",
+      "title": "Jacquou le croquant",
+      "author_details": "Le Roy, Eugène",
+      "year": 1899,
+      "source": "https://www.larousse.fr/encyclopedie/oeuvre/Jacquou_le_Croquant/125499"
     }
   },
   "covers": {
@@ -11022,6 +11106,30 @@
       "source": {
         "site": "Léa Grandin · @lea.grandin",
         "url": "https://www.instagram.com/reel/DCOkADhshL4/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "1461",
+      "isbn": "9782070363735",
+      "title": "La promesse de l’aube",
+      "author_details": "Gary, Romain",
+      "quote": "Christopher Laquieze présente La Promesse de l’aube, la lecture de son book club.",
+      "source": {
+        "site": "Christopher Laquieze · @chris.laquieze",
+        "url": "https://www.instagram.com/reel/DH-uonSSGpt/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782226480811",
+      "isbn": "9782226480811",
+      "title": "Tokyorama",
+      "author_details": "Grangé, Jean-Christophe",
+      "quote": "Ma Libraire Bien-Aimée recommande Tokyorama dans sa chronique « Votre thriller du week-end ».",
+      "source": {
+        "site": "Ma Libraire Bien-Aimée · @malibraire",
+        "url": "https://www.instagram.com/reel/DghEPxgMUVD/",
         "kind": "Conseil Instagram"
       }
     }
