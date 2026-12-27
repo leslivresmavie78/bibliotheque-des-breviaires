@@ -11206,6 +11206,66 @@
         "url": "https://www.instagram.com/reel/DfNO7cFtJEv/",
         "kind": "Conseil Instagram"
       }
+    },
+    {
+      "_id": "431",
+      "isbn": "9782070393459",
+      "title": "Le Choix de Sophie",
+      "author_details": "Styron, William",
+      "quote": "Il recommande ce magnifique classique et souligne la force de ses personnages.",
+      "source": {
+        "site": "Martin Boujol · YouTube, La nuit sera mots",
+        "url": "https://www.youtube.com/watch?v=MgHhNv_mO5g&t=1348s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1550",
+      "isbn": "9782743664060",
+      "title": "Le Rêve du jaguar",
+      "author_details": "Bonnefoy, Miguel",
+      "quote": "« Un de mes gros coups de cœur de l’année. »",
+      "source": {
+        "site": "Martin Boujol · YouTube, La nuit sera mots",
+        "url": "https://www.youtube.com/watch?v=MgHhNv_mO5g&t=1435s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1116",
+      "isbn": "9782073061041",
+      "title": "L’Ami du Prince",
+      "author_details": "Jaeglé, Marianne",
+      "quote": "« C’est un livre qui m’a beaucoup impressionné que j’ai lu d’une traite. »",
+      "source": {
+        "site": "Martin Boujol · YouTube, La nuit sera mots",
+        "url": "https://www.youtube.com/watch?v=MgHhNv_mO5g&t=2367s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1461",
+      "isbn": "9782070363735",
+      "title": "La promesse de l’aube",
+      "author_details": "Gary, Romain",
+      "quote": "Martin Boujol raconte le choc de sa lecture, dans cet entretien sur cinq livres qui l’ont transformé.",
+      "source": {
+        "site": "Martin Boujol · YouTube, Métamorphose",
+        "url": "https://www.youtube.com/watch?v=WB5xiHponE8&t=764s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1869",
+      "isbn": "9782072844812",
+      "title": "En attendant Bojangles",
+      "author_details": "Bourdeaut, Olivier",
+      "quote": "Martin Boujol évoque ce roman parmi les cinq livres qui ont changé sa vie.",
+      "source": {
+        "site": "Martin Boujol · YouTube, Métamorphose",
+        "url": "https://www.youtube.com/watch?v=WB5xiHponE8&t=1860s",
+        "kind": "Avis vidéo"
+      }
     }
   ],
   "review_cards": [
