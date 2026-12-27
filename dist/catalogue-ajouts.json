@@ -7898,6 +7898,14 @@
       "author_details": "Michelet, Claude",
       "year": 1994,
       "source": "https://www.catalegbiblioteques.ad/index.php?id=66031&lvl=author_see"
+    },
+    "1671": {
+      "_id": "1671",
+      "isbn": "",
+      "title": "Au nom du père et de la fille",
+      "author_details": "Dorin, Françoise",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355040048"
     }
   },
   "covers": {
@@ -17801,6 +17809,23 @@
           "quote": "Je conseille vivement la lecture de ce roman magnifique."
         }
       ]
+    },
+    {
+      "_id": "1671",
+      "isbn": "",
+      "title": "Au nom du père et de la fille",
+      "author_details": "Dorin, Françoise",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Un roman profondément humain, émouvant et plein d'espoir, porté par toute la finesse d'écriture de Françoise Dorin. »\n\n💬 Avis lecteur Fnac\n« Une très belle histoire, pleine d'émotion, qui se lit avec beaucoup de plaisir. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Françoise Ducout, Elle — quatrième de couverture France Loisirs (exemplaire vérifié)",
+            "url": "https://catalogue.bnf.fr/ark:/12148/cb355554039"
+          },
+          "quote": "Surprises, quiproquos souvent comiques, voilà le roman de Françoise Dorin, qui, fine mouche, choisit le divertissement pour fustiger, gentiment mais sans ménagement, notre soif de reconnaissance, cette quête de nous-mêmes portée par les satellites."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -27450,6 +27475,19 @@
       "source": {
         "site": "ISBN imprimé sur page de copyright, France Loisirs 1994 ; catalogue bibliographique",
         "url": "https://lebouquinfrancais.fr/livre-1188407-la-nuit-de-calama-9782724281422.html"
+      }
+    },
+    {
+      "_id": "1671",
+      "isbn": "",
+      "title": "Au nom du père et de la fille",
+      "author_details": "Dorin, Françoise",
+      "display_title": "Au nom du père et de la fille",
+      "display_isbn": "9782724270020",
+      "display_pages": 306,
+      "source": {
+        "site": "ISBN imprimé sur page de copyright, BnF : France Loisirs 1992, 306-IX p.",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb355554039"
       }
     }
   ],
