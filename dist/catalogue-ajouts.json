@@ -7937,6 +7937,14 @@
       "author_details": "Gallo, Max",
       "year": 1978,
       "source": "https://www.academie-francaise.fr/les-immortels/max-gallo?fauteuil=24"
+    },
+    "1673": {
+      "_id": "1673",
+      "isbn": "OCLC:317637928",
+      "title": "Le nabab",
+      "author_details": "Frain, Irène",
+      "year": 1982,
+      "source": "https://www.editions-jclattes.fr/livre/le-nabab-9782709601047/"
     }
   },
   "covers": {
@@ -17916,6 +17924,23 @@
           "quote": "De la plus vieille histoire du monde, Sagan tire un « gros » roman, ironique et tendre."
         }
       ]
+    },
+    {
+      "_id": "1673",
+      "isbn": "OCLC:317637928",
+      "title": "Le nabab",
+      "author_details": "Frain, Irène",
+      "previous_notes": "📰 Presse Le Monde\n« Une puissance d'évocation et une richesse de contenu remarquables... Irène Frain s'est tellement imprégnée des pays, de l'art, des coutumes, des superstitions de l'Inde, qu'elle nous introduit superbement au cœur de ce monde autre dont elle a subi les prestiges. » — Jacqueline Piatier\n\n💬 Avis lecteur Fnac\n« Beau roman historique qui se passe en Inde au XVIIIe siècle. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Jacqueline Piatier, Le Monde — repris par JC Lattès",
+            "url": "https://www.editions-jclattes.fr/livre/le-nabab-9782709601047/"
+          },
+          "quote": "Une puissance d'évocation et une richesse de contenu remarquables... […] elle nous introduit superbement au coeur de ce monde autre dont elle a subi les prestiges."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -27604,6 +27629,19 @@
       "source": {
         "site": "Page de titre et achevé d’imprimer : France Loisirs, 19 mai 1978, ISBN imprimé",
         "url": "https://www.chasse-aux-livres.fr/prix/2724202015/le-lit-defait-sagan-francoise-9782724202014"
+      }
+    },
+    {
+      "_id": "1673",
+      "isbn": "OCLC:317637928",
+      "title": "Le nabab",
+      "author_details": "Frain, Irène",
+      "display_title": "Le nabab",
+      "display_isbn": "9782724215175",
+      "display_pages": 555,
+      "source": {
+        "site": "Page de titre et achevé d’imprimer : France Loisirs, 30 novembre 1982, BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb347155289"
       }
     }
   ],
