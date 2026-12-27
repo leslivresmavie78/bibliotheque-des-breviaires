@@ -170,6 +170,12 @@ function applyEditorialAdditions(rows, changes) {
       || typeof entry.display_title !== 'string' || !entry.display_title.trim()) continue;
     row.display_title = entry.display_title.trim();
     if (typeof entry.display_authors === 'string' && entry.display_authors.trim()) row.display_authors = entry.display_authors.trim();
+    if (typeof entry.display_isbn === 'string' && /^(?:[0-9]{13}|[0-9]{9}[0-9X]|)$/.test(entry.display_isbn)) row.display_isbn = entry.display_isbn;
+    if (Number.isInteger(entry.display_pages) && entry.display_pages>0) row.display_pages = entry.display_pages;
+    if (typeof entry.display_series === 'string' && entry.display_series.trim()) row.display_series = entry.display_series.trim();
+    if (typeof entry.physical_genre === 'string' && entry.physical_genre.trim()) row.genre = entry.physical_genre;
+    if (entry.physical_rating_clear === true) row.rating = '';
+    if (entry.display_cover_hidden === true) row.display_cover_hidden = true;
   }
   const reviewSources = new Map(), recommendations = new Map(), reviewCards = new Map();
   for (const entry of Array.isArray(changes?.review_updates) ? changes.review_updates : []) {

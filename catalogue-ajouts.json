@@ -7859,6 +7859,13 @@
       "author_details": "Greenwell, Garth",
       "year": 2016,
       "source": "https://search.worldcat.org/title/What-belongs-to-you/oclc/902727244"
+    },
+    "1542": {
+      "isbn": "9782800189307",
+      "title": "Boule et Bill à l’attaque",
+      "author_details": "Roba, Jean",
+      "year": 2016,
+      "source": "https://www.abebooks.com/9782014004441/Boule-Bill-lattaque-Collection-biblioth%C3%A8que-2014004447/plp"
     }
   },
   "covers": {
@@ -25606,6 +25613,18 @@
         "site": "Sommaire de l’exemplaire examiné à la bibliothèque",
         "url": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg"
       }
+    },
+    {
+      "_id": "1542",
+      "isbn": "9782800189307",
+      "title": "Boule et Bill à l’attaque",
+      "author_details": "Roba, Jean",
+      "previous_description": "Retrouvez Boule, Bill, Caroline et tous leurs amis dans une nouvelle série de gags pleins de tendresse et d'humour. Entre les bêtises de Bill, les inventions de Boule et les situations cocasses du quotidien, Jean Roba signe un album où petits et grands se reconnaîtront avec plaisir.\n\nUne succession d'histoires courtes qui font de Boule et Bill l'une des séries familiales les plus appréciées de la bande dessinée franco-belge.",
+      "description": "Caroline, la tortue, se déguise en Carozilla pour faire rire Boule et Bill. Madame Stick, convaincue qu’il s’agit d’un animal dangereux, veut l’envoyer au zoo. Les deux amis volent au secours de la tortue.",
+      "source": {
+        "site": "ISBN imprimé sur l’exemplaire et référence Librairie",
+        "url": "https://www.abebooks.com/9782014004441/Boule-Bill-lattaque-Collection-biblioth%C3%A8que-2014004447/plp"
+      }
     }
   ],
   "display_titles": [
@@ -27302,6 +27321,36 @@
       "source": {
         "site": "Sommaire de l’exemplaire examiné à la bibliothèque",
         "url": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg"
+      }
+    },
+    {
+      "_id": "1542",
+      "isbn": "9782800189307",
+      "title": "Boule et Bill à l’attaque",
+      "author_details": "Roba, Jean",
+      "display_title": "À l’attaque ! (Boule et Bill, roman)",
+      "display_authors": "Huber, Arnaud|Roba, Jean",
+      "display_isbn": "9782014004441",
+      "display_pages": 96,
+      "display_series": "Boule et Bill (roman) (6)",
+      "physical_genre": "Roman jeunesse | À partir de 8 ans | Humour • Amitié • Tortue",
+      "physical_rating_clear": true,
+      "source": {
+        "site": "ISBN imprimé sur l’exemplaire et référence Librairie",
+        "url": "https://www.abebooks.com/9782014004441/Boule-Bill-lattaque-Collection-biblioth%C3%A8que-2014004447/plp"
+      }
+    },
+    {
+      "_id": "1695",
+      "isbn": "9782259228565",
+      "title": "Le Renouveau (1958-1962)",
+      "author_details": "Gaulle, Charles de",
+      "display_title": "Le Renouveau (1958-1962)",
+      "display_isbn": "",
+      "display_cover_hidden": true,
+      "source": {
+        "site": "Édition numérique distincte, Fnac",
+        "url": "https://www.fnac.com/livre-numerique/a7887708/Charles-de-Gaulle-Memoires-d-espoir-tome-1-Le-renouveau-1958-1962"
       }
     }
   ],
