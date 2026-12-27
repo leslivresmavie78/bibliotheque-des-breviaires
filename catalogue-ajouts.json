@@ -2193,11 +2193,12 @@
       "source": "https://ecritsdefemmes.fr/ressources/francoise-sagan/"
     },
     "447": {
+      "_id": "447",
       "isbn": "UOM:39015014440674",
       "title": "Le lit défait",
       "author_details": "Sagan, Françoise",
       "year": 1977,
-      "source": "https://ecritsdefemmes.fr/ressources/francoise-sagan/"
+      "source": "https://www.lemonde.fr/archives/article/1977/04/08/la-victoire-de-sagan_2859500_1819218.html"
     },
     "448": {
       "isbn": "9782234069107",
@@ -17890,6 +17891,31 @@
           "quote": "Le style de Gallo est naturel, presque conversationnel, et sa capacité à restituer l’atmosphère de différents lieux et milieux sociaux est infaillible."
         }
       ]
+    },
+    {
+      "_id": "447",
+      "isbn": "UOM:39015014440674",
+      "title": "Le lit défait",
+      "author_details": "Sagan, Françoise",
+      "previous_notes": "📰 Presse Madame Figaro\n« Sagan joue à l'apothicaire, extrait de l'essence de souffrance et laisse décanter la passion. Une expérience délicate pour un résultat inattendu : l'amour. »\n\n📰 Presse Le Monde des Livres\n« Françoise Sagan dissèque avec une précision presque clinique les mécanismes du sentiment amoureux, sans jamais perdre son élégance ni son ironie. »\n\n💬 Avis lecteur Fnac\n« Un magnifique roman sur la naissance de l'amour, écrit avec toute la finesse psychologique propre à Sagan. »\n\n💬 Avis lecteur Babelio\n« Une analyse subtile des sentiments, servie par une écriture d'une fluidité remarquable. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Olivia Mauriac, Madame Figaro — repris par la BNFA",
+            "url": "https://www.bnfa.fr/livre?biblionumber=65515"
+          },
+          "quote": "Sagan joue à l'apothicaire, extrait de l'essence de souffrance et laisse décanter la passion. Une expérience délicate pour un résultat inattendu, l'amour"
+        },
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Le Monde, 8 avril 1977",
+            "url": "https://www.lemonde.fr/archives/article/1977/04/08/la-victoire-de-sagan_2859500_1819218.html"
+          },
+          "quote": "De la plus vieille histoire du monde, Sagan tire un « gros » roman, ironique et tendre."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -27565,6 +27591,19 @@
       "source": {
         "site": "Page de titre et achevé d’imprimer : Robert Laffont, 15 mai 1979 ; BnF tome 1",
         "url": "https://catalogue.bnf.fr/ark:/12148/cb34606962f"
+      }
+    },
+    {
+      "_id": "447",
+      "isbn": "UOM:39015014440674",
+      "title": "Le lit défait",
+      "author_details": "Sagan, Françoise",
+      "display_title": "Le lit défait",
+      "display_isbn": "9782724202014",
+      "display_pages": 299,
+      "source": {
+        "site": "Page de titre et achevé d’imprimer : France Loisirs, 19 mai 1978, ISBN imprimé",
+        "url": "https://www.chasse-aux-livres.fr/prix/2724202015/le-lit-defait-sagan-francoise-9782724202014"
       }
     }
   ],
