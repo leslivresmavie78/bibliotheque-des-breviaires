@@ -7789,6 +7789,76 @@
       "author_details": "oliver, Martin",
       "year": 2013,
       "source": "https://www.livrenpoche.com/fr-be/products/livre-100-boys-trucs-et-astuces-pour-les-aventuriers"
+    },
+    "1950": {
+      "isbn": "UIUC:30112025144483",
+      "title": "La chute",
+      "author_details": "Camus, Albert",
+      "year": 1956,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb32939549q"
+    },
+    "3324": {
+      "isbn": "OCLC:462045543",
+      "title": "Le cirque",
+      "author_details": "Stengel, Hansgeorg",
+      "year": 1965,
+      "source": "https://www.beltz.de/fileadmin/beltz/PI_MeyerRey_100Geburtstag.pdf#page=6"
+    },
+    "3155": {
+      "isbn": "9782253074304",
+      "title": "Au petit bonheur la chance",
+      "author_details": "Valognes, Aurélie",
+      "year": 2018,
+      "source": "https://www.fayard.fr/livre/au-petit-bonheur-la-chance-9782863744536/"
+    },
+    "3189": {
+      "isbn": "9782266274180",
+      "title": "Le temps est assassin",
+      "author_details": "Bussi, Michel",
+      "year": 2016,
+      "source": "https://www.mediatheques.strasbourg.eu/doc/IGUANA_2/908953/le-temps-est-assassin"
+    },
+    "3229": {
+      "isbn": "9782070466122",
+      "title": "L’amie prodigieuse",
+      "author_details": "Ferrante, Elena",
+      "year": 2011,
+      "source": "https://www.edizionieo.it/download.php?id=VTJGc2RHVmtYMS9FOGdDQWhDQkx4djFmdkR4TXV3aG9hQ1o4ejZYcHRDUT0%3D"
+    },
+    "3228": {
+      "isbn": "9782072693144",
+      "title": "Le nouveau nom",
+      "author_details": "Ferrante, Elena",
+      "year": 2012,
+      "source": "https://www.edizionieo.it/download.php?id=VTJGc2RHVmtYMS9FOGdDQWhDQkx4djFmdkR4TXV3aG9hQ1o4ejZYcHRDUT0%3D"
+    },
+    "3227": {
+      "isbn": "9782070178407",
+      "title": "Celle qui fuit et celle qui reste",
+      "author_details": "Ferrante, Elena",
+      "year": 2013,
+      "source": "https://www.edizionieo.it/download.php?id=VTJGc2RHVmtYMS9FOGdDQWhDQkx4djFmdkR4TXV3aG9hQ1o4ejZYcHRDUT0%3D"
+    },
+    "3226": {
+      "isbn": "9782072699313",
+      "title": "L’enfant perdue",
+      "author_details": "Ferrante, Elena",
+      "year": 2014,
+      "source": "https://www.edizionieo.it/download.php?id=VTJGc2RHVmtYMS9FOGdDQWhDQkx4djFmdkR4TXV3aG9hQ1o4ejZYcHRDUT0%3D"
+    },
+    "73": {
+      "isbn": "9782266272797",
+      "title": "Hantée",
+      "author_details": "Lauren, Christina",
+      "year": 2015,
+      "source": "https://www.simonandschuster.com/books/The-House/Christina-Lauren/9781481413732"
+    },
+    "1078": {
+      "isbn": "9782743645212",
+      "title": "Ce qui t’appartient",
+      "author_details": "Greenwell, Garth",
+      "year": 2016,
+      "source": "https://search.worldcat.org/title/What-belongs-to-you/oclc/902727244"
     }
   },
   "covers": {
@@ -9690,6 +9760,22 @@
       "physical_verified": true,
       "source": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg",
       "image_source": "https://biblio-breviaires.github.io/book-covers/5ae8705052b3e7b0509caf6c1424e1115fe8c20da14cf102f1aa6301c5977696.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "1950": {
+      "_id": "1950",
+      "isbn": "UIUC:30112025144483",
+      "title": "La chute",
+      "author_details": "Camus, Albert",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/98605311edd373ca4bba790024b12cfdce3706d8592c011f0ea5d31ef9506f6b.jpg",
+      "sha256": "98605311edd373ca4bba790024b12cfdce3706d8592c011f0ea5d31ef9506f6b",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/98605311edd373ca4bba790024b12cfdce3706d8592c011f0ea5d31ef9506f6b.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/98605311edd373ca4bba790024b12cfdce3706d8592c011f0ea5d31ef9506f6b.jpg",
       "checked_on": "2026-12-27"
     }
   },
