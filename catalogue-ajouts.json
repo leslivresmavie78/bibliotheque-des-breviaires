@@ -7882,6 +7882,14 @@
       "author_details": "Plain, Belva",
       "year": 1992,
       "source": "https://www.copyrightencyclopedia.com/has-anybody-talked-to-jesus-lately-treasures/"
+    },
+    "1317": {
+      "_id": "1317",
+      "isbn": "",
+      "title": "Les Égyptiennes",
+      "author_details": "Jacq, Christian",
+      "year": 1996,
+      "source": "https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=AUT3&listeAffinages=FacSujGeoEtendu_11938556&motRecherche=&nbResultParPage=100&numNotice=11908409&triResultParPage=5&trouveDansFiltre=NoticePUB&typeNotice=p"
     }
   },
   "covers": {
@@ -27397,6 +27405,30 @@
       "source": {
         "site": "Exemplaire physique (dépôt légal 3e trimestre 1979), BnF et référence ISBN",
         "url": "https://mediatheques.agglo-larochelle.fr/Default/doc/SYRACUSE/474033/zozo-la-tornade-astrid-lindgren"
+      }
+    },
+    {
+      "_id": "866",
+      "isbn": "",
+      "title": "Les trésors de la vie",
+      "author_details": "Plain, Belva",
+      "display_title": "Les trésors de la vie",
+      "display_isbn": "9782724270273",
+      "display_pages": 415,
+      "source": {
+        "site": "Page de titre et achevé d’imprimer : France Loisirs novembre 1992 ; catalogue bibliographique",
+        "url": "https://www.chasse-aux-livres.fr/prix/2724270274/les-tresors-de-la-vie-9782724270273"
+      }
+    },
+    {
+      "_id": "1317",
+      "isbn": "",
+      "title": "Les Égyptiennes",
+      "author_details": "Jacq, Christian",
+      "display_title": "Les Égyptiennes : portraits de femmes de l’Égypte pharaonique",
+      "source": {
+        "site": "Couverture physique et catalogue BnF",
+        "url": "https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=AUT3&listeAffinages=FacSujGeoEtendu_11938556&motRecherche=&nbResultParPage=100&numNotice=11908409&triResultParPage=5&trouveDansFiltre=NoticePUB&typeNotice=p"
       }
     }
   ],
