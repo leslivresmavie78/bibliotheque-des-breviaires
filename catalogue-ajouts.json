@@ -7974,6 +7974,54 @@
       "author_details": "Ormesson, Jean d'",
       "year": 1978,
       "source": "https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=11918207&typeNotice=p"
+    },
+    "575": {
+      "_id": "575",
+      "isbn": "9782819507031",
+      "title": "Requiem pour un chasseur",
+      "author_details": "Belliot, Herve",
+      "year": 2022,
+      "source": "https://www.fnac.com/a16755959/Herve-Belliot-Requiem-pour-un-chasseur-Coup-de-coeur-de-Francoise-BOURDIN-Grand-Prix-Femme-Actuelle-2022"
+    },
+    "1816": {
+      "_id": "1816",
+      "isbn": "9782081520257",
+      "title": "Un fauve dans Rome",
+      "author_details": "Cohen, Nathalie",
+      "year": 2022,
+      "source": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/2788396"
+    },
+    "1405": {
+      "_id": "1405",
+      "isbn": "9782919547852",
+      "title": "Marc",
+      "author_details": "Stock, Benjamin",
+      "year": 2024,
+      "source": "https://www.ruefromentin.fr/catalogue/marc/"
+    },
+    "126": {
+      "_id": "126",
+      "isbn": "9782215189992",
+      "title": "Malo et le Macoui",
+      "author_details": "Delannoy, Guillaume",
+      "year": 2025,
+      "source": "https://www.festivaldeslivresdenhaut.com/auteur-ices-2025/jeunesse-2025/guillaume-delannoy/"
+    },
+    "1653": {
+      "_id": "1653",
+      "isbn": "",
+      "title": "La Forêt perdue",
+      "author_details": "Genevoix, Maurice",
+      "year": 1967,
+      "source": "https://www.lemonde.fr/archives/article/1967/03/22/la-foret-perdue-de-maurice-genevoix_2614383_1819218.html"
+    },
+    "1933": {
+      "_id": "1933",
+      "isbn": "",
+      "title": "Laura Brams",
+      "author_details": "Cauvin, Patrick",
+      "year": 1984,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb347516529"
     }
   },
   "covers": {
@@ -17986,6 +18034,40 @@
           "quote": "Une puissance d'évocation et une richesse de contenu remarquables... […] elle nous introduit superbement au coeur de ce monde autre dont elle a subi les prestiges."
         }
       ]
+    },
+    {
+      "_id": "1933",
+      "isbn": "",
+      "title": "Laura Brams",
+      "author_details": "Cauvin, Patrick",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Une écriture légère, agréable et pleine d'humour pour raconter une histoire d'amour profonde sur fond de réincarnation. On voyage de France en Hollande puis en Finlande pour une fin en apothéose. »\n\n💬 Avis lecteur Fnac\n« L'aventure mêlée à la science-fiction pour une jeune femme de nos jours. »\n\n💬 Avis lecteur Fnac\n« Palpitant, plein d'humour et de tendresse, Cauvin nous fait vivre une belle aventure. Son style est envoûtant. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Jean David, VSD — quatrième de couverture France Loisirs",
+            "url": "https://catalogue.bnf.fr/ark:/12148/cb347802699"
+          },
+          "quote": "Incontestablement, à ma connaissance, le pari d’écrivain le plus ambitieux de Patrick Cauvin. Pari tenu, et admirablement gagné."
+        }
+      ]
+    },
+    {
+      "_id": "1653",
+      "isbn": "",
+      "title": "La Forêt perdue",
+      "author_details": "Genevoix, Maurice",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Un livre naturaliste. Au seuil de la nature, pénétrable, lumineuse, mais indicible, l'homme se redécouvre partie d'un tout. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Le Monde, 22 mars 1967",
+            "url": "https://www.lemonde.fr/archives/article/1967/03/22/la-foret-perdue-de-maurice-genevoix_2614383_1819218.html"
+          },
+          "quote": "un grand prosateur d'aujourd'hui qui a posé sa propre voix pour réveiller les grands thèmes de la nature, de l'amour et de la mort"
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -27700,6 +27782,30 @@
         "site": "Page de titre photographiée et BnF",
         "url": "https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=11918207&typeNotice=p"
       }
+    },
+    {
+      "_id": "2155",
+      "isbn": "9782733865316",
+      "title": "Seule face aux dangers",
+      "author_details": "Desplat-Duc, Anne-Marie",
+      "display_title": "Seule face au danger",
+      "source": {
+        "site": "BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb45716862s"
+      }
+    },
+    {
+      "_id": "1933",
+      "isbn": "",
+      "title": "Laura Brams",
+      "author_details": "Cauvin, Patrick",
+      "display_title": "Laura Brams",
+      "display_isbn": "9782724224382",
+      "display_pages": 309,
+      "source": {
+        "site": "Exemplaire France Loisirs photographié et BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb347802699"
+      }
     }
   ],
   "withdrawals": [
@@ -27762,6 +27868,18 @@
       "title": "Se soigner seul sans danger",
       "author_details": "Giroud, Jean-paul|Hagège, Charles Gilles",
       "isbn": "9782268004402"
+    },
+    {
+      "_id": "1631",
+      "isbn": "9782286039547",
+      "title": "L’Affreux",
+      "author_details": "Giesbert, Franz-Olivier"
+    },
+    {
+      "_id": "3554",
+      "isbn": "9782011801029",
+      "title": "À l’attaque ! (Boule et Bill, tome 6)",
+      "author_details": "Roba, Jean|Huber, Arnaud"
     }
   ],
   "featured_arrivals": {
