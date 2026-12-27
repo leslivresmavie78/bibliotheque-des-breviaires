@@ -18068,6 +18068,23 @@
           "quote": "un grand prosateur d'aujourd'hui qui a posé sa propre voix pour réveiller les grands thèmes de la nature, de l'amour et de la mort"
         }
       ]
+    },
+    {
+      "_id": "773",
+      "isbn": "9782070378111",
+      "title": "De si braves garçons",
+      "author_details": "Modiano, Patrick",
+      "previous_notes": "📰 Presse Le Monde des Livres\n« Modiano poursuit son exploration de la mémoire et de l'identité. Les personnages surgissent comme des silhouettes entrevues, dans une écriture où chaque détail compte davantage que les certitudes. »\n\n📰 Presse Télérama\n« Un roman d'atmosphère où les souvenirs se recomposent lentement, entre mélancolie et mystère, dans un Paris que Modiano est seul à savoir faire revivre. »\n\n💬 Avis lecteur Babelio\n« Une lecture délicate et nostalgique, qui retrouve toute la musique si particulière de Patrick Modiano. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Bertrand Poirot-Delpech, Le Monde, 22 octobre 1982",
+            "url": "https://www.lemonde.fr/archives/article/1982/10/22/de-si-braves-garcons-de-patrick-modiano-vingt-ans-apres_3106232_1819218.html"
+          },
+          "quote": "Les portraits s'enchaînent au gré de nouvelles qui sont autant de petits romans, suggérant des destins entiers à partir de leurs zones d'ombre."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -25940,6 +25957,18 @@
         "site": "ISBN imprimé sur l’exemplaire et référence Librairie",
         "url": "https://www.abebooks.com/9782014004441/Boule-Bill-lattaque-Collection-biblioth%C3%A8que-2014004447/plp"
       }
+    },
+    {
+      "_id": "773",
+      "isbn": "9782070378111",
+      "title": "De si braves garçons",
+      "author_details": "Modiano, Patrick",
+      "previous_description": "« Ils étaient pensionnaires de l'Institution de Valvert. Des années plus tard, les souvenirs reviennent par fragments : quelques visages, quelques noms, des amitiés, des disparitions, des silences…\n\nÀ travers une succession de portraits et de réminiscences, Patrick Modiano explore la mémoire, les traces laissées par l'enfance et les destins de ces anciens élèves que le temps a dispersés. Peu à peu se dessine une époque, avec ses mystères et ses absences. »",
+      "description": "Aux environs de Paris, le collège de Valvert, surnommé le Château en raison de son parc, de ses pavillons et de ses bois, a pour pensionnaires de \"braves garçons\" plus ou moins abandonnés par leurs familles - des gens riches ou ruinés, instables, cosmopolites, suspects. Ils y poursuivent leurs études en nouant des amitiés, soit entre eux, soit avec leurs professeurs tout aussi pittoresques. Puis la vie les disperse.\n\nVingt ans passent. Grâce à sa mémoire en pointe sèche et à sa curiosité, le narrateur - qui est peut-être Modiano lui-même - recompose l'atmosphère ancienne tout en menant une sorte d'enquête sur ce que le temps a pu faire de ses anciens camarades. Ces souvenirs rejoignent sans cesse le présent, au fil d'une réalité faite de rêve et de nostalgie.",
+      "source": {
+        "site": "Quatrième de couverture photographiée, Gallimard Folio",
+        "url": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio/De-si-braves-garcons"
+      }
     }
   ],
   "display_titles": [
@@ -27880,6 +27909,12 @@
       "isbn": "9782011801029",
       "title": "À l’attaque ! (Boule et Bill, tome 6)",
       "author_details": "Roba, Jean|Huber, Arnaud"
+    },
+    {
+      "_id": "805",
+      "isbn": "",
+      "title": "De si braves garçons",
+      "author_details": "Modiano, Patrick"
     }
   ],
   "featured_arrivals": {
