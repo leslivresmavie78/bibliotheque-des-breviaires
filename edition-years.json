@@ -22686,9 +22686,9 @@
       "",
       "Zozo la tornade",
       "Lindgren, Astrid",
-      1963,
-      "",
-      "catalogue"
+      1979,
+      "https://cnlj.bnf.fr/sites/default/files/bibliographies/DOSSIER_788.pdf#page=7",
+      "source"
     ],
     "2867": [
       "2870530137",
@@ -28080,6 +28080,14 @@
       "Da Costa, Mélissa",
       2022,
       "https://www.livredepoche.com/livre/je-revenais-des-autres-9782253936138/",
+      "source"
+    ],
+    "public-solotareff-vie-secrete-foret": [
+      "9782211308847",
+      "La vie secrète de la forêt",
+      "Solotareff, Grégoire",
+      2021,
+      "https://bibliotheque-de-duras.fr/index.php/recherche-par-genre-ou-support?adv_Search=1&id=17841&task=hit&view=Book",
       "source"
     ]
   }

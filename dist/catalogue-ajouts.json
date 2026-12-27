@@ -1195,7 +1195,7 @@
       "_id": "public-solotareff-vie-secrete-foret",
       "title": "La vie secrète de la forêt",
       "author_details": "Solotareff, Grégoire",
-      "isbn": "",
+      "isbn": "9782211308847",
       "rating": "",
       "series_details": "",
       "pages": "",
@@ -7777,7 +7777,7 @@
       "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/bloch_serge.pdf#page=4"
     },
     "public-solotareff-vie-secrete-foret": {
-      "isbn": "",
+      "isbn": "9782211308847",
       "title": "La vie secrète de la forêt",
       "author_details": "Solotareff, Grégoire",
       "year": 2019,
@@ -7866,6 +7866,14 @@
       "author_details": "Roba, Jean",
       "year": 2016,
       "source": "https://www.abebooks.com/9782014004441/Boule-Bill-lattaque-Collection-biblioth%C3%A8que-2014004447/plp"
+    },
+    "2866": {
+      "_id": "2866",
+      "isbn": "",
+      "title": "Zozo la tornade",
+      "author_details": "Lindgren, Astrid",
+      "year": 1963,
+      "source": "https://www.astridlindgren.com/gb/emil-i-lonneberga-swedish-900045"
     }
   },
   "covers": {
@@ -9707,7 +9715,7 @@
     },
     "public-solotareff-vie-secrete-foret": {
       "_id": "public-solotareff-vie-secrete-foret",
-      "isbn": "",
+      "isbn": "9782211308847",
       "title": "La vie secrète de la forêt",
       "author_details": "Solotareff, Grégoire",
       "series_details": "",
@@ -9719,7 +9727,7 @@
       "source": "https://www.ecoledesloisirs.fr/livre/la-vie-secrete-de-la-foret-9782211304511",
       "image_source": "https://biblio-breviaires.github.io/book-covers/e5369c3c8bc7064b45f0de71ee7791c9c222aecd142ecd3097c57875dd26ca40.jpg",
       "checked_on": "2026-12-27",
-      "cover_isbn": "9782211304511"
+      "cover_isbn": "9782211308847"
     },
     "2479": {
       "_id": "2479",
@@ -27352,6 +27360,20 @@
         "site": "Édition numérique distincte, Fnac",
         "url": "https://www.fnac.com/livre-numerique/a7887708/Charles-de-Gaulle-Memoires-d-espoir-tome-1-Le-renouveau-1958-1962"
       }
+    },
+    {
+      "_id": "2866",
+      "isbn": "",
+      "title": "Zozo la tornade",
+      "author_details": "Lindgren, Astrid",
+      "display_title": "Zozo la tornade",
+      "display_isbn": "9782253023456",
+      "display_pages": 120,
+      "physical_genre": "Roman jeunesse humoristique | À partir de 7 ans | Bêtises • Vie familiale • Fratrie • Enfance • Suède",
+      "source": {
+        "site": "Exemplaire physique (dépôt légal 3e trimestre 1979), BnF et référence ISBN",
+        "url": "https://mediatheques.agglo-larochelle.fr/Default/doc/SYRACUSE/474033/zozo-la-tornade-astrid-lindgren"
+      }
     }
   ],
   "withdrawals": [
@@ -27402,6 +27424,12 @@
       "isbn": "9782286038229",
       "title": "Anticancer",
       "author_details": "Servan-Schreiber, David"
+    },
+    {
+      "_id": "719",
+      "title": "L’Odyssée d’Astérix",
+      "author_details": "Uderzo, Albert",
+      "isbn": "9782864972914"
     }
   ],
   "featured_arrivals": {
