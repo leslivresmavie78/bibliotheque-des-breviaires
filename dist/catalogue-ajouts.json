@@ -1246,6 +1246,20 @@
       "genre": "Thriller sentimental fantastique | Expérience de mort imminente • Amour • New York • Seconde chance",
       "date_added": "2026-12-27 17:49:09",
       "literary_awards": ""
+    },
+    {
+      "_id": "public-9782253087304",
+      "isbn": "9782253087304",
+      "title": "Mémé dans les orties",
+      "author_details": "Valognes, Aurélie",
+      "rating": "4.29",
+      "series_details": "",
+      "pages": "264",
+      "description": "Ferdinand Brun, octogénaire solitaire et grincheux, passe ses journées à agacer ses voisines. Lorsque sa chienne Daisy disparaît, il perd son dernier repère. Juliette, une jeune voisine, et Béatrice, une nonagénaire férue d’informatique, vont bousculer son quotidien et lui rendre le goût des autres.",
+      "notes": "",
+      "genre": "Roman adulte | Feel-good • Amitié intergénérationnelle • Solitude • Humour",
+      "date_added": "2026-12-27 20:04:30",
+      "literary_awards": ""
     }
   ],
   "updates": [
@@ -8668,6 +8682,14 @@
       "author_details": "Honoré, Christophe",
       "year": 2010,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb42201263s"
+    },
+    "public-9782253087304": {
+      "_id": "public-9782253087304",
+      "isbn": "9782253087304",
+      "title": "Mémé dans les orties",
+      "author_details": "Valognes, Aurélie",
+      "year": 2014,
+      "source": "https://www.hachette.fr/actualite/lenvol-le-nouveau-roman-daurelie-valognes-le-1er-mars/"
     }
   },
   "covers": {
@@ -10633,6 +10655,21 @@
       "source": "https://www.ammareal.fr/livre/19042-et-apres",
       "image_source": "https://static.ammareal.fr/covers/book/Mjc0NDE2NTcxOQ/et-apres.webp",
       "checked_on": "2026-12-27"
+    },
+    "public-9782253087304": {
+      "_id": "public-9782253087304",
+      "isbn": "9782253087304",
+      "title": "Mémé dans les orties",
+      "author_details": "Valognes, Aurélie",
+      "series_details": "",
+      "width": 212,
+      "height": 340,
+      "sha256": "a8006e351a4649399756e6e1f22ec103e28b115d4171624c5d73adc3ad72cb07",
+      "src": "book-covers/a8006e351a4649399756e6e1f22ec103e28b115d4171624c5d73adc3ad72cb07.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a9337344/Aurelie-Valognes-Meme-dans-les-orties",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/c4/dc/75/7724228/1540-1/tsp20261103093049/Meme-dans-les-orties.jpg",
+      "checked_on": "2026-12-27"
     }
   },
   "rating_sources": {
@@ -10828,6 +10865,20 @@
       "votes": 280,
       "original": "4,20/5, moyenne recalculée (13×1, 19×2, 25×3, 66×4, 157×5)",
       "scope": "Avis du roman, toutes éditions"
+    },
+    "public-9782253087304": {
+      "site": "Fnac",
+      "url": "https://www.fnac.com/Meme-dans-les-orties/a9337344/avis",
+      "votes": 274,
+      "original": "4.29/5",
+      "distribution": [
+        9,
+        11,
+        25,
+        76,
+        153
+      ],
+      "scope": "Poche"
     }
   },
   "review_sources": {
@@ -12352,6 +12403,18 @@
         "site": "Martin Boujol · @la.nuit.sera.mots",
         "url": "https://www.instagram.com/reel/DeSBvKYI7RJ/",
         "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782253087304",
+      "isbn": "9782253087304",
+      "title": "Mémé dans les orties",
+      "author_details": "Valognes, Aurélie",
+      "quote": "J’ai beaucoup aimé l’écriture. Il y a beaucoup d’humour déposé l’air de rien.",
+      "source": {
+        "site": "Triple L de Mag",
+        "url": "https://triplelbijoux.wordpress.com/2019/04/10/meme-dans-les-orties-aurelie-valognes/",
+        "kind": "Conseil lecture"
       }
     }
   ],
@@ -18859,6 +18922,23 @@
             "url": "https://gesco.pagedeslibraires.fr/livre/du-cote-de-canaan"
           },
           "quote": "Subtil, émouvant et plein de rebondissements, ce roman est captivant."
+        }
+      ]
+    },
+    {
+      "_id": "public-9782253087304",
+      "isbn": "9782253087304",
+      "title": "Mémé dans les orties",
+      "author_details": "Valognes, Aurélie",
+      "previous_notes": "",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Marjorie C. · Fnac",
+            "url": "https://www.fnac.com/a9337344/Aurelie-Valognes-Meme-dans-les-orties"
+          },
+          "quote": "facile à lire, léger et truculent."
         }
       ]
     }
