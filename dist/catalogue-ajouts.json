@@ -12848,6 +12848,42 @@
         "url": "https://www.youtube.com/watch?v=Zb9IUIaTwcA",
         "kind": "Avis vidéo"
       }
+    },
+    {
+      "_id": "public-9782226470102",
+      "isbn": "9782226470102",
+      "title": "Morsures",
+      "author_details": "Chattam, Maxime",
+      "quote": "Heidi Book donne son avis sur le thriller Morsures.",
+      "source": {
+        "site": "Heidi Book · @heidi__book",
+        "url": "https://www.instagram.com/reel/DfaHRKeqqbi/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782226510808",
+      "isbn": "9782226510808",
+      "title": "La Femme effacée",
+      "author_details": "Bonnec, Sidonie",
+      "quote": "Heidi Book recommande ce thriller dans sa vidéo de lecture.",
+      "source": {
+        "site": "Heidi Book · @heidi__book · livre offert",
+        "url": "https://www.instagram.com/reel/DdHUqucKGTH/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782258215276",
+      "isbn": "9782258215276",
+      "title": "Code Yesterday",
+      "author_details": "Bussi, Michel",
+      "quote": "Lucie Booktok partage sa recommandation de lecture sur le roman de Michel Bussi.",
+      "source": {
+        "site": "Lucie Booktok · @lucie.booktok · service de presse non rémunéré",
+        "url": "https://www.instagram.com/reel/DfAPyMRsMo5/",
+        "kind": "Conseil Instagram"
+      }
     }
   ],
   "review_cards": [
