@@ -17139,6 +17139,132 @@
           "quote": "Un livre touchant, une ode à la résilience. À lire absolument."
         }
       ]
+    },
+    {
+      "_id": "577",
+      "title": "Le parchemin disparu de maître Richard",
+      "author_details": "Bourgeois, Laetitia",
+      "isbn": "9782264049728",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Récit bien écrit et documenté. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Serge Perraud · k-libre",
+            "url": "https://k-libre.fr/livre/le-parchemin-disparu-de-maitre-richard/"
+          },
+          "quote": "un roman superbe avec un grand moment d'histoire et de lecture-plaisir en compagnie de héros de chair et d'os."
+        }
+      ]
+    },
+    {
+      "_id": "748",
+      "title": "Les vivants et les ombres",
+      "author_details": "Meur, Diane",
+      "isbn": "9782848050560",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Beaucoup d'émotion et un style fantastique ! »\n\n💬 Avis lecteur Fnac\n« Ce roman impressionnant par son épaisseur se dévore avec un immense plaisir. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📚 Libraire",
+            "site": "Rose Marie · Fnac Mulhouse",
+            "url": "https://www.fnac.com/a1984475/Diane-Meur-Les-vivants-et-les-ombres"
+          },
+          "quote": "superbe roman historique tant par son style vif que son histoire inoubliable."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Anonyme · Fnac",
+            "url": "https://www.fnac.com/a1984475/Diane-Meur-Les-vivants-et-les-ombres"
+          },
+          "quote": "Ce roman impressionnant par son épaisseur se dévore avec un immense plaisir."
+        }
+      ]
+    },
+    {
+      "_id": "1200",
+      "title": "La Promesse des loups",
+      "author_details": "Hearst, Dorothy",
+      "isbn": "9782226188571",
+      "previous_notes": "💬 Avis lecteur Fnac\n« J'ai vraiment beaucoup aimé lire ce livre, et j'attends avec impatience les tomes 2 et 3. »\n\n💬 Avis lecteur Fnac\n« C'est une très belle histoire, passionnante, très bien écrite. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Les Notes",
+            "url": "https://www.les-notes.fr/analyse/la-promesse-des-loups/"
+          },
+          "quote": "Il évite les écueils d’une écologie niaise ou d’une science-fiction naïve et dégage un charme puissant, dû à l’écriture et à un parfum de véracité."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Camille · Fnac",
+            "url": "https://www.fnac.com/a2425171/Marina-Boraso-La-Promesse-des-loups"
+          },
+          "quote": "Un plaisir de lecture. A lire par tous les amoureux des loups et de la nature."
+        }
+      ]
+    },
+    {
+      "_id": "1456",
+      "title": "Paranoïa",
+      "author_details": "Finder, Joseph",
+      "isbn": "9782226155023",
+      "previous_notes": "💬 Avis lecteur Fnac\n« vraiment un livre passionnant de bout en bout avec une vrai fin, digne de ce nom. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Philippe Lemaire · Le Parisien",
+            "url": "https://www.leparisien.fr/culture-loisirs/un-espion-nouvelle-generation-22-11-2004-2005476077.php"
+          },
+          "quote": "Le livre fourmille de personnages attachants et respecte les codes du thriller : effractions, escamotages de documents, rendez-vous clandestins."
+        },
+        {
+          "source": {
+            "kind": "💬 Avis lecteur Fnac",
+            "site": "Anonyme · Fnac",
+            "url": "https://www.fnac.com/a1570355/Marina-Boraso-Paranoia"
+          },
+          "quote": "vraiment un livre passionnant de bout en bout avec une vrai fin, digne de ce nom."
+        }
+      ]
+    },
+    {
+      "_id": "2314",
+      "title": "Airman",
+      "author_details": "Colfer, Eoin",
+      "isbn": "9782070619115",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Colfer utilise le même humour que dans Artémis Fowl »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Sophie Pilaire · Ricochet",
+            "url": "https://www.ricochet-jeunes.org/livres/airman-0"
+          },
+          "quote": "L’imagination fertile d’Eoin Colfer opère une fois de plus à plein dans ce roman d’aventures captivant."
+        }
+      ]
+    },
+    {
+      "_id": "2327",
+      "title": "Le secret de l’épouvanteur",
+      "author_details": "Delaney, Joseph",
+      "isbn": "9782747017237",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres (synthèse)\nDes décors toujours efficaces pour installer la peur, mais une intrigue jugée plus décousue que dans le deuxième tome.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue spécialisée",
+            "site": "Marc Alotton · ActuSF",
+            "url": "https://www.actusf.com/detail-d-un-article/Le-secret-de-l-epouvanteur"
+          },
+          "quote": "Ce livre est excellent, depuis les débuts de la série je trouve que Delaney s'améliore à chaque tome"
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -24613,6 +24739,75 @@
           0,
           4,
           14
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "2327",
+      "title": "Le secret de l’épouvanteur",
+      "author_details": "Delaney, Joseph",
+      "isbn": "9782747017237",
+      "previous_rating": "5",
+      "rating": "4.76",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1931968/L-epouvanteur-Le-secret-de-l-Epouvanteur-Tome-03-L-Epouvanteur-Marie-Helene-Delval",
+        "votes": 25,
+        "original": "4.76/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          1,
+          4,
+          20
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "1456",
+      "title": "Paranoïa",
+      "author_details": "Finder, Joseph",
+      "isbn": "9782226155023",
+      "previous_rating": "5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1570355/Marina-Boraso-Paranoia",
+        "votes": 11,
+        "original": "5.00/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          11
+        ],
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "2319",
+      "title": "Harry Potter et l’Ordre du Phénix",
+      "author_details": "Rowling, J. K.",
+      "isbn": "9782070556854",
+      "previous_rating": "5",
+      "rating": "4.38",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1446845/Harry-Potter-Tome-5-Harry-potter-et-l-ordre-du-phenix-J-K-Rowling",
+        "votes": 154,
+        "original": "4.38/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          7,
+          8,
+          10,
+          23,
+          106
         ],
         "checked_on": "2026-12-27"
       }
