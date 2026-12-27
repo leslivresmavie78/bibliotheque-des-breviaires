@@ -8690,6 +8690,318 @@
       "author_details": "Valognes, Aurélie",
       "year": 2014,
       "source": "https://www.hachette.fr/actualite/lenvol-le-nouveau-roman-daurelie-valognes-le-1er-mars/"
+    },
+    "public-9782702190784": {
+      "_id": "public-9782702190784",
+      "isbn": "9782702190784",
+      "title": "Le Vent de Norrberga",
+      "author_details": "Grebe, Camilla|Pärson, Carl-David",
+      "year": 2023,
+      "source": "https://www.wwd.se/forfattare/25808/camilla-grebe/"
+    },
+    "public-9782324038884": {
+      "_id": "public-9782324038884",
+      "isbn": "9782324038884",
+      "title": "Océanopédia : Une exploration des fonds marins",
+      "author_details": "Scales, Helen|Good Wives and Warriors",
+      "year": 2025,
+      "source": "https://www.laurenceking.com/products/oceanopedia"
+    },
+    "1634": {
+      "_id": "1634",
+      "isbn": "9782253126300",
+      "title": "Mange, prie, aime",
+      "author_details": "Gilbert, Elizabeth",
+      "year": 2006,
+      "source": "https://penguinrandomhouselibrary.com/book/?isbn=9780670034710"
+    },
+    "1517": {
+      "_id": "1517",
+      "isbn": "9782742774296",
+      "title": "L’homme qui tombe",
+      "author_details": "DeLillo, Don",
+      "year": 2007,
+      "source": "https://www.simonandschuster.com/books/Falling-Man/Don-DeLillo/9781416562078"
+    },
+    "732": {
+      "_id": "732",
+      "isbn": "9782742771905",
+      "title": "Le mec de la tombe d’à côté",
+      "author_details": "Mazetti, Katarina",
+      "year": 1998,
+      "source": "https://www.legimus.se/bok?librisId=5k4mdjw73fhp6f3k"
+    },
+    "531": {
+      "_id": "531",
+      "isbn": "9782714444028",
+      "title": "La chute de John Stone",
+      "author_details": "Pears, Iain",
+      "year": 2009,
+      "source": "https://www.penguinrandomhouse.com/books/128879/stones-fall-by-iain-pears/"
+    },
+    "2652": {
+      "_id": "2652",
+      "isbn": "9782013228046",
+      "title": "Le secret du quai 13",
+      "author_details": "Ibbotson, Eva",
+      "year": 1994,
+      "source": "https://omc.obta.al.uw.edu.pl/myth-survey/item-export/1467"
+    },
+    "2311": {
+      "_id": "2311",
+      "isbn": "9782070614400",
+      "title": "Arthur, l’autre légende",
+      "author_details": "Reeve, Philip",
+      "year": 2007,
+      "source": "https://www.booktrust.org.uk/book-recommendations/bookfinder/here-lies-arthur/"
+    },
+    "598": {
+      "_id": "598",
+      "isbn": "9782226195678",
+      "title": "Eau froide comme la pierre",
+      "author_details": "Crombie, Deborah",
+      "year": 2007,
+      "source": "https://www.loc.gov/static/programs/national-book-festival/history/past-festivals/documents/NBF07-Program.pdf"
+    },
+    "2496": {
+      "_id": "2496",
+      "isbn": "9782070577095",
+      "title": "Les contes rouges du chat perché",
+      "author_details": "Aymé, Marcel",
+      "year": 1963,
+      "source": "https://data.bnf.fr/ark:/12148/cb180493750"
+    },
+    "2222": {
+      "_id": "2222",
+      "isbn": "9791027604234",
+      "title": "Le château du comte de La Trouille",
+      "author_details": "Eparvier, Hervé",
+      "year": 2018,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb45581985m"
+    },
+    "382": {
+      "_id": "382",
+      "isbn": "9791023508147",
+      "title": "La chauve-souris",
+      "author_details": "Nagata, Tatsu",
+      "year": 2017,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb45351586w"
+    },
+    "2566": {
+      "_id": "2566",
+      "isbn": "9782211096478",
+      "title": "La plus belle fille du monde",
+      "author_details": "Desarthe, Agnès",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb42035569x"
+    },
+    "2296": {
+      "_id": "2296",
+      "isbn": "9782203020832",
+      "title": "Le Château de la Dame blanche",
+      "author_details": "Bottet, Béatrice",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb42016442f"
+    },
+    "2784": {
+      "_id": "2784",
+      "isbn": "9782917500064",
+      "title": "Les enfants du vizir et le temple d’Amon",
+      "author_details": "Maruéjol, Florence",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb42093185t"
+    },
+    "374": {
+      "_id": "374",
+      "isbn": "9782021000849",
+      "title": "L’araignée",
+      "author_details": "Nagata, Tatsu",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb42057990r"
+    },
+    "1909": {
+      "_id": "1909",
+      "isbn": "9782812107856",
+      "title": "Mal de mère",
+      "author_details": "Choukroun, Dany",
+      "year": 2009,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb414754122"
+    },
+    "2651": {
+      "_id": "2651",
+      "isbn": "9782211092760",
+      "title": "Carlotta et le poisson d’argent",
+      "author_details": "Kuperman, Nathalie",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb413770546"
+    },
+    "2680": {
+      "_id": "2680",
+      "isbn": "9782350002798",
+      "title": "Le cheval qui volait au vent",
+      "author_details": "Solet, Bertrand",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41272816g"
+    },
+    "2628": {
+      "_id": "2628",
+      "isbn": "9782092516140",
+      "title": "Le grand déluge",
+      "author_details": "Ben Kemoun, Hubert",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41268793w"
+    },
+    "2626": {
+      "_id": "2626",
+      "isbn": "9782917460023",
+      "title": "Le livre qu’il ne faut surtout, surtout, surtout pas lire !",
+      "author_details": "Laroche, Sophie",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41305690s"
+    },
+    "1329": {
+      "_id": "1329",
+      "isbn": "2290009113",
+      "title": "Le soir du vent fou",
+      "author_details": "Jeury, Michel",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35410858g"
+    },
+    "2751": {
+      "_id": "2751",
+      "isbn": "9782354880200",
+      "title": "L’empire invisible",
+      "author_details": "Noirez, Jérôme",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41333096b"
+    },
+    "2613": {
+      "_id": "2613",
+      "isbn": "9782747026888",
+      "title": "L’espionne fonde son club",
+      "author_details": "Murail, Marie-Aude",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37706195s"
+    },
+    "2427": {
+      "_id": "2427",
+      "isbn": "9782745931412",
+      "title": "Qui crie quoi ?",
+      "author_details": "Choux, Nathalie",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41291997r"
+    },
+    "2295": {
+      "_id": "2295",
+      "isbn": "9782203015753",
+      "title": "Rue de la Mandragore",
+      "author_details": "Bottet, Béatrice",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb413925314"
+    },
+    "2636": {
+      "_id": "2636",
+      "isbn": "9782745935090",
+      "title": "Tout... sauf mon père !",
+      "author_details": "Lemoine, Christophe",
+      "year": 2008,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41385135x"
+    },
+    "1535": {
+      "_id": "1535",
+      "isbn": "9782755601893",
+      "title": "Allez les Barbares",
+      "author_details": "Benazzi, Abdel|Frévin, |Toots,",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb411030444"
+    },
+    "2740": {
+      "_id": "2740",
+      "isbn": "9782842381004",
+      "title": "Contes inuit de la banquise – Voyage dans l’Arctique canadien",
+      "author_details": "Pasquet, Jacques",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37202961v"
+    },
+    "1035": {
+      "_id": "1035",
+      "isbn": "9782846663731",
+      "title": "La petite danseuse de Degas",
+      "author_details": "Peyramaure, Michel",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41106830c"
+    },
+    "2521": {
+      "_id": "2521",
+      "isbn": "9782266173865",
+      "title": "Le destin d’Alaïs",
+      "author_details": "Brisou-Pellen, Évelyne",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41151384r"
+    },
+    "1643": {
+      "_id": "1643",
+      "isbn": "9782843374586",
+      "title": "Le goût du lait au chocolat",
+      "author_details": "Vasseur, Elsa",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41186457z"
+    },
+    "2693": {
+      "_id": "2693",
+      "isbn": "9782012015029",
+      "title": "Le renard et l’enfant",
+      "author_details": "Reynaud, Florence",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41186282m"
+    },
+    "402": {
+      "_id": "402",
+      "isbn": "9782253116776",
+      "title": "Le souffle de la rose",
+      "author_details": "Japp, Andrea H.",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40154676j"
+    },
+    "2712": {
+      "_id": "2712",
+      "isbn": "9782266171823",
+      "title": "Le voyage au bout du monde",
+      "author_details": "Reynaud, Florence",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb410612239"
+    },
+    "2475": {
+      "_id": "2475",
+      "isbn": "9782020962056",
+      "title": "Les amants papillons",
+      "author_details": "Lacombe, Benjamin",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41160329k"
+    },
+    "2872": {
+      "_id": "2872",
+      "isbn": "9782266164504",
+      "title": "Mystère au Cadre Noir",
+      "author_details": "Féret-Fleury, Christine|Lecourtier, Geneviève",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41065275h"
+    },
+    "2809": {
+      "_id": "2809",
+      "isbn": "9782203008717",
+      "title": "Suivez-moi-jeune-homme",
+      "author_details": "Hassan, Yaël",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41164065k"
+    },
+    "1885": {
+      "_id": "1885",
+      "isbn": "9782070346271",
+      "title": "À bras-le-cœur",
+      "author_details": "Charef, Mehdi",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40129349d"
     }
   },
   "covers": {
@@ -12415,6 +12727,18 @@
         "site": "Triple L de Mag",
         "url": "https://triplelbijoux.wordpress.com/2019/04/10/meme-dans-les-orties-aurelie-valognes/",
         "kind": "Conseil lecture"
+      }
+    },
+    {
+      "_id": "public-9782253087304",
+      "isbn": "9782253087304",
+      "title": "Mémé dans les orties",
+      "author_details": "Valognes, Aurélie",
+      "quote": "C’est un roman très sympa et rafraîchissant, léger et drôle tout en abordant des thèmes importants comme la vieillesse et la solitude des personnes âgées.",
+      "source": {
+        "site": "Céline Bouquine",
+        "url": "https://www.youtube.com/watch?v=r66Kbgob3BA",
+        "kind": "Avis vidéo"
       }
     }
   ],
