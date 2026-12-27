@@ -2045,6 +2045,13 @@
       "year": 1968,
       "source": "https://openlibrary.org/works/OL106865W"
     },
+    "364": {
+      "isbn": "9782743611835",
+      "title": "Par-dessus le bord du monde",
+      "author_details": "Winton, Tim",
+      "year": 2001,
+      "source": "https://www.themorgan.org/printed-books/312874"
+    },
     "403": {
       "isbn": "9782253116783",
       "title": "Le Sang de grâce",
@@ -2170,6 +2177,13 @@
       "author_details": "Sagan, Françoise",
       "year": 1981,
       "source": "https://ecritsdefemmes.fr/ressources/francoise-sagan/"
+    },
+    "461": {
+      "isbn": "9782264035493",
+      "title": "Le Fantôme de la rue Royale",
+      "author_details": "Parot, Jean-François",
+      "year": 2001,
+      "source": "https://www.editions-jclattes.fr/livre/le-fantome-de-la-rue-royale-9782709622844/"
     },
     "463": {
       "isbn": "9782264043696",
@@ -4194,12 +4208,26 @@
       "year": 2004,
       "source": "https://openlibrary.org/works/OL31973163W"
     },
+    "1461": {
+      "isbn": "9782070363735",
+      "title": "La promesse de l’aube",
+      "author_details": "Gary, Romain",
+      "year": 1960,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb33021178n"
+    },
     "1462": {
       "isbn": "9782070374670",
       "title": "Les cerfs-volants",
       "author_details": "Gary, Romain",
       "year": 1980,
       "source": "https://openlibrary.org/works/OL1226114W"
+    },
+    "1466": {
+      "isbn": "9782709620574",
+      "title": "Le Quadrille des épatants",
+      "author_details": "Faugérolas, Marie-Ange",
+      "year": 1999,
+      "source": "https://www.editions-jclattes.fr/livre/le-quadrille-des-epatants-9782709620574/"
     },
     "1467": {
       "isbn": "9782330012595",
@@ -4516,12 +4544,26 @@
       "year": 2005,
       "source": "https://openlibrary.org/works/OL1921530W"
     },
+    "1664": {
+      "isbn": "9782070336388",
+      "title": "Noyau d’olive",
+      "author_details": "De Luca, Erri",
+      "year": 2002,
+      "source": "https://www.hoepli.it/libro/nocciolo-doliva/9788825010206.html"
+    },
     "1665": {
       "isbn": "9782253064459",
       "title": "Noir Tango",
       "author_details": "Deforges, Régine",
       "year": 1993,
       "source": "https://openlibrary.org/works/OL8985579W"
+    },
+    "1674": {
+      "isbn": "9782266122092",
+      "title": "Dans la peau",
+      "author_details": "French, Nicci",
+      "year": 2000,
+      "source": "https://www.hachettebookgroup.com/titles/nicci-french/beneath-the-skin/9780892967261/"
     },
     "1681": {
       "isbn": "9782221067406",
