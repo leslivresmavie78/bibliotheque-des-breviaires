@@ -1190,6 +1190,20 @@
       "genre": "Roman contemporain adulte | Reconstruction • Amitié • Montagne",
       "date_added": "2026-12-26 18:45:13",
       "literary_awards": ""
+    },
+    {
+      "_id": "public-solotareff-vie-secrete-foret",
+      "title": "La vie secrète de la forêt",
+      "author_details": "Solotareff, Grégoire",
+      "isbn": "",
+      "rating": "",
+      "series_details": "",
+      "pages": "",
+      "description": "Au fil des saisons, les animaux et les lutins de la forêt connaissent des aventures, des disputes, des amitiés et des histoires d’amour. Des sorcières viennent parfois troubler ce petit monde.",
+      "notes": "",
+      "genre": "Contes jeunesse | À partir de 8 ans | Forêt • Animaux • Humour",
+      "date_added": "2026-12-27 16:16:21",
+      "literary_awards": ""
     }
   ],
   "updates": [
@@ -7754,6 +7768,20 @@
       "author_details": "Da Costa, Mélissa",
       "year": 2021,
       "source": "https://www.albin-michel.fr/je-revenais-des-autres-9782226456120"
+    },
+    "75": {
+      "isbn": "9791027602001",
+      "title": "Moi, super-héros !",
+      "author_details": "Bloch, Serge",
+      "year": 2016,
+      "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/bloch_serge.pdf#page=4"
+    },
+    "public-solotareff-vie-secrete-foret": {
+      "isbn": "",
+      "title": "La vie secrète de la forêt",
+      "author_details": "Solotareff, Grégoire",
+      "year": 2019,
+      "source": "https://www.ecoledesloisirs.fr/livre/la-vie-secrete-de-la-foret-9782211304511"
     }
   },
   "covers": {
@@ -9577,6 +9605,37 @@
       "source": "https://www.mollat.com/livres/2586679/melissa-da-costa-je-revenais-des-autres",
       "image_source": "https://images.epagine.fr/138/9782253936138_1_75.jpg",
       "checked_on": "2026-12-26"
+    },
+    "75": {
+      "_id": "75",
+      "isbn": "9791027602001",
+      "title": "Moi, super-héros !",
+      "author_details": "Bloch, Serge",
+      "series_details": "La vraie vie de Toto (6)",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/42e3e6ea9474b4caf4ca9a0f57054079e7c5edc8de33314afb15a22a85318109.jpg",
+      "sha256": "42e3e6ea9474b4caf4ca9a0f57054079e7c5edc8de33314afb15a22a85318109",
+      "source_type": "reader",
+      "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/bloch_serge.pdf#page=4",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/42e3e6ea9474b4caf4ca9a0f57054079e7c5edc8de33314afb15a22a85318109.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "public-solotareff-vie-secrete-foret": {
+      "_id": "public-solotareff-vie-secrete-foret",
+      "isbn": "",
+      "title": "La vie secrète de la forêt",
+      "author_details": "Solotareff, Grégoire",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/e5369c3c8bc7064b45f0de71ee7791c9c222aecd142ecd3097c57875dd26ca40.jpg",
+      "sha256": "e5369c3c8bc7064b45f0de71ee7791c9c222aecd142ecd3097c57875dd26ca40",
+      "source_type": "reader",
+      "source": "https://www.ecoledesloisirs.fr/livre/la-vie-secrete-de-la-foret-9782211304511",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/e5369c3c8bc7064b45f0de71ee7791c9c222aecd142ecd3097c57875dd26ca40.jpg",
+      "checked_on": "2026-12-27",
+      "cover_isbn": "9782211304511"
     }
   },
   "rating_sources": {
