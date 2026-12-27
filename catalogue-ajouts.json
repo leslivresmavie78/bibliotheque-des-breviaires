@@ -7642,6 +7642,20 @@
       "author_details": "Da Costa, Mélissa",
       "year": 2021,
       "source": "https://www.albin-michel.fr/je-revenais-des-autres-9782226456120"
+    },
+    "1677": {
+      "isbn": "9782738215161",
+      "title": "Napoléon",
+      "author_details": "Gallo, Max",
+      "year": 1997,
+      "source": "https://www.librest.com/livres/napoleon--vol--4--l-immortel-de-sainte-helene--1812-1821-max-gallo_0-1010244_9782221083604.html"
+    },
+    "2493": {
+      "isbn": "9782013225298",
+      "title": "Le cheval sans tête",
+      "author_details": "Berna, Paul",
+      "year": 1955,
+      "source": "https://books.google.com/books/about/Le_cheval_sans_t%C3%AAte.html?id=M7MH0AEACAAJ"
     }
   },
   "covers": {
@@ -25126,6 +25140,18 @@
         "site": "Hatier / Distribution HMH",
         "url": "https://distributionhmh.com/livre/ratus-chez-le-coiffeur/"
       }
+    },
+    {
+      "_id": "2255",
+      "isbn": "9782871422457",
+      "title": "Le loup conteur",
+      "author_details": "Bloom, Becky|Biet, Pascal",
+      "previous_description": "Cet ensemble interdisciplinaire sur la thématique du loup vise à développer les principales compétences travaillées en maternelle en langue écrite, mathématiques et éveil à travers un ensemble d'activités pédagogiques à partir et en prolongement de 2 ouvrages",
+      "description": "Un loup arrive dans une ferme. À sa grande surprise, les animaux ne s’intéressent pas à lui : ils sont plongés dans leurs livres. Vexé, le loup décide d’apprendre à lire, lui aussi…",
+      "source": {
+        "site": "Mijade (catalogue éditeur, résumé reformulé)",
+        "url": "https://www.mijade.be/jeunesse/images/pg_telechargements/Catalogue%20PM%202017.pdf#page=6"
+      }
     }
   ],
   "display_titles": [
@@ -26755,6 +26781,50 @@
       "source": {
         "site": "BnF",
         "url": "https://catalogue.bnf.fr/ark:/12148/cb34901682j"
+      }
+    },
+    {
+      "_id": "1677",
+      "isbn": "9782738215161",
+      "title": "Napoléon",
+      "author_details": "Gallo, Max",
+      "display_title": "Napoléon, tome 4 : L’Immortel de Sainte-Hélène (1812–1821)",
+      "source": {
+        "site": "BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb37713400k"
+      }
+    },
+    {
+      "_id": "1952",
+      "isbn": "2724239911",
+      "title": "Les Cendres de la gloire",
+      "author_details": "Carrière, Jean",
+      "display_title": "Les Cendres de la gloire ou le Prix d’un Goncourt",
+      "source": {
+        "site": "BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb34989911f"
+      }
+    },
+    {
+      "_id": "1988",
+      "isbn": "9782868046444",
+      "title": "Un médium avec nous",
+      "author_details": "Derlich, Didier",
+      "display_title": "Un médium avec vous",
+      "source": {
+        "site": "BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb350137107"
+      }
+    },
+    {
+      "_id": "2119",
+      "isbn": "9782070531530",
+      "title": "Hollywood",
+      "author_details": "Bosséno, Christian-Marc|Gerstenkorn, Jacques",
+      "display_title": "Hollywood, l’usine à rêves",
+      "source": {
+        "site": "Gallimard",
+        "url": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Decouvertes-Gallimard/Arts/Hollywood"
       }
     }
   ],
