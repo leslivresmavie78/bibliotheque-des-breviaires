@@ -7966,6 +7966,14 @@
       "author_details": "Dickens, Charles",
       "year": 1843,
       "source": "https://searcharchives.bl.uk/catalog/041-000001333"
+    },
+    "872": {
+      "_id": "872",
+      "isbn": "OCLC:55546773",
+      "title": "Le vagabond qui passe sous une ombre trouée",
+      "author_details": "Ormesson, Jean d'",
+      "year": 1978,
+      "source": "https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=11918207&typeNotice=p"
     }
   },
   "covers": {
@@ -9899,6 +9907,22 @@
       "physical_verified": true,
       "source": "https://biblio-breviaires.github.io/book-covers/4235d871707804e766326b11fcb0197609986d0cad4503d140b6b0ee96c70234.jpg",
       "image_source": "https://biblio-breviaires.github.io/book-covers/4235d871707804e766326b11fcb0197609986d0cad4503d140b6b0ee96c70234.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "872": {
+      "_id": "872",
+      "isbn": "OCLC:55546773",
+      "title": "Le vagabond qui passe sous une ombre trouée",
+      "author_details": "Ormesson, Jean d'",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "sha256": "a55260d96be2877c8fdf9017be82262d7f7bc831b941e5589faea933b5d85c34",
+      "src": "book-covers/a55260d96be2877c8fdf9017be82262d7f7bc831b941e5589faea933b5d85c34.jpg",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/a55260d96be2877c8fdf9017be82262d7f7bc831b941e5589faea933b5d85c34.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/a55260d96be2877c8fdf9017be82262d7f7bc831b941e5589faea933b5d85c34.jpg",
       "checked_on": "2026-12-27"
     }
   },
@@ -27663,6 +27687,18 @@
       "source": {
         "site": "Page de titre et achevé d’imprimer : France Loisirs, 30 novembre 1982, BnF",
         "url": "https://catalogue.bnf.fr/ark:/12148/cb347155289"
+      }
+    },
+    {
+      "_id": "872",
+      "isbn": "OCLC:55546773",
+      "title": "Le vagabond qui passe sous une ombre trouée",
+      "author_details": "Ormesson, Jean d'",
+      "display_title": "Le vagabond qui passe sous une ombrelle trouée",
+      "display_isbn": "",
+      "source": {
+        "site": "Page de titre photographiée et BnF",
+        "url": "https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=11918207&typeNotice=p"
       }
     }
   ],
