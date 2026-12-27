@@ -7890,6 +7890,14 @@
       "author_details": "Jacq, Christian",
       "year": 1996,
       "source": "https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=AUT3&listeAffinages=FacSujGeoEtendu_11938556&motRecherche=&nbResultParPage=100&numNotice=11908409&triResultParPage=5&trouveDansFiltre=NoticePUB&typeNotice=p"
+    },
+    "765": {
+      "_id": "765",
+      "isbn": "",
+      "title": "La nuit de Calama",
+      "author_details": "Michelet, Claude",
+      "year": 1994,
+      "source": "https://www.catalegbiblioteques.ad/index.php?id=66031&lvl=author_see"
     }
   },
   "covers": {
@@ -27429,6 +27437,19 @@
       "source": {
         "site": "Couverture physique et catalogue BnF",
         "url": "https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=AUT3&listeAffinages=FacSujGeoEtendu_11938556&motRecherche=&nbResultParPage=100&numNotice=11908409&triResultParPage=5&trouveDansFiltre=NoticePUB&typeNotice=p"
+      }
+    },
+    {
+      "_id": "765",
+      "isbn": "",
+      "title": "La nuit de Calama",
+      "author_details": "Michelet, Claude",
+      "display_title": "La nuit de Calama",
+      "display_isbn": "9782724281422",
+      "display_pages": 303,
+      "source": {
+        "site": "ISBN imprimé sur page de copyright, France Loisirs 1994 ; catalogue bibliographique",
+        "url": "https://lebouquinfrancais.fr/livre-1188407-la-nuit-de-calama-9782724281422.html"
       }
     }
   ],
