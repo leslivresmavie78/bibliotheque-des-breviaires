@@ -12740,6 +12740,30 @@
         "url": "https://www.youtube.com/watch?v=r66Kbgob3BA",
         "kind": "Avis vidéo"
       }
+    },
+    {
+      "_id": "public-9782702190784",
+      "isbn": "9782702190784",
+      "title": "Le Vent de Norrberga",
+      "author_details": "Grebe, Camilla|Pärson, Carl-David",
+      "quote": "J’ai beaucoup apprécié ce thriller que je ne peux que vous recommander !",
+      "source": {
+        "site": "@froggyreadabook · exemplaire offert par l’éditeur",
+        "url": "https://www.instagram.com/reel/DZpqzEuss1_/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782073159212",
+      "isbn": "9782073159212",
+      "title": "Le Palais",
+      "author_details": "Désérable, François-Henri",
+      "quote": "Vous allez adorer ce livre !",
+      "source": {
+        "site": "Christopher Laquieze · @chris.laquieze",
+        "url": "https://www.instagram.com/reel/Dc87EGoN5_E/",
+        "kind": "Conseil Instagram"
+      }
     }
   ],
   "review_cards": [
