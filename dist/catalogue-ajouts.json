@@ -1218,6 +1218,20 @@
       "genre": "Recueil de nouvelles | Fêtes • Souvenirs • Vie quotidienne • Noël",
       "date_added": "2026-12-27 17:16:14",
       "literary_awards": ""
+    },
+    {
+      "_id": "public-9782752602886",
+      "title": "Cantique de Noël",
+      "author_details": "Dickens, Charles",
+      "isbn": "9782752602886",
+      "rating": "",
+      "series_details": "",
+      "pages": "203",
+      "description": "Ebenezer Scrooge, un homme avare et solitaire, reçoit la visite de trois esprits qui lui montrent son passé, son présent et ce qui pourrait l’attendre. Cette nuit de Noël lui offre une chance de changer sa vie et de redécouvrir la générosité. Éditions de l’Aube, collection Regards croisés.",
+      "notes": "",
+      "genre": "Conte classique | Noël • Générosité • Fantômes • Rédemption",
+      "date_added": "2026-12-27 17:23:14",
+      "literary_awards": ""
     }
   ],
   "updates": [
@@ -7945,6 +7959,13 @@
       "author_details": "Frain, Irène",
       "year": 1982,
       "source": "https://www.editions-jclattes.fr/livre/le-nabab-9782709601047/"
+    },
+    "public-9782752602886": {
+      "isbn": "9782752602886",
+      "title": "Cantique de Noël",
+      "author_details": "Dickens, Charles",
+      "year": 1843,
+      "source": "https://searcharchives.bl.uk/catalog/041-000001333"
     }
   },
   "covers": {
