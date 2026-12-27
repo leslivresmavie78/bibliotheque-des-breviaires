@@ -11705,6 +11705,30 @@
         "url": "https://www.youtube.com/watch?v=WB5xiHponE8&t=1860s",
         "kind": "Avis vidéo"
       }
+    },
+    {
+      "_id": "public-9782330225575",
+      "isbn": "9782330225575",
+      "title": "Nous aussi",
+      "author_details": "Godard, Anne",
+      "quote": "« C’est un texte qui est d’une puissance et d’une éloquence remarquables. »",
+      "source": {
+        "site": "Julie, Librairie À la Marge · Actes Sud",
+        "url": "https://www.instagram.com/reel/Ddoy5aysUnK/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "public-9782330225575",
+      "isbn": "9782330225575",
+      "title": "Nous aussi",
+      "author_details": "Godard, Anne",
+      "quote": "« Ce livre est fantastique, j’espère qu’il va vous plaire autant qu’il m’a plu »",
+      "source": {
+        "site": "Martin Boujol · @la.nuit.sera.mots",
+        "url": "https://www.instagram.com/reel/DeSBvKYI7RJ/",
+        "kind": "Conseil Instagram"
+      }
     }
   ],
   "review_cards": [
