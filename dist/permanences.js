@@ -1,10 +1,29 @@
 const el = id => document.getElementById(id);
 const monthFormat = new Intl.DateTimeFormat('fr-FR', {month:'long', year:'numeric', timeZone:'UTC'});
 const dayFormat = new Intl.DateTimeFormat('fr-FR', {weekday:'long', day:'numeric', month:'long', timeZone:'UTC'});
-const parisDate = new Intl.DateTimeFormat('fr-CA', {year:'numeric', month:'2-digit', day:'2-digit', timeZone:'Europe/Paris'});
+const clockParis = new Intl.DateTimeFormat('fr-CA', {year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23', timeZone:'Europe/Paris'});
+function agendaUpcoming(allSlots, allEvents, now = new Date()) {
+  const part = Object.fromEntries(clockParis.formatToParts(now).map(({type,value}) => [type,value]));
+  const today = part.year + '-' + part.month + '-' + part.day, time = part.hour + ':' + part.minute;
+  const upcomingSlots = allSlots.filter(row => row.date > today ||
+    (row.date === today && (row.status !== 'open' || row.end > time)));
+  const upcomingEvents = allEvents.filter(entry => {
+    if (!entry.date) return entry.month >= today.slice(0,7);
+    const last = entry.end || entry.date;
+    if (last < today || (last === today && entry.end_time && entry.end_time <= time)) return false;
+    if (entry.permanence_theme && entry.date === today &&
+        allSlots.some(row => row.date === today && row.status === 'open') &&
+        !upcomingSlots.some(row => row.date === today && row.status === 'open')) return false;
+    return true;
+  });
+  const months = [...new Set([...upcomingSlots.map(row => row.date.slice(0,7)), ...upcomingEvents.map(entry => entry.month)])].sort();
+  const nextOpen = upcomingSlots.filter(row => row.status === 'open')
+    .sort((a,b) => a.date.localeCompare(b.date) || a.start.localeCompare(b.start))[0];
+  return {today, slots:upcomingSlots, events:upcomingEvents, months, nextOpen, defaultMonth:nextOpen?.date.slice(0,7) || months[0]};
+}
 const namesFormat = new Intl.ListFormat('fr-FR');
 let month, previous, next;
-let slots = [], events = [], started = false;
+let slots = [], events = [], started = false, loaded = false;
 
 function formatDate(format, value) { return format.format(new Date(value + 'T12:00:00Z')); }
 function upperFirst(value) { return value.charAt(0).toUpperCase() + value.slice(1); }
@@ -44,15 +63,34 @@ function renderEvents(entries) {
   append(panel, 'h2', 'permanences-openings-title', 'Agenda du mois');
 }
 
-function render() {
+function render(reset = false, now = new Date()) {
+  if (!loaded) return;
   const list = el('permanences-list'), message = el('permanences-message');
-  const days = new Map(slots.filter(row => row.date.startsWith(month.value + '-')).map(row => [row.date, {...row, events:[]}]));
-  const monthEvents = events.filter(entry => entry.month === month.value);
+  const agenda = agendaUpcoming(slots, events, now);
+  const oldMonth = month.value;
+  const requestedMonth = reset === true ? new URLSearchParams(location.search).get('mois') : oldMonth;
+  if (Array.from(month.options, option => option.value).join('|') !== agenda.months.join('|')) {
+    month.replaceChildren();
+    for (const value of agenda.months)
+      month.add(new Option(upperFirst(formatDate(monthFormat, value + '-01')), value));
+  }
+  month.value = agenda.months.includes(requestedMonth) ? requestedMonth : agenda.defaultMonth || '';
+  el('permanences-controls').hidden = !agenda.months.length;
+  if (!agenda.months.length) {
+    previous.disabled = next.disabled = true;
+    list.replaceChildren();
+    renderEvents([]);
+    message.textContent = 'Aucune prochaine date publiée pour le moment.';
+    return;
+  }
+  const days = new Map(agenda.slots.filter(row => row.date.startsWith(month.value + '-')).map(row => [row.date, {...row, events:[]}]));
+  const monthEvents = agenda.events.filter(entry => entry.month === month.value);
   for (const entry of monthEvents.filter(entry => entry.date)) {
     const first = Number(entry.date.slice(-2));
     const last = Number((entry.end || entry.date).slice(-2));
     for (let day = first; day <= last && day <= 31; day++) {
       const date = entry.month + '-' + String(day).padStart(2, '0');
+      if (date < agenda.today) continue;
       if (!days.has(date)) days.set(date, {date, status:'event', events:[]});
       days.get(date).events.push(entry);
     }
@@ -62,7 +100,7 @@ function render() {
   next.disabled = month.selectedIndex >= month.options.length - 1;
   list.replaceChildren();
   renderEvents(monthEvents.filter(entry => !entry.date));
-  message.textContent = visible.length ? '' : 'Aucune date publiée pour ce mois.';
+  message.textContent = agenda.nextOpen && month.value === agenda.defaultMonth ? 'Prochaine permanence : ' + formatDate(dayFormat, agenda.nextOpen.date) + ', ' + hours(agenda.nextOpen.start, agenda.nextOpen.end) + '.' : (visible.length ? '' : 'Aucune date publiée pour ce mois.');
   for (const row of visible) {
     const item = append(list, 'li', 'permanences-slot', '');
     item.dataset.status = row.status;
@@ -132,17 +170,8 @@ async function load() {
       (['closed','pending'].includes(row.status) ||
         (row.status === 'open' && /^\d{2}:\d{2}$/.test(row.start) && /^\d{2}:\d{2}$/.test(row.end))))
       .sort((a,b) => a.date.localeCompare(b.date) || (a.start || '').localeCompare(b.start || ''));
-    const months = [...new Set([...slots.map(row => row.date.slice(0,7)), ...events.map(entry => entry.month)])].sort();
-    if (!months.length) { message.textContent = 'Aucune date publiée pour le moment.'; return; }
-    for (const value of months)
-      month.add(new Option(upperFirst(formatDate(monthFormat, value + '-01')), value));
-    // The local work machine and visitors may use a time zone other than Paris.
-    const parts = Object.fromEntries(parisDate.formatToParts(new Date()).map(({type,value}) => [type,value]));
-    const current = parts.year + '-' + parts.month;
-    const requestedMonth = new URLSearchParams(location.search).get('mois');
-    month.value = months.includes(requestedMonth) ? requestedMonth : months.find(value => value >= current) || months.at(-1);
-    el('permanences-controls').hidden = false;
-    render();
+    loaded = true;
+    render(true);
   } catch {
     message.textContent = 'Le calendrier n’a pas pu être chargé. Réessayez en actualisant la page.';
   }
@@ -163,9 +192,17 @@ export function setPermanencesView(visible) {
     month = el('permanences-month');
     previous = el('permanences-prev');
     next = el('permanences-next');
-    month.addEventListener('change', render);
+    month.addEventListener('change', () => render());
     previous.addEventListener('click', () => change(-1));
     next.addEventListener('click', () => change(1));
     load();
+    window.setInterval(() => {
+      if (!document.hidden && !el('permanences').hidden) render();
+    }, 60000);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && !el('permanences').hidden) render();
+    });
+  } else if (visible && loaded) {
+    render(true);
   }
 }
