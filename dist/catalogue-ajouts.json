@@ -7906,6 +7906,22 @@
       "author_details": "Dorin, Françoise",
       "year": 1992,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb355040048"
+    },
+    "1499": {
+      "_id": "1499",
+      "isbn": "9782882501639",
+      "title": "Le Moghol blanc",
+      "author_details": "Dalrymple, William",
+      "year": 2002,
+      "source": "https://williamdalrymple.com/books/white-mughals"
+    },
+    "1672": {
+      "_id": "1672",
+      "isbn": "9782221000267",
+      "title": "Les hommes naissent tous le même jour : Aurore",
+      "author_details": "Gallo, Max",
+      "year": 1978,
+      "source": "https://www.academie-francaise.fr/les-immortels/max-gallo?fauteuil=24"
     }
   },
   "covers": {
@@ -17826,6 +17842,40 @@
           "quote": "Surprises, quiproquos souvent comiques, voilà le roman de Françoise Dorin, qui, fine mouche, choisit le divertissement pour fustiger, gentiment mais sans ménagement, notre soif de reconnaissance, cette quête de nous-mêmes portée par les satellites."
         }
       ]
+    },
+    {
+      "_id": "1499",
+      "isbn": "9782882501639",
+      "title": "Le Moghol blanc",
+      "author_details": "Dalrymple, William",
+      "previous_notes": "📚 Avis repris du catalogue – source non précisée : Une vaste fresque historique remarquablement documentée, construite à partir de correspondances et d'archives, qui restitue les relations complexes entre Britanniques et Indiens à la fin du XVIIIe siècle.",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Le Temps, 16 juillet 2005",
+            "url": "https://www.letemps.ch/culture/litterature-william-dalrymple-moghol-blanc"
+          },
+          "quote": "un livre fascinant et d'une intelligence rare sur le colonialisme anglais de l'époque."
+        }
+      ]
+    },
+    {
+      "_id": "1672",
+      "isbn": "9782221000267",
+      "title": "Les hommes naissent tous le même jour : Aurore",
+      "author_details": "Gallo, Max",
+      "previous_notes": "📰 Presse Le Figaro Littéraire\n« Max Gallo fait de l'Histoire une matière romanesque vivante. À travers des personnages issus des quatre coins du monde, il montre comment le XXᵉ siècle façonne les destins individuels. »\n\n📰 Presse L'Express\n« Une fresque ambitieuse où la petite histoire rencontre la grande, portée par un remarquable sens du récit. »\n\n💬 Avis lecteur\n« Une saga historique passionnante qui donne envie de suivre chacun des personnages jusqu'au dernier volume. »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Revue littéraire",
+            "site": "Nancy M. O’Connor, The French Review, octobre 1979 — avis nuancé, extrait traduit de l’anglais",
+            "url": "https://www.enotes.com/topics/max-gallo/criticism/criticism/nancy-m-oconnor-review-date-october-1979"
+          },
+          "quote": "Le style de Gallo est naturel, presque conversationnel, et sa capacité à restituer l’atmosphère de différents lieux et milieux sociaux est infaillible."
+        }
+      ]
     }
   ],
   "rating_corrections": [
@@ -27488,6 +27538,19 @@
       "source": {
         "site": "ISBN imprimé sur page de copyright, BnF : France Loisirs 1992, 306-IX p.",
         "url": "https://catalogue.bnf.fr/ark:/12148/cb355554039"
+      }
+    },
+    {
+      "_id": "1672",
+      "isbn": "9782221000267",
+      "title": "Les hommes naissent tous le même jour : Aurore",
+      "author_details": "Gallo, Max",
+      "display_title": "Les hommes naissent tous le même jour : Aurore",
+      "display_isbn": "9782221000274",
+      "display_pages": 338,
+      "source": {
+        "site": "Page de titre et achevé d’imprimer : Robert Laffont, 15 mai 1979 ; BnF tome 1",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb34606962f"
       }
     }
   ],
