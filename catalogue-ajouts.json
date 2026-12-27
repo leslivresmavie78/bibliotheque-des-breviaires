@@ -7874,6 +7874,14 @@
       "author_details": "Lindgren, Astrid",
       "year": 1963,
       "source": "https://www.astridlindgren.com/gb/emil-i-lonneberga-swedish-900045"
+    },
+    "866": {
+      "_id": "866",
+      "isbn": "",
+      "title": "Les trésors de la vie",
+      "author_details": "Plain, Belva",
+      "year": 1992,
+      "source": "https://www.copyrightencyclopedia.com/has-anybody-talked-to-jesus-lately-treasures/"
     }
   },
   "covers": {
@@ -9791,6 +9799,22 @@
       "physical_verified": true,
       "source": "https://biblio-breviaires.github.io/book-covers/98605311edd373ca4bba790024b12cfdce3706d8592c011f0ea5d31ef9506f6b.jpg",
       "image_source": "https://biblio-breviaires.github.io/book-covers/98605311edd373ca4bba790024b12cfdce3706d8592c011f0ea5d31ef9506f6b.jpg",
+      "checked_on": "2026-12-27"
+    },
+    "866": {
+      "_id": "866",
+      "isbn": "",
+      "title": "Les trésors de la vie",
+      "author_details": "Plain, Belva",
+      "series_details": "",
+      "width": 1080,
+      "height": 1440,
+      "src": "book-covers/4235d871707804e766326b11fcb0197609986d0cad4503d140b6b0ee96c70234.jpg",
+      "sha256": "4235d871707804e766326b11fcb0197609986d0cad4503d140b6b0ee96c70234",
+      "source_type": "library-photo",
+      "physical_verified": true,
+      "source": "https://biblio-breviaires.github.io/book-covers/4235d871707804e766326b11fcb0197609986d0cad4503d140b6b0ee96c70234.jpg",
+      "image_source": "https://biblio-breviaires.github.io/book-covers/4235d871707804e766326b11fcb0197609986d0cad4503d140b6b0ee96c70234.jpg",
       "checked_on": "2026-12-27"
     }
   },
@@ -27430,6 +27454,12 @@
       "title": "L’Odyssée d’Astérix",
       "author_details": "Uderzo, Albert",
       "isbn": "9782864972914"
+    },
+    {
+      "_id": "2079",
+      "title": "Se soigner seul sans danger",
+      "author_details": "Giroud, Jean-paul|Hagège, Charles Gilles",
+      "isbn": "9782268004402"
     }
   ],
   "featured_arrivals": {
