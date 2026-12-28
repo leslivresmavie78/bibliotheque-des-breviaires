@@ -634,6 +634,8 @@ const QUIZ_MONTHS = {
 }
 };
 function quizMonth(date=new Date()){const parts=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit'}).formatToParts(date);return parts.find(p=>p.type==='year').value+'-'+parts.find(p=>p.type==='month').value;}
+// Ouverture anticipée du quiz de janvier le 28 décembre 2026 ; conserver la découverte de décembre en archive.
+function quizEditionKey(date=new Date()){const month=quizMonth(date);const day=Number(new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',day:'numeric'}).format(date));return month==='2026-12'&&day>=28?'2027-01':month;}
 function initLiteraryQuiz() {
   const panel = document.getElementById('quiz-panel'), root = document.getElementById('quiz-game');
   if (!panel || !root) return;
@@ -641,11 +643,11 @@ function initLiteraryQuiz() {
   const theme=document.getElementById('quiz-theme');
   const archives=document.getElementById('quiz-archives'),archiveList=document.getElementById('quiz-archive-list');
   let selectedArchive=null,quizReady=false;
-  const edition=()=>{const now=new Date(),month=quizMonth(now);const day=Number(new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',day:'numeric'}).format(now));return month==='2027-01'&&day<2?undefined:QUIZ_MONTHS[month];};
+  const edition=()=>QUIZ_MONTHS[quizEditionKey()];
   function updateTheme(){if(!started&&theme)theme.textContent=edition()?edition().theme+' · '+(edition().questionCount||6)+' questions pour jouer.':'Connaissez-vous les auteurs de nos livres ? Six questions, six découvertes à faire dans les rayons.';}
   updateTheme();
   const make = (tag, cls, text) => {const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
-  const currentKey=()=>!edition()&&quizMonth()==='2027-01'?'2026-12':quizMonth();
+  const currentKey=()=>quizEditionKey();
   const archiveMonths=()=>['2026-12',...Object.keys(QUIZ_MONTHS)].filter((m,i,a)=>a.indexOf(m)===i && m<currentKey()).sort().reverse();
   const archiveEdition=m=>m==='2026-12'?{theme:'Le quiz découverte',questions:QUIZ_QUESTIONS,questionCount:6}:QUIZ_MONTHS[m];
   const monthLabel=m=>new Intl.DateTimeFormat('fr-FR',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-01T00:00:00Z'));
