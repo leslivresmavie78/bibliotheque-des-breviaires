@@ -10618,6 +10618,390 @@
       "author_details": "Guillot, René",
       "year": 1956,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb32208333q"
+    },
+    "288": {
+      "_id": "288",
+      "isbn": "9782702140079",
+      "title": "Victorine",
+      "author_details": "Texier, Catherine",
+      "year": 2004,
+      "source": "https://www.penguinrandomhouse.com/books/177416/victorine-by-catherine-texier/"
+    },
+    "2499": {
+      "_id": "2499",
+      "isbn": "9782070626090",
+      "title": "Le magicien d’Oz",
+      "author_details": "Baum, Lyman Frank",
+      "year": 1900,
+      "source": "https://www.loc.gov/item/03032405"
+    },
+    "2542": {
+      "_id": "2542",
+      "isbn": "9782070625512",
+      "title": "Les aventures de Pinocchio",
+      "author_details": "Collodi, Carlo",
+      "year": 1883,
+      "source": "https://fondazionecerruti.org/en/artworks/le-avventure-di-pinocchio"
+    },
+    "2284": {
+      "_id": "2284",
+      "isbn": "9782010053825",
+      "title": "Sans famille",
+      "author_details": "Malot, Hector",
+      "year": 1878,
+      "source": "https://www.livredepoche.com/livre/sans-famille-9782253149774/"
+    },
+    "2291": {
+      "_id": "2291",
+      "isbn": "9782010066412",
+      "title": "Ivanhoé",
+      "author_details": "Scott, Walter",
+      "year": 1819,
+      "source": "https://info.scot/library/history/events/ivanhoe"
+    },
+    "3299": {
+      "_id": "3299",
+      "isbn": "9782253012696",
+      "title": "Le tour du monde en 80 jours",
+      "author_details": "Verne, Jules",
+      "year": 1873,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43750182k"
+    },
+    "271": {
+      "_id": "271",
+      "isbn": "9782234060999",
+      "title": "Le voyageur malgré lui",
+      "author_details": "Tyler, Anne",
+      "year": 1985,
+      "source": "https://assets.cambridge.org/97805211/40485/frontmatter/9780521140485_frontmatter.pdf#page=4"
+    },
+    "630": {
+      "_id": "630",
+      "isbn": "9782757803172",
+      "title": "La femme en vert",
+      "author_details": "Indriðason, Arnaldur",
+      "year": 2001,
+      "source": "https://nord.unistra.fr/websites/lge/Recherche/UR1341/divers/Ballu_hela_pdf.pdf#page=425"
+    },
+    "2288": {
+      "_id": "2288",
+      "isbn": "9782266176996",
+      "title": "Minuit",
+      "author_details": "Hunter, Erin",
+      "year": 2005,
+      "source": "https://catalog.freelibrary.org/Record/1057990"
+    },
+    "2334": {
+      "_id": "2334",
+      "isbn": "9782226180179",
+      "title": "Le premier qui pleure a perdu",
+      "author_details": "Alexie, Sherman",
+      "year": 2007,
+      "source": "https://static.fnac-static.com/multimedia/editorial/pdf/9782226180179.pdf#page=2"
+    },
+    "280": {
+      "_id": "280",
+      "isbn": "9782234017504",
+      "title": "Journal d’un homme de trop",
+      "author_details": "Tourgueniev, Ivan",
+      "year": 1850,
+      "source": "https://www.livredepoche.com/livre/le-journal-dun-homme-de-trop-9782253149460/"
+    },
+    "2520": {
+      "_id": "2520",
+      "isbn": "9782081617261",
+      "title": "La Fille du cirque",
+      "author_details": "Nunes, Lygia Bojunga",
+      "year": 1979,
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_5093.pdf#page=1"
+    },
+    "2435": {
+      "_id": "2435",
+      "isbn": "9782211083195",
+      "title": "Un train passe",
+      "author_details": "Crews, Donald",
+      "year": 1978,
+      "source": "https://latelierlj.fr/stations/un-train-passe-crews.html"
+    },
+    "657": {
+      "_id": "657",
+      "isbn": "9782258071766",
+      "title": "Le paradoxe du menteur",
+      "author_details": "Grimes, Martha",
+      "year": 2006,
+      "source": "https://www.marthagrimes.com/books/richard-jury-series/the-old-wine-shades/"
+    },
+    "676": {
+      "_id": "676",
+      "isbn": "2253118907",
+      "title": "La disparue",
+      "author_details": "Robotham, Michael",
+      "year": 2005,
+      "source": "https://search.worldcat.org/title/57639518"
+    },
+    "521": {
+      "_id": "521",
+      "isbn": "2286021414",
+      "title": "La disparue",
+      "author_details": "Robotham, Michael",
+      "year": 2005,
+      "source": "https://search.worldcat.org/title/57639518"
+    },
+    "654": {
+      "_id": "654",
+      "isbn": "2298004447",
+      "title": "L’ombre du soupçon",
+      "author_details": "Grippando, James",
+      "year": 2006,
+      "source": "https://www.publishersweekly.com/978-0-06-113838-6"
+    },
+    "1173": {
+      "_id": "1173",
+      "isbn": "2258068681",
+      "title": "La mémoire du sang",
+      "author_details": "Iles, Greg",
+      "year": 2005,
+      "source": "https://www.simonandschuster.com/books/Blood-Memory/Greg-Iles/9780743271868"
+    },
+    "470": {
+      "_id": "470",
+      "isbn": "9782298011395",
+      "title": "Psycho",
+      "author_details": "Montanari, Richard",
+      "year": 2006,
+      "source": "https://www.penguinrandomhouse.com/books/116164/the-skin-gods-by-richard-montanari/"
+    },
+    "2801": {
+      "_id": "2801",
+      "isbn": "9782203011755",
+      "title": "Comment faire bouillir un dragon",
+      "author_details": "Cowell, Cressida",
+      "year": 2007,
+      "source": "https://obnb.uk/p13783677-how-to-twist-a-dragons-tale"
+    },
+    "2678": {
+      "_id": "2678",
+      "isbn": "9782745923202",
+      "title": "Fergus Bonheur",
+      "author_details": "Stewart, Paul",
+      "year": 2004,
+      "source": "https://obnb.uk/p13557772-fergus-crane"
+    },
+    "2424": {
+      "_id": "2424",
+      "isbn": "9782012013322",
+      "title": "Victoria et le vaurien",
+      "author_details": "Cabot, Meg",
+      "year": 2003,
+      "source": "https://search.worldcat.org/title/57470977"
+    },
+    "1398": {
+      "_id": "1398",
+      "isbn": "9782847345865",
+      "title": "Arthur Rimbaud",
+      "author_details": "Steinmetz, Jean-Luc",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb354539031"
+    },
+    "623": {
+      "_id": "623",
+      "isbn": "9782264042842",
+      "title": "Été meurtrier à Pont-Aven",
+      "author_details": "Josso, Yves",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41108346v"
+    },
+    "1243": {
+      "_id": "1243",
+      "isbn": "9782253119319",
+      "title": "Une pièce montée",
+      "author_details": "Le Callet, Blandine",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40087008k"
+    },
+    "2437": {
+      "_id": "2437",
+      "isbn": "9782878813289",
+      "title": "Le cheval",
+      "author_details": "Tison, Annette|Taylor, Talus",
+      "year": 2007,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40980698w"
+    },
+    "865": {
+      "_id": "865",
+      "isbn": "9782724224375",
+      "title": "Deux amants",
+      "author_details": "Poivre d'Arvor, Patrick",
+      "year": 1984,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34764520b"
+    },
+    "1364": {
+      "_id": "1364",
+      "isbn": "9782266015417",
+      "title": "La Lionne du Boulevard",
+      "author_details": "Lapierre, Alexandra",
+      "year": 1984,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb347462944"
+    },
+    "2572": {
+      "_id": "2572",
+      "isbn": "9782253035305",
+      "title": "Le Premier Chien",
+      "author_details": "Déjean, Jean-Luc",
+      "year": 1984,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34762279p"
+    },
+    "2908": {
+      "_id": "2908",
+      "isbn": "9782253035329",
+      "title": "Les Pilleurs de sarcophages",
+      "author_details": "Weulersse, Odile",
+      "year": 1984,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb347624766"
+    },
+    "1561": {
+      "_id": "1561",
+      "isbn": "9782226012982",
+      "title": "Le jardin du roi",
+      "author_details": "Deschamps, Fanny",
+      "year": 1982,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb346714958"
+    },
+    "3292": {
+      "_id": "3292",
+      "isbn": "9782253029496",
+      "title": "Un sac de billes",
+      "author_details": "Joffo, Joseph",
+      "year": 1973,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35440395x"
+    },
+    "1703": {
+      "_id": "1703",
+      "isbn": "9782857040255",
+      "title": "Aznavour",
+      "author_details": "Bardy, Gérard",
+      "year": 1977,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34594225h"
+    },
+    "2180": {
+      "_id": "2180",
+      "isbn": "9782070368129",
+      "title": "Nous Autres Les Sanchez",
+      "author_details": "Paysan, Catherine",
+      "year": 1961,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb331308719"
+    },
+    "1053": {
+      "_id": "1053",
+      "isbn": "",
+      "title": "Les Vendanges tardives",
+      "author_details": "Dorin, Françoise",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36167112k"
+    },
+    "1050": {
+      "_id": "1050",
+      "isbn": "2738219772",
+      "title": "Adeline en Périgord",
+      "author_details": "Signol, Christian",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35505979w"
+    },
+    "436": {
+      "_id": "436",
+      "isbn": "2702882277",
+      "title": "Le crabe-tambour",
+      "author_details": "Schoendoerffer, Pierre",
+      "year": 1976,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34577615m"
+    },
+    "2167": {
+      "_id": "2167",
+      "isbn": "291447122X",
+      "title": "Le repas des sorcières",
+      "author_details": "Cattelain, Claude",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38805372r"
+    },
+    "1690": {
+      "_id": "1690",
+      "isbn": "",
+      "title": "Vidocq",
+      "author_details": "Perrin, Éric",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb358007789"
+    },
+    "2270": {
+      "_id": "2270",
+      "isbn": "2211053696",
+      "title": "Histoire d’Édouard",
+      "author_details": "Dumas, Philippe",
+      "year": 1976,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34584870s"
+    },
+    "2785": {
+      "_id": "2785",
+      "isbn": "2211063683",
+      "title": "Prune princesse de Monaco Créteil",
+      "author_details": "Moissard, Boris",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37094792k"
+    },
+    "2163": {
+      "_id": "2163",
+      "isbn": "2211049311",
+      "title": "Les hamsters n’ont pas de voix",
+      "author_details": "Cherer, Sophie",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36187819b"
+    },
+    "2478": {
+      "_id": "2478",
+      "isbn": "2724289323",
+      "title": "On n’est pas sérieux quand on a dix-sept ans",
+      "author_details": "Samson, Barbara|Cuny, Marie-Thérèse",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35734472t"
+    },
+    "2869": {
+      "_id": "2869",
+      "isbn": "2740404018",
+      "title": "L’épopée des cap-horniers",
+      "author_details": "Joly, Olivier",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37171929d"
+    },
+    "1688": {
+      "_id": "1688",
+      "isbn": "",
+      "title": "Pierre le Grand",
+      "author_details": "Troyat, Henri",
+      "year": 1979,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb346595801"
+    },
+    "2856": {
+      "_id": "2856",
+      "isbn": "2211037135",
+      "title": "J’ai décidé de m’appeler Dominique",
+      "author_details": "Smadja, Brigitte",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35454561b"
+    },
+    "868": {
+      "_id": "868",
+      "isbn": "",
+      "title": "Veille de fête",
+      "author_details": "Piat, Jean",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35540006t"
+    },
+    "1662": {
+      "_id": "1662",
+      "isbn": "2259025285",
+      "title": "La désirade",
+      "author_details": "Deniau, Jean-Francois",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35006596r"
     }
   },
   "covers": {
@@ -14654,6 +15038,18 @@
       "source": {
         "site": "La P’tite Librairie · France Télévisions",
         "url": "https://www.youtube.com/watch?v=ML9ml8zI59Y",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "3299",
+      "isbn": "9782253012696",
+      "title": "Le tour du monde en 80 jours",
+      "author_details": "Verne, Jules",
+      "quote": "La P’tite Librairie présente ce grand roman, qui mêle science et aventure.",
+      "source": {
+        "site": "La P’tite Librairie · France Télévisions",
+        "url": "https://www.youtube.com/watch?v=XPZOHwAsxb4",
         "kind": "Avis vidéo"
       }
     }
