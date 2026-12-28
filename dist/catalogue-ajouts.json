@@ -12606,6 +12606,198 @@
       "author_details": "Scarrow, Alex",
       "year": 2010,
       "source": "https://www.penguin.co.uk/books/133144/timeriders-book-1-by-scarrow-alex/9780141326924"
+    },
+    "74": {
+      "_id": "74",
+      "isbn": "9782266291095",
+      "title": "Ne ramenez jamais une fille du futur chez vous",
+      "author_details": "Stragier, Nathalie",
+      "year": 2016,
+      "source": "https://openlibrary.org/books/OL27714738M"
+    },
+    "1327": {
+      "_id": "1327",
+      "isbn": "9782221119891",
+      "title": "La source au trésor",
+      "author_details": "Jeury, Michel",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL1212995M"
+    },
+    "1420": {
+      "_id": "1420",
+      "isbn": "9782738209146",
+      "title": "La boiteuse",
+      "author_details": "Gagnon-Thibaudeau, Marthe",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL32113327M"
+    },
+    "1663": {
+      "_id": "1663",
+      "isbn": "9782744139246",
+      "title": "Le diable en rit encore",
+      "author_details": "Deforges, Régine",
+      "year": 1985,
+      "source": "https://openlibrary.org/books/OL23082270M"
+    },
+    "1666": {
+      "_id": "1666",
+      "isbn": "9782213653136",
+      "title": "Sur les bords de la Gartempe",
+      "author_details": "Deforges, Régine",
+      "year": 1985,
+      "source": "https://openlibrary.org/books/OL2766710M"
+    },
+    "1667": {
+      "_id": "1667",
+      "isbn": "9782021144468",
+      "title": "L’Enfant de la mer de Chine",
+      "author_details": "Decoin, Didier",
+      "year": 1981,
+      "source": "https://openlibrary.org/books/OL15219334M"
+    },
+    "1670": {
+      "_id": "1670",
+      "isbn": "9782207250204",
+      "title": "Le Lit d’acajou",
+      "author_details": "Diwo, Jean",
+      "year": 1986,
+      "source": "https://openlibrary.org/books/OL2323695M"
+    },
+    "1678": {
+      "_id": "1678",
+      "isbn": "9781781688953",
+      "title": "Freud",
+      "author_details": "Mannoni, Octave",
+      "year": 1968,
+      "source": "https://openlibrary.org/books/OL19946822M"
+    },
+    "1683": {
+      "_id": "1683",
+      "isbn": "9782709605274",
+      "title": "Madame Récamier",
+      "author_details": "Wagener, Françoise",
+      "year": 1986,
+      "source": "https://openlibrary.org/books/OL19675267M"
+    },
+    "1752": {
+      "_id": "1752",
+      "isbn": "9782266219143",
+      "title": "G229",
+      "author_details": "Blondel, Jean-Philippe",
+      "year": 2011,
+      "source": "https://openlibrary.org/books/OL25020141M"
+    },
+    "94": {
+      "_id": "94",
+      "isbn": "9782072851032",
+      "title": "Une année à la campagne",
+      "author_details": "Hubbell, Sue",
+      "year": 1986,
+      "source": "https://www.ledauphine.com/culture-loisirs/2024/07/21/coup-de-coeur-litteraire-de-l-ete-une-annee-a-la-campagne-de-sue-hubbell"
+    },
+    "1112": {
+      "_id": "1112",
+      "isbn": "9782848930732",
+      "title": "Nocturnes",
+      "author_details": "Ishiguro, Kazuo",
+      "year": 2009,
+      "source": "https://www.penguinrandomhouse.com/books/85610/nocturnes-by-kazuo-ishiguro/9780307273086/"
+    },
+    "1170": {
+      "_id": "1170",
+      "isbn": "9782869302402",
+      "title": "Liaisons étrangères",
+      "author_details": "Lurie, Alison",
+      "year": 1984,
+      "source": "https://chipublib.bibliocommons.com/v2/record/S126C292035"
+    },
+    "1172": {
+      "_id": "1172",
+      "isbn": "9782756411057",
+      "title": "Le rivage des adieux",
+      "author_details": "Hermary-Vieille, Catherine",
+      "year": 1990,
+      "source": "https://www.bibliothequesonore.ch/livre/5110"
+    },
+    "1175": {
+      "_id": "1175",
+      "isbn": "9782511027356",
+      "title": "Un long dimanche de fiançailles",
+      "author_details": "Japrisot, Sébastien",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb354695894"
+    },
+    "1180": {
+      "_id": "1180",
+      "isbn": "9782226216298",
+      "title": "Simetierre",
+      "author_details": "King, Stephen",
+      "year": 1983,
+      "source": "https://stephenking.com/works/novel/pet-sematary.html"
+    },
+    "1341": {
+      "_id": "1341",
+      "isbn": "9782262015800",
+      "title": "La Castiglione",
+      "author_details": "Decaux, Alain",
+      "year": 1953,
+      "source": "https://www.academie-francaise.fr/les-immortels/alain-decaux"
+    },
+    "1442": {
+      "_id": "1442",
+      "isbn": "9782253009221",
+      "title": "Raboliot",
+      "author_details": "Genevoix, Maurice",
+      "year": 1925,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb321558290"
+    },
+    "1457": {
+      "_id": "1457",
+      "isbn": "9782226153869",
+      "title": "Olivia Joules ou l’imagination hyperactive",
+      "author_details": "Fielding, Helen",
+      "year": 2003,
+      "source": "https://books.google.com/books/about/Olivia_Joules_and_the_Overactive_Imagina.html?id=5xhpPgAACAAJ&output=html_text"
+    },
+    "1502": {
+      "_id": "1502",
+      "isbn": "9782286037888",
+      "title": "Pelures d’oignon",
+      "author_details": "Grass, Günter",
+      "year": 2006,
+      "source": "https://steidl.de/Books/Ein-Buch-ein-Bekenntnis-0717202830.html"
+    },
+    "1598": {
+      "_id": "1598",
+      "isbn": "9782234061170",
+      "title": "Où on va, papa ?",
+      "author_details": "Fournier, Jean-Louis",
+      "year": 2008,
+      "source": "https://www.editions-stock.fr/livre/ou-va-papa-9782234061170/"
+    },
+    "1654": {
+      "_id": "1654",
+      "isbn": "9782235016858",
+      "title": "Trente mille jours",
+      "author_details": "Genevoix, Maurice",
+      "year": 1980,
+      "source": "https://openlibrary.org/books/OL22804537M"
+    },
+    "1658": {
+      "_id": "1658",
+      "isbn": "9781934824795",
+      "title": "L’amour",
+      "author_details": "Duras, Marguerite",
+      "year": 1971,
+      "source": "https://www.leseditionsdeminuit.fr/auteur-Marguerite_Duras-1406-1-1-0-1.html"
+    },
+    "1706": {
+      "_id": "1706",
+      "isbn": "9782226222121",
+      "title": "La Révolution des fourmis",
+      "author_details": "Werber, Bernard",
+      "year": 1996,
+      "source": "https://www.albin-michel.fr/la-revolution-des-fourmis-9782226086365"
     }
   },
   "covers": {
@@ -15330,6 +15522,19 @@
         "url": "https://www.penguinrandomhouse.com/books/72167/the-pelican-brief-by-john-grisham/",
         "kind": "📰 Presse"
       }
+    },
+    {
+      "_id": "94",
+      "isbn": "9782072851032",
+      "title": "Une année à la campagne",
+      "author_details": "Hubbell, Sue",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Très beau livre à picorer au gré de ses humeurs »\n\n💬 Avis lecteur Fnac\n« superbe récit sur la nature »",
+      "notes": "📰 Coup de cœur de Lucie Rolland, libraire au Marque Page\n« Un grand bain de fraîcheur »",
+      "source": {
+        "site": "Le Dauphiné libéré · Lucie Rolland",
+        "url": "https://www.ledauphine.com/culture-loisirs/2024/07/21/coup-de-coeur-litteraire-de-l-ete-une-annee-a-la-campagne-de-sue-hubbell",
+        "kind": "📰 Presse"
+      }
     }
   ],
   "recommendation_updates": [
@@ -16768,6 +16973,18 @@
       "source": {
         "site": "La P’tite Librairie · France Télévisions",
         "url": "https://www.youtube.com/watch?v=0Dt4IG6A9Sc",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1175",
+      "isbn": "9782511027356",
+      "title": "Un long dimanche de fiançailles",
+      "author_details": "Japrisot, Sébastien",
+      "quote": "Olivier Barrot recommande ce roman où la vie triomphe de la mort, dans une chronique du 3 octobre 1991.",
+      "source": {
+        "site": "INA Culture · Olivier Barrot",
+        "url": "https://www.youtube.com/watch?v=J6_eCsmhYOY",
         "kind": "Avis vidéo"
       }
     }
