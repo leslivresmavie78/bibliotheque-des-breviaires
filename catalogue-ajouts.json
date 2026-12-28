@@ -9002,6 +9002,366 @@
       "author_details": "Charef, Mehdi",
       "year": 2006,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb40129349d"
+    },
+    "275": {
+      "_id": "275",
+      "isbn": "9782264045089",
+      "title": "Le livre de Joe",
+      "author_details": "Tropper, Jonathan",
+      "year": 2004,
+      "source": "https://www.penguinrandomhouse.com/books/180482/the-book-of-joe-by-jonathan-tropper/"
+    },
+    "650": {
+      "_id": "650",
+      "isbn": "9782266149945",
+      "title": "La transaction",
+      "author_details": "Grisham, John",
+      "year": 2003,
+      "source": "https://www.penguinrandomhouselibrary.com/book/?isbn=9780385508049"
+    },
+    "1043": {
+      "_id": "1043",
+      "isbn": "9782846661744",
+      "title": "La dame à la licorne",
+      "author_details": "Chevalier, Tracy",
+      "year": 2003,
+      "source": "https://books.google.com/books/about/The_Lady_and_the_Unicorn.html?id=2jhXAAAAYAAJ"
+    },
+    "2383": {
+      "_id": "2383",
+      "isbn": "9782266142830",
+      "title": "Le bizarre incident du chien pendant la nuit",
+      "author_details": "Haddon, Mark",
+      "year": 2003,
+      "source": "https://www.themorgan.org/printed-books/313430"
+    },
+    "2378": {
+      "_id": "2378",
+      "isbn": "9782070302581",
+      "title": "Le Silence du Rossignol",
+      "author_details": "Hearn, Lian",
+      "year": 2002,
+      "source": "https://search.worldcat.org/title/Across-the-nightingale-floor/oclc/1484825176"
+    },
+    "714": {
+      "_id": "714",
+      "isbn": "9782092512708",
+      "title": "Bas les pattes, pirate !",
+      "author_details": "Doinet, Mymi",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb388250683"
+    },
+    "1991": {
+      "_id": "1991",
+      "isbn": "9782213631301",
+      "title": "Une brève histoire de l’avenir",
+      "author_details": "Attali, Jacques",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb409385317"
+    },
+    "2386": {
+      "_id": "2386",
+      "isbn": "9782732434469",
+      "title": "Le collège, guide de survie",
+      "author_details": "Jaoui, Sylvaine",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb402219228"
+    },
+    "2460": {
+      "_id": "2460",
+      "isbn": "9782211083331",
+      "title": "Drago",
+      "author_details": "Bravi, Soledad",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43391870w"
+    },
+    "2474": {
+      "_id": "2474",
+      "isbn": "9782350210483",
+      "title": "365 pingouins",
+      "author_details": "Fromental, Jean-Luc|Jolivet, Joëlle",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb402318288"
+    },
+    "2500": {
+      "_id": "2500",
+      "isbn": "9782092507858",
+      "title": "La loi du roi Boris",
+      "author_details": "Barraqué, Gilles",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40240358s"
+    },
+    "2561": {
+      "_id": "2561",
+      "isbn": "9782092513262",
+      "title": "Gafi raconte 4 aventures avec ses amis",
+      "author_details": "Doinet, Mymi|Lévy, Didier|Gillot, Laurence",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40981236g"
+    },
+    "2683": {
+      "_id": "2683",
+      "isbn": "9782211079587",
+      "title": "Dans la famille Briard, je demande... Margot",
+      "author_details": "Smadja, Brigitte",
+      "year": 2006,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb401739218"
+    },
+    "301": {
+      "_id": "301",
+      "isbn": "9782749104393",
+      "title": "L’amour dans le sang",
+      "author_details": "Valandrey, Charlotte|Arcelin, Jean",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40078063r"
+    },
+    "2143": {
+      "_id": "2143",
+      "isbn": "9782747015776",
+      "title": "Rentrée sur Galata",
+      "author_details": "Courivaud, Jean-Pierre",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39959716p"
+    },
+    "2170": {
+      "_id": "2170",
+      "isbn": "9782070508952",
+      "title": "Nou l’impatient",
+      "author_details": "Errera, Eglal",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb400415525"
+    },
+    "2349": {
+      "_id": "2349",
+      "isbn": "9782844203755",
+      "title": "Jean Ier le Posthume, roman historique",
+      "author_details": "Vigne, Fabrice",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40071695b"
+    },
+    "2436": {
+      "_id": "2436",
+      "isbn": "9782215083139",
+      "title": "Les mots des animaux",
+      "author_details": "Bélineau, Nathalie|Beaumont, Emilie|Mekdjian, Christelle",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb399555374"
+    },
+    "2438": {
+      "_id": "2438",
+      "isbn": "9782020598910",
+      "title": "C’est cassé",
+      "author_details": "Crozon, Alain",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39983429c"
+    },
+    "2456": {
+      "_id": "2456",
+      "isbn": "9782841566167",
+      "title": "J’ai attrapé la dyslexie",
+      "author_details": "Sazonoff, Zazie",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb399458906"
+    },
+    "2688": {
+      "_id": "2688",
+      "isbn": "9782350000459",
+      "title": "Les soldats qui ne voulaient plus se faire la guerre",
+      "author_details": "Simard, Éric",
+      "year": 2005,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb40203466k"
+    },
+    "542": {
+      "_id": "542",
+      "isbn": "9782266141659",
+      "title": "Mort in vitro",
+      "author_details": "Winckler, Martin",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38945383d"
+    },
+    "658": {
+      "_id": "658",
+      "isbn": "9782213615752",
+      "title": "Les violons du diable",
+      "author_details": "Grasset, Jules",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb392948229"
+    },
+    "881": {
+      "_id": "881",
+      "isbn": "9782738114471",
+      "title": "Autobiographie d’un virus",
+      "author_details": "Nataf, Éric",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb392315931"
+    },
+    "1119": {
+      "_id": "1119",
+      "isbn": "9782234057050",
+      "title": "J’ai nom sans bruit",
+      "author_details": "Jarry, Isabelle",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb392020531"
+    },
+    "1621": {
+      "_id": "1621",
+      "isbn": "9782266134606",
+      "title": "Poisson d’or",
+      "author_details": "Frèches, José",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38917459p"
+    },
+    "1622": {
+      "_id": "1622",
+      "isbn": "9782266134613",
+      "title": "Les îles immortelles",
+      "author_details": "Frèches, José",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38939414m"
+    },
+    "1989": {
+      "_id": "1989",
+      "isbn": "9782702134184",
+      "title": "Le syndrome du Titanic",
+      "author_details": "Hulot, Nicolas",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb391705269"
+    },
+    "2065": {
+      "_id": "2065",
+      "isbn": "9782911328107",
+      "title": "Poissons, je vous aime...",
+      "author_details": "Gayet, Mireille|Mairey, Aude|Gaudant, Olivier",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39129755k"
+    },
+    "2080": {
+      "_id": "2080",
+      "isbn": "9782501041713",
+      "title": "Le guide Marabout de la future maman",
+      "author_details": "Delahaye, Marie-Claude",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39167890q"
+    },
+    "2256": {
+      "_id": "2256",
+      "isbn": "9782203169074",
+      "title": "Je t’aime de toutes les couleurs",
+      "author_details": "Chiche, Alain",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39134244j"
+    },
+    "2661": {
+      "_id": "2661",
+      "isbn": "9782211077606",
+      "title": "L’histoire impossible à sécher",
+      "author_details": "Ubac, Claire",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39213101h"
+    },
+    "266": {
+      "_id": "266",
+      "isbn": "9782246654018",
+      "title": "Tout sur mon frère",
+      "author_details": "Tuil, Karine",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb390479954"
+    },
+    "1937": {
+      "_id": "1937",
+      "isbn": "9782246111436",
+      "title": "L’Ogre",
+      "author_details": "Chessex, Jacques",
+      "year": 1973,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35213990m"
+    },
+    "2248": {
+      "_id": "2248",
+      "isbn": "9782211073448",
+      "title": "La revanche de Lili Prune",
+      "author_details": "Ponti, Claude",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb390783522"
+    },
+    "2315": {
+      "_id": "2315",
+      "isbn": "9782259195973",
+      "title": "Le zoo ensorcelé",
+      "author_details": "Brussolo, Serge",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38969037s"
+    },
+    "2409": {
+      "_id": "2409",
+      "isbn": "9782723443227",
+      "title": "Lou-Kiang et le mystère du lac aux bambous",
+      "author_details": "Jobert, Marlène|Truong, Marcelino",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43416058j"
+    },
+    "2414": {
+      "_id": "2414",
+      "isbn": "9782723443234",
+      "title": "Kouamé et les mille mains invisibles",
+      "author_details": "Jobert, Marlène|Floc'h, Arnaud",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43416059w"
+    },
+    "2516": {
+      "_id": "2516",
+      "isbn": "9782020579193",
+      "title": "La quatrième fille du docteur Klein",
+      "author_details": "Brami, Elisabeth",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39075010k"
+    },
+    "2598": {
+      "_id": "2598",
+      "isbn": "9782700229134",
+      "title": "L’ordinatueur",
+      "author_details": "Grenier, Christian",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36169012s"
+    },
+    "2770": {
+      "_id": "2770",
+      "isbn": "9782081620261",
+      "title": "La naissance du poulain",
+      "author_details": "Mirej, Mireille",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb390230509"
+    },
+    "2802": {
+      "_id": "2802",
+      "isbn": "9782266124928",
+      "title": "En route pour la gloire",
+      "author_details": "Lindecker, Jacques",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb389631875"
+    },
+    "3097": {
+      "_id": "3097",
+      "isbn": "9782740416327",
+      "title": "L’Ours Barnabé — Ça baigne !",
+      "author_details": "Coudray, Philippe",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb390272050"
+    },
+    "3130": {
+      "_id": "3130",
+      "isbn": "9782800133539",
+      "title": "Enfin seuls !",
+      "author_details": "Laudec, |Cauvin, Raoul",
+      "year": 2003,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb390876191"
+    },
+    "1594": {
+      "_id": "1594",
+      "isbn": "9782879293622",
+      "title": "Middlesex",
+      "author_details": "Eugenides, Jeffrey",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb388686100"
     }
   },
   "covers": {
