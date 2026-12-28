@@ -11359,6 +11359,518 @@
       "author_details": "Brisac, Geneviève",
       "year": 1991,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb354775039"
+    },
+    "142": {
+      "_id": "142",
+      "isbn": "9782841675678",
+      "title": "Au jardin avec les enfants",
+      "author_details": "Woram, Catherine|Cox, Martyn",
+      "year": 2008,
+      "source": "https://openlibrary.org/books/OL32101239M"
+    },
+    "234": {
+      "_id": "234",
+      "isbn": "9782226033390",
+      "title": "Palais-Royal",
+      "author_details": "Sennett, Richard",
+      "year": 1986,
+      "source": "https://openlibrary.org/books/OL2740500M"
+    },
+    "245": {
+      "_id": "245",
+      "isbn": "9782715241480",
+      "title": "Un fils en or",
+      "author_details": "Gowda, Shilpi Somaya",
+      "year": 2015,
+      "source": "https://openlibrary.org/books/OL44429570M"
+    },
+    "263": {
+      "_id": "263",
+      "isbn": "9782258027473",
+      "title": "Le cavalier du désert",
+      "author_details": "Sutcliff, Rosemary",
+      "year": 1987,
+      "source": "https://openlibrary.org/books/OL2082428M"
+    },
+    "270": {
+      "_id": "270",
+      "isbn": "9782824608730",
+      "title": "Mort étrange sur un bateau remontant le Nil",
+      "author_details": "Tyler, L. C.",
+      "year": 2011,
+      "source": "https://openlibrary.org/books/OL28223148M"
+    },
+    "272": {
+      "_id": "272",
+      "isbn": "9782259190572",
+      "title": "Avant que tu ne t’endormes",
+      "author_details": "Ullmann, Linn",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL62607M"
+    },
+    "287": {
+      "_id": "287",
+      "isbn": "9782702117637",
+      "title": "O-zone",
+      "author_details": "Theroux, Paul",
+      "year": 1986,
+      "source": "https://openlibrary.org/books/OL2715181M"
+    },
+    "304": {
+      "_id": "304",
+      "isbn": "9782742718733",
+      "title": "Café Nostalgia",
+      "author_details": "Valdes, Zoe",
+      "year": 1997,
+      "source": "https://openlibrary.org/books/OL305432M"
+    },
+    "313": {
+      "_id": "313",
+      "isbn": "9782259197793",
+      "title": "L’île de Pâques",
+      "author_details": "Vanderbes, Jennifer",
+      "year": 2003,
+      "source": "https://openlibrary.org/books/OL24267318M"
+    },
+    "324": {
+      "_id": "324",
+      "isbn": "9782221088043",
+      "title": "Éminence",
+      "author_details": "West, Morris",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL361689M"
+    },
+    "334": {
+      "_id": "334",
+      "isbn": "9782298039245",
+      "title": "L’héritage",
+      "author_details": "Webb, Katherine",
+      "year": 2010,
+      "source": "https://openlibrary.org/books/OL26476820M"
+    },
+    "335": {
+      "_id": "335",
+      "isbn": "9782746706316",
+      "title": "Le roi de la pastèque",
+      "author_details": "Wallace, Daniel",
+      "year": 2003,
+      "source": "https://openlibrary.org/books/OL20088674M"
+    },
+    "348": {
+      "_id": "348",
+      "isbn": "9782857043683",
+      "title": "Sara",
+      "author_details": "Bradley, Marion Zimmer",
+      "year": 1990,
+      "source": "https://openlibrary.org/books/OL9903809M"
+    },
+    "366": {
+      "_id": "366",
+      "isbn": "9782752901224",
+      "title": "Pauvre Miss Finch",
+      "author_details": "Collins, Wilkie",
+      "year": 1872,
+      "source": "https://openlibrary.org/books/OL61310301M"
+    },
+    "471": {
+      "_id": "471",
+      "isbn": "9782743615758",
+      "title": "L’épouvantail",
+      "author_details": "Morrieson, Ronald Hugh",
+      "year": 1963,
+      "source": "https://openlibrary.org/books/OL5922982M"
+    },
+    "509": {
+      "_id": "509",
+      "isbn": "9782265085602",
+      "title": "La Chrysalide",
+      "author_details": "Terrell, Heather",
+      "year": 2007,
+      "source": "https://openlibrary.org/books/OL9324830M"
+    },
+    "510": {
+      "_id": "510",
+      "isbn": "9782352948896",
+      "title": "Messe Noire",
+      "author_details": "Straub, Peter",
+      "year": 2010,
+      "source": "https://openlibrary.org/books/OL31939725M"
+    },
+    "513": {
+      "_id": "513",
+      "isbn": "9782246662716",
+      "title": "À froid",
+      "author_details": "Slaughter, Karin",
+      "year": 2003,
+      "source": "https://openlibrary.org/books/OL3682341M"
+    },
+    "526": {
+      "_id": "526",
+      "isbn": "9782840986676",
+      "title": "Un soupçon de vérité",
+      "author_details": "Pickard, Nancy",
+      "year": 2000,
+      "source": "https://openlibrary.org/books/OL47016M"
+    },
+    "527": {
+      "_id": "527",
+      "isbn": "9782264032836",
+      "title": "L’énigme San Giovanni",
+      "author_details": "Pears, Iain",
+      "year": 1996,
+      "source": "https://openlibrary.org/books/OL16576781M"
+    },
+    "528": {
+      "_id": "528",
+      "isbn": "9782264037428",
+      "title": "Troubles au Caire",
+      "author_details": "Pearce, Michael",
+      "year": 1991,
+      "source": "https://openlibrary.org/books/OL1505098M"
+    },
+    "540": {
+      "_id": "540",
+      "isbn": "9782264005960",
+      "title": "Trafic d’or sous les T’ang",
+      "author_details": "Gulik, Robert van",
+      "year": 1959,
+      "source": "https://openlibrary.org/books/OL18143502M"
+    },
+    "541": {
+      "_id": "541",
+      "isbn": "9782743622961",
+      "title": "Le Zéro",
+      "author_details": "Walter, Jess",
+      "year": 2006,
+      "source": "https://openlibrary.org/books/OL24273774M"
+    },
+    "563": {
+      "_id": "563",
+      "isbn": "9782226155146",
+      "title": "Le Voleur de Noël",
+      "author_details": "Clark, Mary Higgins|Clark, Carol Higgins",
+      "year": 2004,
+      "source": "https://openlibrary.org/books/OL17140238M"
+    },
+    "566": {
+      "_id": "566",
+      "isbn": "9782264028112",
+      "title": "Venelles sanglantes",
+      "author_details": "Alexander, Bruce",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL18698658M"
+    },
+    "573": {
+      "_id": "573",
+      "isbn": "9782290039656",
+      "title": "Ne la quitte pas des yeux",
+      "author_details": "Barclay, Linwood",
+      "year": 2010,
+      "source": "https://openlibrary.org/books/OL50325007M"
+    },
+    "592": {
+      "_id": "592",
+      "isbn": "9782253076414",
+      "title": "Naissances sur ordonnance",
+      "author_details": "Cook, Robin",
+      "year": 1991,
+      "source": "https://openlibrary.org/books/OL1885744M"
+    },
+    "622": {
+      "_id": "622",
+      "isbn": "9782020558495",
+      "title": "Qu’elle repose en paix",
+      "author_details": "Kellerman, Jonathan",
+      "year": 2002,
+      "source": "https://openlibrary.org/books/OL23246833M"
+    },
+    "637": {
+      "_id": "637",
+      "isbn": "9782738220066",
+      "title": "L’accroc",
+      "author_details": "Clark, Carol Higgins",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL1743369M"
+    },
+    "659": {
+      "_id": "659",
+      "isbn": "9782280835411",
+      "title": "Danse avec la mort",
+      "author_details": "Graham, Heather",
+      "year": 2005,
+      "source": "https://openlibrary.org/books/OL23273474M"
+    },
+    "712": {
+      "_id": "712",
+      "isbn": "9782747028448",
+      "title": "Fantômes en eaux profondes",
+      "author_details": "Stine, R. L.",
+      "year": 2008,
+      "source": "https://openlibrary.org/books/OL39627023M"
+    },
+    "715": {
+      "_id": "715",
+      "isbn": "9782227738935",
+      "title": "Kidnapping au club.",
+      "author_details": "Bryant, Bonnie",
+      "year": 1991,
+      "source": "https://openlibrary.org/books/OL7819581M"
+    },
+    "740": {
+      "_id": "740",
+      "isbn": "9782381224381",
+      "title": "Personne ne doit savoir",
+      "author_details": "McGowan, Claire",
+      "year": 2019,
+      "source": "https://openlibrary.org/books/OL28716609M"
+    },
+    "742": {
+      "_id": "742",
+      "isbn": "9782020903073",
+      "title": "Sans nouvelles de Gurb",
+      "author_details": "Mendoza, Eduardo",
+      "year": 1991,
+      "source": "https://openlibrary.org/books/OL1654052M"
+    },
+    "756": {
+      "_id": "756",
+      "isbn": "9782702135228",
+      "title": "Amagansett",
+      "author_details": "Mills, Mark",
+      "year": 2004,
+      "source": "https://openlibrary.org/books/OL3303340M"
+    },
+    "769": {
+      "_id": "769",
+      "isbn": "2744152994",
+      "title": "L’enfant des autres",
+      "author_details": "Mitchard, Jacquelyn",
+      "year": 2001,
+      "source": "https://openlibrary.org/books/OL32305401M"
+    },
+    "816": {
+      "_id": "816",
+      "isbn": "9782258041745",
+      "title": "Maître à bord",
+      "author_details": "O'Brian, Patrick",
+      "year": 1969,
+      "source": "https://openlibrary.org/books/OL4568079M"
+    },
+    "891": {
+      "_id": "891",
+      "isbn": "9782752903181",
+      "title": "De pierre et de cendre",
+      "author_details": "Newbery, Linda",
+      "year": 2006,
+      "source": "https://openlibrary.org/books/OL32140878M"
+    },
+    "945": {
+      "_id": "945",
+      "isbn": "9782702128558",
+      "title": "Regent’s Park",
+      "author_details": "Rendell, Ruth",
+      "year": 1996,
+      "source": "https://openlibrary.org/books/OL18690437M"
+    },
+    "950": {
+      "_id": "950",
+      "isbn": "9782258049345",
+      "title": "De l’autre côté de l’île",
+      "author_details": "Siddons, Anne Rivers",
+      "year": 1997,
+      "source": "https://openlibrary.org/books/OL660471M"
+    },
+    "973": {
+      "_id": "973",
+      "isbn": "9782207260470",
+      "title": "Soldat de Sidon",
+      "author_details": "Wolfe, Gene",
+      "year": 2006,
+      "source": "https://openlibrary.org/books/OL24965918M"
+    },
+    "1108": {
+      "_id": "1108",
+      "isbn": "9782915320664",
+      "title": "Le chemin des peurs",
+      "author_details": "Crew, Cheryl Howard",
+      "year": 2005,
+      "source": "https://openlibrary.org/books/OL3300784M"
+    },
+    "1114": {
+      "_id": "1114",
+      "isbn": "9782020206372",
+      "title": "Un enfant de la balle",
+      "author_details": "Irving, John",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL18983109M"
+    },
+    "1147": {
+      "_id": "1147",
+      "isbn": "9782226121424",
+      "title": "L’enfant des tempêtes",
+      "author_details": "Lesley, Craig",
+      "year": 2000,
+      "source": "https://openlibrary.org/books/OL50517M"
+    },
+    "1152": {
+      "_id": "1152",
+      "isbn": "9782226188458",
+      "title": "Les hommes perdus",
+      "author_details": "Leung, Brian",
+      "year": 2007,
+      "source": "https://openlibrary.org/books/OL9667941M"
+    },
+    "1167": {
+      "_id": "1167",
+      "isbn": "9782743614430",
+      "title": "À l’insu de la nuit",
+      "author_details": "Loy, Rosetta",
+      "year": 1984,
+      "source": "https://openlibrary.org/books/OL2607942M"
+    },
+    "1168": {
+      "_id": "1168",
+      "isbn": "9782743608286",
+      "title": "La porte de l’eau",
+      "author_details": "Loy, Rosetta",
+      "year": 1976,
+      "source": "https://openlibrary.org/books/OL4981196M"
+    },
+    "1169": {
+      "_id": "1169",
+      "isbn": "9782253041825",
+      "title": "Le Pacte Holcroft",
+      "author_details": "Ludlum, Robert",
+      "year": 1978,
+      "source": "https://openlibrary.org/books/OL14417840M"
+    },
+    "1267": {
+      "_id": "1267",
+      "isbn": "9782070753062",
+      "title": "La cité de Dieu",
+      "author_details": "Lins, Paulo",
+      "year": 1997,
+      "source": "https://openlibrary.org/books/OL318762M"
+    },
+    "1367": {
+      "_id": "1367",
+      "isbn": "9782856166383",
+      "title": "Une vie tremblée",
+      "author_details": "MacGraw, Ali",
+      "year": 1991,
+      "source": "https://openlibrary.org/books/OL58953234M"
+    },
+    "1407": {
+      "_id": "1407",
+      "isbn": "9782258039780",
+      "title": "Liz",
+      "author_details": "Heymann, C. David",
+      "year": 1995,
+      "source": "https://openlibrary.org/books/OL32419067M"
+    },
+    "1431": {
+      "_id": "1431",
+      "isbn": "9782749110875",
+      "title": "Sonate cartésienne",
+      "author_details": "Gass, William Howard",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL701139M"
+    },
+    "1454": {
+      "_id": "1454",
+      "isbn": "9782809800852",
+      "title": "Le complot Machiavel",
+      "author_details": "Folsom, Allan",
+      "year": 2006,
+      "source": "https://openlibrary.org/books/OL8053560M"
+    },
+    "1540": {
+      "_id": "1540",
+      "isbn": "9782352948254",
+      "title": "Comme un conte",
+      "author_details": "Joyce, Graham",
+      "year": 2012,
+      "source": "https://openlibrary.org/books/OL48142055M"
+    },
+    "1588": {
+      "_id": "1588",
+      "isbn": "9782258060388",
+      "title": "Retour de croisade",
+      "author_details": "Eisner, Michael Alexander",
+      "year": 2001,
+      "source": "https://openlibrary.org/books/OL3943069M"
+    },
+    "1590": {
+      "_id": "1590",
+      "isbn": "9782867462023",
+      "title": "Qui va à la chasse...",
+      "author_details": "Eberhart, Mignon Good",
+      "year": 1930,
+      "source": "https://openlibrary.org/books/OL49634596M"
+    },
+    "1597": {
+      "_id": "1597",
+      "isbn": "9782070732913",
+      "title": "L’enfant volé",
+      "author_details": "McEwan, Ian",
+      "year": 1987,
+      "source": "https://openlibrary.org/books/OL18929255M"
+    },
+    "318": {
+      "_id": "318",
+      "isbn": "9782286014308",
+      "title": "Avant le gel",
+      "author_details": "Mankell, Henning",
+      "year": 2002,
+      "source": "https://openlibrary.org/books/OL3745815M"
+    },
+    "481": {
+      "_id": "481",
+      "isbn": "9782020593243",
+      "title": "L’Homme qui souriait",
+      "author_details": "Mankell, Henning",
+      "year": 1994,
+      "source": "https://lucris.lub.lu.se/ws/files/3450419/4144905.pdf#page=262"
+    },
+    "482": {
+      "_id": "482",
+      "isbn": "9782021140132",
+      "title": "Une main encombrante",
+      "author_details": "Mankell, Henning",
+      "year": 2004,
+      "source": "https://www.bibliotheek.nl/catalogus/titel.262462478.html/het-graf-henning-mankell/"
+    },
+    "581": {
+      "_id": "581",
+      "isbn": "9782258113091",
+      "title": "Sang Famille",
+      "author_details": "Bussi, Michel",
+      "year": 2009,
+      "source": "https://actualitte.com/livres/8799/extraits/sang-famille-michel-bussi-9782258113091"
+    },
+    "585": {
+      "_id": "585",
+      "isbn": "9782266255479",
+      "title": "Gravé dans le sable",
+      "author_details": "Bussi, Michel",
+      "year": 2007,
+      "source": "https://www.lisez.com/livres/grave-dans-le-sable/9782258145313"
+    },
+    "2728": {
+      "_id": "2728",
+      "isbn": "9782075109178",
+      "title": "Kamo, l’idée du siècle",
+      "author_details": "Pennac, Daniel",
+      "year": 1993,
+      "source": "https://excerpts.numilog.com/books/9782075109178.pdf#page=4"
+    },
+    "2734": {
+      "_id": "2734",
+      "isbn": "9782266126304",
+      "title": "L’Œil du loup",
+      "author_details": "Pennac, Daniel",
+      "year": 1984,
+      "source": "https://catalogue.bnf.fr/changerPage.do?afficheRegroup=false&affinageActif=false&critereRecherche=&index=TOUS3&listeAffinages=&motRecherche=&nbPage=3&nbResultParPage=100&numNotice=11919056&pageEnCours=3&triResultParPage=6&trouveDansFiltre=NoticePUB&trouverDans=&typeNotice=p"
     }
   },
   "covers": {
@@ -15458,6 +15970,18 @@
       "source": {
         "site": "La P’tite Librairie · France Télévisions",
         "url": "https://www.youtube.com/watch?v=CuP0o0mypw0",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1464",
+      "isbn": "9782246857334",
+      "title": "Petit pays",
+      "author_details": "Faye, Gaël",
+      "quote": "Côme présente ce roman parmi les livres qu’il recommande d’offrir.",
+      "source": {
+        "site": "Côme · Hors Texte",
+        "url": "https://www.instagram.com/reel/DgIfvNZRov0/",
         "kind": "Avis vidéo"
       }
     }
