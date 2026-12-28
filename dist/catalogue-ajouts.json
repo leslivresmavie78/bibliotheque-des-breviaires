@@ -12942,6 +12942,150 @@
       "author_details": "Vast, Emilie",
       "year": 2015,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb44507943b"
+    },
+    "2363": {
+      "_id": "2363",
+      "isbn": "9782402607353",
+      "title": "Saint-Exupéry, prince des pilotes",
+      "author_details": "Manoll, Michel",
+      "year": 1961,
+      "source": "https://openlibrary.org/books/OL5838128M"
+    },
+    "2430": {
+      "_id": "2430",
+      "isbn": "9782092574232",
+      "title": "T’choupi rentre à l’école",
+      "author_details": "Courtin, Thierry",
+      "year": 2017,
+      "source": "https://openlibrary.org/books/OL46535743M"
+    },
+    "2442": {
+      "_id": "2442",
+      "isbn": "9782211086936",
+      "title": "Zou à vélo",
+      "author_details": "Gay, Michel",
+      "year": 2005,
+      "source": "https://openlibrary.org/books/OL23069050M"
+    },
+    "2451": {
+      "_id": "2451",
+      "isbn": "9782017877141",
+      "title": "Spider-man ; Avengers contre Ultron",
+      "author_details": "Albertin, Isabelle|Viron, Valérie",
+      "year": 2021,
+      "source": "https://openlibrary.org/books/OL64157446M"
+    },
+    "2471": {
+      "_id": "2471",
+      "isbn": "9782733852804",
+      "title": "P’tit Loup aime le père Noël",
+      "author_details": "Lallemand, Orianne|Thuillier, Eléonore",
+      "year": 2017,
+      "source": "https://openlibrary.org/books/OL40266446M"
+    },
+    "2535": {
+      "_id": "2535",
+      "isbn": "9782081617490",
+      "title": "L’année du mistouflon",
+      "author_details": "Chapouton, Anne-Marie",
+      "year": 1975,
+      "source": "https://openlibrary.org/books/OL20995700M"
+    },
+    "2600": {
+      "_id": "2600",
+      "isbn": "9782013214377",
+      "title": "Les aventures très douces de Timothée le rêveur",
+      "author_details": "Fournel, Paul",
+      "year": 1978,
+      "source": "https://openlibrary.org/books/OL4519459M"
+    },
+    "2608": {
+      "_id": "2608",
+      "isbn": "9782844203250",
+      "title": "J’ai perdu mon chat",
+      "author_details": "Le Normand, Véronique",
+      "year": 2004,
+      "source": "https://openlibrary.org/books/OL38571614M"
+    },
+    "2279": {
+      "_id": "2279",
+      "isbn": "9782070655892",
+      "title": "Vango",
+      "author_details": "Fombelle, Timothée de",
+      "year": 2013,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43793555b"
+    },
+    "2313": {
+      "_id": "2313",
+      "isbn": "9782210977341",
+      "title": "Le grimoire d’Arkandias",
+      "author_details": "Boisset, Eric",
+      "year": 1996,
+      "source": "https://bibliotheques.caenlamer.fr/doc/ORPHEE/frOr0944819726/le-grimoire-d-arkandias"
+    },
+    "2327": {
+      "_id": "2327",
+      "isbn": "9782747017237",
+      "title": "Le secret de l’épouvanteur",
+      "author_details": "Delaney, Joseph",
+      "year": 2006,
+      "source": "https://search.worldcat.org/title/1019851252"
+    },
+    "2362": {
+      "_id": "2362",
+      "isbn": "2019706652",
+      "title": "L’Île Mystérieuse",
+      "author_details": "Verne, Jules",
+      "year": 1875,
+      "source": "https://jules-verne.net/l-oeuvre/les-voyages-extraordinaires/1874-1875-1-l-ile-mysterieuse/"
+    },
+    "2385": {
+      "_id": "2385",
+      "isbn": "9782298134353",
+      "title": "Contes de la rue Broca",
+      "author_details": "Gripari, Pierre",
+      "year": 1967,
+      "source": "https://www.ricochet-jeunes.org/node/401411"
+    },
+    "2515": {
+      "_id": "2515",
+      "isbn": "9782226437532",
+      "title": "Mortina",
+      "author_details": "Cantini, Barbara",
+      "year": 2017,
+      "source": "https://www.ragazzimondadori.it/libri/mortina-una-storia-che-ti-fara-morire-dal-ridere-barbara-cantini-9788852084096/"
+    },
+    "2529": {
+      "_id": "2529",
+      "isbn": "9782020286046",
+      "title": "Le Baron Perché",
+      "author_details": "Calvino, Italo",
+      "year": 1957,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb319007558"
+    },
+    "2585": {
+      "_id": "2585",
+      "isbn": "9782013224253",
+      "title": "La rencontre",
+      "author_details": "Eckert, Allan Wesley",
+      "year": 1971,
+      "source": "https://ci.nii.ac.jp/ncid/BA76801292"
+    },
+    "2601": {
+      "_id": "2601",
+      "isbn": "9782745926999",
+      "title": "Nouvelles histoires pressées",
+      "author_details": "Friot, Bernard",
+      "year": 1991,
+      "source": "https://ricochet-jeunes.org/livres/nouvelles-histoires-pressees-0"
+    },
+    "2655": {
+      "_id": "2655",
+      "isbn": "9782070513475",
+      "title": "Les disparus de Saint-Agil",
+      "author_details": "Véry, Pierre",
+      "year": 1935,
+      "source": "https://bibliothequesonore.ch/livre/7528"
     }
   },
   "covers": {
@@ -15705,6 +15849,19 @@
         "url": "https://www.les-notes.fr/analyse/akiko-la-voyageuse/",
         "kind": "📰 Presse"
       }
+    },
+    {
+      "_id": "2529",
+      "isbn": "9782020286046",
+      "title": "Le Baron Perché",
+      "author_details": "Calvino, Italo",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (extrait)\n« Des situations cocasses, d'autres plus sérieuses, un livre original et bourré de trouvailles, une vraie bonne surprise! »",
+      "notes": "❤️ Coup de cœur de Thomas, libraire à La Procure de Paris\n« Ce roman léger, poétique et profond célèbre la liberté, l’audace et la quête de sens »",
+      "source": {
+        "site": "Thomas · La Procure",
+        "url": "https://www.laprocure.com/product/305466/calvino-italo-le-baron-perche",
+        "kind": "📰 Presse"
+      }
     }
   ],
   "recommendation_updates": [
@@ -17167,6 +17324,18 @@
       "source": {
         "site": "La P’tite Librairie · France Télévisions",
         "url": "https://www.youtube.com/watch?v=_WDDKIZFP4k",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2529",
+      "isbn": "9782020286046",
+      "title": "Le Baron Perché",
+      "author_details": "Calvino, Italo",
+      "quote": "Juliette Arnaud présente le roman et s’interroge sur sa dimension de conte fantastique.",
+      "source": {
+        "site": "France Inter · Juliette Arnaud",
+        "url": "https://www.youtube.com/watch?v=4_LZyBvKmVc",
         "kind": "Avis vidéo"
       }
     }
@@ -31659,6 +31828,18 @@
       "source": {
         "site": "Éditions VOolume",
         "url": "https://voolume.fr/catalogue/litterature-et-romans/les-quatre-justiciers/"
+      }
+    },
+    {
+      "_id": "2362",
+      "isbn": "2019706652",
+      "title": "L’Île Mystérieuse",
+      "author_details": "Verne, Jules",
+      "previous_description": "L'île mystérieuse / par Jules Verne...Date de l'édition originale: 1918-1919Collection: Les voyages extraordinairesLe présent ouvrage s'inscrit dans une politique de conservation patrimoniale des ouvrages de la littérature Française mise en place avec la BNF.HACHETTE LIVRE et la BNF proposent ainsi un catalogue de titres indisponibles, la BNF ayant numérisé ces œuvres et HACHETTE LIVRE les imprimant à la demande. Certains de ces ouvrages reflètent des courants de pensée caractéristiques de leur époque, mais qui seraient aujourd'hui jugés condamnables.\n\nIls n'en appartiennent pas moins à l'histoire des idées en France et sont susceptibles de présenter un intérêt scientifique ou historique. Le sens de notre démarche éditoriale consiste ainsi à permettre l'accès à ces œuvres sans pour autant que nous en cautionnions en aucune façon le contenu. Pour plus d'informations, rendez-vous sur www.hachettebnf.fr",
+      "description": "Cinq fugitifs de la guerre de Sécession s’échappent en ballon et échouent sur une île inconnue du Pacifique. Ils organisent leur survie, explorent le territoire et découvrent qu’un mystérieux bienfaiteur semble veiller sur eux. Le roman est paru en trois parties en 1874-1875, puis en volume complet en 1875.",
+      "source": {
+        "site": "Centre international Jules Verne",
+        "url": "https://jules-verne.net/l-oeuvre/les-voyages-extraordinaires/1874-1875-1-l-ile-mysterieuse/"
       }
     }
   ],
