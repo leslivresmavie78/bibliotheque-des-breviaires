@@ -9786,6 +9786,350 @@
       "author_details": "Fournier, Jean-Louis",
       "year": 1998,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb37006268z"
+    },
+    "278": {
+      "_id": "278",
+      "isbn": "9782253098386",
+      "title": "Anna Karénine",
+      "author_details": "Tolstoï, Leon",
+      "year": 1878,
+      "source": "https://www.penguin.co.uk/discover/articles/best-translated-books-classics"
+    },
+    "1445": {
+      "_id": "1445",
+      "isbn": "9782876452480",
+      "title": "Le pays de la liberté",
+      "author_details": "Follett, Ken",
+      "year": 1995,
+      "source": "https://ken-follett.com/books/a-place-called-freedom/"
+    },
+    "2541": {
+      "_id": "2541",
+      "isbn": "9782081640566",
+      "title": "Les aventures de Sherlock Holmes",
+      "author_details": "Doyle, Arthur Conan",
+      "year": 1892,
+      "source": "https://www.penguinrandomhouse.com/books/673801/las-aventuras-de-sherlock-holmes-edicion-ilustrada--the-adventures-of-sherlock-holmes-illustrated-edition-by-arthur-conan-doyle/"
+    },
+    "1847": {
+      "_id": "1847",
+      "isbn": "9782266083843",
+      "title": "La Chambre de la Reine",
+      "author_details": "Benzoni, Juliette",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36167509s"
+    },
+    "2078": {
+      "_id": "2078",
+      "isbn": "9782738106032",
+      "title": "Soulager la douleur",
+      "author_details": "Queneau, Patrice|Ostermann, Gérard",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb367115247"
+    },
+    "2573": {
+      "_id": "2573",
+      "isbn": "9782266084338",
+      "title": "Le secret du roi des serpents et autres contes",
+      "author_details": "Deniau, Jean-Francois",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35585006v"
+    },
+    "2602": {
+      "_id": "2602",
+      "isbn": "9782266079945",
+      "title": "Le cri du livre",
+      "author_details": "Martinez, Carole",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb362004041"
+    },
+    "2755": {
+      "_id": "2755",
+      "isbn": "9782012098763",
+      "title": "La tour Eiffel a disparu !",
+      "author_details": "Nicodème, Béatrice",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36711493s"
+    },
+    "2756": {
+      "_id": "2756",
+      "isbn": "9782012098169",
+      "title": "Le concours de natation",
+      "author_details": "Nicodème, Béatrice",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36707816p"
+    },
+    "2798": {
+      "_id": "2798",
+      "isbn": "9782700225433",
+      "title": "Tam-tam pour Mélodie",
+      "author_details": "Hulot, Alice",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36711711f"
+    },
+    "2827": {
+      "_id": "2827",
+      "isbn": "9782012098848",
+      "title": "Cœur de guimauve",
+      "author_details": "Gudule,",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb367030840"
+    },
+    "2836": {
+      "_id": "2836",
+      "isbn": "9782700225518",
+      "title": "C’est quoi ce trafic ?",
+      "author_details": "Fresse, Gilles",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36997645x"
+    },
+    "1893": {
+      "_id": "1893",
+      "isbn": "9782253142607",
+      "title": "Le foulard bleu",
+      "author_details": "Chapsal, Madeleine",
+      "year": 1996,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb358044893"
+    },
+    "2242": {
+      "_id": "2242",
+      "isbn": "9782841135837",
+      "title": "La princesse Isabeau et le chevalier inconnu",
+      "author_details": "Lautru, Samuel|Pillot, Frédéric",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36191323z"
+    },
+    "2657": {
+      "_id": "2657",
+      "isbn": "9782070518173",
+      "title": "L’Assassinat du père Noël",
+      "author_details": "Véry, Pierre",
+      "year": 1934,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb315667182"
+    },
+    "2658": {
+      "_id": "2658",
+      "isbn": "9782070515257",
+      "title": "L’homme des vagues",
+      "author_details": "Verlomme, Hugo",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35541558p"
+    },
+    "2844": {
+      "_id": "2844",
+      "isbn": "9782070591664",
+      "title": "Callaghan prend les commandes",
+      "author_details": "Gadriel, Paul|Sergent, Bruno",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36174549h"
+    },
+    "2845": {
+      "_id": "2845",
+      "isbn": "9782070596720",
+      "title": "Ça plane pour Callaghan",
+      "author_details": "Gadriel, Paul|Sergent, Bruno",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36184922s"
+    },
+    "3101": {
+      "_id": "3101",
+      "isbn": "9782081635098",
+      "title": "Un enfant perdu",
+      "author_details": "Chapouton, Anne-Marie|Bourre, Martine",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb361904021"
+    },
+    "2033": {
+      "_id": "2033",
+      "isbn": "9782725616872",
+      "title": "Une année pour découvrir la lecture",
+      "author_details": "Winninger, Marie-Louise",
+      "year": 1996,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35820528m"
+    },
+    "2082": {
+      "_id": "2082",
+      "isbn": "9782732422534",
+      "title": "L’Épopée des bébés : Une histoire des petits d’hommes",
+      "author_details": "Fontanel, Béatrice|Harcourt, Claire d'",
+      "year": 1996,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35845099c"
+    },
+    "2267": {
+      "_id": "2267",
+      "isbn": "9782884453523",
+      "title": "J’aime le jaune",
+      "author_details": "Bourgoing, Pascale de|Denieuil, Pierre",
+      "year": 1996,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb376719414"
+    },
+    "2611": {
+      "_id": "2611",
+      "isbn": "9782070595129",
+      "title": "Fausse note",
+      "author_details": "Hughes, Yves",
+      "year": 1996,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35819730p"
+    },
+    "2724": {
+      "_id": "2724",
+      "isbn": "9782203117471",
+      "title": "Mon je-me-parle",
+      "author_details": "Pernusch, Sandrine",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34953635j"
+    },
+    "2822": {
+      "_id": "2822",
+      "isbn": "9782700223927",
+      "title": "Le prince d’ébène",
+      "author_details": "Honaker, Michel",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355115013"
+    },
+    "1404": {
+      "_id": "1404",
+      "isbn": "9782266008204",
+      "title": "Fanny Stevenson : Entre passion et liberté",
+      "author_details": "Lapierre, Alexandra",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35576591b"
+    },
+    "1896": {
+      "_id": "1896",
+      "isbn": "9782213594200",
+      "title": "Une femme heureuse",
+      "author_details": "Chapsal, Madeleine",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35746186c"
+    },
+    "2268": {
+      "_id": "2268",
+      "isbn": "9782884452991",
+      "title": "Bonjour l’hiver",
+      "author_details": "Bourgoing, Pascale de|Camil, Colette",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb434147073"
+    },
+    "2487": {
+      "_id": "2487",
+      "isbn": "9782700223415",
+      "title": "La vraie princesse Aurore",
+      "author_details": "Brisou-Pellen, Évelyne",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35795367f"
+    },
+    "2555": {
+      "_id": "2555",
+      "isbn": "9782081641464",
+      "title": "Félix Têtedeveau",
+      "author_details": "Desplat-Duc, Anne-Marie",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35791658b"
+    },
+    "2848": {
+      "_id": "2848",
+      "isbn": "9782013210362",
+      "title": "La bibliothécaire",
+      "author_details": "Gudule,",
+      "year": 1995,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb357948051"
+    },
+    "936": {
+      "_id": "936",
+      "isbn": "9782226075901",
+      "title": "L’anneau du pécheur",
+      "author_details": "Raspail, Jean",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb357344228"
+    },
+    "1010": {
+      "_id": "1010",
+      "isbn": "9782266001113",
+      "title": "L’âme de la vallée",
+      "author_details": "Signol, Christian",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35564840k"
+    },
+    "2202": {
+      "_id": "2202",
+      "isbn": "9782070583874",
+      "title": "Le poisson",
+      "author_details": "Krawczyk, Sabine|Delafosse, Claude",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb357292352"
+    },
+    "2685": {
+      "_id": "2685",
+      "isbn": "9782211022705",
+      "title": "Qu’aimez-vous le plus au monde ?",
+      "author_details": "Smadja, Brigitte",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35691251n"
+    },
+    "2748": {
+      "_id": "2748",
+      "isbn": "9782070584963",
+      "title": "Dossier top secret",
+      "author_details": "Nozière, Jean-Paul",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb349890020"
+    },
+    "2780": {
+      "_id": "2780",
+      "isbn": "9782700223187",
+      "title": "Au secours, Mélusine !",
+      "author_details": "Mauffret, Yvon",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb357311728"
+    },
+    "192": {
+      "_id": "192",
+      "isbn": "9782723416399",
+      "title": "Un Hiver à Majorque",
+      "author_details": "Sand, George",
+      "year": 1842,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36043745n"
+    },
+    "849": {
+      "_id": "849",
+      "isbn": "9782857043980",
+      "title": "La fiancée du lac",
+      "author_details": "Porée-Kurrer, Philippe",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355947491"
+    },
+    "1432": {
+      "_id": "1432",
+      "isbn": "9782876451889",
+      "title": "Le prix du sang",
+      "author_details": "Gaudin, Agnès|Gaudin, Patrice|Gaudin, Stéphane|Cuny, Marie-Thérèse",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355792630"
+    },
+    "1749": {
+      "_id": "1749",
+      "isbn": "9782213030777",
+      "title": "Belle-grand-mère",
+      "author_details": "Boissard, Janine",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35570126b"
+    },
+    "2122": {
+      "_id": "2122",
+      "isbn": "9782501018425",
+      "title": "Le Livre d’or de la chanson traditionnelle française",
+      "author_details": "Moulou, Patrick",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35566865d"
+    },
+    "2234": {
+      "_id": "2234",
+      "isbn": "9782036511965",
+      "title": "Les petites grenouilles",
+      "author_details": "Rochut, Jean-Noël|Lauriot-Prévost, Claude",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355967036"
     }
   },
   "covers": {
@@ -13678,6 +14022,30 @@
       "source": {
         "site": "Lola · La Bibliothèque de Poche (copublication Éditions Métailié)",
         "url": "https://www.instagram.com/reel/DYcaLTJN_-d/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "2139",
+      "isbn": "9782755681505",
+      "title": "Iron Flame",
+      "author_details": "Yarros, Rebecca",
+      "quote": "5/5 je suis OBSÉDÉE",
+      "source": {
+        "site": "ML · @aimellemess",
+        "url": "https://www.instagram.com/reel/DfQG0xMsvLJ/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "2136",
+      "isbn": "9782290379554",
+      "title": "Le sang et la cendre",
+      "author_details": "Armentrout, Jennifer L.",
+      "quote": "Chronique de lecture consacrée au tome 1.",
+      "source": {
+        "site": "Camille · @camil_lit_",
+        "url": "https://www.instagram.com/reel/C_qKo1NNk0f/",
         "kind": "Conseil Instagram"
       }
     }
