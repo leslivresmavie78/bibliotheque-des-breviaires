@@ -1286,6 +1286,27 @@
       "author_details": "Bataillon, Christophe|Clermont, Arnaud",
       "series_details": "",
       "date_added": "2026-12-26 17:08:14"
+    },
+    {
+      "_id": "654",
+      "isbn": "2298004447",
+      "title": "L’ombre du soupçon",
+      "author_details": "Grippando, James",
+      "series_details": ""
+    },
+    {
+      "_id": "954",
+      "isbn": "",
+      "title": "Jean de Florette",
+      "author_details": "Pagnol, Marcel",
+      "series_details": "L’Eau des collines (1)"
+    },
+    {
+      "_id": "664",
+      "isbn": "9782226319272",
+      "title": "Le saut de l’ange",
+      "author_details": "Gardner, Lisa",
+      "series_details": "Tessa Leoni (3)"
     }
   ],
   "years": {
@@ -11002,6 +11023,342 @@
       "author_details": "Deniau, Jean-Francois",
       "year": 1988,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb35006596r"
+    },
+    "442": {
+      "_id": "442",
+      "isbn": "OCLC:222602291",
+      "title": "Hôpital général",
+      "author_details": "Slaughter, Frank Gill",
+      "year": 1952,
+      "source": "https://libapps4.uncg.edu/nclitmap/author?au=1951"
+    },
+    "453": {
+      "_id": "453",
+      "isbn": "2258033853",
+      "title": "La ronde des souvenirs",
+      "author_details": "Steel, Danielle",
+      "year": 1984,
+      "source": "https://daniellesteel.com/wp-content/uploads/2025/01/A-Chronology-of-Danielle-Steel-Novels.pdf#page=16"
+    },
+    "954": {
+      "_id": "954",
+      "isbn": "",
+      "title": "Jean de Florette",
+      "author_details": "Pagnol, Marcel",
+      "year": 1962,
+      "source": "https://www.hachette.fr/livre/jean-de-florette-9791035414788/"
+    },
+    "1701": {
+      "_id": "1701",
+      "isbn": "",
+      "title": "Bonaparte Gouverneur d’Égypte",
+      "author_details": "Charles-Roux, François",
+      "year": 1935,
+      "source": "https://www.catalogue-glycines.org/index.php?id=21004&lvl=author_see"
+    },
+    "1704": {
+      "_id": "1704",
+      "isbn": "207029417X",
+      "title": "Le Plus grand",
+      "author_details": "Ali, Muhammad|Durham, Richard",
+      "year": 1975,
+      "source": "https://obnb.uk/p8047296-the-greatest-my-own-story"
+    },
+    "2278": {
+      "_id": "2278",
+      "isbn": "2211073077",
+      "title": "Les Mellops fêtent Noël",
+      "author_details": "Ungerer, Tomi",
+      "year": 1960,
+      "source": "https://www.tomiungerer.com/bibliography/"
+    },
+    "2790": {
+      "_id": "2790",
+      "isbn": "2070331342",
+      "title": "Les petites filles modèles",
+      "author_details": "Ségur, Sophie de",
+      "year": 1858,
+      "source": "https://gallica.bnf.fr/selections/fr/html/sophie-de-segur-les-oeuvres-principales"
+    },
+    "2857": {
+      "_id": "2857",
+      "isbn": "2070331288",
+      "title": "L’Île au trésor",
+      "author_details": "Stevenson, Robert Louis",
+      "year": 1883,
+      "source": "https://www.loc.gov/item/50041964/"
+    },
+    "2860": {
+      "_id": "2860",
+      "isbn": "2081619539",
+      "title": "Le téléphérique de la peur",
+      "author_details": "Kellett, Robert",
+      "year": 1983,
+      "source": "https://obnb.uk/p10689888-tightrope-to-terror"
+    },
+    "2867": {
+      "_id": "2867",
+      "isbn": "2870530137",
+      "title": "Bonne nuit, Galopin",
+      "author_details": "Janosch,",
+      "year": 1979,
+      "source": "https://www.diogenes.ch/dam/jcr%3A1364dfb0-7670-4c24-af24-4a8a26e069cd/700056527.pdf#page=8"
+    },
+    "1045": {
+      "_id": "1045",
+      "isbn": "9782912632654",
+      "title": "Les dames de Missalonghi",
+      "author_details": "McCullough, Colleen",
+      "year": 1987,
+      "source": "https://www.loc.gov/nls/wp-content/uploads/2016/03/romances.pdf#page=30"
+    },
+    "2876": {
+      "_id": "2876",
+      "isbn": "1980391572",
+      "title": "Les aventures de Sherlock Holmes",
+      "author_details": "Doyle, Arthur Conan",
+      "year": 1892,
+      "source": "https://lausanne.ebibliomedia.ch/resources/56bd8d6f9bbb7b06a935adb5"
+    },
+    "892": {
+      "_id": "892",
+      "isbn": "9782283040300",
+      "title": "Là où nous avons existé",
+      "author_details": "Nordquist, Lina",
+      "year": 2024,
+      "source": "https://www.romanusochselling.se/bocker/294092/tigerkakshjarta/"
+    },
+    "92": {
+      "_id": "92",
+      "isbn": "9782290417423",
+      "title": "Journal d’un libraire qui ne croyait plus aux histoires",
+      "author_details": "Lecathelinais, Kevin",
+      "year": 2025,
+      "source": "https://www.fnac.com/a21800064/Le-libraire-se-cache-Journal-d-un-libraire-qui-ne-croyait-plus-aux-histoires"
+    },
+    "2136": {
+      "_id": "2136",
+      "isbn": "9782290379554",
+      "title": "Le sang et la cendre",
+      "author_details": "Armentrout, Jennifer L.",
+      "year": 2020,
+      "source": "https://books.google.com/books/about/From_Blood_and_Ash.html?id=SpXZDwAAQBAJ"
+    },
+    "171": {
+      "_id": "171",
+      "isbn": "9782226325969",
+      "title": "La chorale des dames de Chilbury",
+      "author_details": "Ryan, Jennifer",
+      "year": 2017,
+      "source": "https://www.penguinrandomhouseretail.com/book/?isbn=9781101906774"
+    },
+    "631": {
+      "_id": "631",
+      "isbn": "9782757871799",
+      "title": "La femme de l’ombre",
+      "author_details": "Indriðason, Arnaldur",
+      "year": 2016,
+      "source": "https://reykjavikliteraryagency.is/books/petsamo-petsamo-2016/"
+    },
+    "632": {
+      "_id": "632",
+      "isbn": "9782757868454",
+      "title": "Dans l’ombre",
+      "author_details": "Indriðason, Arnaldur",
+      "year": 2015,
+      "source": "https://reykjavikliteraryagency.is/books/the-shadow-killer-thyska-husid-2015/"
+    },
+    "633": {
+      "_id": "633",
+      "isbn": "9782757875018",
+      "title": "Passage des ombres",
+      "author_details": "Indriðason, Arnaldur",
+      "year": 2013,
+      "source": "https://reykjavikliteraryagency.is/books/the-shadow-district-skuggasund-2013/"
+    },
+    "1624": {
+      "_id": "1624",
+      "isbn": "9782081444560",
+      "title": "Ceux de 14",
+      "author_details": "Genevoix, Maurice",
+      "year": 1949,
+      "source": "https://www.bnf.fr/sites/default/files/2020-11/CP%20Don%20Genevoix.pdf#page=1"
+    },
+    "3153": {
+      "_id": "3153",
+      "isbn": "9782253073178",
+      "title": "Minute papillon",
+      "author_details": "Valognes, Aurélie",
+      "year": 2017,
+      "source": "https://www.fayard.fr/livre/minute-papillon-9782863744529/"
+    },
+    "601": {
+      "_id": "601",
+      "isbn": "9782863744499",
+      "title": "La fille d’avant",
+      "author_details": "Delaney, J. P.",
+      "year": 2017,
+      "source": "https://www.penguinrandomhouse.com/books/540310/the-girl-before-by-jp-delaney/"
+    },
+    "664": {
+      "_id": "664",
+      "isbn": "9782226319272",
+      "title": "Le saut de l’ange",
+      "author_details": "Gardner, Lisa",
+      "year": 2015,
+      "source": "https://www.lisagardner.com/books/tessa-leoni/crash-burn/"
+    },
+    "451": {
+      "_id": "451",
+      "isbn": "9782258135291",
+      "title": "La belle vie",
+      "author_details": "Steel, Danielle",
+      "year": 1987,
+      "source": "https://daniellesteel.com/wp-content/uploads/2020/10/A-Chronology-of-Danielle-Steel-Novels.pdf#page=14"
+    },
+    "3219": {
+      "_id": "3219",
+      "isbn": "9782253066163",
+      "title": "Les Quatre saisons de l’été",
+      "author_details": "Delacourt, Grégoire",
+      "year": 2015,
+      "source": "https://www.editions-jclattes.fr/livre/les-quatre-saisons-de-lete-9782709649339/"
+    },
+    "421": {
+      "_id": "421",
+      "isbn": "NWU:35556007979578",
+      "title": "Remorques",
+      "author_details": "Vercel, Roger",
+      "year": 1935,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb31557167n"
+    },
+    "426": {
+      "_id": "426",
+      "isbn": "OCLC:1063865743",
+      "title": "Pêcheurs d’Hommes",
+      "author_details": "Van der Meersch, Maxence",
+      "year": 1940,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb31532771x"
+    },
+    "1049": {
+      "_id": "1049",
+      "isbn": "2724237226",
+      "title": "Les chemins d’étoiles",
+      "author_details": "Signol, Christian",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34906582g"
+    },
+    "1174": {
+      "_id": "1174",
+      "isbn": "",
+      "title": "L’herbe d’or",
+      "author_details": "Hélias, Pierre Jakez",
+      "year": 1982,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb346894346"
+    },
+    "1326": {
+      "_id": "1326",
+      "isbn": "IND:30000061680702",
+      "title": "L’enfant de sable",
+      "author_details": "Ben Jelloun, Tahar",
+      "year": 1985,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34863831r"
+    },
+    "1659": {
+      "_id": "1659",
+      "isbn": "",
+      "title": "Rachel et ses amours : chronique villageoise : roman",
+      "author_details": "Exbrayat, Charles",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb349789141"
+    },
+    "1685": {
+      "_id": "1685",
+      "isbn": "",
+      "title": "Mémoires barbares",
+      "author_details": "Roy, Jules",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb350066485"
+    },
+    "1698": {
+      "_id": "1698",
+      "isbn": "",
+      "title": "Chopin ou le poète",
+      "author_details": "Pourtalès, Guy de",
+      "year": 1927,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43215411d"
+    },
+    "1931": {
+      "_id": "1931",
+      "isbn": "",
+      "title": "Les Murailles de terre",
+      "author_details": "Condé, Maryse",
+      "year": 1984,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34765409s"
+    },
+    "2225": {
+      "_id": "2225",
+      "isbn": "OCLC:462196137",
+      "title": "Je cherche les mots avec... Firmin le poussin",
+      "author_details": "Rainaud, Jacqueline|Rainaud, Michel",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35091287m"
+    },
+    "2271": {
+      "_id": "2271",
+      "isbn": "2950541402",
+      "title": "L’oiseau",
+      "author_details": "Fourcade, Marc|Dejonkherre, Marlène",
+      "year": 1990,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35426544m"
+    },
+    "2273": {
+      "_id": "2273",
+      "isbn": "2227701196",
+      "title": "Mon bébé",
+      "author_details": "Claude-Lafontaine, Pascale",
+      "year": 1977,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34596049f"
+    },
+    "2275": {
+      "_id": "2275",
+      "isbn": "2211041728",
+      "title": "Noire comme le café, blanc comme la lune",
+      "author_details": "Mandelbaum, Pili",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb350084510"
+    },
+    "2786": {
+      "_id": "2786",
+      "isbn": "2211038042",
+      "title": "Je m’excuse",
+      "author_details": "Moka,",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35502590k"
+    },
+    "2787": {
+      "_id": "2787",
+      "isbn": "2211032281",
+      "title": "Même les princesses doivent aller à l’école",
+      "author_details": "Morgenstern, Susie",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35416224z"
+    },
+    "2858": {
+      "_id": "2858",
+      "isbn": "2700211499",
+      "title": "Signé Vendredi 13",
+      "author_details": "Thiès, Paul",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb354763950"
+    },
+    "2880": {
+      "_id": "2880",
+      "isbn": "2211034268",
+      "title": "Olga au ski",
+      "author_details": "Brisac, Geneviève",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb354775039"
     }
   },
   "covers": {
@@ -13648,6 +14005,45 @@
         "url": "https://www.librairielechatbotte.com/chat/books/la-derniere-allumette/",
         "kind": "📚 Libraire"
       }
+    },
+    {
+      "_id": "654",
+      "isbn": "2298004447",
+      "title": "L’ombre du soupçon",
+      "author_details": "Grippando, James",
+      "previous_notes": "📰 Presse Publishers Weekly\n« Un premier roman judiciaire remarquablement construit, au suspense maîtrisé jusqu'à la dernière page. »\n\n💬 Avis lecteur Fnac\n« Un excellent thriller juridique, avec une intrigue solide et des rebondissements constants. »\n\n💬 Avis lecteur Babelio\n« Très bon début de série. Jack Swyteck est un personnage auquel on s'attache immédiatement. »",
+      "notes": "📰 Critique · Joe Hartlaub, Bookreporter (traduit de l’anglais)\n« Une expérience de lecture captivante, pleine de surprises. »",
+      "source": {
+        "site": "Joe Hartlaub · Bookreporter",
+        "url": "https://www.bookreporter.com/reviews/lying-with-strangers",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "631",
+      "isbn": "9782757871799",
+      "title": "La femme de l’ombre",
+      "author_details": "Indriðason, Arnaldur",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Une intrigue subtile, parfaitement documentée, où l'Histoire se mêle avec finesse à l'enquête policière. »\n\n💬 Avis lecteur Babelio\n« Un excellent Indriðason. L'ambiance de l'Islande des années 1970 et la profondeur des personnages font toute la force du roman. »",
+      "notes": "📰 Presse · Catherine Balle, Le Parisien\n« Avec son écriture élégante et fluide, Indridason construit un polar brillant tout en nous plongeant dans le passé de l’Islande. »",
+      "source": {
+        "site": "Catherine Balle · Le Parisien, citation relayée par Métailié",
+        "url": "https://editions-metailie.com/livre/la-femme-de-lombre/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "632",
+      "isbn": "9782757868454",
+      "title": "Dans l’ombre",
+      "author_details": "Indriðason, Arnaldur",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Une excellente nouvelle série d'Indriðason, avec une ambiance historique particulièrement réussie. »\n\n💬 Avis lecteur Babelio\n« Une intrigue solide, des personnages attachants et une reconstitution passionnante de l'Islande pendant la guerre. »",
+      "notes": "📰 Critique spécialisée · k-libre\n« Il n’a plus rien à prouver quant à l’art de conduire une intrigue […] »",
+      "source": {
+        "site": "k-libre",
+        "url": "https://k-libre.fr/livre/dans-lombre/",
+        "kind": "📰 Presse"
+      }
     }
   ],
   "recommendation_updates": [
@@ -15050,6 +15446,18 @@
       "source": {
         "site": "La P’tite Librairie · France Télévisions",
         "url": "https://www.youtube.com/watch?v=XPZOHwAsxb4",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "954",
+      "isbn": "",
+      "title": "Jean de Florette",
+      "author_details": "Pagnol, Marcel",
+      "quote": "La P’tite Librairie présente le premier volet du diptyque devenu un classique, L’Eau des collines.",
+      "source": {
+        "site": "La P’tite Librairie · France Télévisions",
+        "url": "https://www.youtube.com/watch?v=CuP0o0mypw0",
         "kind": "Avis vidéo"
       }
     }
@@ -29494,6 +29902,42 @@
       "source": {
         "site": "Quatrième de couverture photographiée, Gallimard Folio",
         "url": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio/De-si-braves-garcons"
+      }
+    },
+    {
+      "_id": "654",
+      "isbn": "2298004447",
+      "title": "L’ombre du soupçon",
+      "author_details": "Grippando, James",
+      "previous_description": "Jack Swyteck, jeune avocat de Miami, voit sa carrière bouleversée lorsqu'un condamné à mort, dont il a assuré la défense, est gracié quelques minutes avant son exécution. Ce qui aurait dû être une victoire devient rapidement un cauchemar.\n\nPeu après sa libération, l'ancien condamné disparaît, tandis qu'une série de meurtres plonge Jack au cœur d'une affaire où se mêlent manipulations, secrets politiques et corruption. Plus l'enquête progresse, plus il découvre que la vérité est bien différente de ce qu'il imaginait.\n\nPremier roman de la série consacrée à Jack Swyteck, ce thriller judiciaire installe l'un des héros récurrents de James Grippando.",
+      "description": "Interne en pédiatrie à Boston, Peyton Shields voit sa vie basculer après une sortie de route en pleine tempête de neige. Elle est convaincue que quelqu’un a voulu la tuer, mais son mari Kevin et son entourage ne la croient pas. Les incidents se multiplient et Peyton comprend qu’elle est épiée par une personne qui connaît ses moindres habitudes.",
+      "source": {
+        "site": "InkWell Management, agence littéraire",
+        "url": "https://www.inkwellmanagement.com/books/lying-with-strangers"
+      }
+    },
+    {
+      "_id": "631",
+      "isbn": "9782757871799",
+      "title": "La femme de l’ombre",
+      "author_details": "Indriðason, Arnaldur",
+      "previous_description": "Reykjavik, 1972. Alors que l'Islande accueille le championnat du monde d'échecs opposant Bobby Fischer à Boris Spassky, un homme est retrouvé assassiné dans un cinéma de la capitale.\n\nL'enquête est confiée à Flóvent et Thorson, qui découvrent rapidement que le meurtre pourrait être lié à des événements survenus pendant l'occupation américaine de l'Islande, des décennies plus tôt. Entre secrets de guerre, espionnage et blessures jamais refermées, les deux enquêteurs remontent un passé qui continue de hanter le présent.",
+      "description": "Une femme attend vainement son fiancé en Finlande alors que la guerre s’étend en Europe. En 1943, à Reykjavík, Flovent et Thorson enquêtent sur plusieurs faits troublants : un cadavre découvert sur le rivage, un jeune homme agressé et une femme disparue. Leurs investigations les entraînent dans les zones obscures de l’Islande occupée.",
+      "source": {
+        "site": "Éditions Métailié",
+        "url": "https://editions-metailie.com/livre/la-femme-de-lombre/"
+      }
+    },
+    {
+      "_id": "632",
+      "isbn": "9782757868454",
+      "title": "Dans l’ombre",
+      "author_details": "Indriðason, Arnaldur",
+      "previous_description": "Reykjavik, pendant la Seconde Guerre mondiale. Dans un appartement de la capitale islandaise, un vieil homme est retrouvé assassiné. À côté de son corps, un mystérieux message attire l'attention des enquêteurs.\n\nL'enquête est confiée au policier islandais Flóvent et au militaire canadien Thorson, détaché auprès des forces alliées stationnées en Islande. Ensemble, ils remontent une piste où se mêlent secrets de famille, occupation militaire et blessures du passé, dans une atmosphère sombre propre aux romans d'Arnaldur Indriðason.",
+      "description": "À Reykjavík, en 1941, un représentant de commerce est assassiné. Flovent, policier islandais, et Thorson, militaire d’origine islandaise et canadienne, doivent dénouer l’affaire dans une ville bouleversée par l’arrivée des troupes étrangères. Leur enquête explore les tensions et les secrets de l’Islande en guerre.",
+      "source": {
+        "site": "Éditions Métailié",
+        "url": "https://editions-metailie.com/livre/dans-lombre/"
       }
     }
   ],
