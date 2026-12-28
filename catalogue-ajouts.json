@@ -1307,6 +1307,13 @@
       "title": "Le saut de l’ange",
       "author_details": "Gardner, Lisa",
       "series_details": "Tessa Leoni (3)"
+    },
+    {
+      "_id": "2357",
+      "isbn": "9782747034371",
+      "title": "Le mystérieux cercle Bénédict et le périlleux voyage",
+      "author_details": "Stewart, Trenton Lee",
+      "series_details": "Le Mystérieux Cercle Bénédict (2)"
     }
   ],
   "years": {
@@ -11871,6 +11878,502 @@
       "author_details": "Pennac, Daniel",
       "year": 1984,
       "source": "https://catalogue.bnf.fr/changerPage.do?afficheRegroup=false&affinageActif=false&critereRecherche=&index=TOUS3&listeAffinages=&motRecherche=&nbPage=3&nbResultParPage=100&numNotice=11919056&pageEnCours=3&triResultParPage=6&trouveDansFiltre=NoticePUB&trouverDans=&typeNotice=p"
+    },
+    "1609": {
+      "_id": "1609",
+      "isbn": "9782330039400",
+      "title": "Les griffes du passé",
+      "author_details": "Mosley, Walter",
+      "year": 2010,
+      "source": "https://openlibrary.org/books/OL35460969M"
+    },
+    "1626": {
+      "_id": "1626",
+      "isbn": "9782702823156",
+      "title": "La Fille d’Isis",
+      "author_details": "George, Margaret",
+      "year": 1997,
+      "source": "https://openlibrary.org/books/OL9735951M"
+    },
+    "1646": {
+      "_id": "1646",
+      "isbn": "9782355840487",
+      "title": "Par un matin d’automne",
+      "author_details": "Goddard, Robert",
+      "year": 1988,
+      "source": "https://openlibrary.org/books/OL22627745M"
+    },
+    "1675": {
+      "_id": "1675",
+      "isbn": "9782080675743",
+      "title": "Jeux de dupes",
+      "author_details": "French, Nicci",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL91844M"
+    },
+    "1676": {
+      "_id": "1676",
+      "isbn": "9782080678782",
+      "title": "Feu de glace",
+      "author_details": "French, Nicci",
+      "year": 1999,
+      "source": "https://openlibrary.org/books/OL18499732M"
+    },
+    "1707": {
+      "_id": "1707",
+      "isbn": "9782714432056",
+      "title": "Code Cynthia",
+      "author_details": "Aaron, David",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL1729807M"
+    },
+    "1786": {
+      "_id": "1786",
+      "isbn": "9782351780398",
+      "title": "Le Signal",
+      "author_details": "Carlson, Ron",
+      "year": 2009,
+      "source": "https://openlibrary.org/books/OL45792896M"
+    },
+    "1796": {
+      "_id": "1796",
+      "isbn": "9782709627788",
+      "title": "Herman",
+      "author_details": "Christensen, Lars Saabye",
+      "year": 1988,
+      "source": "https://openlibrary.org/books/OL2270505M"
+    },
+    "1817": {
+      "_id": "1817",
+      "isbn": "9782221085271",
+      "title": "Frissons",
+      "author_details": "Collins, Jackie",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL350008M"
+    },
+    "1819": {
+      "_id": "1819",
+      "isbn": "9782869306950",
+      "title": "Le mort à vif",
+      "author_details": "Raymond, Derek",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL9777488M"
+    },
+    "1831": {
+      "_id": "1831",
+      "isbn": "9782749101958",
+      "title": "La chambre des parfums",
+      "author_details": "Badhwar, Inderjit",
+      "year": 2002,
+      "source": "https://openlibrary.org/books/OL3588537M"
+    },
+    "1835": {
+      "_id": "1835",
+      "isbn": "9782264066695",
+      "title": "Le secret de la manufacture de chaussettes inusables",
+      "author_details": "Barrows, Annie",
+      "year": 2015,
+      "source": "https://openlibrary.org/books/OL28338783M"
+    },
+    "1924": {
+      "_id": "1924",
+      "isbn": "9782709622615",
+      "title": "L’homme qui avait perdu ses bagages",
+      "author_details": "Crimmins, Cathy",
+      "year": 2000,
+      "source": "https://openlibrary.org/books/OL7424988M"
+    },
+    "1936": {
+      "_id": "1936",
+      "isbn": "9782253052302",
+      "title": "La Grande Sultane",
+      "author_details": "Chase-Riboud, Barbara",
+      "year": 1986,
+      "source": "https://openlibrary.org/books/OL2712448M"
+    },
+    "1946": {
+      "_id": "1946",
+      "isbn": "9782266087698",
+      "title": "Médecins du ciel",
+      "author_details": "Bickmore, Barbara",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL1444482M"
+    },
+    "1961": {
+      "_id": "1961",
+      "isbn": "9782876919914",
+      "title": "Pourquoi les hommes se grattent l’oreille... et les femmes tournent leur alliance ?",
+      "author_details": "Pease, Allan|Pease, Barbara",
+      "year": 2004,
+      "source": "https://openlibrary.org/books/OL7984742M"
+    },
+    "1962": {
+      "_id": "1962",
+      "isbn": "9782738105004",
+      "title": "Le temps d’aimer",
+      "author_details": "Pasini, Willy",
+      "year": 1996,
+      "source": "https://openlibrary.org/books/OL484972M"
+    },
+    "1982": {
+      "_id": "1982",
+      "isbn": "9782221086421",
+      "title": "Au-delà du chemin le moins fréquenté",
+      "author_details": "Peck, M. Scott",
+      "year": 1997,
+      "source": "https://openlibrary.org/books/OL7794630M"
+    },
+    "2043": {
+      "_id": "2043",
+      "isbn": "9782215017561",
+      "title": "Mobilier Peint",
+      "author_details": "Fischman, Jaclyn",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL1130775M"
+    },
+    "2243": {
+      "_id": "2243",
+      "isbn": "9782871421009",
+      "title": "La maman et le bébé terrible",
+      "author_details": "Lindgren, Barbro|Erikson, Eva",
+      "year": 1980,
+      "source": "https://openlibrary.org/books/OL2687262M"
+    },
+    "2252": {
+      "_id": "2252",
+      "isbn": "9782748507751",
+      "title": "Le gardien de l’oubli",
+      "author_details": "Gisbert, Joan Manuel|Ruano Martín, Alfonso",
+      "year": 1990,
+      "source": "https://openlibrary.org/books/OL22943225M"
+    },
+    "2255": {
+      "_id": "2255",
+      "isbn": "9782871422457",
+      "title": "Le loup conteur",
+      "author_details": "Bloom, Becky|Biet, Pascal",
+      "year": 1999,
+      "source": "https://openlibrary.org/books/OL9705556M"
+    },
+    "2286": {
+      "_id": "2286",
+      "isbn": "9782266111058",
+      "title": "L’assistant du vampire",
+      "author_details": "Shan, Darren",
+      "year": 2000,
+      "source": "https://openlibrary.org/books/OL15974578M"
+    },
+    "2308": {
+      "_id": "2308",
+      "isbn": "9782745941831",
+      "title": "Le gardien de l’esprit sacré",
+      "author_details": "Uehashi, Nahoko",
+      "year": 1996,
+      "source": "https://openlibrary.org/books/OL27165618M"
+    },
+    "2312": {
+      "_id": "2312",
+      "isbn": "9782012011939",
+      "title": "Les démons de l’océan",
+      "author_details": "Somper, Justin",
+      "year": 2005,
+      "source": "https://openlibrary.org/books/OL7730989M"
+    },
+    "2356": {
+      "_id": "2356",
+      "isbn": "9782290303283",
+      "title": "Les araignées tueuses",
+      "author_details": "Stine, R. L.",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL51606021M"
+    },
+    "2380": {
+      "_id": "2380",
+      "isbn": "9782070426553",
+      "title": "La Clarté de la lune",
+      "author_details": "Hearn, Lian",
+      "year": 2004,
+      "source": "https://openlibrary.org/books/OL3691217M"
+    },
+    "2381": {
+      "_id": "2381",
+      "isbn": "9782070300310",
+      "title": "Les Neiges de l’exil",
+      "author_details": "Hearn, Lian",
+      "year": 2003,
+      "source": "https://openlibrary.org/books/OL3683493M"
+    },
+    "2382": {
+      "_id": "2382",
+      "isbn": "9782259205573",
+      "title": "Les fantômes de Century",
+      "author_details": "Singleton, Sarah",
+      "year": 2005,
+      "source": "https://openlibrary.org/books/OL8457710M"
+    },
+    "2434": {
+      "_id": "2434",
+      "isbn": "9782810402243",
+      "title": "Je veux être écrivain",
+      "author_details": "Zannoner, Paola",
+      "year": 2007,
+      "source": "https://openlibrary.org/books/OL45879036M"
+    },
+    "2457": {
+      "_id": "2457",
+      "isbn": "9782740429693",
+      "title": "Petit Rond Bleu",
+      "author_details": "Carter, David A.",
+      "year": 2012,
+      "source": "https://openlibrary.org/books/OL26060750M"
+    },
+    "2468": {
+      "_id": "2468",
+      "isbn": "9782330015169",
+      "title": "Touche-touche la voiture",
+      "author_details": "DwellStudio,",
+      "year": 2010,
+      "source": "https://openlibrary.org/books/OL23980546M"
+    },
+    "2482": {
+      "_id": "2482",
+      "isbn": "2227708239",
+      "title": "Léo et Popi au jardin",
+      "author_details": "Oxenbury, Helen",
+      "year": 1988,
+      "source": "https://openlibrary.org/books/OL2033234M"
+    },
+    "2498": {
+      "_id": "2498",
+      "isbn": "9782081621947",
+      "title": "Un chien tombé du ciel",
+      "author_details": "Baker, Ivy",
+      "year": 1987,
+      "source": "https://openlibrary.org/books/OL47034946M"
+    },
+    "2505": {
+      "_id": "2505",
+      "isbn": "9782227729209",
+      "title": "Les sorcières d’à côté",
+      "author_details": "Black, J. R.",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL1445611M"
+    },
+    "2508": {
+      "_id": "2508",
+      "isbn": "9782010144295",
+      "title": "Le faucon de Billy Baker",
+      "author_details": "Bickham, Jack M.",
+      "year": 1974,
+      "source": "https://openlibrary.org/books/OL5432502M"
+    },
+    "2514": {
+      "_id": "2514",
+      "isbn": "9782081624948",
+      "title": "L’étalon sauvage",
+      "author_details": "Farley, Terri",
+      "year": 2002,
+      "source": "https://openlibrary.org/books/OL23276381M"
+    },
+    "2544": {
+      "_id": "2544",
+      "isbn": "9782211031578",
+      "title": "Ramona l’intrépide",
+      "author_details": "Cleary, Beverly",
+      "year": 1975,
+      "source": "https://openlibrary.org/books/OL32126901M"
+    },
+    "2559": {
+      "_id": "2559",
+      "isbn": "9782013215121",
+      "title": "Le grand méchant Balèze",
+      "author_details": "Fährmann, Willi",
+      "year": 1983,
+      "source": "https://openlibrary.org/books/OL60055722M"
+    },
+    "2569": {
+      "_id": "2569",
+      "isbn": "9782747000215",
+      "title": "Tuff n’a peur de rien !",
+      "author_details": "Dale, Jenny",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL32149886M"
+    },
+    "2593": {
+      "_id": "2593",
+      "isbn": "9782211022620",
+      "title": "Ma mère est impossible",
+      "author_details": "Fine, Anne",
+      "year": 1988,
+      "source": "https://openlibrary.org/books/OL14969288M"
+    },
+    "2603": {
+      "_id": "2603",
+      "isbn": "9782081618015",
+      "title": "La boîte aux lettres secrète",
+      "author_details": "Mark, Jan",
+      "year": 1982,
+      "source": "https://openlibrary.org/books/OL22642122M"
+    },
+    "2662": {
+      "_id": "2662",
+      "isbn": "9782736645939",
+      "title": "Et que ça saute !",
+      "author_details": "Townson, Hazel",
+      "year": 1992,
+      "source": "https://openlibrary.org/books/OL22838449M"
+    },
+    "2691": {
+      "_id": "2691",
+      "isbn": "9782081622487",
+      "title": "Un chat venu de l’espace",
+      "author_details": "Sheldon, Dyan",
+      "year": 1990,
+      "source": "https://openlibrary.org/books/OL17267376M"
+    },
+    "2711": {
+      "_id": "2711",
+      "isbn": "9782266081139",
+      "title": "Alice entre deux eaux",
+      "author_details": "Naylor, Phyllis Reynolds",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL1400409M"
+    },
+    "2716": {
+      "_id": "2716",
+      "isbn": "9782266078856",
+      "title": "Voler n’est pas jouer",
+      "author_details": "Prince, Alison",
+      "year": 1995,
+      "source": "https://openlibrary.org/books/OL22503004M"
+    },
+    "2722": {
+      "_id": "2722",
+      "isbn": "9782266076975",
+      "title": "Racket au collège",
+      "author_details": "Pestum, Jo",
+      "year": 1997,
+      "source": "https://openlibrary.org/books/OL12821888M"
+    },
+    "2725": {
+      "_id": "2725",
+      "isbn": "9782070655908",
+      "title": "Big Nate est tombé sur la tête",
+      "author_details": "Peirce, Lincoln",
+      "year": 2013,
+      "source": "https://openlibrary.org/books/OL28340447M"
+    },
+    "2744": {
+      "_id": "2744",
+      "isbn": "9782266119238",
+      "title": "La pipelette bavarde",
+      "author_details": "Park, Barbara",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL51089970M"
+    },
+    "2762": {
+      "_id": "2762",
+      "isbn": "9782070538065",
+      "title": "Le Secret de grand-père",
+      "author_details": "Morpurgo, Michael",
+      "year": 1997,
+      "source": "https://openlibrary.org/books/OL9002405M"
+    },
+    "2794": {
+      "_id": "2794",
+      "isbn": "9782070332946",
+      "title": "La Cité des pièges",
+      "author_details": "Jackson, Steve",
+      "year": 1984,
+      "source": "https://openlibrary.org/books/OL21142002M"
+    },
+    "2799": {
+      "_id": "2799",
+      "isbn": "9782013210713",
+      "title": "Satanée Grand-Mère !",
+      "author_details": "Horowitz, Anthony",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL9342826M"
+    },
+    "1810": {
+      "_id": "1810",
+      "isbn": "9782843370311",
+      "title": "La cinquième montagne",
+      "author_details": "Coelho, Paulo",
+      "year": 1996,
+      "source": "https://fondationpaulocoelho.com/books/paulo-coelho-the-fifth-mountain/"
+    },
+    "1813": {
+      "_id": "1813",
+      "isbn": "9781159853372",
+      "title": "L’alchimiste",
+      "author_details": "Coelho, Paulo",
+      "year": 1988,
+      "source": "https://fondationpaulocoelho.com/books/paulo-coelho-the-alchemist/"
+    },
+    "1942": {
+      "_id": "1942",
+      "isbn": "2277240583",
+      "title": "Le souffle du temps",
+      "author_details": "Archer, Jeffrey",
+      "year": 1991,
+      "source": "https://jeffreyarcher.com/book/as-the-crow-flies-by-jeffrey-archer/"
+    },
+    "2154": {
+      "_id": "2154",
+      "isbn": "9782747018470",
+      "title": "Dans la gueule des lions",
+      "author_details": "Osborne, Mary Pope",
+      "year": 1998,
+      "source": "https://www.penguinrandomhouse.com/books/125104/lions-at-lunchtime-by-mary-pope-osborne-illustrated-by-sal-murdocca/"
+    },
+    "2224": {
+      "_id": "2224",
+      "isbn": "9782244468037",
+      "title": "Croc-Blanc",
+      "author_details": "London, Jack",
+      "year": 1906,
+      "source": "https://exhibits.lib.usu.edu/items/show/3293"
+    },
+    "2357": {
+      "_id": "2357",
+      "isbn": "9782747034371",
+      "title": "Le mystérieux cercle Bénédict et le périlleux voyage",
+      "author_details": "Stewart, Trenton Lee",
+      "year": 2008,
+      "source": "https://www.hachettebookgroup.com/titles/trenton-lee-stewart/the-mysterious-benedict-society-and-the-perilous-journey/9780316032377/"
+    },
+    "2462": {
+      "_id": "2462",
+      "isbn": "9782877671941",
+      "title": "Bébés chouettes",
+      "author_details": "Waddell, Martin|Benson, Patrick",
+      "year": 1992,
+      "source": "https://obnb.uk/p10741568-owl-babies"
+    },
+    "2632": {
+      "_id": "2632",
+      "isbn": "9782013210652",
+      "title": "Fifi princesse",
+      "author_details": "Lindgren, Astrid",
+      "year": 1946,
+      "source": "https://www.astridlindgren.com/se/pippi-langstrump-gar-ombord-900005"
+    },
+    "2653": {
+      "_id": "2653",
+      "isbn": "9782013920919",
+      "title": "Les quatre justiciers",
+      "author_details": "Wallace, Edgar",
+      "year": 1905,
+      "source": "https://openlibrary.org/books/OL3178061M/The_four_just_men"
+    },
+    "2742": {
+      "_id": "2742",
+      "isbn": "9782266119221",
+      "title": "L’espionne en cachette",
+      "author_details": "Park, Barbara",
+      "year": 1994,
+      "source": "https://www.penguinrandomhouse.com/books/126660/junie-b-jones-4-junie-b-jones-and-some-sneaky-peeky-spying-by-barbara-park-illustrated-by-denise-brunkus/"
     }
   },
   "covers": {
@@ -14554,6 +15057,19 @@
       "source": {
         "site": "k-libre",
         "url": "https://k-libre.fr/livre/dans-lombre/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2357",
+      "isbn": "9782747034371",
+      "title": "Le mystérieux cercle Bénédict et le périlleux voyage",
+      "author_details": "Stewart, Trenton Lee",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn roman beaucoup apprécié par l’enfant de dix ans de ce lecteur.",
+      "notes": "📰 Critique · School Library Journal (traduit de l’anglais)\n« Une aventure palpitante, riche en rebondissements astucieux […] mais aussi une histoire d’amitié chaleureuse. »",
+      "source": {
+        "site": "School Library Journal, citation relayée par Little, Brown",
+        "url": "https://www.hachettebookgroup.com/titles/trenton-lee-stewart/the-mysterious-benedict-society-and-the-perilous-journey/9780316032377/",
         "kind": "📰 Presse"
       }
     }
@@ -30462,6 +30978,18 @@
       "source": {
         "site": "Éditions Métailié",
         "url": "https://editions-metailie.com/livre/dans-lombre/"
+      }
+    },
+    {
+      "_id": "2653",
+      "isbn": "9782013920919",
+      "title": "Les quatre justiciers",
+      "author_details": "Wallace, Edgar",
+      "previous_description": "Jeffrey Storr est condamné alors qu’un autre homme semble être le véritable coupable. Les Quatre Justiciers décident d’intervenir après l’échec de la justice officielle. Ces hommes appliquent leurs propres règles pour protéger ceux qu’ils estiment innocents et punir les responsables.",
+      "description": "À Londres, quatre mystérieux justiciers décident de punir les criminels qui échappent à la justice. Ils menacent un ministre pour obtenir le retrait d’un projet de loi. Scotland Yard tente de déjouer leurs plans tandis que l’affaire passionne la presse et la population.",
+      "source": {
+        "site": "Éditions VOolume",
+        "url": "https://voolume.fr/catalogue/litterature-et-romans/les-quatre-justiciers/"
       }
     }
   ],
