@@ -13086,6 +13086,118 @@
       "author_details": "Véry, Pierre",
       "year": 1935,
       "source": "https://bibliothequesonore.ch/livre/7528"
+    },
+    "2698": {
+      "_id": "2698",
+      "isbn": "9782010182976",
+      "title": "Le mauvais génie",
+      "author_details": "Ségur, Sophie de",
+      "year": 1867,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb313473847"
+    },
+    "2706": {
+      "_id": "2706",
+      "isbn": "9782013214186",
+      "title": "Histoires au téléphone",
+      "author_details": "Rodari, Gianni",
+      "year": 1962,
+      "source": "https://mediazioni.unibo.it/article/download/18073/16785/70627"
+    },
+    "2717": {
+      "_id": "2717",
+      "isbn": "9782211300391",
+      "title": "Ulysse aux mille ruses",
+      "author_details": "Pommaux, Yvan",
+      "year": 2011,
+      "source": "https://www.ecoledesloisirs.fr/livre/ulysse-aux-mille-ruses-9782211207973"
+    },
+    "2731": {
+      "_id": "2731",
+      "isbn": "9782075109222",
+      "title": "Kamo l’agence Babel",
+      "author_details": "Pennac, Daniel",
+      "year": 1992,
+      "source": "https://constellations.education.gouv.qc.ca/index.php?lo=51541&p=il"
+    },
+    "2736": {
+      "_id": "2736",
+      "isbn": "9782070552702",
+      "title": "Motordu a pâle au ventre",
+      "author_details": "Pef,",
+      "year": 1996,
+      "source": "https://www.janinekotwica.com/publications/bibliographie-de-pef/"
+    },
+    "2739": {
+      "_id": "2739",
+      "isbn": "9782016265581",
+      "title": "Moi, Gulwali, réfugié à 12 ans",
+      "author_details": "Passarlay, Gulwali|Ghouri, Nadene",
+      "year": 2015,
+      "source": "https://refugeeobservatory.aegean.gr/index.php/en/lightless-sky-afghan-refugee-boy%E2%80%99s-journey-escape-new-life-britain-g-passarlay-n-ghouri"
+    },
+    "2757": {
+      "_id": "2757",
+      "isbn": "9782740403464",
+      "title": "Peau-de-Rousse",
+      "author_details": "Murail, Marie-Aude",
+      "year": 1994,
+      "source": "https://www.ricochet-jeunes.org/livres/peau-de-rousse-0"
+    },
+    "2759": {
+      "_id": "2759",
+      "isbn": "9782266200462",
+      "title": "Tomek",
+      "author_details": "Mourlevat, Jean-Claude",
+      "year": 2000,
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgLaChaussonniere/index.php?id=24169&lvl=notice_display"
+    },
+    "2793": {
+      "_id": "2793",
+      "isbn": "9782013224932",
+      "title": "L’esclave de Pompéi",
+      "author_details": "Jay, Annie",
+      "year": 2004,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb39133984g"
+    },
+    "2813": {
+      "_id": "2813",
+      "isbn": "9782013216340",
+      "title": "Le diable et son valet",
+      "author_details": "Horowitz, Anthony",
+      "year": 1998,
+      "source": "https://openlibrary.org/works/OL84784W/The_Devil_and_His_Boy"
+    },
+    "2824": {
+      "_id": "2824",
+      "isbn": "9782266135726",
+      "title": "L’école qui n’existait pas",
+      "author_details": "Gudule,",
+      "year": 1994,
+      "source": "https://anneduguel.wixsite.com/gudule/s-rie-mickette"
+    },
+    "2864": {
+      "_id": "2864",
+      "isbn": "9782374632032",
+      "title": "Le loup des mers",
+      "author_details": "London, Jack",
+      "year": 1904,
+      "source": "https://constellations.education.gouv.qc.ca/index.php?lo=43988&p=il"
+    },
+    "2877": {
+      "_id": "2877",
+      "isbn": "9782404006116",
+      "title": "La Prairie",
+      "author_details": "Cooper, James Fenimore",
+      "year": 1827,
+      "source": "https://openlibrary.org/books/OL61045860M"
+    },
+    "2902": {
+      "_id": "2902",
+      "isbn": "9782010177224",
+      "title": "L’aigle de Mexico",
+      "author_details": "Weulersse, Odile",
+      "year": 1992,
+      "source": "https://www.ricochet-jeunes.org/livres/laigle-de-mexico"
     }
   },
   "covers": {
@@ -15862,6 +15974,32 @@
         "url": "https://www.laprocure.com/product/305466/calvino-italo-le-baron-perche",
         "kind": "📰 Presse"
       }
+    },
+    {
+      "_id": "2717",
+      "isbn": "9782211300391",
+      "title": "Ulysse aux mille ruses",
+      "author_details": "Pommaux, Yvan",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn album apprécié pour sa manière moderne de revisiter Homère et pour la qualité de ses illustrations.",
+      "notes": "📰 Critique de La Revue des livres pour enfants\n« Gageons que les jeunes lecteurs n’oublieront pas de sitôt la vision d’Ulysse luttant pour rejoindre les sirènes grondantes »",
+      "source": {
+        "site": "Centre national de la littérature pour la jeunesse · BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb42492135q",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2739",
+      "isbn": "9782016265581",
+      "title": "Moi, Gulwali, réfugié à 12 ans",
+      "author_details": "Passarlay, Gulwali|Ghouri, Nadene",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (extrait)\n« J'ai dévoré ce témoignage que j'avais emprunté à la médiathèque complètement par hasard. »",
+      "notes": "❤️ Coup de cœur de La Revue des livres pour enfants\n« Une écriture simple, pour un propos fort, à promouvoir d’urgence. »",
+      "source": {
+        "site": "Centre national de la littérature pour la jeunesse · BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb44497636x",
+        "kind": "📰 Presse"
+      }
     }
   ],
   "recommendation_updates": [
@@ -17336,6 +17474,18 @@
       "source": {
         "site": "France Inter · Juliette Arnaud",
         "url": "https://www.youtube.com/watch?v=4_LZyBvKmVc",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2731",
+      "isbn": "9782075109222",
+      "title": "Kamo l’agence Babel",
+      "author_details": "Pennac, Daniel",
+      "quote": "Olivier Barrot présente ce roman de Daniel Pennac pour les 9–14 ans, dans une chronique du 22 avril 1992.",
+      "source": {
+        "site": "INA Culture · Olivier Barrot",
+        "url": "https://www.youtube.com/watch?v=p5GweT1Mj6s",
         "kind": "Avis vidéo"
       }
     }
