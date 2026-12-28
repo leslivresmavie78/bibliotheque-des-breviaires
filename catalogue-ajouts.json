@@ -12798,6 +12798,150 @@
       "author_details": "Werber, Bernard",
       "year": 1996,
       "source": "https://www.albin-michel.fr/la-revolution-des-fourmis-9782226086365"
+    },
+    "1798": {
+      "_id": "1798",
+      "isbn": "9782277123248",
+      "title": "Malataverne",
+      "author_details": "Clavel, Bernard",
+      "year": 1960,
+      "source": "https://openlibrary.org/books/OL20981184M"
+    },
+    "1906": {
+      "_id": "1906",
+      "isbn": "9782213616544",
+      "title": "L’impératrice et l’abbé",
+      "author_details": "II, Catherine|Chappe d'Auteroche, Jean",
+      "year": 2003,
+      "source": "https://openlibrary.org/books/OL3351398M"
+    },
+    "1948": {
+      "_id": "1948",
+      "isbn": "287821000X",
+      "title": "Vas-y maman",
+      "author_details": "Buron, Nicole de",
+      "year": 1978,
+      "source": "https://openlibrary.org/books/OL4503810M"
+    },
+    "2049": {
+      "_id": "2049",
+      "isbn": "9782215012801",
+      "title": "Un Noël plein d’idées",
+      "author_details": "Collectif,",
+      "year": 1989,
+      "source": "https://openlibrary.org/books/OL43569559M"
+    },
+    "2086": {
+      "_id": "2086",
+      "isbn": "2263034757",
+      "title": "L’Univers du Champagne",
+      "author_details": "Crestin-Billet, Frederique",
+      "year": 1999,
+      "source": "https://openlibrary.org/books/OL32771133M"
+    },
+    "2099": {
+      "_id": "2099",
+      "isbn": "9782090355697",
+      "title": "Odyssée - niveau A1 - Élève + DVD-ROM",
+      "author_details": "Abi Mansour, Dolly|Anthony, Stéphanie|Fenoglio, P.|Papin, K.|Soucé, A.|Vergues, M.",
+      "year": 2021,
+      "source": "https://openlibrary.org/books/OL47379564M"
+    },
+    "2100": {
+      "_id": "2100",
+      "isbn": "9782253063568",
+      "title": "Histoire de la civilisation française",
+      "author_details": "Duby, Georges|Mandrou, Robert",
+      "year": 1958,
+      "source": "https://openlibrary.org/books/OL6267308M"
+    },
+    "1934": {
+      "_id": "1934",
+      "isbn": "9782246808114",
+      "title": "Monsieur des Lourdines",
+      "author_details": "Châteaubriant, Alphonse de",
+      "year": 1911,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb32948579m"
+    },
+    "1949": {
+      "_id": "1949",
+      "isbn": "2266122355",
+      "title": "Le K",
+      "author_details": "Buzzati, Dino",
+      "year": 1966,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb15105109m"
+    },
+    "1951": {
+      "_id": "1951",
+      "isbn": "9782246803577",
+      "title": "Les mots pour le dire",
+      "author_details": "Cardinal, Marie",
+      "year": 1975,
+      "source": "https://bibliotheque.ensfea.fr/index.php?id=141077&lvl=notice_display"
+    },
+    "1955": {
+      "_id": "1955",
+      "isbn": "9782253000860",
+      "title": "Cri de la chouette",
+      "author_details": "Bazin, Hervé",
+      "year": 1972,
+      "source": "https://www.bnfa.fr/livre?biblionumber=21351"
+    },
+    "1994": {
+      "_id": "1994",
+      "isbn": "9782800651835",
+      "title": "Moby Dick",
+      "author_details": "Melville, Herman",
+      "year": 1851,
+      "source": "https://www.loc.gov/exhibits/america-reads/1750-to-1899.html"
+    },
+    "2022": {
+      "_id": "2022",
+      "isbn": "9782742739462",
+      "title": "La Cerisaie",
+      "author_details": "Tchekhov, Anton Pavlovitch",
+      "year": 1904,
+      "source": "https://www.gallimard.fr/catalogue/la-cerisaie/9782072722127"
+    },
+    "2029": {
+      "_id": "2029",
+      "isbn": "9782013949774",
+      "title": "Le médecin malgré lui",
+      "author_details": "Molière,",
+      "year": 1667,
+      "source": "https://utpictura18.univ-amu.fr/en/notice/21485-medecin-malgre-lui-frontispiece-ribou-1667"
+    },
+    "2053": {
+      "_id": "2053",
+      "isbn": "9782738136411",
+      "title": "Dormez tranquilles jusqu’en 2100 – Et autres malentendus sur le climat et l’énergie",
+      "author_details": "Jancovici, Jean-Marc",
+      "year": 2015,
+      "source": "https://www.bm-auxerre.fr/index.php/notices/dormez-tranquilles-jusquen-2100-et-autres-malentendus-sur-le-climat-et-lenergie"
+    },
+    "2229": {
+      "_id": "2229",
+      "isbn": "9782013986007",
+      "title": "Histoire de Babar",
+      "author_details": "Brunhoff, Jean de",
+      "year": 1931,
+      "source": "https://www.themorgan.org/printed-books/65435"
+    },
+    "2231": {
+      "_id": "2231",
+      "isbn": "9782809709919",
+      "title": "Akiko la voyageuse",
+      "author_details": "Guilloppé, Antoine",
+      "year": 2014,
+      "source": "https://www.editions-picquier.com/produit/akiko-la-voyageuse/"
+    },
+    "2240": {
+      "_id": "2240",
+      "isbn": "9782352892762",
+      "title": "Couac",
+      "author_details": "Vast, Emilie",
+      "year": 2015,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb44507943b"
     }
   },
   "covers": {
@@ -15535,6 +15679,32 @@
         "url": "https://www.ledauphine.com/culture-loisirs/2024/07/21/coup-de-coeur-litteraire-de-l-ete-une-annee-a-la-campagne-de-sue-hubbell",
         "kind": "📰 Presse"
       }
+    },
+    {
+      "_id": "2240",
+      "isbn": "9782352892762",
+      "title": "Couac",
+      "author_details": "Vast, Emilie",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Excellent support pour faire découvrir aux petits, et aux plus grands, l'histoire complexe du vilain petit canard. »",
+      "notes": "📰 Coup de cœur · La Revue des livres pour enfants\n« les illustrations pleines de charme et de poésie »",
+      "source": {
+        "site": "Ghislaine Chagrot · La Revue des livres pour enfants / BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb44507943b",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2231",
+      "isbn": "9782809709919",
+      "title": "Akiko la voyageuse",
+      "author_details": "Guilloppé, Antoine",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn joli album que ce lecteur apprécie de lire avec les petits.",
+      "notes": "📰 Critique · Les Notes\n« la randonnée calme et sereine à travers champs et rivière »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/akiko-la-voyageuse/",
+        "kind": "📰 Presse"
+      }
     }
   ],
   "recommendation_updates": [
@@ -16985,6 +17155,18 @@
       "source": {
         "site": "INA Culture · Olivier Barrot",
         "url": "https://www.youtube.com/watch?v=J6_eCsmhYOY",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1994",
+      "isbn": "9782800651835",
+      "title": "Moby Dick",
+      "author_details": "Melville, Herman",
+      "quote": "La P’tite Librairie présente le roman original de Melville et recommande la nouvelle traduction Gallimard (édition différente de notre exemplaire).",
+      "source": {
+        "site": "La P’tite Librairie · France Télévisions",
+        "url": "https://www.youtube.com/watch?v=_WDDKIZFP4k",
         "kind": "Avis vidéo"
       }
     }
