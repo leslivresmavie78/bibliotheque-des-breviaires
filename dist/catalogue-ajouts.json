@@ -14108,6 +14108,42 @@
         "url": "https://www.youtube.com/watch?v=MBckMRsMG3U",
         "kind": "Avis vidéo"
       }
+    },
+    {
+      "_id": "720",
+      "isbn": "9782226442109",
+      "title": "Le Bal des folles",
+      "author_details": "Mas, Victoria",
+      "quote": "Autant le livre que le film, c’est une histoire à découvrir",
+      "source": {
+        "site": "Sarah March",
+        "url": "https://www.instagram.com/reel/Dgskk9ABC-R/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "1104",
+      "isbn": "9782714443274",
+      "title": "Mille Soleils splendides",
+      "author_details": "Hosseini, Khaled",
+      "quote": "Une histoire aussi bouleversante qu’instructive, terriblement bien écrite 💛",
+      "source": {
+        "site": "Cha · @read.with.cha (possibles spoilers)",
+        "url": "https://www.instagram.com/reel/De9qzuSi5th/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "1729",
+      "isbn": "9782490155255",
+      "title": "Les impatientes",
+      "author_details": "Amadou Amal, Djaïli",
+      "quote": "Un récit poignant et indispensable qui doit être lu par tous.",
+      "source": {
+        "site": "Math Book",
+        "url": "https://www.youtube.com/watch?v=FRaVrq8zLU0",
+        "kind": "Avis vidéo"
+      }
     }
   ],
   "review_cards": [
