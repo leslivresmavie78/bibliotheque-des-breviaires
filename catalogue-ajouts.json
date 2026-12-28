@@ -14084,6 +14084,30 @@
         "url": "https://www.instagram.com/reel/DfuqJQPMBsu/",
         "kind": "Conseil Instagram"
       }
+    },
+    {
+      "_id": "3154",
+      "isbn": "9782253100478",
+      "title": "Né sous une bonne étoile",
+      "author_details": "Valognes, Aurélie",
+      "quote": "Une lecture qui fait réfléchir à la place qu’on laisse à chacun pour trouver son chemin.",
+      "source": {
+        "site": "Alisson · @alisson.s.auteure",
+        "url": "https://www.instagram.com/reel/DfDL-hnMYzf/",
+        "kind": "Conseil Instagram"
+      }
+    },
+    {
+      "_id": "720",
+      "isbn": "9782226442109",
+      "title": "Le Bal des folles",
+      "author_details": "Mas, Victoria",
+      "quote": "Le coup de cœur littéraire de Mathilde, bibliothécaire à l’Institut français de Stuttgart.",
+      "source": {
+        "site": "Mathilde · Institut français Deutschland",
+        "url": "https://www.youtube.com/watch?v=MBckMRsMG3U",
+        "kind": "Avis vidéo"
+      }
     }
   ],
   "review_cards": [
