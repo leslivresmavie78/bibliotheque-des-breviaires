@@ -9362,6 +9362,430 @@
       "author_details": "Eugenides, Jeffrey",
       "year": 2002,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb388686100"
+    },
+    "2558": {
+      "_id": "2558",
+      "isbn": "9782013219303",
+      "title": "Le chien des Baskerville",
+      "author_details": "Doyle, Arthur Conan",
+      "year": 1902,
+      "source": "https://www.penguin.co.uk/discover/articles/where-to-start-with-sherlock-holmes"
+    },
+    "2335": {
+      "_id": "2335",
+      "isbn": "9782070551613",
+      "title": "Quatre filles et un jean",
+      "author_details": "Brashares, Ann",
+      "year": 2001,
+      "source": "https://iucat.iu.edu/iub/5039065"
+    },
+    "551": {
+      "_id": "551",
+      "isbn": "9782702829998",
+      "title": "Avant de te dire adieu",
+      "author_details": "Clark, Mary Higgins",
+      "year": 2000,
+      "source": "https://www.albin-michel.fr/avant-de-te-dire-adieu-9782226115706"
+    },
+    "2026": {
+      "_id": "2026",
+      "isbn": "9782845262751",
+      "title": "Cyrano de Bergerac",
+      "author_details": "Rostand, Edmond",
+      "year": 1898,
+      "source": "https://edition-originale.com/fr/oeuvres/litterature-1/editions-originales-16/rostand-cyrano-de-bergerac-1898-66774"
+    },
+    "2837": {
+      "_id": "2837",
+      "isbn": "9782070538805",
+      "title": "L’Homme qui plantait des arbres",
+      "author_details": "Giono, Jean",
+      "year": 1954,
+      "source": "https://lesarchivesduspectacle.net/oe/2056-L-Homme-qui-plantait-des-arbres"
+    },
+    "1005": {
+      "_id": "1005",
+      "isbn": "9782868332769",
+      "title": "L’or",
+      "author_details": "Cendrars, Blaise",
+      "year": 1925,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb442195949"
+    },
+    "1006": {
+      "_id": "1006",
+      "isbn": "9782868332776",
+      "title": "L’or",
+      "author_details": "Cendrars, Blaise",
+      "year": 1925,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb442195949"
+    },
+    "212": {
+      "_id": "212",
+      "isbn": "9782258060968",
+      "title": "Les fils du Nil",
+      "author_details": "Smith, Wilbur",
+      "year": 2001,
+      "source": "https://search.worldcat.org/title/1151672841"
+    },
+    "2912": {
+      "_id": "2912",
+      "isbn": "9782070547302",
+      "title": "Lulu bouche-cousue",
+      "author_details": "Wilson, Jacqueline",
+      "year": 2000,
+      "source": "https://obnb.uk/p9424590-lizzie-zipmouth"
+    },
+    "2741": {
+      "_id": "2741",
+      "isbn": "9782013218368",
+      "title": "Parvana",
+      "author_details": "Ellis, Deborah",
+      "year": 2000,
+      "source": "https://deborahellis.com/the-breadwinner-series"
+    },
+    "641": {
+      "_id": "641",
+      "isbn": "9782846080743",
+      "title": "Le Bon Dieu s’en fout",
+      "author_details": "Héléna, André",
+      "year": 1949,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37062749b"
+    },
+    "1042": {
+      "_id": "1042",
+      "isbn": "9782840114505",
+      "title": "La Bourbonnaise",
+      "author_details": "Hermary-Vieille, Catherine",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37651166v"
+    },
+    "1848": {
+      "_id": "1848",
+      "isbn": "9782266114646",
+      "title": "Le roi des Halles",
+      "author_details": "Benzoni, Juliette",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36199133n"
+    },
+    "1888": {
+      "_id": "1888",
+      "isbn": "9782213611990",
+      "title": "L’amour n’a pas de saison",
+      "author_details": "Chapsal, Madeleine",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38809676x"
+    },
+    "2467": {
+      "_id": "2467",
+      "isbn": "9782092022825",
+      "title": "T’choupi veut regarder la télé",
+      "author_details": "Courtin, Thierry",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38904850r"
+    },
+    "2654": {
+      "_id": "2654",
+      "isbn": "9782211067324",
+      "title": "Les tribulations de l’escargot",
+      "author_details": "Vermot, Marie-Sophie",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb388587807"
+    },
+    "2853": {
+      "_id": "2853",
+      "isbn": "9782747006606",
+      "title": "35 kilos d’espoir",
+      "author_details": "Gavalda, Anna",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb38880805f"
+    },
+    "462": {
+      "_id": "462",
+      "isbn": "9782264031761",
+      "title": "L’Homme au ventre de plomb",
+      "author_details": "Parot, Jean-François",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37100004w"
+    },
+    "999": {
+      "_id": "999",
+      "isbn": "9782843791710",
+      "title": "Les feux de la Saint-Jean",
+      "author_details": "Rafesthain, Alain",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37688811t"
+    },
+    "1343": {
+      "_id": "1343",
+      "isbn": "9782709622455",
+      "title": "De la survie en milieu hostile",
+      "author_details": "Derec, Jean-François",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37690873n"
+    },
+    "1354": {
+      "_id": "1354",
+      "isbn": "9782268039992",
+      "title": "Alexandra Feodorovna, la dernière tsarine",
+      "author_details": "Mourousy, Paul",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34968823h"
+    },
+    "1852": {
+      "_id": "1852",
+      "isbn": "9782259195089",
+      "title": "La Perle de l’empereur",
+      "author_details": "Benzoni, Juliette",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37691900z"
+    },
+    "1907": {
+      "_id": "1907",
+      "isbn": "9782213608631",
+      "title": "Deux femmes en vue",
+      "author_details": "Chapsal, Madeleine",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37657820x"
+    },
+    "2682": {
+      "_id": "2682",
+      "isbn": "9782211056595",
+      "title": "Contes d’été",
+      "author_details": "Solotareff, Grégoire",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37680311h"
+    },
+    "309": {
+      "_id": "309",
+      "isbn": "9782253147770",
+      "title": "La Princesse de Thèbes – La Pharaonne",
+      "author_details": "Vanoyeke, Violaine",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb370361042"
+    },
+    "784": {
+      "_id": "784",
+      "isbn": "9782738213617",
+      "title": "Un goût de bonheur et de miel sauvage",
+      "author_details": "Montupet, Janine",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35661784c"
+    },
+    "854": {
+      "_id": "854",
+      "isbn": "9782702840863",
+      "title": "Osmose",
+      "author_details": "Queffélec, Yann",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb371956336"
+    },
+    "1015": {
+      "_id": "1015",
+      "isbn": "9782840113416",
+      "title": "Le Pitaud grand-père",
+      "author_details": "Galoni, Pierre",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37043907s"
+    },
+    "1372": {
+      "_id": "1372",
+      "isbn": "9782262016791",
+      "title": "Nicolas Ier",
+      "author_details": "Troyat, Henri",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb371209294"
+    },
+    "1427": {
+      "_id": "1427",
+      "isbn": "9782845630055",
+      "title": "Mariella",
+      "author_details": "Gallo, Max",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37098852k"
+    },
+    "1478": {
+      "_id": "1478",
+      "isbn": "9782738213006",
+      "title": "La Mouflette",
+      "author_details": "Dorin, Françoise",
+      "year": 1994,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35715178w"
+    },
+    "1625": {
+      "_id": "1625",
+      "isbn": "9782840573081",
+      "title": "Tendre bestiaire",
+      "author_details": "Genevoix, Maurice",
+      "year": 1969,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb33023074g"
+    },
+    "1633": {
+      "_id": "1633",
+      "isbn": "9782234052208",
+      "title": "Le Mirador",
+      "author_details": "Gille, Elisabeth",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35494109z"
+    },
+    "2066": {
+      "_id": "2066",
+      "isbn": "9782845500280",
+      "title": "Cocktails short drinks",
+      "author_details": "Millet, Patrice",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb371124140"
+    },
+    "2190": {
+      "_id": "2190",
+      "isbn": "9782092503126",
+      "title": "D’où ça vient ?",
+      "author_details": "Baumann, Anne-Sophie",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37629354q"
+    },
+    "2769": {
+      "_id": "2769",
+      "isbn": "9782081647879",
+      "title": "Le diable dans l’île",
+      "author_details": "Montella, Christian de",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37191928g"
+    },
+    "2775": {
+      "_id": "2775",
+      "isbn": "9782266086431",
+      "title": "Sans nom ni blason",
+      "author_details": "Mirande, Jacqueline",
+      "year": 1984,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34755395q"
+    },
+    "2913": {
+      "_id": "2913",
+      "isbn": "9782013217750",
+      "title": "Camille la louve",
+      "author_details": "Chabas, Jean-François",
+      "year": 2000,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb434136752"
+    },
+    "3102": {
+      "_id": "3102",
+      "isbn": "9782912249371",
+      "title": "Halloween",
+      "author_details": "Boiscommun, Olivier G.",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb367128814"
+    },
+    "315": {
+      "_id": "315",
+      "isbn": "9782840983675",
+      "title": "Le voyage d’éternité",
+      "author_details": "Vanoyeke, Violaine",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37042256t"
+    },
+    "1044": {
+      "_id": "1044",
+      "isbn": "9782840113232",
+      "title": "Les Géants de pierre",
+      "author_details": "Bruel, Annie",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36973005n"
+    },
+    "1422": {
+      "_id": "1422",
+      "isbn": "9782702832660",
+      "title": "Le jardin des Oliviers",
+      "author_details": "Gallo, Max",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37036794h"
+    },
+    "1883": {
+      "_id": "1883",
+      "isbn": "9782843790959",
+      "title": "Des jours à regarder la mer et les oiseaux",
+      "author_details": "Cézanne, Pierre",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb361762731"
+    },
+    "1902": {
+      "_id": "1902",
+      "isbn": "9782253145639",
+      "title": "Un bouquet de violettes",
+      "author_details": "Chapsal, Madeleine",
+      "year": 1997,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb361706203"
+    },
+    "2081": {
+      "_id": "2081",
+      "isbn": "9782234050648",
+      "title": "En finir avec l’infarctus",
+      "author_details": "Chassignolle, Jean-François|Ducasse, Alain",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37035320m"
+    },
+    "2233": {
+      "_id": "2233",
+      "isbn": "9782012239531",
+      "title": "Tim se marie",
+      "author_details": "Probst, Pierre",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb371778523"
+    },
+    "2464": {
+      "_id": "2464",
+      "isbn": "9782227748064",
+      "title": "Petit Ours Brun joue dans le sable",
+      "author_details": "Bour, Danièle|Failevic, Jeanne",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36976300g"
+    },
+    "2719": {
+      "_id": "2719",
+      "isbn": "9782266097321",
+      "title": "Nina, graine d’étoile",
+      "author_details": "Pol, Anne-Marie",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb370940396"
+    },
+    "3100": {
+      "_id": "3100",
+      "isbn": "9782081635289",
+      "title": "La maison des enfants",
+      "author_details": "Chapouton, Anne-Marie|Bourre, Martine",
+      "year": 1999,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb369794830"
+    },
+    "599": {
+      "_id": "599",
+      "isbn": "9782070406494",
+      "title": "Meurtres pour mémoire",
+      "author_details": "Daeninckx, Didier",
+      "year": 1983,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb347293445"
+    },
+    "995": {
+      "_id": "995",
+      "isbn": "9782265065307",
+      "title": "Du sable dans la vaseline",
+      "author_details": "San-Antonio,",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36976337t"
+    },
+    "1409": {
+      "_id": "1409",
+      "isbn": "9782246571711",
+      "title": "Terribles tsarines",
+      "author_details": "Troyat, Henri",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36995889m"
+    },
+    "1455": {
+      "_id": "1455",
+      "isbn": "9782234050655",
+      "title": "Il a jamais tué personne, mon papa",
+      "author_details": "Fournier, Jean-Louis",
+      "year": 1998,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37006268z"
     }
   },
   "covers": {
@@ -19767,6 +20191,40 @@
             "url": "https://www.fnac.com/a9337344/Aurelie-Valognes-Meme-dans-les-orties"
           },
           "quote": "facile à lire, léger et truculent."
+        }
+      ]
+    },
+    {
+      "_id": "83",
+      "isbn": "9782211344197",
+      "title": "La fille de la bibliothèque",
+      "author_details": "Horvath, Polly|Faure, Antonin",
+      "previous_notes": "Ophelie, libraire Fnac : « drôle et touchant »",
+      "cards": [
+        {
+          "source": {
+            "kind": "📰 Presse",
+            "site": "Raphaële Botte · Télérama",
+            "url": "https://www.telerama.fr/enfants/livre-pour-enfants-la-fille-de-la-bibliotheque-un-recit-palpitant-qui-ose-toutes-les-fantaisies_cri-7043753.php"
+          },
+          "quote": "Un roman plein de vie et empreint d’une jolie folie."
+        }
+      ]
+    },
+    {
+      "_id": "public-9782324038884",
+      "isbn": "9782324038884",
+      "title": "Océanopédia : Une exploration des fonds marins",
+      "author_details": "Scales, Helen|Good Wives and Warriors",
+      "previous_notes": "",
+      "cards": [
+        {
+          "source": {
+            "kind": "💬 Chronique",
+            "site": "Les idées de Ju",
+            "url": "https://lesideesdeju.wordpress.com/2026/09/30/oceanopedia/"
+          },
+          "quote": "Voici un magnifique album que je conseille vivement pour tous les curieux/explorateurs en herbe."
         }
       ]
     }
