@@ -10130,6 +10130,494 @@
       "author_details": "Rochut, Jean-Noël|Lauriot-Prévost, Claude",
       "year": 1993,
       "source": "https://catalogue.bnf.fr/ark:/12148/cb355967036"
+    },
+    "347": {
+      "_id": "347",
+      "isbn": "9782714429599",
+      "title": "Le monde d’hier",
+      "author_details": "Zweig, Stefan",
+      "year": 1942,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb17941606g"
+    },
+    "359": {
+      "_id": "359",
+      "isbn": "9782253060222",
+      "title": "Vingt-quatre heures de la vie d’une femme",
+      "author_details": "Zweig, Stefan",
+      "year": 1927,
+      "source": "https://www.culturetheque.com/en/vingt-quatre-heures-de-la-vie-dune-femme-0"
+    },
+    "2710": {
+      "_id": "2710",
+      "isbn": "9782010201455",
+      "title": "Mon ami Frédéric",
+      "author_details": "Richter, Hans Peter",
+      "year": 1961,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43467812q"
+    },
+    "1766": {
+      "_id": "1766",
+      "isbn": "9782020125093",
+      "title": "Brazzaville Plage",
+      "author_details": "Boyd, William",
+      "year": 1990,
+      "source": "https://williamboyd.co.uk/biography/"
+    },
+    "2640": {
+      "_id": "2640",
+      "isbn": "9782211034364",
+      "title": "Compte les étoiles",
+      "author_details": "Lowry, Lois",
+      "year": 1989,
+      "source": "https://www.penguinrandomhouse.com/books/104085/number-the-stars-by-lois-lowry/"
+    },
+    "2015": {
+      "_id": "2015",
+      "isbn": "9782211073141",
+      "title": "Cyrano de Bergerac",
+      "author_details": "Rostand, Edmond",
+      "year": 1898,
+      "source": "https://www.hachettebnf.fr/livre/cyrano-de-bergerac-comedie-heroique-en-5-actes-en-vers-9782013017077/"
+    },
+    "2526": {
+      "_id": "2526",
+      "isbn": "9782253048763",
+      "title": "Les Derniers Jours de Pompéi",
+      "author_details": "Lytton, Edward Bulwer",
+      "year": 1834,
+      "source": "https://www.lesbelleslettres.com/livre/9782251443225/les-derniers-jours-de-pompei"
+    },
+    "2650": {
+      "_id": "2650",
+      "isbn": "9782010134463",
+      "title": "Histoires comme ça",
+      "author_details": "Kipling, Rudyard",
+      "year": 1902,
+      "source": "https://support.bl.uk/book/detail/906f9e2d-cf84-4e23-a3af-a26c00f84293"
+    },
+    "153": {
+      "_id": "153",
+      "isbn": "9782070378777",
+      "title": "Zuckerman enchaîné",
+      "author_details": "Roth, Philip",
+      "year": 1985,
+      "source": "https://www.loa.org/books/269-zuckerman-bound-a-trilogy-amp-epilogue-1979-1985/"
+    },
+    "1926": {
+      "_id": "1926",
+      "isbn": "9782714419989",
+      "title": "Les dames de Missalonghi",
+      "author_details": "McCullough, Colleen",
+      "year": 1987,
+      "source": "https://www.loc.gov/nls/wp-content/uploads/2016/03/romances.pdf#page=30"
+    },
+    "2497": {
+      "_id": "2497",
+      "isbn": "9782070334346",
+      "title": "Les contes rouges du chat perché",
+      "author_details": "Aymé, Marcel",
+      "year": 1963,
+      "source": "https://data.bnf.fr/ark:/12148/cb180501206"
+    },
+    "1580": {
+      "_id": "1580",
+      "isbn": "9782246245131",
+      "title": "Le Nom de la rose",
+      "author_details": "Eco, Umberto",
+      "year": 1980,
+      "source": "https://www.penguinrandomhouse.com/books/743892/confesiones-de-un-joven-novelista--confessions-of-a-young-novelist-by-umberto-eco/"
+    },
+    "2633": {
+      "_id": "2633",
+      "isbn": "9782010194191",
+      "title": "Thibault et Nicolette ou La première commune",
+      "author_details": "Soyez, Jean-Marc",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355741625"
+    },
+    "2675": {
+      "_id": "2675",
+      "isbn": "9782700200393",
+      "title": "Le bal des sorcières et autres contes de sorcières",
+      "author_details": "Surget, Alain",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35596517b"
+    },
+    "2737": {
+      "_id": "2737",
+      "isbn": "9782070582365",
+      "title": "Leçons de géoravie",
+      "author_details": "Pef,",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35597791j"
+    },
+    "2804": {
+      "_id": "2804",
+      "isbn": "9782070582655",
+      "title": "Rue de Paris",
+      "author_details": "Gutman, Claude",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35626906h"
+    },
+    "2838": {
+      "_id": "2838",
+      "isbn": "9782010190674",
+      "title": "Martin Luther King",
+      "author_details": "Féron Romano, José",
+      "year": 1993,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355728095"
+    },
+    "489": {
+      "_id": "489",
+      "isbn": "9782268013862",
+      "title": "L’horloger de Buckingham",
+      "author_details": "Livingstone, J. B.",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb355780845"
+    },
+    "1052": {
+      "_id": "1052",
+      "isbn": "9782724267525",
+      "title": "Le royaume du fleuve",
+      "author_details": "Signol, Christian",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35467641x"
+    },
+    "1861": {
+      "_id": "1861",
+      "isbn": "9782070385003",
+      "title": "Antonin",
+      "author_details": "Bosco, Henri",
+      "year": 1952,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41626977k"
+    },
+    "2185": {
+      "_id": "2185",
+      "isbn": "9782070566990",
+      "title": "La ferme",
+      "author_details": "Peyrols, Sylvaine",
+      "year": 1992,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35500320c"
+    },
+    "2903": {
+      "_id": "2903",
+      "isbn": "9782010196706",
+      "title": "Le Chevalier au bouclier vert",
+      "author_details": "Weulersse, Odile",
+      "year": 1990,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35106243h"
+    },
+    "1415": {
+      "_id": "1415",
+      "isbn": "9782876451124",
+      "title": "Mon corps en désaccord",
+      "author_details": "Zamberlan, Anne|Degaudenzi, Jean-Louis",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb354909243"
+    },
+    "1618": {
+      "_id": "1618",
+      "isbn": "9782738203731",
+      "title": "Secret de famille",
+      "author_details": "Frain, Irène",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35023455k"
+    },
+    "1904": {
+      "_id": "1904",
+      "isbn": "9782213026930",
+      "title": "On attend les enfants",
+      "author_details": "Chapsal, Madeleine",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35414159v"
+    },
+    "1939": {
+      "_id": "1939",
+      "isbn": "9782253055594",
+      "title": "Les Sabots de la liberté",
+      "author_details": "Clément-Mainard, Michelle",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35009629m"
+    },
+    "2037": {
+      "_id": "2037",
+      "isbn": "9782010167003",
+      "title": "Les difficultés scolaires",
+      "author_details": "Dumont, Virginie",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35413144k"
+    },
+    "2038": {
+      "_id": "2038",
+      "isbn": "9782708910805",
+      "title": "Communiquer avec l’enfant",
+      "author_details": "Rota, Michel",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb36654379b"
+    },
+    "2127": {
+      "_id": "2127",
+      "isbn": "9782010178528",
+      "title": "La vie quotidienne des paysans français au XVIIe siècle",
+      "author_details": "Goubert, Pierre",
+      "year": 1982,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34686506h"
+    },
+    "2504": {
+      "_id": "2504",
+      "isbn": "9782081621565",
+      "title": "Une grand-mère d’occasion",
+      "author_details": "Arbogast, Christine",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb354103719"
+    },
+    "2563": {
+      "_id": "2563",
+      "isbn": "9782700211184",
+      "title": "L’été Jonathan",
+      "author_details": "Dufeutrel, Marie",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb354184438"
+    },
+    "2568": {
+      "_id": "2568",
+      "isbn": "9782010168789",
+      "title": "Le bois enchanté et autres contes",
+      "author_details": "Dhôtel, André",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb353896095"
+    },
+    "2699": {
+      "_id": "2699",
+      "isbn": "9782010182907",
+      "title": "François le Bossu",
+      "author_details": "Ségur, Sophie de",
+      "year": 1864,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb31347293x"
+    },
+    "2771": {
+      "_id": "2771",
+      "isbn": "9782203175013",
+      "title": "La machin chose",
+      "author_details": "Montiel, Claire-Adélaïde|De Boeck, Francine",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35415955x"
+    },
+    "2807": {
+      "_id": "2807",
+      "isbn": "9782070565894",
+      "title": "L’hôtel du retour",
+      "author_details": "Gutman, Claude",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35470040f"
+    },
+    "2847": {
+      "_id": "2847",
+      "isbn": "9782010168796",
+      "title": "Mozart",
+      "author_details": "Féron Romano, José",
+      "year": 1983,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34728076q"
+    },
+    "2849": {
+      "_id": "2849",
+      "isbn": "9782867385896",
+      "title": "Agence torgnole, frappez fort",
+      "author_details": "Gudule,",
+      "year": 1991,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35462120c"
+    },
+    "425": {
+      "_id": "425",
+      "isbn": "9782226039927",
+      "title": "Quand les sirènes se taisent",
+      "author_details": "Van der Meersch, Maxence",
+      "year": 1933,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb31532779p"
+    },
+    "2200": {
+      "_id": "2200",
+      "isbn": "9782070357208",
+      "title": "L’Oiseau",
+      "author_details": "Mettler, René|Delafosse, Claude",
+      "year": 1990,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35361697x"
+    },
+    "2575": {
+      "_id": "2575",
+      "isbn": "9782211040464",
+      "title": "CM2",
+      "author_details": "Devarrieux, Claire",
+      "year": 1990,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35079817m"
+    },
+    "2839": {
+      "_id": "2839",
+      "isbn": "9782070312290",
+      "title": "Mina, mine de rien",
+      "author_details": "Farré, Marie",
+      "year": 1990,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb352817080"
+    },
+    "2842": {
+      "_id": "2842",
+      "isbn": "9782081621275",
+      "title": "Julie, mon amie gorille",
+      "author_details": "Gillet-Edom, Francine",
+      "year": 1990,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb351014922"
+    },
+    "220": {
+      "_id": "220",
+      "isbn": "9782070381678",
+      "title": "Les Corbeaux d’Alep",
+      "author_details": "Seurat, Marie",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34933261k"
+    },
+    "909": {
+      "_id": "909",
+      "isbn": "9782070381821",
+      "title": "Le Nègre de sables",
+      "author_details": "Paysan, Catherine",
+      "year": 1968,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb33130870z"
+    },
+    "1987": {
+      "_id": "1987",
+      "isbn": "9782092917084",
+      "title": "La Vérité des visages",
+      "author_details": "Fournols, Claudine",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb350090932"
+    },
+    "2060": {
+      "_id": "2060",
+      "isbn": "9782714423108",
+      "title": "Recettes minceur d’un grand chef",
+      "author_details": "Jacquot, Yan",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35024843x"
+    },
+    "2126": {
+      "_id": "2126",
+      "isbn": "9782865530762",
+      "title": "La Boîte à lumière",
+      "author_details": "Boutet, Gérard",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35018136g"
+    },
+    "2592": {
+      "_id": "2592",
+      "isbn": "9782867383601",
+      "title": "Embrouille à minuit",
+      "author_details": "Ferdjoukh, Malika",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35344972q"
+    },
+    "2806": {
+      "_id": "2806",
+      "isbn": "9782070564453",
+      "title": "La maison vide",
+      "author_details": "Gutman, Claude",
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35000011q"
+    },
+    "221": {
+      "_id": "221",
+      "isbn": "9782869590410",
+      "title": "Les corsaires du roi",
+      "author_details": "T'Serstevens, Albert",
+      "year": 1930,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb31503084z"
+    },
+    "751": {
+      "_id": "751",
+      "isbn": "9782738201157",
+      "title": "Les palombes ne passeront plus",
+      "author_details": "Michelet, Claude",
+      "year": 1980,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34639181v"
+    },
+    "1900": {
+      "_id": "1900",
+      "isbn": "9782246415411",
+      "title": "Douleur d’août",
+      "author_details": "Chapsal, Madeleine",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34991754f"
+    },
+    "2519": {
+      "_id": "2519",
+      "isbn": "9782070334766",
+      "title": "Sans Atout et le cheval fantôme",
+      "author_details": "Boileau, Pierre|Narcejac, Thomas",
+      "year": 1971,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35143688p"
+    },
+    "2586": {
+      "_id": "2586",
+      "isbn": "9782010144288",
+      "title": "Les contes de la Saint-Glinglin",
+      "author_details": "Escarpit, Robert",
+      "year": 1973,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb351420623"
+    },
+    "2630": {
+      "_id": "2630",
+      "isbn": "9782867382376",
+      "title": "Un Pacte avec le diable",
+      "author_details": "Lenain, Thierry",
+      "year": 1988,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb349342269"
+    },
+    "2709": {
+      "_id": "2709",
+      "isbn": "9782211047098",
+      "title": "Saperlipopette !",
+      "author_details": "Rivais, Yak",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb349085881"
+    },
+    "429": {
+      "_id": "429",
+      "isbn": "9782253040613",
+      "title": "Hannah",
+      "author_details": "Sulitzer, Paul-Loup",
+      "year": 1985,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34307019j"
+    },
+    "2511": {
+      "_id": "2511",
+      "isbn": "9782266019224",
+      "title": "Les Sept voyages de Sindbad",
+      "author_details": "Pecan, Jean-Pierre|Cayla, Fabrice",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb349091587"
+    },
+    "2918": {
+      "_id": "2918",
+      "isbn": "9782070334391",
+      "title": "Niourk",
+      "author_details": "Wul, Stefan",
+      "year": 1957,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb41692793r"
+    },
+    "2648": {
+      "_id": "2648",
+      "isbn": "9782253039525",
+      "title": "La nuit des dragons",
+      "author_details": "Kupferman, Fred|Kupferman, Sigrid",
+      "year": 1986,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34875384n"
+    },
+    "2850": {
+      "_id": "2850",
+      "isbn": "9782092831793",
+      "title": "Le 397e éléphant blanc",
+      "author_details": "Guillot, René",
+      "year": 1956,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb32208333q"
     }
   },
   "covers": {
@@ -14142,6 +14630,30 @@
       "source": {
         "site": "Math Book",
         "url": "https://www.youtube.com/watch?v=FRaVrq8zLU0",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2015",
+      "isbn": "9782211073141",
+      "title": "Cyrano de Bergerac",
+      "author_details": "Rostand, Edmond",
+      "quote": "Un chef-d’œuvre à lire et relire",
+      "source": {
+        "site": "La P’tite Librairie · France Télévisions",
+        "url": "https://www.youtube.com/watch?v=ML9ml8zI59Y",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2026",
+      "isbn": "9782845262751",
+      "title": "Cyrano de Bergerac",
+      "author_details": "Rostand, Edmond",
+      "quote": "Un chef-d’œuvre à lire et relire",
+      "source": {
+        "site": "La P’tite Librairie · France Télévisions",
+        "url": "https://www.youtube.com/watch?v=ML9ml8zI59Y",
         "kind": "Avis vidéo"
       }
     }
