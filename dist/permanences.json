@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-29",
   "slots": [
     {
       "date": "2026-12-19",
@@ -26,8 +26,12 @@
     },
     {
       "date": "2027-01-02",
-      "status": "closed",
-      "volunteers": []
+      "status": "open",
+      "start": "10:00",
+      "end": "12:00",
+      "volunteers": [
+        "Muriel"
+      ]
     },
     {
       "date": "2027-01-09",

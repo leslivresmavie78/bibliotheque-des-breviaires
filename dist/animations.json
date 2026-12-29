@@ -18,6 +18,14 @@
     {
       "month": "2027-01",
       "date": "2027-01-23",
+      "title": "Exposition « L’enfance » : inauguration",
+      "start_time": "18:00",
+      "end_time": "21:00",
+      "detail": "À la salle des fêtes des Bréviaires. Entrée libre."
+    },
+    {
+      "month": "2027-01",
+      "date": "2027-01-23",
       "title": "Nuit de la lecture",
       "start_time": "19:00",
       "end_time": "21:00",
@@ -27,6 +35,14 @@
         "Lénia",
         "Laetitia"
       ]
+    },
+    {
+      "month": "2027-01",
+      "date": "2027-01-24",
+      "title": "Exposition « L’enfance »",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "detail": "Peintures, photographies et créations originales, avec la participation de l’école. Salle des fêtes des Bréviaires. Entrée libre."
     },
     {
       "month": "2027-01",
@@ -53,6 +69,16 @@
       "end_time": "17:00"
     },
     {
+      "month": "2027-03",
+      "date": "2027-03-09",
+      "title": "Quart d’heure de lecture national"
+    },
+    {
+      "month": "2027-03",
+      "date": "2027-03-20",
+      "title": "Carnaval"
+    },
+    {
       "month": "2027-04",
       "date": "2027-04-03",
       "title": "Club d’échecs",
@@ -69,12 +95,24 @@
       "end_time": "17:00"
     },
     {
+      "month": "2027-05",
+      "date": "2027-05-28",
+      "end": "2027-05-30",
+      "title": "Salon des arts"
+    },
+    {
       "month": "2027-06",
       "date": "2027-06-05",
       "title": "Club d’échecs",
       "kind": "chess",
       "start_time": "16:00",
       "end_time": "17:00"
+    },
+    {
+      "month": "2027-06",
+      "date": "2027-06-26",
+      "title": "Partir en livre",
+      "detail": "Thème : les émotions. Horaires à confirmer."
     }
   ]
 }
