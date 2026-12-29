@@ -13530,6 +13530,14 @@
       "author_details": "Lindsey, David L.",
       "year": 1999,
       "source": "https://www.kirkusreviews.com/book-reviews/david-lindsey/the-color-of-night/"
+    },
+    "1370": {
+      "_id": "1370",
+      "isbn": "9782856163702",
+      "title": "Les vies secrètes de Marilyn Monroe",
+      "author_details": "Summers, Anthony",
+      "year": 1985,
+      "source": "https://www.vogue.fr/culture/article/marilyn-monroe-mystere-netflix-livres-documentaires-podcast"
     }
   },
   "covers": {
@@ -17259,6 +17267,188 @@
         "site": "Takalirsa",
         "url": "https://www.takalirsa.fr/la-modiste-de-la-reine-de-catherine-guennec/",
         "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "324",
+      "isbn": "9782221088043",
+      "title": "Éminence",
+      "author_details": "West, Morris",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nLe lecteur apprécie des personnages fouillés, mais reste déçu par une histoire qui tourne trop longtemps autour du même événement.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« C’est le cardinal qui tient le récit, personnage passionné, perspicace et volontaire dans cette exploration très temporelle de l’Église contemporaine. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780151004393",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1046",
+      "isbn": "2266094327",
+      "title": "Le grillon vert",
+      "author_details": "Anglade, Jean",
+      "previous_notes": "💬 Avis lecteur Livraddict (synthèse)\nUn lecteur apprécie le style vif, l’humour et les personnages pétillants. Il retient un regard affectueux sur Clermont-Ferrand et l’entre-deux-guerres, sans idéalisation complète.",
+      "notes": "💬 Avis lecteur · Livraddict\n« Il est servi par un style enlevé, plein d'humour et d'allégresse et porté par des personnages pétillants. »",
+      "source": {
+        "site": "Livraddict",
+        "url": "https://www.livraddict.com/biblio/livre/le-grillon-vert.html",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "2316",
+      "isbn": "9782352947479",
+      "title": "Cavalier Vert",
+      "author_details": "Britain, Kristen",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lecture agréable pour ce lecteur, malgré des solutions magiques parfois trop faciles dans les situations difficiles.",
+      "notes": "📚 Chronique littéraire · Climaginaire\n« Karigan est une héroïne attachante, qui sait se montrer tour à tour vulnérable et téméraire selon les occasions. »",
+      "source": {
+        "site": "Climaginaire",
+        "url": "https://www.climaginaire.com/chro/c50/50165.html",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "503",
+      "isbn": "9782268027012",
+      "title": "Veritas",
+      "author_details": "Lashner, William",
+      "previous_notes": "💬 Avis lecteur Polar et Noir (synthèse)\nLe chroniqueur retrouve avec plaisir l’humour caustique de l’auteur et un avocat qu’il juge à la fois sympathique et déroutant, obsédé par l’argent et la réussite.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« Cette visite guidée du monde des riches sans scrupules fourmille de rebondissements ingénieux et de secrets enfouis. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780060391478",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1668",
+      "isbn": "2724295498",
+      "title": "La jurée",
+      "author_details": "Green, George Dawes",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie le suspense, mais reste sur sa faim : elle aurait préféré un roman davantage centré sur le fonctionnement du jury et trouve certains ressorts déjà vus.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« L’intrigue, passant d’un rebondissement brutal et ingénieux à l’autre, tiendra les lecteurs en sueur. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780446518857",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1946",
+      "isbn": "9782266087698",
+      "title": "Médecins du ciel",
+      "author_details": "Bickmore, Barbara",
+      "previous_notes": "",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« Bickmore fait de Cassie un modèle féminin contemporain : une femme qui ne renoncera à rien pour un homme. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780821745175",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1386",
+      "isbn": "9782876780675",
+      "title": "Václav Havel",
+      "author_details": "Kriseová, Eda",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie les éclairages apportés par une biographe proche des événements. Elle trouve la lecture instructive, malgré une rédaction qui aurait, selon elle, gagné à être mieux retravaillée.",
+      "notes": "📰 Presse · The Washington Post (traduit de l’anglais)\n« Eda Kriseova […] dresse un portrait vivant de son ami, poète enfant, dramaturge de l’absurde, prisonnier et conscience nationale. »",
+      "source": {
+        "site": "The Washington Post (traduit de l’anglais)",
+        "url": "https://www.washingtonpost.com/archive/entertainment/books/1993/09/19/playwright-on-the-stage-of-history/5e1a19c0-3c0f-4d70-b89d-da5149431db1/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "337",
+      "isbn": "9782877060233",
+      "title": "Les hommes du tsar",
+      "author_details": "Volkoff, Vladimir",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie les aventures et les relations entre les personnages, avec une préférence pour les monologues d’Ivan le Terrible, dont la logique glisse vers la démence.",
+      "notes": "📚 Chronique littéraire · Argoul\n« C’est agréable et dans l’action comme Alexandre Dumas. »",
+      "source": {
+        "site": "Argoul",
+        "url": "https://argoul.com/2021/12/16/vladimir-volkoff-les-hommes-du-tsar/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "1357",
+      "isbn": "9782080662248",
+      "title": "Monsieur Littré",
+      "author_details": "Hamburger, Jean",
+      "previous_notes": "📰 Presse Le Monde (synthèse)\nLe Monde apprécie le travail d’archives et le recul de cette biographie, qui évite de transformer Littré en héros sans défauts.",
+      "notes": "📰 Presse · Le Monde\n« Le premier mérite de ce Monsieur Littré, au-delà du beau travail d’archive, est d’échapper à l’hagiographie. »",
+      "source": {
+        "site": "Le Monde",
+        "url": "https://www.lemonde.fr/archives/article/1988/10/28/monsieur-littre-de-jean-hamburger-saint-laique_4122592_1819218.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "818",
+      "isbn": "9782258051737",
+      "title": "Le revers de la médaille",
+      "author_details": "O'Brian, Patrick",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur prend toujours autant plaisir à suivre Aubrey et Maturin, malgré le vocabulaire maritime et scientifique parfois dense. Il apprécie la force des personnages et le talent de conteur de l’auteur.",
+      "notes": "📚 Chronique littéraire · Jo Walton · Reactor (traduit de l’anglais)\n« Je pense que c’est l’un des tout meilleurs livres de la série. »",
+      "source": {
+        "site": "Jo Walton · Reactor (traduit de l’anglais)",
+        "url": "https://reactormag.com/rode-his-luck-to-death-patrick-obrians-the-reverse-of-the-medal/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "234",
+      "isbn": "9782226033390",
+      "title": "Palais-Royal",
+      "author_details": "Sennett, Richard",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur apprécie certains éclairages historiques, mais trouve le roman peu accessible et peu captivant.",
+      "notes": "📰 Presse · Los Angeles Times (traduit de l’anglais)\n« Érudit et styliste plein de charme, il est parfaitement à l’aise dans le Paris du XIXe siècle. »",
+      "source": {
+        "site": "Los Angeles Times (traduit de l’anglais)",
+        "url": "https://www.latimes.com/archives/la-xpm-1987-02-08-bk-1132-story.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1370",
+      "isbn": "9782856163702",
+      "title": "Les vies secrètes de Marilyn Monroe",
+      "author_details": "Summers, Anthony",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur préfère nettement le premier tiers de cette biographie, tout en regrettant que l’auteur passe trop rapidement sur l’enfance et l’adolescence de Marilyn.",
+      "notes": "📰 Presse · Vogue France\n« À bien des égards, ce livre est encore plus révélateur que Le Mystère Marilyn Monroe. »",
+      "source": {
+        "site": "Vogue France",
+        "url": "https://www.vogue.fr/culture/article/marilyn-monroe-mystere-netflix-livres-documentaires-podcast",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1936",
+      "isbn": "9782253052302",
+      "title": "La Grande Sultane",
+      "author_details": "Chase-Riboud, Barbara",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice abandonne le roman, lassée par les longues explications et par des personnages qui l’intéressent peu.",
+      "notes": "💬 Avis lecteur · Livraddict\n« J’ai beaucoup appris avec ce roman sur la vie dans un harem. Le destin de cette femme est incroyable et aussi plein de souffrances. »",
+      "source": {
+        "site": "Livraddict",
+        "url": "https://www.livraddict.com/biblio/livre/la-grande-sultane.html",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "220",
+      "isbn": "9782070381678",
+      "title": "Les Corbeaux d’Alep",
+      "author_details": "Seurat, Marie",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn récit jugé poignant par cette lectrice, qui apprécie ce qu’il lui apprend sur la Syrie.",
+      "notes": "📚 Revue spécialisée · Martin Kramer (traduit de l’anglais)\n« Les Corbeaux d’Alep est un récit autobiographique bref mais fascinant. »",
+      "source": {
+        "site": "Martin Kramer (traduit de l’anglais)",
+        "url": "https://martinkramer.org/reader/archives/france-and-middle-eastern-terrorism/",
+        "kind": "📚 Revue spécialisée"
       }
     }
   ],
