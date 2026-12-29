@@ -13436,6 +13436,20 @@
       "author_details": "Holman, Felice",
       "year": 1974,
       "source": "https://www.kirkusreviews.com/book-reviews/a/felice-holman-10/slakes-limbo/"
+    },
+    "303": {
+      "isbn": "9782258022553",
+      "title": "Une femme en enfer",
+      "author_details": "Vallée, Brian",
+      "year": 1986,
+      "source": "https://www.sootoday.com/columns/remember-this/brian-vallee-author-pianist-and-tourtiere-connoisseur-7373809"
+    },
+    "1366": {
+      "isbn": "9782714426024",
+      "title": "Margaret Mitchell",
+      "author_details": "Edwards, Anne",
+      "year": 1983,
+      "source": "https://www.kirkusreviews.com/book-reviews/a/anne-edwards-11/road-to-tara-the-life-of-margaret-mitchell/"
     }
   },
   "covers": {
@@ -15416,6 +15430,36 @@
       "source": "https://www.fnac.com/a9337344/Aurelie-Valognes-Meme-dans-les-orties",
       "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/c4/dc/75/7724228/1540-1/tsp20261103093049/Meme-dans-les-orties.jpg",
       "checked_on": "2026-12-27"
+    },
+    "469": {
+      "_id": "469",
+      "isbn": "9782298051384",
+      "title": "Les cendres froides",
+      "author_details": "Musso, Valentin",
+      "series_details": "",
+      "width": 321,
+      "height": 500,
+      "sha256": "b04a3022a82f55a6ff462d0bb1ed905daca2eba6f76d930d974bfd36eef424ed",
+      "src": "book-covers/b04a3022a82f55a6ff462d0bb1ed905daca2eba6f76d930d974bfd36eef424ed.jpg",
+      "source_type": "institution",
+      "source": "https://openlibrary.org/books/OL60337533M/Les_cendres_froides",
+      "image_source": "https://covers.openlibrary.org/b/id/15595684-L.jpg",
+      "checked_on": "2026-12-29"
+    },
+    "664": {
+      "_id": "664",
+      "isbn": "9782226319272",
+      "title": "Le saut de l’ange",
+      "author_details": "Gardner, Lisa",
+      "series_details": "Tessa Leoni (3)",
+      "width": 344,
+      "height": 500,
+      "sha256": "50de34e7bac82b36c35b72e96a2b5d6911981ec3c4eb8b8b80f7e55c68fc97b0",
+      "src": "book-covers/50de34e7bac82b36c35b72e96a2b5d6911981ec3c4eb8b8b80f7e55c68fc97b0.jpg",
+      "source_type": "institution",
+      "source": "https://mediatheque-saint-jean-de-muzols.fr/index.php/catalogue?adv_Search=1&id=6316&task=hit&view=Book",
+      "image_source": "https://mediatheque-saint-jean-de-muzols.fr/images/covers/LE-SAUT-DE-L-ANGE_GARDNER-LISA-9782226319272.jpg",
+      "checked_on": "2026-12-29"
     }
   },
   "rating_sources": {
@@ -16640,6 +16684,71 @@
         "site": "Gustave Lanson · Histoire de la littérature française",
         "url": "https://fr.wikisource.org/wiki/Histoire_de_la_litt%C3%A9rature_fran%C3%A7aise_(Lanson)/Texte_entier/Partie_6",
         "kind": "📰 Critique littéraire"
+      }
+    },
+    {
+      "_id": "303",
+      "isbn": "9782258022553",
+      "title": "Une femme en enfer",
+      "author_details": "Vallée, Brian",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn témoignage bouleversant pour cette lectrice, choquée par les violences racontées et les réactions de l’entourage. Elle conseille aux personnes sensibles de bien réfléchir avant de le lire.",
+      "notes": "💬 Avis lecteur · True Crime Book Reviews (avis de lecture traduit de l’anglais)\n« Je recommande ce livre, étonnamment facile à lire malgré son sujet. »",
+      "source": {
+        "site": "True Crime Book Reviews (avis de lecture traduit de l’anglais)",
+        "url": "https://truecrimebookreviews.blogspot.com/2009/04/life-with-billy-by-brain-valee.html",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "425",
+      "isbn": "9782226039927",
+      "title": "Quand les sirènes se taisent",
+      "author_details": "Van der Meersch, Maxence",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lecture passionnante et riche en émotions pour ce lecteur, qui y trouve un témoignage historique et social marquant, malgré un style et des stéréotypes très datés.",
+      "notes": "📰 Presse · Dietsche Warande en Belfort (critique traduite du néerlandais)\n« Un tableau si poignant, oppressant mais extrêmement sombre de la situation à Roubaix lors d’une grève ouvrière. »",
+      "source": {
+        "site": "Dietsche Warande en Belfort (critique traduite du néerlandais)",
+        "url": "https://www.dbnl.org/tekst/_die004195101_01/_die004195101_01_0016.php?q=loop",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1005",
+      "isbn": "9782868332769",
+      "title": "L’or",
+      "author_details": "Cendrars, Blaise",
+      "previous_notes": "💬 Avis lecteur Livraddict sur l’œuvre (synthèse)\nUn lecteur a beaucoup aimé ce court roman, rapide à lire, qui retrace l’ascension puis la chute brutale du général Suter.",
+      "notes": "❤️ Avis de lecture · Université de Liège · conseil de lecture\n« un roman incroyablement puissant, avec une écriture simple mais efficace »",
+      "source": {
+        "site": "Université de Liège · conseil de lecture",
+        "url": "https://www.campus.uliege.be/cms/c_18154430/fr/blaise-cendrars-l-or",
+        "kind": "❤️ Avis de lecture"
+      }
+    },
+    {
+      "_id": "1006",
+      "isbn": "9782868332776",
+      "title": "L’or",
+      "author_details": "Cendrars, Blaise",
+      "previous_notes": "💬 Avis lecteur Livraddict sur l’œuvre (synthèse)\nUn lecteur a beaucoup aimé ce court roman, rapide à lire, qui retrace l’ascension puis la chute brutale du général Suter.",
+      "notes": "❤️ Avis de lecture · Université de Liège · conseil de lecture\n« un roman incroyablement puissant, avec une écriture simple mais efficace »",
+      "source": {
+        "site": "Université de Liège · conseil de lecture",
+        "url": "https://www.campus.uliege.be/cms/c_18154430/fr/blaise-cendrars-l-or",
+        "kind": "❤️ Avis de lecture"
+      }
+    },
+    {
+      "_id": "1366",
+      "isbn": "9782714426024",
+      "title": "Margaret Mitchell",
+      "author_details": "Edwards, Anne",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice est fascinée par les contradictions de Margaret Mitchell, entre son besoin de préserver sa vie privée et l’exposition provoquée par le succès de son roman.",
+      "notes": "📰 Presse · The Wall Street Journal (via Simon & Schuster, traduit de l’anglais)\n« Il est difficile d’imaginer une meilleure biographie. Les recherches et la documentation sont complètes. »",
+      "source": {
+        "site": "The Wall Street Journal (via Simon & Schuster, traduit de l’anglais)",
+        "url": "https://www.simonandschuster.com/books/Road-to-Tara/Anne-Edwards/9781589799004",
+        "kind": "📰 Presse"
       }
     }
   ],
@@ -18151,6 +18260,18 @@
       "source": {
         "site": "La P’tite Librairie · François Busnel",
         "url": "https://www.youtube.com/watch?v=__w1gwpPg9A",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "664",
+      "isbn": "9782226319272",
+      "title": "Le saut de l’ange",
+      "author_details": "Gardner, Lisa",
+      "quote": "Margaud Liseuse, libraire, présente ce thriller parmi ses romans favoris (à 16 min 51).",
+      "source": {
+        "site": "Margaud Liseuse",
+        "url": "https://www.youtube.com/watch?v=SbbQZxH5weA&t=1011s",
         "kind": "Avis vidéo"
       }
     }
