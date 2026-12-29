@@ -13401,6 +13401,41 @@
       "author_details": "Shan, Darren",
       "year": 2000,
       "source": "https://obnb.uk/p13264793-cirque-du-freak"
+    },
+    "2597": {
+      "isbn": "9782211060202",
+      "title": "Mauvais rêves",
+      "author_details": "Fine, Anne",
+      "year": 2000,
+      "source": "https://www.kirkusreviews.com/book-reviews/anne-fine/bad-dreams-2/"
+    },
+    "2666": {
+      "isbn": "9782211048880",
+      "title": "Léon",
+      "author_details": "Tillage, Leon Walter",
+      "year": 1997,
+      "source": "https://www.kirkusreviews.com/book-reviews/leon-walter-tillage/leons-story/"
+    },
+    "2702": {
+      "isbn": "9782081643796",
+      "title": "Le Coupeur de mots",
+      "author_details": "Schädlich, Hans Joachim",
+      "year": 1980,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb43461728c"
+    },
+    "2758": {
+      "isbn": "9782211086202",
+      "title": "Nonpareil",
+      "author_details": "Murail, Marie-Aude",
+      "year": 2006,
+      "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/murail_marie-aude.pdf#page=11"
+    },
+    "2808": {
+      "isbn": "9782203004719",
+      "title": "Le Robinson du métro",
+      "author_details": "Holman, Felice",
+      "year": 1974,
+      "source": "https://www.kirkusreviews.com/book-reviews/a/felice-holman-10/slakes-limbo/"
     }
   },
   "covers": {
@@ -16502,6 +16537,110 @@
         "url": "https://www.hachettebookgroup.com/titles/darren-shan/cirque-du-freak-1-a-living-nightmare/9780316605106/",
         "kind": "📰 Presse"
       }
+    },
+    {
+      "_id": "2597",
+      "isbn": "9782211060202",
+      "title": "Mauvais rêves",
+      "author_details": "Fine, Anne",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice reste mal à l’aise avec le personnage principal et regrette d’être plongée dans l’histoire sans explications suffisantes sur la situation de départ.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« Les lecteurs ne lâcheront pas ce livre avant la dernière page. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/anne-fine/bad-dreams-2/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2635",
+      "isbn": "9782013226769",
+      "title": "Les frères Cœur-de-Lion",
+      "author_details": "Lindgren, Astrid",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn souvenir d’enfance relu avec plaisir, apprécié pour le mélange de joie, de tristesse et de profondeur autour de l’amour fraternel.",
+      "notes": "📰 Presse · La Revue des livres pour enfants · BnF\n« une histoire fantastique, passionnante et vertigineuse de beauté. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_7343.pdf#page=4",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2666",
+      "isbn": "9782211048880",
+      "title": "Léon",
+      "author_details": "Tillage, Leon Walter",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur trouve ce témoignage éclairant, instructif et toujours d’actualité.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« Cette douceur ne fait que donner plus de force à son histoire. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/leon-walter-tillage/leons-story/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2692",
+      "isbn": "9782020300438",
+      "title": "Histoire d’une mouette et du chat qui lui apprit à voler",
+      "author_details": "Sepúlveda, Luis",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn parent recommande ce livre, dont son fils a beaucoup aimé l’histoire.",
+      "notes": "❤️ Avis libraire · Aurélie Colomb · libraire Decitre\n« Une histoire à transmettre, à partager entre petits et grands, avec tendresse. »",
+      "source": {
+        "site": "Aurélie Colomb · libraire Decitre",
+        "url": "https://www.decitre.fr/livres/histoire-d-une-mouette-et-du-chat-qui-lui-apprit-a-voler-9782864244905.html",
+        "kind": "❤️ Avis libraire"
+      }
+    },
+    {
+      "_id": "2702",
+      "isbn": "9782081643796",
+      "title": "Le Coupeur de mots",
+      "author_details": "Schädlich, Hans Joachim",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nLe lecteur apprécie l’idée de départ, mais trouve l’écriture moyenne et n’adhère pas au message transmis ni aux rapports entre enfants et adultes.",
+      "notes": "📰 Presse · Viviane Ezratty · La Revue des livres pour enfants\n« Un court roman facile à lire, d’autant que les illustrations, intercalées astucieusement dans le texte, rythment le récit et éclairent le sens. »",
+      "source": {
+        "site": "Viviane Ezratty · La Revue des livres pour enfants",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb43461728c",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2758",
+      "isbn": "9782211086202",
+      "title": "Nonpareil",
+      "author_details": "Murail, Marie-Aude",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLa lectrice apprécie une histoire qui démarre vite et des fées éloignées des images habituelles. Il lui a toutefois fallu du temps pour accepter cette vision moins bienveillante.",
+      "notes": "💬 Avis lecteur · Sous le feuillage · avis de lecture\n« derrière ce conte moderne aux accents traditionnels se cache une profonde réflexion sur la différence et le thème de l’amitié. »",
+      "source": {
+        "site": "Sous le feuillage · avis de lecture",
+        "url": "https://souslefeuillage.blogspot.com/2010/04/nonpareil.html",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "2779",
+      "isbn": "9782010139215",
+      "title": "Les Quatre filles du docteur March",
+      "author_details": "Alcott, Louisa May",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice classe ce roman parmi ses livres préférés de l’enfance et garde aussi un bon souvenir de ses adaptations.",
+      "notes": "💬 Avis lecteur · Nathalie · Délivrer des livres\n« Ce roman a tellement bercé mon enfance que j’ai du mal à croire qu’on puisse ne pas le connaître… »",
+      "source": {
+        "site": "Nathalie · Délivrer des livres",
+        "url": "https://delivrer-des-livres.fr/les-quatre-filles-du-dr-march/",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "2599",
+      "isbn": "9782211028219",
+      "title": "Un cœur simple",
+      "author_details": "Flaubert, Gustave",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres (synthèse)\nL’écriture et les descriptions sont appréciées, mais le récit paraît trop simple et peu porté par l’intrigue.",
+      "notes": "📰 Critique littéraire · Gustave Lanson · Histoire de la littérature française\n« cette histoire d’un cœur simple — il s’agit d’une pauvre servante de province — est d’une sobriété puissante et d’un art raffiné »",
+      "source": {
+        "site": "Gustave Lanson · Histoire de la littérature française",
+        "url": "https://fr.wikisource.org/wiki/Histoire_de_la_litt%C3%A9rature_fran%C3%A7aise_(Lanson)/Texte_entier/Partie_6",
+        "kind": "📰 Critique littéraire"
+      }
     }
   ],
   "recommendation_updates": [
@@ -17988,6 +18127,30 @@
       "source": {
         "site": "INA Culture · Olivier Barrot",
         "url": "https://www.youtube.com/watch?v=p5GweT1Mj6s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2599",
+      "isbn": "9782211028219",
+      "title": "Un cœur simple",
+      "author_details": "Flaubert, Gustave",
+      "quote": "La P’tite Librairie présente la nouvelle de Gustave Flaubert et invite à la découvrir en poche.",
+      "source": {
+        "site": "La P’tite Librairie · France Télévisions",
+        "url": "https://www.youtube.com/watch?v=fgSF3lI8PIM",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "3295",
+      "isbn": "9782253010609",
+      "title": "Les Misérables II",
+      "author_details": "Hugo, Victor",
+      "quote": "François Busnel recommande de savourer le roman de Victor Hugo en deux volumes.",
+      "source": {
+        "site": "La P’tite Librairie · François Busnel",
+        "url": "https://www.youtube.com/watch?v=__w1gwpPg9A",
         "kind": "Avis vidéo"
       }
     }
