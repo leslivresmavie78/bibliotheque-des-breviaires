@@ -13450,6 +13450,22 @@
       "author_details": "Edwards, Anne",
       "year": 1983,
       "source": "https://www.kirkusreviews.com/book-reviews/a/anne-edwards-11/road-to-tara-the-life-of-margaret-mitchell/"
+    },
+    "2364": {
+      "_id": "2364",
+      "isbn": "9780244493653",
+      "title": "Les Grandes Espérances",
+      "author_details": "Dickens, Charles",
+      "year": 1861,
+      "source": "https://www.cambridge.org/core/books/abs/great-expectations/chapter-i/0C7E8311DE54B760FD19B1F379E02831"
+    },
+    "2639": {
+      "_id": "2639",
+      "isbn": "9782070513949",
+      "title": "Celui qui n’avait jamais vu la mer",
+      "author_details": "Le Clézio, J. M. G.",
+      "year": 1978,
+      "source": "https://ci.nii.ac.jp/ncid/BA00382170"
     }
   },
   "covers": {
@@ -15459,6 +15475,96 @@
       "source_type": "institution",
       "source": "https://mediatheque-saint-jean-de-muzols.fr/index.php/catalogue?adv_Search=1&id=6316&task=hit&view=Book",
       "image_source": "https://mediatheque-saint-jean-de-muzols.fr/images/covers/LE-SAUT-DE-L-ANGE_GARDNER-LISA-9782226319272.jpg",
+      "checked_on": "2026-12-29"
+    },
+    "1682": {
+      "_id": "1682",
+      "isbn": "9782226025623",
+      "title": "La Princesse Palatine",
+      "author_details": "Lebigre, Arlette",
+      "series_details": "",
+      "width": 315,
+      "height": 500,
+      "sha256": "afecb18729535ab3eb928aa341d6d17e82620f06cc7e6eba98cc153e220af676",
+      "src": "book-covers/afecb18729535ab3eb928aa341d6d17e82620f06cc7e6eba98cc153e220af676.jpg",
+      "source_type": "institution",
+      "source": "https://openlibrary.org/books/OL2324373M/La_Princesse_palatine",
+      "image_source": "https://covers.openlibrary.org/b/id/8375878-L.jpg",
+      "checked_on": "2026-12-29"
+    },
+    "1707": {
+      "_id": "1707",
+      "isbn": "9782714432056",
+      "title": "Code Cynthia",
+      "author_details": "Aaron, David",
+      "series_details": "",
+      "width": 314,
+      "height": 500,
+      "sha256": "1ba7f7efda35b820054d2da05217190b252f6e66d18fc00ffcfc4f94f86f1a53",
+      "src": "book-covers/1ba7f7efda35b820054d2da05217190b252f6e66d18fc00ffcfc4f94f86f1a53.jpg",
+      "source_type": "institution",
+      "source": "https://openlibrary.org/books/OL63680707M/Code_Cynthia",
+      "image_source": "https://covers.openlibrary.org/b/id/15597017-L.jpg",
+      "checked_on": "2026-12-29"
+    },
+    "1939": {
+      "_id": "1939",
+      "isbn": "9782253055594",
+      "title": "Les Sabots de la liberté",
+      "author_details": "Clément-Mainard, Michelle",
+      "series_details": "",
+      "width": 327,
+      "height": 500,
+      "sha256": "dc241421bdb06fe017ebc35d84939744958d23963ab165ef4431fca564f0071c",
+      "src": "book-covers/dc241421bdb06fe017ebc35d84939744958d23963ab165ef4431fca564f0071c.jpg",
+      "source_type": "institution",
+      "source": "https://openlibrary.org/books/OL16754149M/Les_Sabots_de_la_liberté.",
+      "image_source": "https://covers.openlibrary.org/b/id/11669897-L.jpg",
+      "checked_on": "2026-12-29"
+    },
+    "1945": {
+      "_id": "1945",
+      "isbn": "9782259018814",
+      "title": "Fiora et le Magnifique",
+      "author_details": "Benzoni, Juliette",
+      "series_details": "La Florentine (1)",
+      "width": 295,
+      "height": 475,
+      "sha256": "d552da046b0edc252578856d04e11f9881347343891b9bcce9f7059733ea7061",
+      "src": "book-covers/d552da046b0edc252578856d04e11f9881347343891b9bcce9f7059733ea7061.jpg",
+      "source_type": "institution",
+      "source": "https://openlibrary.org/books/OL1781436M/Fiora_et_le_Magnifique",
+      "image_source": "https://covers.openlibrary.org/b/id/2152498-L.jpg",
+      "checked_on": "2026-12-29"
+    },
+    "1946": {
+      "_id": "1946",
+      "isbn": "9782266087698",
+      "title": "Médecins du ciel",
+      "author_details": "Bickmore, Barbara",
+      "series_details": "",
+      "width": 306,
+      "height": 500,
+      "sha256": "b2a3dcd216ea2b6f60e73eddb58326682cc09c8a4ff18b775acde29d1278ca7c",
+      "src": "book-covers/b2a3dcd216ea2b6f60e73eddb58326682cc09c8a4ff18b775acde29d1278ca7c.jpg",
+      "source_type": "institution",
+      "source": "https://openlibrary.org/books/OL12509698M/Médecin_du_ciel",
+      "image_source": "https://covers.openlibrary.org/b/id/3107220-L.jpg",
+      "checked_on": "2026-12-29"
+    },
+    "2530": {
+      "_id": "2530",
+      "isbn": "9782700222548",
+      "title": "Loulou la menace",
+      "author_details": "Cahour, Chantal",
+      "series_details": "",
+      "width": 319,
+      "height": 500,
+      "sha256": "9730f3e39fe6e97036a4b16c4a2b746e7423282ad9a37730cc6c1b4a84f4b155",
+      "src": "book-covers/9730f3e39fe6e97036a4b16c4a2b746e7423282ad9a37730cc6c1b4a84f4b155.jpg",
+      "source_type": "institution",
+      "source": "https://openlibrary.org/books/OL63680190M/Loulou_la_Menace",
+      "image_source": "https://covers.openlibrary.org/b/id/15596496-L.jpg",
       "checked_on": "2026-12-29"
     }
   },
@@ -18272,6 +18378,30 @@
       "source": {
         "site": "Margaud Liseuse",
         "url": "https://www.youtube.com/watch?v=SbbQZxH5weA&t=1011s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "499",
+      "isbn": "9782743614812",
+      "title": "Shutter Island",
+      "author_details": "Lehane, Dennis",
+      "quote": "Margaud Liseuse, libraire, présente ce thriller parmi ses romans favoris (à 2 min 22).",
+      "source": {
+        "site": "Margaud Liseuse",
+        "url": "https://www.youtube.com/watch?v=SbbQZxH5weA&t=142s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "493",
+      "isbn": "9782226218773",
+      "title": "Alex",
+      "author_details": "Lemaitre, Pierre",
+      "quote": "Margaud Liseuse, libraire, présente ce thriller parmi ses romans favoris (à 7 min 10).",
+      "source": {
+        "site": "Margaud Liseuse",
+        "url": "https://www.youtube.com/watch?v=SbbQZxH5weA&t=430s",
         "kind": "Avis vidéo"
       }
     }
@@ -32777,6 +32907,30 @@
         "site": "Centre international Jules Verne",
         "url": "https://jules-verne.net/l-oeuvre/les-voyages-extraordinaires/1874-1875-1-l-ile-mysterieuse/"
       }
+    },
+    {
+      "_id": "2364",
+      "isbn": "9780244493653",
+      "title": "Les Grandes Espérances",
+      "author_details": "Dickens, Charles",
+      "previous_description": "Le matin, après avoir bien considéré la chose, tout en m'habillant au Cochon Bleu, je résolus de dire à mon tuteur que je ne savais pas trop si ORLICK était bien le genre d'homme qui convenait pour remplir un poste de confiance chez miss HAVISHAM. \"Sans doute, il n'est pas tout à fait le genre d'homme qu'il faut, PIP, dit mon tuteur, sachant d'avance à quoi s'en tenir sur son compte; parce que l'homme qui remplit un poste de confiance n'est jamais le genre d'homme qu'il faut.\" Et il sembla ravi de trouver que ce poste en particulier n'était pas tenu....",
+      "description": "Pip, jeune orphelin devenu l’héritier d’une mystérieuse fortune, poursuit son apprentissage de la vie à Londres. L’origine de cette richesse et son amour pour Estella, la protégée de Miss Havisham, mettent à l’épreuve ses ambitions et ses certitudes. Deuxième partie du roman de Charles Dickens, publié en volume en 1861.",
+      "source": {
+        "site": "Université de Londres · Senate House Library",
+        "url": "https://www.london.ac.uk/sites/default/files/shl/Dickens_Exhibition_Guide_v002%20%281%29.pdf"
+      }
+    },
+    {
+      "_id": "2639",
+      "isbn": "9782070513949",
+      "title": "Celui qui n’avait jamais vu la mer",
+      "author_details": "Le Clézio, J. M. G.",
+      "previous_description": "Daniel ne parle presque pas et n'a pas d'amis. On dirait qu'il dort les yeux ouverts. Il a l'air de venir d'ailleurs. Il aurait pu s'appeler Sindbad le Marin, dont il a lu les aventures, le seul livre qu'il connaisse par cœur : son regard ne s'anime que lorsqu'on lui parle de mer et de voyages. Mais la mer, il ne l'a jamais vue. Alors, un jour de novembre, sans rien dire à personne, il s'en va pour ne plus jamais revenir...",
+      "description": "Daniel, un adolescent solitaire, quitte son quotidien pour découvrir la mer dont il rêve depuis toujours. Dans la seconde nouvelle, Jon part explorer une montagne mystérieuse. Deux récits de découverte et de liberté, extraits de Mondo et autres histoires (1978).",
+      "source": {
+        "site": "CDI de l’académie de Normandie",
+        "url": "https://applications.ac-normandie.fr/pmb/opac_clgEmileChartierMortagneAuPerche/index.php?id=289&lvl=notice_display"
+      }
     }
   ],
   "display_titles": [
@@ -34642,6 +34796,28 @@
       "source": {
         "site": "Exemplaire France Loisirs photographié et BnF",
         "url": "https://catalogue.bnf.fr/ark:/12148/cb347802699"
+      }
+    },
+    {
+      "_id": "2364",
+      "isbn": "9780244493653",
+      "title": "Les Grandes Espérances",
+      "author_details": "Dickens, Charles",
+      "display_title": "Les Grandes Espérances, tome 2",
+      "source": {
+        "site": "Cufay · édition Lulu",
+        "url": "https://www.cufay.fr/les-grandes-esperances-2-9780244493653.html"
+      }
+    },
+    {
+      "_id": "2639",
+      "isbn": "9782070513949",
+      "title": "Celui qui n’avait jamais vu la mer",
+      "author_details": "Le Clézio, J. M. G.",
+      "display_title": "Celui qui n’avait jamais vu la mer, suivi de La Montagne du dieu vivant",
+      "source": {
+        "site": "Google Books · notice Gallimard ISBN exact",
+        "url": "https://books.google.com/books/about/Celui_qui_n_avait_jamais_vu_la_mer.html?hl=en&id=KplDGwAACAAJ&output=html_text"
       }
     }
   ],
