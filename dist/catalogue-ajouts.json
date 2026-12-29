@@ -13466,6 +13466,38 @@
       "author_details": "Le Clézio, J. M. G.",
       "year": 1978,
       "source": "https://ci.nii.ac.jp/ncid/BA00382170"
+    },
+    "2700": {
+      "_id": "2700",
+      "isbn": "9782211062992",
+      "title": "Le retour du fantôme",
+      "author_details": "Sefton, Catherine",
+      "year": 1988,
+      "source": "https://obnb.uk/a00029745-catherine-sefton"
+    },
+    "2578": {
+      "_id": "2578",
+      "isbn": "9782266086233",
+      "title": "Un amour de crocodile",
+      "author_details": "Dearsley, Linda",
+      "year": 1989,
+      "source": "https://obnb.uk/a00037454-linda-dearsley"
+    },
+    "2547": {
+      "_id": "2547",
+      "isbn": "9782253025597",
+      "title": "Halic le phoque",
+      "author_details": "Clarkson, Ewan",
+      "year": 1970,
+      "source": "https://repository.library.noaa.gov/view/noaa/24987/noaa_24987_DS1.pdf#page=61"
+    },
+    "2615": {
+      "_id": "2615",
+      "isbn": "9782081617599",
+      "title": "Tikta’liktak",
+      "author_details": "Houston, James",
+      "year": 1965,
+      "source": "https://epe.lac-bac.gc.ca/100/200/301/lac-bac.gc.ca/art_of_illustration-ef/www.lac-bac.gc.ca/3/10/t10-704-e.html?nodisclaimer=1"
     }
   },
   "covers": {
@@ -15565,6 +15597,21 @@
       "source_type": "institution",
       "source": "https://openlibrary.org/books/OL63680190M/Loulou_la_Menace",
       "image_source": "https://covers.openlibrary.org/b/id/15596496-L.jpg",
+      "checked_on": "2026-12-29"
+    },
+    "2700": {
+      "_id": "2700",
+      "isbn": "9782211062992",
+      "title": "Le retour du fantôme",
+      "author_details": "Sefton, Catherine",
+      "series_details": "",
+      "width": 299,
+      "height": 500,
+      "sha256": "2e89f55d6c72f99bb72828811c30695fb80a0b49300adf3e3873bd67556ca700",
+      "src": "book-covers/2e89f55d6c72f99bb72828811c30695fb80a0b49300adf3e3873bd67556ca700.jpg",
+      "source_type": "institution",
+      "source": "https://openlibrary.org/books/OL63676084M/Le_Retour_du_Fantome",
+      "image_source": "https://covers.openlibrary.org/b/id/15592553-L.jpg",
       "checked_on": "2026-12-29"
     }
   },
@@ -18402,6 +18449,18 @@
       "source": {
         "site": "Margaud Liseuse",
         "url": "https://www.youtube.com/watch?v=SbbQZxH5weA&t=430s",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2368",
+      "isbn": "9781783442010",
+      "title": "The Absolutely True Diary of a Part-Time Indian",
+      "author_details": "Alexie, Sherman",
+      "quote": "Jenny Sawyer propose une chronique de lecture d’une minute en anglais et souligne l’humour du jeune héros malgré les épreuves.",
+      "source": {
+        "site": "Jenny Sawyer · ThePickoftheWeek",
+        "url": "https://www.youtube.com/watch?v=It-XG0hLvMU",
         "kind": "Avis vidéo"
       }
     }
@@ -35088,6 +35147,174 @@
       "source": {
         "site": "Label Emmaüs",
         "url": "https://www.label-emmaus.co/fr/9782070568321-la-musique-des-instruments/"
+      }
+    },
+    {
+      "_id": "43",
+      "isbn": "9782210754959",
+      "title": "Stupeur et tremblements",
+      "author_details": "Nothomb, Amélie",
+      "previous_genre": "Roman ado autobiographique (édition pédagogique) | Hiérarchie d’entreprise • Humiliation professionnelle • Choc culturel • Japon",
+      "age": "À partir de 14 ans (conseil de lecture)",
+      "source": {
+        "site": "Librest · édition Magnard scolaire, niveau 3e",
+        "url": "https://www.librest.com/livres/stupeur-et-tremblements-amelie-nothomb_0-393946_9782210754959.html"
+      }
+    },
+    {
+      "_id": "2368",
+      "isbn": "9781783442010",
+      "title": "The Absolutely True Diary of a Part-Time Indian",
+      "author_details": "Alexie, Sherman",
+      "previous_genre": "Roman adolescent illustré en anglais | Identité amérindienne • Changement de lycée • Discrimination • Dessin et humour",
+      "age": "À partir de 12 ans",
+      "source": {
+        "site": "Walker Books · catalogue des lectures scolaires",
+        "url": "https://www.walkerbooks.com.au/wp-content/uploads/resource/Best-Books-for-Class-Sets.pdf#page=5"
+      }
+    },
+    {
+      "_id": "2545",
+      "isbn": "9782211052023",
+      "title": "Ramona et son père",
+      "author_details": "Cleary, Beverly",
+      "previous_genre": "Roman jeunesse | Relations père-fille • Chômage • Tabagisme • Difficultés familiales",
+      "age": "À partir de 7 ans",
+      "source": {
+        "site": "Ammareal · ISBN exact",
+        "url": "https://www.ammareal.fr/livre/220570-ramona-et-son-pere"
+      }
+    },
+    {
+      "_id": "2547",
+      "isbn": "9782253025597",
+      "title": "Halic le phoque",
+      "author_details": "Clarkson, Ewan",
+      "previous_genre": "Roman jeunesse animalier | Phoques gris • Cycle de vie • Milieu marin • Côtes du pays de Galles",
+      "age": "À partir de 12 ans (conseil de lecture)",
+      "source": {
+        "site": "BnF · Bulletin d’analyses de livres pour enfants, 1973",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2297.pdf#page=3"
+      }
+    },
+    {
+      "_id": "2562",
+      "isbn": "9782203162037",
+      "title": "Le message",
+      "author_details": "Drozd, Irina",
+      "previous_genre": "Roman jeunesse d’espionnage | Espionnage scientifique • Message mystérieux • Vacances bouleversées",
+      "age": "À partir de 8 ans",
+      "source": {
+        "site": "Ammareal · collection 8–12 ans, ISBN exact",
+        "url": "https://www.ammareal.fr/livre/115704-le-message"
+      }
+    },
+    {
+      "_id": "2578",
+      "isbn": "9782266086233",
+      "title": "Un amour de crocodile",
+      "author_details": "Dearsley, Linda",
+      "previous_genre": "Roman jeunesse humoristique | Crocodile apprivoisé • Solitude • Croissance d’un animal • Cohabitation avec un animal sauvage",
+      "age": "À partir de 6 ans (conseil de lecture)",
+      "source": {
+        "site": "Chasse-aux-livres · collection Kid Pocket, ISBN exact",
+        "url": "https://www.chasse-aux-livres.fr/prix/2266086235/un-amour-de-crocodile-linda-dearsley-9782266086233"
+      }
+    },
+    {
+      "_id": "2602",
+      "isbn": "9782266079945",
+      "title": "Le cri du livre",
+      "author_details": "Martinez, Carole",
+      "previous_genre": "Roman ado policier | Frustration adolescente • Observation au télescope • Témoignage d’un crime • Rencontre",
+      "age": "À partir de 12 ans (conseil de lecture)",
+      "source": {
+        "site": "Bibliothèque de L’Étang-Salé",
+        "url": "https://bibliotheque.letangsale.fr/Default/doc/SYRACUSE/52667/le-cri-du-livre-carole-martinez"
+      }
+    },
+    {
+      "_id": "2694",
+      "isbn": "9782266079518",
+      "title": "Le pays des ténèbres",
+      "author_details": "Pike, Christopher",
+      "previous_genre": "Roman jeunesse fantastique | Passage secret • Ville parallèle • Apparences trompeuses • Cimetière",
+      "age": "À partir de 9 ans",
+      "source": {
+        "site": "E.Leclerc · tranche d’âge 9–13 ans, ISBN exact",
+        "url": "https://www.e.leclerc/fp/spooksville-volume-7-le-pays-des-tenebres-poche-9782266079518"
+      }
+    },
+    {
+      "_id": "2705",
+      "isbn": "9782700223101",
+      "title": "La pêche aux doigts de sorcières",
+      "author_details": "Rouer, Béatrice",
+      "previous_genre": "Roman jeunesse d’aventure | Belle-Île • Recherche d’un pêcheur • Amitié • Vie à la ferme",
+      "age": "À partir de 7 ans (conseil de lecture)",
+      "source": {
+        "site": "Librairie Mollat · premières lectures 6–7 ans, ISBN exact",
+        "url": "https://www.mollat.com/livres/1018732/beatrice-rouer-la-peche-aux-doigts-de-sorcieres"
+      }
+    },
+    {
+      "_id": "2714",
+      "isbn": "9782010136597",
+      "title": "Sherlock Heml’Os mène l’enquête",
+      "author_details": "Razzi, Jim|Razzi, Mary",
+      "previous_genre": "Livre-jeu jeunesse policier | Animaux détectives • Vols • Énigmes • Déduction",
+      "age": "À partir de 8 ans (conseil de lecture)",
+      "source": {
+        "site": "Éditions Sed · même ouvrage, autre édition",
+        "url": "https://www.editions-sed.fr/wp-content/uploads/2025/01/14107-Extrait-Sherlock-Hemlos-3.pdf#page=1"
+      }
+    },
+    {
+      "_id": "2743",
+      "isbn": "9782010163388",
+      "title": "À deux, on est plus fort",
+      "author_details": "Paton Walsh, Jill",
+      "previous_genre": "Roman ado historique | Bombardements de Londres • Seconde Guerre mondiale • Solidarité • Adolescents livrés à eux-mêmes",
+      "age": "À partir de 12 ans",
+      "source": {
+        "site": "RecycLivre · ISBN exact",
+        "url": "https://www.recyclivre.com/boutique/produit/livre/9782010163388-a-deux-on-est-plus-fort/65842014-8864-4b75-8902-be2cf1cc57fc"
+      }
+    },
+    {
+      "_id": "2807",
+      "isbn": "9782070565894",
+      "title": "L’hôtel du retour",
+      "author_details": "Gutman, Claude",
+      "previous_genre": "Roman ado historique | Fausse identité • Rafle • Espoir du retour des parents • Libération • Errance",
+      "age": "À partir de 11 ans (conseil de lecture)",
+      "source": {
+        "site": "Natalie Beunat, éditrice de polars jeunesse, L’Éclaireur Fnac",
+        "url": "https://leclaireur.fnac.com/article/cp39669-le-regard-de-lediteur-natalie-beunat-editrice-de-polars-jeunesse-chez-syros/"
+      }
+    },
+    {
+      "_id": "2670",
+      "isbn": "9782081646254",
+      "title": "On l’appelait Tempête",
+      "author_details": "Thiele, Colin",
+      "previous_genre": "Roman jeunesse animalier | Sauvetage de pélicans • Australie • Relations père-fils • Menace des chasseurs",
+      "age": "À partir de 9 ans",
+      "source": {
+        "site": "Label Emmaüs · ISBN exact 9–12 ans et Éole AVH",
+        "url": "https://www.label-emmaus.co/fr/9782081646254-on-lappelait-tempete/"
+      }
+    },
+    {
+      "_id": "2615",
+      "isbn": "9782081617599",
+      "title": "Tikta’liktak",
+      "author_details": "Houston, James",
+      "previous_genre": "Roman jeunesse d’aventure | Chasse inuit • Dérive sur une banquise • Survie • Éloignement de la famille",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Fnac · Castor Poche, même œuvre, autre édition",
+        "url": "https://www.fnac.com/a1219462/James-Houston-Tikta-liktak"
       }
     }
   ]
