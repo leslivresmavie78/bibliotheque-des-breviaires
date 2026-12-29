@@ -13538,6 +13538,62 @@
       "author_details": "Summers, Anthony",
       "year": 1985,
       "source": "https://www.vogue.fr/culture/article/marilyn-monroe-mystere-netflix-livres-documentaires-podcast"
+    },
+    "1321": {
+      "_id": "1321",
+      "isbn": "0864924054",
+      "title": "Pélagie",
+      "author_details": "Maillet, Antonine",
+      "year": 1979,
+      "source": "https://www.grasset.fr/livre/pelagie-la-charrette-9782246008200/"
+    },
+    "433": {
+      "_id": "433",
+      "isbn": "2020059568",
+      "title": "Un amour infini",
+      "author_details": "Spencer, Scott",
+      "year": 1979,
+      "source": "https://catalog.library.tamu.edu/Record/in00000049984/Details"
+    },
+    "331": {
+      "_id": "331",
+      "isbn": "9782762125085",
+      "title": "Simone Weil",
+      "author_details": "Du Plessix Gray, Francine",
+      "year": 2001,
+      "source": "https://www.kirkusreviews.com/book-reviews/francine-du-plessix-gray/simone-weil/"
+    },
+    "1263": {
+      "_id": "1263",
+      "isbn": "9782259197595",
+      "title": "La rivière des Indiens",
+      "author_details": "Lent, Jeffrey",
+      "year": 2002,
+      "source": "https://search.worldcat.org/title/1020466292"
+    },
+    "1919": {
+      "_id": "1919",
+      "isbn": "9782258062603",
+      "title": "L’archer du Roi : roman",
+      "author_details": "Cornwell, Bernard",
+      "year": 2002,
+      "source": "https://catalog.freelibrary.org/Record/2635177/Description"
+    },
+    "1925": {
+      "_id": "1925",
+      "isbn": "9782070177615",
+      "title": "La passagère du vent",
+      "author_details": "Cueto, Alonso",
+      "year": 2016,
+      "source": "https://isbn.bnp.gob.pe/catalogo.php/ajax/ajax/catalogo.php?mode=detalle&nt=80609"
+    },
+    "1905": {
+      "_id": "1905",
+      "isbn": "9782080684882",
+      "title": "Violette Nozières",
+      "author_details": "Chalmet, Véronique",
+      "year": 2004,
+      "source": "https://criminocorpus.org/en/bibliographie/ouvrages/116962/"
     }
   },
   "covers": {
@@ -17450,6 +17506,162 @@
         "url": "https://martinkramer.org/reader/archives/france-and-middle-eastern-terrorism/",
         "kind": "📚 Revue spécialisée"
       }
+    },
+    {
+      "_id": "1174",
+      "isbn": "",
+      "title": "L’herbe d’or",
+      "author_details": "Hélias, Pierre Jakez",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLe lecteur trouve le début trop descriptif et difficile à aborder, puis se laisse prendre par les personnages et la tension finale. Une lecture appréciée, sans être son Hélias préféré.",
+      "notes": "📚 Revue spécialisée · Yvette A. Young · Chimères\n« Son aventure s’inscrit dans la tradition de l’odyssée d’Ulysse, la navigatio de Saint Brendan, l’aventure d’Orphée et la quête du rameau d’or d’Énée. »",
+      "source": {
+        "site": "Yvette A. Young · Chimères",
+        "url": "https://journals.ku.edu/chimeres/article/download/6212/5629/11678#page=1",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2291",
+      "isbn": "9782010066412",
+      "title": "Ivanhoé",
+      "author_details": "Scott, Walter",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nUn roman que ce lecteur relit régulièrement avec plaisir, pour son ambiance, ses descriptions et son évocation romancée de l’histoire.",
+      "notes": "📰 Presse · Histoire Magazine\n« Tous les lieux du roman médiéval sont présents : le château assiégé, les ténébreux cachots, la salle du jugement d’une sorcière, les banquets nocturnes […] »",
+      "source": {
+        "site": "Histoire Magazine",
+        "url": "https://histoiremagazine.fr/ivanhoe-de-walter-scott/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "331",
+      "isbn": "9782762125085",
+      "title": "Simone Weil",
+      "author_details": "Du Plessix Gray, Francine",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur apprécie cette courte biographie consacrée à une vie qu’il trouve fascinante, notamment pour l’engagement de Simone Weil.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« Gray […] était le choix idéal pour écrire un volume sur Simone Weil. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www2.publishersweekly.com/978-0-670-89998-2",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "392",
+      "isbn": "9782360984046",
+      "title": "Pistes – Pour découvrir la nature avec les enfants",
+      "author_details": "Espinassous, Louis",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur trouve dans ce guide de nombreuses idées d’activités à essayer dans la nature, aussi bien avec des enfants qu’avec des adultes.",
+      "notes": "📚 Revue spécialisée · Yakamedia · CEMÉA\n« Écrites il y a trente ans, les propositions et les démarches conservent toutes leur pertinence […] »",
+      "source": {
+        "site": "Yakamedia · CEMÉA",
+        "url": "https://yakamedia.cemea.asso.fr/univers/comprendre/environnement-et-transition-ecologique/pistes-pour-decouvrir-la-nature-avec-les-enfants",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "466",
+      "isbn": "9782280833837",
+      "title": "L’étrangleur de Sandpoint",
+      "author_details": "Novak, Brenda",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lecture appréciée malgré une réserve : la romance entre les personnages prend davantage de place que l’enquête, au regret de cette lectrice.",
+      "notes": "📚 Chronique littéraire · Callixta · Onirik\n« […] le talent et l’originalité de la vision de Brenda Novak se reconnaissent tout de suite. »",
+      "source": {
+        "site": "Callixta · Onirik",
+        "url": "https://www.onirik.net/2008/08/25/l-etrangleur-de-sandpoint-avis/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "1480",
+      "isbn": "9782260021230",
+      "title": "Un week-end sur deux et la moitié des vacances scolaires",
+      "author_details": "Doux, Samuel",
+      "previous_notes": "💬 Avis lecteur Blog de lecture (synthèse)\nUne lectrice apprécie la richesse des thèmes et les citations bien choisies, sans impression de surcharge. Elle a pris plaisir à lire le roman, malgré des désaccords personnels sur sa vision du divorce.",
+      "notes": "📰 Presse · La Liberté\n« […] raconte l’itinéraire d’un enfant du divorce sur un ton sensible et drôle à la fois. »",
+      "source": {
+        "site": "La Liberté",
+        "url": "https://www.unifr.ch/llf/fr/assets/public/articles_liberte/Follin_Doux.pdf#page=1",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1905",
+      "isbn": "9782080684882",
+      "title": "Violette Nozières",
+      "author_details": "Chalmet, Véronique",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn ouvrage jugé passionnant et bien écrit, qui replace l’affaire dans son époque et aide à en comprendre les mentalités.",
+      "notes": "📚 Revue spécialisée · Histoires littéraires\n« Ce récit bien documenté, à peine romancé, d’une histoire aussi sordide que tragique est fort bien mené […] »",
+      "source": {
+        "site": "Histoires littéraires",
+        "url": "https://histoires-litteraires.fr/comptes-rendus/n22/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1925",
+      "isbn": "9782070177615",
+      "title": "La passagère du vent",
+      "author_details": "Cueto, Alonso",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre jugé facile à lire et recommandé par ce lecteur.",
+      "notes": "📰 Presse · Livres Hebdo\n« Rien n’est simplement noir ou blanc, dans ce roman d’une grande finesse psychologique. »",
+      "source": {
+        "site": "Livres Hebdo",
+        "url": "https://www.livreshebdo.fr/article/retour-en-enfer-0",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1263",
+      "isbn": "9782259197595",
+      "title": "La rivière des Indiens",
+      "author_details": "Lent, Jeffrey",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur qualifie ce roman de chef-d’œuvre.",
+      "notes": "📚 Revue spécialisée · Historical Novel Society (traduit de l’anglais)\n« Dans son style évocateur et saisissant, Lent fait revivre les épreuves et la rudesse de la vie américaine des débuts. »",
+      "source": {
+        "site": "Historical Novel Society (traduit de l’anglais)",
+        "url": "https://historicalnovelsociety.org/reviews/lost-nation/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2878",
+      "isbn": "2724270568",
+      "title": "Le dernier des Mohicans : histoire de mil sept cent cinquante-sept",
+      "author_details": "Cooper, James Fenimore",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice est touchée par cette aventure, dont elle apprécie l’histoire d’amour, les complots et les rivalités.",
+      "notes": "📚 Chronique littéraire · Caro(z)ine lit\n« […] un palpitant roman d’aventures porté par deux charismatiques Mohicans […] que la mémoire aura bien du mal à oublier. »",
+      "source": {
+        "site": "Caro(z)ine lit",
+        "url": "https://www.carozine.fr/culture-lecture/le-dernier-des-mohicans-roman-james-fenimore-cooper.html",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2364",
+      "isbn": "9780244493653",
+      "title": "Les Grandes Espérances",
+      "author_details": "Dickens, Charles",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nLa première partie séduit par son humour et ses personnages. La suite londonienne plaît un peu moins, mais le lecteur recommande tout de même ce classique.",
+      "notes": "📰 Presse · Télérama\n« […] l’écrivain nous plonge dans une Londres ville-monde, roulée par les éléments et les soubresauts de l’Histoire. »",
+      "source": {
+        "site": "Télérama",
+        "url": "https://www.telerama.fr/livres/de-grandes-esperances-3-16972186.php",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1919",
+      "isbn": "9782258062603",
+      "title": "L’archer du Roi : roman",
+      "author_details": "Cornwell, Bernard",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nUn deuxième tome jugé aussi captivant que le premier, avec du suspense et de nombreux rebondissements.",
+      "notes": "💬 Avis lecteur · Critiques Libres\n« Aussi captivant que le premier tome de la série, suspens et rebondissements garantis pour tenir le lecteur en haleine. »",
+      "source": {
+        "site": "Critiques Libres",
+        "url": "https://www.critiqueslibres.com/livre/26869-la-quete-du-graal-tome-2-l-archer-du-roi-cornwell-bernard",
+        "kind": "💬 Avis lecteur"
+      }
     }
   ],
   "recommendation_updates": [
@@ -19008,6 +19220,18 @@
       "source": {
         "site": "Jenny Sawyer · ThePickoftheWeek",
         "url": "https://www.youtube.com/watch?v=It-XG0hLvMU",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2364",
+      "isbn": "9780244493653",
+      "title": "Les Grandes Espérances",
+      "author_details": "Dickens, Charles",
+      "quote": "La P’tite Librairie recommande ce roman de Charles Dickens, aussi connu sous le titre De grandes espérances.",
+      "source": {
+        "site": "La P’tite Librairie · France Télévisions",
+        "url": "https://www.youtube.com/watch?v=oiFEpwS7qGY",
         "kind": "Avis vidéo"
       }
     }
