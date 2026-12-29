@@ -13594,6 +13594,38 @@
       "author_details": "Chalmet, Véronique",
       "year": 2004,
       "source": "https://criminocorpus.org/en/bibliographie/ouvrages/116962/"
+    },
+    "1954": {
+      "_id": "1954",
+      "isbn": "9782744179464",
+      "title": "La prisonnière de Malte : Les chevaliers de Malte et la dernière bataille des croisades",
+      "author_details": "Ball, David W.",
+      "year": 2004,
+      "source": "https://historicalnovelsociety.org/reviews/ironfire/"
+    },
+    "2338": {
+      "_id": "2338",
+      "isbn": "9782742789337",
+      "title": "Pense à demain",
+      "author_details": "Garat, Anne-Marie",
+      "year": 2010,
+      "source": "https://www.lemonde.fr/livres/article/2010/06/03/pense-a-demain-d-anne-marie-garat_1367020_3260.html"
+    },
+    "2354": {
+      "_id": "2354",
+      "isbn": "9782290302866",
+      "title": "Le trône de fer",
+      "author_details": "Martin, George R. R.",
+      "year": 1996,
+      "source": "https://www.senscritique.com/livre/le_trone_de_fer/460387/details"
+    },
+    "2486": {
+      "_id": "2486",
+      "isbn": "9782330212636",
+      "title": "La Fille dans les griffes du lynx",
+      "author_details": "Smirnoff, Karin",
+      "year": 2024,
+      "source": "https://k-libre.fr/livre/la-fille-dans-les-griffes-du-lynx/"
     }
   },
   "covers": {
@@ -17660,6 +17692,201 @@
       "source": {
         "site": "Critiques Libres",
         "url": "https://www.critiqueslibres.com/livre/26869-la-quete-du-graal-tome-2-l-archer-du-roi-cornwell-bernard",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "1954",
+      "isbn": "9782744179464",
+      "title": "La prisonnière de Malte : Les chevaliers de Malte et la dernière bataille des croisades",
+      "author_details": "Ball, David W.",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice a beaucoup aimé cette fiction historique sur les chevaliers de Malte. Elle souligne une action soutenue et une lecture dont les pages se tournent facilement.",
+      "notes": "📚 Revue spécialisée · Historical Novel Society (traduit de l’anglais)\n« […] je peux assurément recommander vivement cet excellent roman à tous les amateurs d’histoire. »",
+      "source": {
+        "site": "Historical Novel Society (traduit de l’anglais)",
+        "url": "https://historicalnovelsociety.org/reviews/ironfire/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2338",
+      "isbn": "9782742789337",
+      "title": "Pense à demain",
+      "author_details": "Garat, Anne-Marie",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lectrice conquise par la trilogie, mais qui regrette que les listes détaillées des personnages dévoilent à l’avance des événements importants.",
+      "notes": "📰 Presse · Le Monde\n« Redoutable machine romanesque, Pense à demain est aussi et surtout un grand roman sur l’Histoire, la mémoire et la transmission. »",
+      "source": {
+        "site": "Le Monde",
+        "url": "https://www.lemonde.fr/livres/article/2010/07/01/litterature-les-coups-de-coeur-de-nos-collaborateurs_1381595_3260.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2486",
+      "isbn": "9782330212636",
+      "title": "La Fille dans les griffes du lynx",
+      "author_details": "Smirnoff, Karin",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lectrice trouve que la série s’essouffle et peine à s’habituer au style de narration de l’autrice.",
+      "notes": "📰 Presse · Lire Magazine Littéraire (cité par Eurotribune)\n« […] l’écrivaine suédoise perpétue son tour de force : trouver un équilibre entre l’identité originelle de la saga et la singularité de sa propre voix. »",
+      "source": {
+        "site": "Lire Magazine Littéraire (cité par Eurotribune)",
+        "url": "https://www.eurotribune.fr/articles/54346/litteraires-millenium-la-fille-dans-les-griffes-du-lynx-de-karin-smirnoff",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "public-9782203300347",
+      "isbn": "9782203300347",
+      "title": "Craftquest, tome 2 : Alliés ou ennemis",
+      "author_details": "Kosmala, Lucie",
+      "previous_notes": "",
+      "notes": "📚 Chronique littéraire · Lisly’s World (service de presse déclaré)\n« Aussitôt reçu aussitôt dévoré, et c’est sans surprise aussi excellent que le premier ! »",
+      "source": {
+        "site": "Lisly’s World (service de presse déclaré)",
+        "url": "https://lislysworld.fr/craftquest-tome-2-allies-ou-ennemis/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "public-9782203300354",
+      "isbn": "9782203300354",
+      "title": "Craftquest, tome 3 : Du virtuel au réel",
+      "author_details": "Kosmala, Lucie",
+      "previous_notes": "",
+      "notes": "📰 Presse · Le Suricate\n« […] la série Craftquest séduit avant tout par son style accessible (même pour ceux qui ne connaissent pas bien l’univers des jeux vidéo) et son héroïne. »",
+      "source": {
+        "site": "Le Suricate",
+        "url": "https://www.lesuricate.org/craftquest-t3/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "382",
+      "isbn": "9791023508147",
+      "title": "La chauve-souris",
+      "author_details": "Nagata, Tatsu",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nDes informations scientifiques concrètes, accompagnées d’illustrations qui invitent à l’évasion : une formule que ce lecteur trouve simple et efficace.",
+      "notes": "📚 Revue spécialisée · Anne-Marie Mercier · Littérature & Jeunesse\n« […] tout cela est dit très sérieusement avec des illustrations qui le sont moins, toutes superbes et drôles […] »",
+      "source": {
+        "site": "Anne-Marie Mercier · Littérature & Jeunesse",
+        "url": "https://www.lietje.fr/2019/12/23/la-chauve-souris/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "387",
+      "isbn": "9782355045172",
+      "title": "Cherchez la petite bête",
+      "author_details": "Boudet, Alain",
+      "previous_notes": "",
+      "notes": "📰 Presse · Le Café pédagogique\n« Ce très bel ouvrage est proposé à partir de 5 ans par Rue du monde. »",
+      "source": {
+        "site": "Le Café pédagogique",
+        "url": "https://www.cafepedagogique.net/2018/07/24/cherchez-la-petite-bete/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2515",
+      "isbn": "9782226437532",
+      "title": "Mortina",
+      "author_details": "Cantini, Barbara",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne enfant a dévoré ce premier tome, au point de donner à son parent l’envie de lui offrir toute la saga.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« […] l’histoire de cette petite fille qui cherche, malgré sa différence criante, à se faire des amis, ne manque pas d’intérêt. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/mortina-t-1-une-histoire-qui-te-fera-mourir-de-rire",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1541",
+      "isbn": "9781910200803",
+      "title": "Coming Home",
+      "author_details": "Morpurgo, Michael|Hyndman, Kerry",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nLe récit de migration intéresse cette lectrice, mais sa poésie et son entrée abrupte dans l’action la convainquent peu.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« Dans une langue magnifiquement poétique, Morpurgo dépeint l’urgence du désir de l’oiseau de rentrer chez lui. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/michael-morpurgo/coming-home-morpurgo/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2454",
+      "isbn": "9782092590386",
+      "title": "Le ballon de Tibi",
+      "author_details": "Zidrou,",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn enfant qui rencontre des difficultés de lecture a dévoré ce livre sans problème et en redemande, selon son parent.",
+      "notes": "📚 Revue spécialisée · Les Notes\n« Le lecteur se laisse toutefois emporter par cette narration courte et rythmée, dynamisée par des effets visuels dans le texte […]. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/le-ballon-de-tibi/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2539",
+      "isbn": "9782211204279",
+      "title": "Le farfadet",
+      "author_details": "Chabas, Jean-François",
+      "previous_notes": "📚 Avis de lecture Les Notes (synthèse)\nLes Notes apprécie l’humour, les jeux de langage et la finesse de cette fable écologique. Les illustrations prolongent le plaisir de lecture.",
+      "notes": "📚 Revue spécialisée · Les Notes\n« Les monologues du farfadet, mélange de langage raffiné et de jurons pimentés, ne manquent pas de saveur ! »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/le-farfadet/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "389",
+      "isbn": "9782746518247",
+      "title": "Le mille-pattes",
+      "author_details": "Gravel, Elise",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur apprécie le ton et les illustrations humoristiques de ce petit documentaire, qui aide à porter un autre regard sur des petites bêtes souvent mal aimées.",
+      "notes": "📚 Revue spécialisée · Revue Les libraires\n« Ce livre nous apprend en quoi cet animal nous est utile, qu’il ne faut pas lui faire de mal […] »",
+      "source": {
+        "site": "Revue Les libraires",
+        "url": "https://revue.leslibraires.ca/numeros/numero-109/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "public-9782330031701",
+      "isbn": "9782330031701",
+      "title": "Adieu Chaussette",
+      "author_details": "Chaud, Benjamin",
+      "previous_notes": "",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Adieu Chaussette est un coup de cœur décalé, tire-bouchonné comme une chaussette, mais aussi très perspicace. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/index.php/livres/adieu-chaussette",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2495",
+      "isbn": "9782070612659",
+      "title": "Les contes bleus du chat perché",
+      "author_details": "Aymé, Marcel",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nÀ la relecture, cette lectrice reste sensible à l’amitié et à l’entraide, mais elle est surprise par la violence banalisée envers les animaux et les enfants.",
+      "notes": "📚 Revue spécialisée · Bulletin d’analyses de livres pour enfants · BnF\n« Les lecteurs plus âgés apprécient la perfection du récit, les trouvailles constantes dans l’invention des situations ou la description des personnages […] »",
+      "source": {
+        "site": "Bulletin d’analyses de livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2395.pdf#page=2",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2872",
+      "isbn": "9782266164504",
+      "title": "Mystère au Cadre Noir",
+      "author_details": "Féret-Fleury, Christine|Lecourtier, Geneviève",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLe lecteur apprécie particulièrement l’ambiance du Cadre Noir et l’enquête sur les sabotages, dans un tome où la romance laisse la place au mystère.",
+      "notes": "💬 Avis lecteur · Stephanie-61 · Booknode\n« Dernier livre de cette série que j’ai découverte dont je possède 3 tomes, celui-ci sera mon préféré. »",
+      "source": {
+        "site": "Stephanie-61 · Booknode",
+        "url": "https://booknode.com/en_selle_volume_18_mystere_au_cadre_noir_049185/commentaires/25255207",
         "kind": "💬 Avis lecteur"
       }
     }
