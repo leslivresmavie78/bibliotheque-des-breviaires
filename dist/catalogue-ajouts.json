@@ -13198,6 +13198,174 @@
       "author_details": "Weulersse, Odile",
       "year": 1992,
       "source": "https://www.ricochet-jeunes.org/livres/laigle-de-mexico"
+    },
+    "3085": {
+      "_id": "3085",
+      "isbn": "9782012093560",
+      "title": "Treize bustes pour Auguste",
+      "author_details": "Arthur, Robert",
+      "year": 1967,
+      "source": "https://publish.fid-media.de/server/api/core/bitstreams/0f7d8cd9-9fcf-474c-816f-f71f78e19a1a/content"
+    },
+    "3086": {
+      "_id": "3086",
+      "isbn": "9782012092624",
+      "title": "Le spectre des chevaux de bois",
+      "author_details": "Arthur, Robert",
+      "year": 1966,
+      "source": "https://publish.fid-media.de/server/api/core/bitstreams/0f7d8cd9-9fcf-474c-816f-f71f78e19a1a/content"
+    },
+    "3087": {
+      "_id": "3087",
+      "isbn": "9782010193361",
+      "title": "L’aigle qui n’avait plus qu’une tête",
+      "author_details": "Carey, Mary Virginia",
+      "year": 1971,
+      "source": "https://publish.fid-media.de/server/api/core/bitstreams/0f7d8cd9-9fcf-474c-816f-f71f78e19a1a/content"
+    },
+    "3088": {
+      "_id": "3088",
+      "isbn": "9782012093263",
+      "title": "Le Chinois qui verdissait",
+      "author_details": "Arthur, Robert",
+      "year": 1965,
+      "source": "https://publish.fid-media.de/server/api/core/bitstreams/0f7d8cd9-9fcf-474c-816f-f71f78e19a1a/content"
+    },
+    "3089": {
+      "_id": "3089",
+      "isbn": "9782010161766",
+      "title": "Le testament énigmatique",
+      "author_details": "Arden, William",
+      "year": 1974,
+      "source": "https://publish.fid-media.de/server/api/core/bitstreams/0f7d8cd9-9fcf-474c-816f-f71f78e19a1a/content"
+    },
+    "3091": {
+      "_id": "3091",
+      "isbn": "2010017331",
+      "title": "Le dragon qui éternuait",
+      "author_details": "West, Nick",
+      "year": 1970,
+      "source": "https://publish.fid-media.de/server/api/core/bitstreams/0f7d8cd9-9fcf-474c-816f-f71f78e19a1a/content"
+    },
+    "3092": {
+      "_id": "3092",
+      "isbn": "9782010021916",
+      "title": "L’Insaisissable homme des neiges",
+      "author_details": "Carey, Mary Virginia",
+      "year": 1973,
+      "source": "https://publish.fid-media.de/server/api/core/bitstreams/0f7d8cd9-9fcf-474c-816f-f71f78e19a1a/content"
+    },
+    "3093": {
+      "_id": "3093",
+      "isbn": "2010018273",
+      "title": "L’Aigle qui n’avait plus qu’une tête",
+      "author_details": "Carey, Mary Virginia",
+      "year": 1971,
+      "source": "https://publish.fid-media.de/server/api/core/bitstreams/0f7d8cd9-9fcf-474c-816f-f71f78e19a1a/content"
+    },
+    "3197": {
+      "_id": "3197",
+      "isbn": "9782749923864",
+      "title": "La vie est facile, ne t’inquiète pas",
+      "author_details": "Martin-Lugand, Agnès",
+      "year": 2015,
+      "source": "https://agnesmartinlugand.fr/la-vie-est-facile-ne-t-inquiete-pas/"
+    },
+    "3247": {
+      "_id": "3247",
+      "isbn": "9782745932631",
+      "title": "La machine à cochons",
+      "author_details": "Simon, Quitterie",
+      "year": 2008,
+      "source": "https://www.ricochet-jeunes.org/livres/la-machine-cochons"
+    },
+    "3250": {
+      "_id": "3250",
+      "isbn": "9782745929686",
+      "title": "Gare à la maîtresse",
+      "author_details": "Aubin, Blandine",
+      "year": 2007,
+      "source": "https://www.mediatheques.strasbourg.eu/doc/IGUANA_2/518823/gare-a-la-maitresse"
+    },
+    "3251": {
+      "_id": "3251",
+      "isbn": "9782266255714",
+      "title": "La poule au bois dormant - Les p’tites poules",
+      "author_details": "Jolibois, Christian|Heinrich, Christian",
+      "year": 2014,
+      "source": "https://medialudo.blagnac.fr/node/4207620"
+    },
+    "3253": {
+      "_id": "3253",
+      "isbn": "9782070633364",
+      "title": "Il y a un alligator sous mon lit",
+      "author_details": "Mayer, Mercer",
+      "year": 1987,
+      "source": "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/professional-learning/scan/media/documents/archive-pdfs/vol1-10_1982-1991/Scan_1987_6_4_and_1987_Cumulative_Index_red.pdf"
+    },
+    "3257": {
+      "_id": "3257",
+      "isbn": "9782742757015",
+      "title": "Gustave Taloche, roi de la bagarre",
+      "author_details": "Fontanel, Béatrice",
+      "year": 2005,
+      "source": "https://www.bm-auxerre.fr/node/25694823"
+    },
+    "3260": {
+      "_id": "3260",
+      "isbn": "9782747008105",
+      "title": "L’enfant bleu",
+      "author_details": "Ligny, Jean-Marc",
+      "year": 1991,
+      "source": "https://www.ricochet-jeunes.org/livres/lenfant-bleu"
+    },
+    "3261": {
+      "_id": "3261",
+      "isbn": "9782747007412",
+      "title": "L’Indien qui ne savait pas courir",
+      "author_details": "Sauerwein, Leigh",
+      "year": 1992,
+      "source": "https://jeunesse.mabibli.be/node/12435720"
+    },
+    "3274": {
+      "_id": "3274",
+      "isbn": "9782070552955",
+      "title": "La nouvelle maîtresse",
+      "author_details": "Demers, Dominique",
+      "year": 1994,
+      "source": "https://constellations.education.gouv.qc.ca/index.php?lo=49024&p=il"
+    },
+    "3275": {
+      "_id": "3275",
+      "isbn": "9782218987717",
+      "title": "Les champignons de Ratus",
+      "author_details": "Guion, Jeanine|Guion, Jean",
+      "year": 1991,
+      "source": "https://openlibrary.org/books/OL22312927M"
+    },
+    "3276": {
+      "_id": "3276",
+      "isbn": "9782218992407",
+      "title": "Ralette fait du judo",
+      "author_details": "Guion, Jeanine|Guion, Jean",
+      "year": 1996,
+      "source": "https://education.persee.fr/authority/565"
+    },
+    "3279": {
+      "_id": "3279",
+      "isbn": "9782218987731",
+      "title": "Ratus et la télévision",
+      "author_details": "Guion, Jeanine|Guion, Jean",
+      "year": 1991,
+      "source": "https://bcd.ville-issy.fr/index.php?id=5027&lvl=coll_see"
+    },
+    "3308": {
+      "_id": "3308",
+      "isbn": "9782070420070",
+      "title": "Le Vieil Homme et la Mer / The Old Man and the Sea",
+      "author_details": "Hemingway, Ernest",
+      "year": 1952,
+      "source": "https://www.themorgan.org/printed-books/449371"
     }
   },
   "covers": {
@@ -15998,6 +16166,19 @@
       "source": {
         "site": "Centre national de la littérature pour la jeunesse · BnF",
         "url": "https://catalogue.bnf.fr/ark:/12148/cb44497636x",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "3257",
+      "isbn": "9782742757015",
+      "title": "Gustave Taloche, roi de la bagarre",
+      "author_details": "Fontanel, Béatrice",
+      "previous_notes": "📰 Presse Le Suricate (synthèse)\nLe Suricate apprécie un récit drôle et accessible, porté par un regard bienveillant sur l’enfant. La conclusion lui plaît pour sa place donnée à la tendresse et aux émotions.\n\n📚 Avis de lecture CNLJ – BnF\n« Une toute première lecture, pleine de vie, avec des illustrations gaies et colorées. »",
+      "notes": "📰 Centre national de la littérature pour la jeunesse\n« ce qui donne une touche de fraîcheur, d’humour et de légèreté. »",
+      "source": {
+        "site": "Centre national de la littérature pour la jeunesse · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/bibliographies/boutavant_marc.pdf#page=6",
         "kind": "📰 Presse"
       }
     }
