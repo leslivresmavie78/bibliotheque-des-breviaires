@@ -13626,6 +13626,22 @@
       "author_details": "Smirnoff, Karin",
       "year": 2024,
       "source": "https://k-libre.fr/livre/la-fille-dans-les-griffes-du-lynx/"
+    },
+    "2833": {
+      "_id": "2833",
+      "isbn": "9782266130912",
+      "title": "Oma, ma grand-mère à moi",
+      "author_details": "Härtling, Peter",
+      "year": 1975,
+      "source": "https://adk.de/peter-haertling"
+    },
+    "2509": {
+      "_id": "2509",
+      "isbn": "9782012001633",
+      "title": "Fantômette et le château mystérieux",
+      "author_details": "Chaulet, Georges",
+      "year": 1984,
+      "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/DOSSIER_562.pdf#page=12"
     }
   },
   "covers": {
@@ -17888,6 +17904,188 @@
         "site": "Stephanie-61 · Booknode",
         "url": "https://booknode.com/en_selle_volume_18_mystere_au_cadre_noir_049185/commentaires/25255207",
         "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "2500",
+      "isbn": "9782092507858",
+      "title": "La loi du roi Boris",
+      "author_details": "Barraqué, Gilles",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne enfant s’est ennuyée pendant cette lecture imposée au collège, sans parvenir à expliquer précisément ce qui ne lui plaisait pas.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Un petit roman bien ficelé qui devrait plaire au collège. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/la-loi-du-roi-boris",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2460",
+      "isbn": "9782211083331",
+      "title": "Drago",
+      "author_details": "Bravi, Soledad",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur apprécie un livre drôle et attrayant, aux couleurs vives.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« Comme quoi les petits aussi peuvent lire de gros livres si l’auteur sait offrir une lecture dynamique ! »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_7031.pdf#page=4",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2851",
+      "isbn": "9782092512265",
+      "title": "Affreux, sales et gentils",
+      "author_details": "Guéraud, Guillaume",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn roman apprécié pour son humour, son ton décalé et son langage actuel, avec des personnages moins simples qu’ils n’en ont l’air.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Ici l’auteur joue sur les petits détails et les situations inattendues de deux conditions de vie bien différentes, avec un brin d’humour déroutant. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/affreux-sales-et-gentils-1",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2814",
+      "isbn": "9782070536702",
+      "title": "Rocambole et le diable de Montrouge",
+      "author_details": "Honaker, Michel",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn lecteur apprécie un tome réussi qui mêle action, réflexion, suspense et émotion.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Une belle balade dans un Paris disparu, des beaux quartiers aux bouges infâmes, en passant par une visite en banlieue chez Louis-Philippe… »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/index.php/livres/rocambole-et-le-diable-de-montrouge",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2661",
+      "isbn": "9782211077606",
+      "title": "L’histoire impossible à sécher",
+      "author_details": "Ubac, Claire",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lectrice apprécie le style et la magie de ce conte sur la perte d’un être cher. Elle le juge toutefois difficile pour les plus jeunes.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« Tout au long de ce roman attachant et riche se dessine l’art de l’écriture. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_5192.pdf#page=11",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2142",
+      "isbn": "9782211089012",
+      "title": "L’incroyable Zanzibar",
+      "author_details": "Valckx, Catharina",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne belle histoire d’amitié que l’enfant de ce lecteur a lue d’une traite. Une lecture qu’il recommande.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Une petite histoire écrite dans un style alerte qui nous apprend que c’est souvent grâce à des choses toutes simples que les autres nous apprécient. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/index.php/livres/lincroyable-zanzibar",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2654",
+      "isbn": "9782211067324",
+      "title": "Les tribulations de l’escargot",
+      "author_details": "Vermot, Marie-Sophie",
+      "previous_notes": "📚 Avis libraire / bibliothèque Pause bouquins – Bibliothèque d’Uccle-Centre (synthèse)\nLa bibliothèque d’Uccle-Centre souligne l’humour de ce roman sur une installation familiale à la campagne.",
+      "notes": "📚 Bibliothèque · Bibliothèque d’Uccle-Centre\n« C’est Margotte qui raconte l’histoire, avec un humour un peu ironique, tout à fait réjouissant ! »",
+      "source": {
+        "site": "Bibliothèque d’Uccle-Centre",
+        "url": "https://bibucclecentre.blogspot.com/2014/09/nos-lectures-de-lete.html",
+        "kind": "📚 Bibliothèque"
+      }
+    },
+    {
+      "_id": "2613",
+      "isbn": "9782747026888",
+      "title": "L’espionne fonde son club",
+      "author_details": "Murail, Marie-Aude",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lectrice globalement satisfaite, mais qui trouve le livre en dessous de ce qu’annonçaient les commentaires dans les médias.",
+      "notes": "📚 Revue spécialisée · CNLJ · BnF (sur la série)\n« Ce sont de bonnes histoires dynamiques avec une héroïne délurée et sympathique, qui se déroulent dans le quotidien des enfants […] »",
+      "source": {
+        "site": "CNLJ · BnF (sur la série)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/bibliographies/DOSSIER_802.pdf#page=16",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2852",
+      "isbn": "9782246614111",
+      "title": "Notre secret à nous",
+      "author_details": "Gudule,",
+      "previous_notes": "💬 Avis lecteur Enna lit, Enna vit (synthèse)\nUne lectrice apprécie le ton juste sur les révoltes adolescentes et les rêves d’une autre vie. Elle trouve l’histoire intéressante, tout en soulignant le poids du secret familial.",
+      "notes": "📚 Chronique littéraire · Enna lit, Enna vit\n« Une histoire intéressante qui s’adresse à mon avis aux 12-15 ans. »",
+      "source": {
+        "site": "Enna lit, Enna vit",
+        "url": "https://ennalit.wordpress.com/2019/04/28/notre-secret-a-nous-gudule/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2719",
+      "isbn": "9782266097321",
+      "title": "Nina, graine d’étoile",
+      "author_details": "Pol, Anne-Marie",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn début de série jugé très prenant, recommandé à celles et ceux qui dansent ou rêvent de danser.",
+      "notes": "📚 Chronique littéraire · De la lecture pour tous les âges\n« Un roman jeunesse que Maelly, fan de danse, a dévoré en une matinée. Elle attend maintenant avec impatience de pouvoir lire la suite. »",
+      "source": {
+        "site": "De la lecture pour tous les âges",
+        "url": "https://lectureenfantparent.wordpress.com/2017/03/24/danse-nina-graine-d-etoile/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2329",
+      "isbn": "9782070500550",
+      "title": "Le supernaturaliste",
+      "author_details": "Colfer, Eoin",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn début qui n’a pas tout de suite accroché ce lecteur, puis une histoire qu’il trouve entraînante grâce à l’action.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« Ce récit de Colfer devrait ravir les fans de sa très populaire série Artemis Fowl, avec ses gadgets high-tech et son action trépidante. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www2.publishersweekly.com/9780786851485",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2286",
+      "isbn": "9782266111058",
+      "title": "L’assistant du vampire",
+      "author_details": "Shan, Darren",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie la noirceur de cette suite, où les personnages affrontent de véritables dangers et où la mort représente une menace concrète.",
+      "notes": "📚 Revue spécialisée · Debbie Carton · Booklist (traduit de l’anglais, via Wake County Library)\n« […] fourmillant de détails merveilleusement inventifs sur les habitants du cirque […] ce volume est bien adapté aux jeunes lecteurs. »",
+      "source": {
+        "site": "Debbie Carton · Booklist (traduit de l’anglais, via Wake County Library)",
+        "url": "https://catalog.wake.gov/Record/437827?page=&recordIndex=11&searchId=",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1236",
+      "isbn": "9782742754359",
+      "title": "Le drapeau anglais",
+      "author_details": "Kertész, Imre",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nÀ propos du récit « Le Drapeau anglais » : une lecture amère, dont le langage symbolique et les longues phrases restituent l’oppression de la Hongrie de 1956.",
+      "notes": "📰 Presse · Le Temps\n« […] en accumulant des détails qui semblent anecdotiques, Kertész met en scène le communisme sous son visage le plus quotidien […] »",
+      "source": {
+        "site": "Le Temps",
+        "url": "https://www.letemps.ch/culture/litterature-imre-kertesz-drapeau-anglais",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "public-9782070537945",
+      "isbn": "9782070537945",
+      "title": "Benjamin, le Père Noël du jardin",
+      "author_details": "Krings, Antoon",
+      "previous_notes": "",
+      "notes": "📚 Chronique littéraire · Climaginaire\n« Avec finesse et tendresse, Antoon Krings nous emmène dans son jardin pour nous narrer ce joli conte de Noël. »",
+      "source": {
+        "site": "Climaginaire",
+        "url": "https://www.climaginaire.com/chro/c22/22135.html",
+        "kind": "📚 Chronique littéraire"
       }
     }
   ],
