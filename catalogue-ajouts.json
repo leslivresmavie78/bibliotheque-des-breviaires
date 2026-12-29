@@ -5681,8 +5681,8 @@
       "isbn": "9782700229196",
       "title": "Souviens-toi de Titus",
       "author_details": "Nozière, Jean-Paul",
-      "year": 2004,
-      "source": "https://openlibrary.org/works/OL35976213W"
+      "year": 1989,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb35060552x"
     },
     "2353": {
       "isbn": "9782211072526",
@@ -13387,6 +13387,20 @@
       "author_details": "Mayle, Peter",
       "year": 1995,
       "source": "https://obnb.uk/p8045055-a-dogs-life"
+    },
+    "1851": {
+      "isbn": "9782226109576",
+      "title": "Noces à la mer",
+      "author_details": "Benali, Abdelkader",
+      "year": 1996,
+      "source": "https://www.ccme.org.ma/images/bibliotheque/anthologie_des_ecrivains_marocains_de_l_emigration.pdf#page=74"
+    },
+    "2294": {
+      "isbn": "9782266118293",
+      "title": "La parade des monstres",
+      "author_details": "Shan, Darren",
+      "year": 2000,
+      "source": "https://obnb.uk/p13264793-cirque-du-freak"
     }
   },
   "covers": {
@@ -16344,6 +16358,149 @@
         "site": "Kimamori",
         "url": "https://www.kimamori.fr/litterature-fiction/par-la-force-de-ma-volonte-legendaire/",
         "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "1789",
+      "isbn": "9782867445507",
+      "title": "Le colonel des Zouaves",
+      "author_details": "Cadiot, Olivier",
+      "previous_notes": "📰 Presse Le Monde (cité par les éditions P.O.L) (synthèse)\nLe Monde salue une langue foisonnante qui entrelace de nombreux récits et associe recherche littéraire et plaisir de lecture.",
+      "notes": "📰 Presse · Le Monde\n« toujours donnée comme un artifice, elle est libre, suspendue aux mots, en révolution avec eux. »",
+      "source": {
+        "site": "Le Monde",
+        "url": "https://www.lemonde.fr/archives/article/1997/03/21/olivier-cadiot-fait-le-zouave_3767853_1819218.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1899",
+      "isbn": "9782213606873",
+      "title": "Le matamore ébouriffé",
+      "author_details": "Chaillou, Michel",
+      "previous_notes": "📖 Presse Le Parisien (synthèse)\nLe Parisien apprécie l’érudition et la verve du roman, tout en prévenant que le style chargé peut décourager les lecteurs impatients.",
+      "notes": "📰 Presse · Bernard Geniès · Le Nouvel Observateur (archives Michel Chaillou)\n« Ingénu, ironique, espiègle, il livre au lecteur un grand roman, furieux, étincelant. »",
+      "source": {
+        "site": "Bernard Geniès · Le Nouvel Observateur (archives Michel Chaillou)",
+        "url": "https://www.michel-chaillou.com/le-matamore-ebouriffe-2/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1851",
+      "isbn": "9782226109576",
+      "title": "Noces à la mer",
+      "author_details": "Benali, Abdelkader",
+      "previous_notes": "📰 Presse Le Journal hebdomadaire (cité par le CCME) (synthèse)\nLe Journal hebdomadaire apprécie l’humour et le regard tendre mais ironique du roman, qui évite les clichés sur les différences entre émigrés et habitants restés au pays.",
+      "notes": "📰 Presse · TelQuel\n« un roman coup de poing »",
+      "source": {
+        "site": "TelQuel",
+        "url": "https://telquel.ma/2019/08/02/abdelkader-benali-le-trait-dunion_1647489/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1885",
+      "isbn": "9782070346271",
+      "title": "À bras-le-cœur",
+      "author_details": "Charef, Mehdi",
+      "previous_notes": "📰 Presse Esprit (synthèse)\nEsprit accueille favorablement ce récit d’enfance et souligne la place centrale donnée à la famille, en particulier à la mère de l’auteur.",
+      "notes": "📰 Presse · Claude-Marie Trémois · Esprit\n« Livre foisonnant, déchirant et magique »",
+      "source": {
+        "site": "Claude-Marie Trémois · Esprit",
+        "url": "https://esprit.presse.fr/article/claude-marie-tremois/cartouches-gauloises-de-mehdi-charef-14175",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1591",
+      "isbn": "9782221090947",
+      "title": "Flint",
+      "author_details": "Eddy, Paul",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur salue un thriller bien construit, porté par des personnages convaincants, une intrigue originale et un rythme soutenu. Il apprécie particulièrement la maîtrise de l’écriture.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« Un thriller captivant, complexe et hautement plausible. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780399146534",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2452",
+      "isbn": "9782092593844",
+      "title": "L’école de Tibi",
+      "author_details": "Zidrou, |Rébéna, Frédéric",
+      "previous_notes": "📚 Avis de lecture Ricochet (synthèse)\nRicochet souligne une histoire simple qui parle de partage et de générosité. Le texte clair, les dialogues et les illustrations gaies sont jugés bien adaptés aux lecteurs débutants.",
+      "notes": "📰 Presse · Ricochet\n« Cette histoire simple nous donne un autre aperçu de l’école et parle aussi des valeurs de partage et de générosité. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/lecole-de-tibi",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2311",
+      "isbn": "9782070614400",
+      "title": "Arthur, l’autre légende",
+      "author_details": "Reeve, Philip",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne bonne lecture pour cette lectrice, qui apprécie l’originalité du récit et sa conclusion, même si le suspense reste discret. La légende reste accessible aux non-spécialistes.",
+      "notes": "📰 Presse · Ricochet\n« Elle donne à un récit somme toute connu un caractère vivant, proche, souvent drôle car elle n’a pas sa langue et ses idées dans sa poche. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/index.php/livres/arthur-lautre-legende",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2372",
+      "isbn": "9782841726349",
+      "title": "L’horloge du temps perdu",
+      "author_details": "Fakhouri, Anne",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nLe lecteur apprécie le suspense, l’humour et la fraîcheur du récit, ainsi que son regard touchant sur les relations familiales et amicales.",
+      "notes": "💬 Avis lecteur · Fnac · avis spontané du 26 avril 2013\n« On retrouve dans ce roman à suspense un point de vue très pertinent et poignant sur les relations familiales et amicales »",
+      "source": {
+        "site": "Fnac · avis spontané du 26 avril 2013",
+        "url": "https://www.fnac.com/L-horloge-du-temps-perdu/a5270263/avis",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "2175",
+      "isbn": "9782070617456",
+      "title": "La meilleure entraîneuse de foot",
+      "author_details": "Demers, Dominique",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne histoire sympathique qui plaît aussi bien aux filles qu’aux garçons, selon ce lecteur.",
+      "notes": "📰 Presse · La Revue des livres pour enfants (via Gallimard Jeunesse)\n« Mlle Charlotte est de retour, avec son brin de folie, sa sagesse exemplaire, son bon sens et son humour »",
+      "source": {
+        "site": "La Revue des livres pour enfants (via Gallimard Jeunesse)",
+        "url": "https://www.cercle-enseignement.com/Ouvrages/Gallimard-Jeunesse/Folio-Cadet-Premiers-romans/La-meilleure-entraineuse-de-foot/%28onglet%29/2",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2223",
+      "isbn": "9782841136452",
+      "title": "Tibert et Romuald",
+      "author_details": "Jonas, Anne|Crozat, François",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice trouve cet album mignon et sympathique, avec un petit air des Mille et Une Nuits, mais n’est pas davantage convaincue.",
+      "notes": "📰 Presse · Ricochet\n« En forme de conte, Tibert et Romuald nous parlent du pouvoir des histoires et du plaisir de la lecture. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/tibert-et-romuald",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2294",
+      "isbn": "9782266118293",
+      "title": "La parade des monstres",
+      "author_details": "Shan, Darren",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn début de saga bien construit, apprécié pour le suspense et l’angoisse. Le lecteur regrette toutefois que certains détails sur la vie des vampires restent peu développés.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais, via Hachette)\n« Les amateurs d’horreur bien gore le dévoreront et réclameront le prochain tome. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais, via Hachette)",
+        "url": "https://www.hachettebookgroup.com/titles/darren-shan/cirque-du-freak-1-a-living-nightmare/9780316605106/",
+        "kind": "📰 Presse"
       }
     }
   ],
