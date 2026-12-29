@@ -13522,6 +13522,14 @@
       "author_details": "Wilsdorf, Isabelle",
       "year": 2003,
       "source": "https://www.bdbase.fr/bd/jojo-et-paco-tome-11-jojo-et-paco-s-amusent-au-manege"
+    },
+    "1162": {
+      "_id": "1162",
+      "isbn": "9782226114716",
+      "title": "La couleur de la nuit",
+      "author_details": "Lindsey, David L.",
+      "year": 1999,
+      "source": "https://www.kirkusreviews.com/book-reviews/david-lindsey/the-color-of-night/"
     }
   },
   "covers": {
@@ -17004,6 +17012,253 @@
         "site": "David Neau, À voir à lire",
         "url": "https://www.avoir-alire.com/mes-cop-s-t2-c-est-qui-la-best-la-chronique-bd",
         "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "1816",
+      "isbn": "9782081520257",
+      "title": "Un fauve dans Rome",
+      "author_details": "Cohen, Nathalie",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne belle promenade dans la Rome impériale pour ce lecteur, qui trouve toutefois l’intrigue un peu glauque.",
+      "notes": "📰 Presse · Le Figaro\n« ce fabuleux thriller antique mené de main de maître par Nathalie Cohen »",
+      "source": {
+        "site": "Le Figaro",
+        "url": "https://www.lefigaro.fr/livres/un-fauve-dans-rome-de-nathalie-cohen-rome-brule-t-elle-20220302",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1290",
+      "isbn": "9782258195752",
+      "title": "Villa Hestia",
+      "author_details": "Marny, Dominique",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn roman facile à lire qui fait du bien.",
+      "notes": "💬 Avis lecteur · Livraddict\n« Un très bon roman historique, bien documenté, qui nous immerge dans ces Années Folles. »",
+      "source": {
+        "site": "Livraddict",
+        "url": "https://www.livraddict.com/biblio/livre/villa-hestia.html",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "949",
+      "isbn": "9782213681214",
+      "title": "Le mariage des enfants",
+      "author_details": "Richard, Michel",
+      "previous_notes": "Avis de presse — Psychologies (synthèse) : une comédie à la fois cynique et drôle, qui égratigne le mariage, les rivalités entre pères et le besoin de paraître. La critique y trouve de nombreux passages plaisants.",
+      "notes": "📰 Presse · Psychologies\n« Tour à tour amorale, cynique et hilarante, cette variation sur le thème du mariage est aussi jouissive qu’étonnante »",
+      "source": {
+        "site": "Psychologies",
+        "url": "https://www.psychologies.com/Couple/Vie-de-couple/Mariage/Livres/Le-Mariage-des-enfants",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1097",
+      "isbn": "9782213633251",
+      "title": "Jules Barbey d’Aurevilly : Le Sagittaire",
+      "author_details": "Lécureur, Michel",
+      "previous_notes": "",
+      "notes": "📚 Chronique littéraire · Marguerite · À la découverte des mondes\n« Le Sagittaire des Lettres est évoqué avec tout son esprit et toute sa fougue dans cette biographie résolument novatrice »",
+      "source": {
+        "site": "Marguerite · À la découverte des mondes",
+        "url": "https://recherches-entrecroisees.net/2008/02/14/michel-lecureur-barbey-daurevilly-le-sagittaire/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "1615",
+      "isbn": "9782213622590",
+      "title": "Au royaume des femmes",
+      "author_details": "Frain, Irène",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre jugé intéressant, mais pas assez passionnant pour éviter à cette lectrice une impression de longueur.",
+      "notes": "📚 Revue de lecture · Les Notes\n« Encore une fois, elle restitue magistralement les émotions contrastées de son personnage et des images éblouissantes de l’Asie. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/au-royaume-des-femmes/",
+        "kind": "📚 Revue de lecture"
+      }
+    },
+    {
+      "_id": "541",
+      "isbn": "9782743622961",
+      "title": "Le Zéro",
+      "author_details": "Walter, Jess",
+      "previous_notes": "📚 Avis de lecture Actu du Noir (synthèse)\nUne lecture exigeante et déroutante, dont la narration morcelée désoriente volontairement le lecteur. La chronique estime que l’effort est récompensé, tout en prévenant que certaines zones d’ombre demeurent.",
+      "notes": "📚 Chronique littéraire · Jean-Marc Laherrère · Actu du noir\n« un bouquin dans lequel il n’est pas forcément facile de rentrer, mais la récompense est à la hauteur de l’effort consenti. »",
+      "source": {
+        "site": "Jean-Marc Laherrère · Actu du noir",
+        "url": "https://actudunoir.wordpress.com/2014/08/19/ground-zero-par-jess-walter/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "762",
+      "isbn": "9782213630878",
+      "title": "Du côté des vivants",
+      "author_details": "Moati, Serge",
+      "previous_notes": "📰 Presse Le Figaro (synthèse)\nLe Figaro apprécie un roman autobiographique drôle et émouvant, où l’histoire personnelle rejoint celle de la Tunisie.",
+      "notes": "📰 Presse · Le Figaro Magazine\n« Après Villa Jasmin, Serge Moati poursuit sa quête initiatique et signe un roman autobiographique drôle, touchant et truculent. »",
+      "source": {
+        "site": "Le Figaro Magazine",
+        "url": "https://www.lefigaro.fr/lefigaromagazine/2006/12/08/01006-20061208ARTMAG90593-du_cte_des_vivants.php",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1986",
+      "isbn": "9782738118349",
+      "title": "Vaincre les peurs",
+      "author_details": "Ferry, Luc",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nLe lecteur reconnaît des passages utiles, mais trouve le discours trop abstrait et peu concret. Les propositions philosophiques de l’auteur ne l’ont pas convaincu.",
+      "notes": "📚 Revue de lecture · Les Notes\n« Chacun peut puiser dans ce livre magistral mais dense des éléments de réflexion sur des questions concernant notre monde contemporain. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/vaincre-les-peurs-la-philosophie-comme-amour-de-la-sagesse/",
+        "kind": "📚 Revue de lecture"
+      }
+    },
+    {
+      "_id": "1728",
+      "isbn": "9782221103890",
+      "title": "Le pensionnat",
+      "author_details": "Alia, Josette",
+      "previous_notes": "💬 Avis lecteur Livraddict (synthèse)\nUne lectrice apprécie la simplicité du roman et sa manière de montrer comment l’occupation allemande a affecté la vie rurale.",
+      "notes": "📚 Revue de lecture · Les Notes\n« un très beau portrait de femme, celui de sa mère, inconsciente et courageuse. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/le-pensionnat/",
+        "kind": "📚 Revue de lecture"
+      }
+    },
+    {
+      "_id": "1486",
+      "isbn": "9782080685346",
+      "title": "Le bois des abeilles",
+      "author_details": "Dufour, Hortense",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice apprécie la place donnée aux femmes restées à la campagne pendant la guerre. L’écriture et l’émotion du récit l’ont particulièrement touchée.",
+      "notes": "📚 Revue de lecture · Les Notes\n« Le roman, solidement documenté, illustre la vie dans le village pendant la guerre »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/le-bois-des-abeilles/",
+        "kind": "📚 Revue de lecture"
+      }
+    },
+    {
+      "_id": "1197",
+      "isbn": "9782259199292",
+      "title": "Fille de France",
+      "author_details": "Hamel, Françoise",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice apprécie l’analyse psychologique et les anecdotes sur Versailles, mais regrette les nombreuses longueurs.",
+      "notes": "📚 Chronique littéraire · AgoraVox\n« Un demi-siècle à la Cour défile dans ces pages hautes en couleur »",
+      "source": {
+        "site": "AgoraVox",
+        "url": "https://www.agoravox.fr/culture-et-loisirs/culture/article/idees-lecture-pour-les-vacances-1484",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "205",
+      "isbn": "9782259186995",
+      "title": "C’est pas bientôt fini !",
+      "author_details": "Sarraute, Claude",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne réflexion jugée intelligente, précise et drôle dans la gravité. Le lecteur trouve cependant le style parfois indigeste et chaotique.",
+      "notes": "📚 Sélection de bibliothécaires · Bibliothèques de Paris · 50 ans de romans drôles\n« Ce livre drôle, amer, optimiste, cocasse, écrit dans le style inimitable de Claude Sarraute »",
+      "source": {
+        "site": "Bibliothèques de Paris · 50 ans de romans drôles",
+        "url": "https://bibliotheques.paris.fr/userfiles/file/bibliographies/romans-droles-2013/romans-droles-2013.pdf#page=15",
+        "kind": "📚 Sélection de bibliothécaires"
+      }
+    },
+    {
+      "_id": "513",
+      "isbn": "9782246662716",
+      "title": "À froid",
+      "author_details": "Slaughter, Karin",
+      "previous_notes": "💬 Avis lecteur\nExceptionnel à lire !!!!!!!! Le dénouement n'a lieu que dans les dernières pages et le lecteur a envie de dévorer les pages. De plus elle apporte une dose de sexe mélangé souvent à une dose d'horreur, ce qui amène des vrais personnages, de bons flics avec leurs démons , une légiste qui donne envie d'assister à ses autopsies.",
+      "notes": "📰 Presse · Générations\n« C’est un roman très noir, qui vous fera trembler dans le fond de votre lit… »",
+      "source": {
+        "site": "Générations",
+        "url": "https://generations.fr/news/culture-et-societe/2866/a-froid/print/print",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1264",
+      "isbn": "9782707317629",
+      "title": "Le magot de Momm",
+      "author_details": "Lenoir, Hélène",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nLe lecteur apprécie surtout la justesse du ton : situations, personnages et dialogues lui semblent vrais. Cette lecture lui donne envie de découvrir d’autres romans de l’autrice.",
+      "notes": "📰 Presse · La Dépêche du Midi\n« ce qui compte ici mieux que la réalité des faits rapportés, ce sont les mots, la manière dont Hélène Lenoir en joue »",
+      "source": {
+        "site": "La Dépêche du Midi",
+        "url": "https://www.ladepeche.fr/article/2001/10/14/176730-meres-au-bord-de-la-crise-de-nerfs.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "506",
+      "isbn": "9782742770311",
+      "title": "La Reine dans le palais des courants d’air",
+      "author_details": "Larsson, Stieg",
+      "previous_notes": "💬 Avis lecteur SensCritique (synthèse)\nUn rythme moins soutenu que dans le tome précédent, mais des personnages toujours attachants et une conclusion de trilogie très satisfaisante.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« Du Larsson pur jus : un rythme si rapide que les films de Jason Bourne ressemblent à des drames de la Régence. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/stieg-larsson-2/the-girl-who-kicked-the-hornets-nest/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1147",
+      "isbn": "9782226121424",
+      "title": "L’enfant des tempêtes",
+      "author_details": "Lesley, Craig",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie l’écriture et un récit qui fait réfléchir, dont la forme lui évoque des mémoires. Cette lecture lui donne envie de découvrir d’autres romans de l’auteur.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« Un récit extraordinairement émouvant […] sur la relation douloureuse d’un père idéaliste avec son fils adoptif »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/craig-lesley/storm-riders/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1162",
+      "isbn": "9782226114716",
+      "title": "La couleur de la nuit",
+      "author_details": "Lindsey, David L.",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur trouve l’intrigue inutilement compliquée et reste peu convaincu par l’enchevêtrement de cette histoire d’espionnage.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« Lindsey fait partie de ces auteurs de thrillers régulièrement comparés à Le Carré. Et il est l’un des rares à soutenir la comparaison. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/david-lindsey/the-color-of-night/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1609",
+      "isbn": "9782330039400",
+      "title": "Les griffes du passé",
+      "author_details": "Mosley, Walter",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur apprécie ce polar noir et son détective, mais trouve que le réseau d’aides extraordinaires du héros demande parfois de mettre son incrédulité de côté.",
+      "notes": "📰 Revue littéraire · Léon-Marc Levy · La Cause Littéraire\n« Un roman noir comme on les aime. Fébrile, prenant, surprenant et dont l’univers sombre est traversé de traits de lumière. »",
+      "source": {
+        "site": "Léon-Marc Levy · La Cause Littéraire",
+        "url": "https://www.lacauselitteraire.fr/les-griffes-du-passe-known-to-evil-walter-mosley-par-leon-marc-levy",
+        "kind": "📰 Revue littéraire"
+      }
+    },
+    {
+      "_id": "1094",
+      "isbn": "9782709624824",
+      "title": "La modiste de la reine",
+      "author_details": "Guennec, Catherine",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLa vie de Rose Bertin passionne cette lectrice, mais le style de l’auteur lui plaît beaucoup moins et rend sa lecture laborieuse.",
+      "notes": "📚 Chronique littéraire · Takalirsa\n« ce qui est véritablement intéressant dans ce roman, c’est la complicité qui s’instaure entre les deux femmes »",
+      "source": {
+        "site": "Takalirsa",
+        "url": "https://www.takalirsa.fr/la-modiste-de-la-reine-de-catherine-guennec/",
+        "kind": "📚 Chronique littéraire"
       }
     }
   ],
@@ -35669,6 +35924,30 @@
       "source": {
         "site": "BnF · Centre national de la littérature pour la jeunesse",
         "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3182.pdf#page=2"
+      }
+    },
+    {
+      "_id": "2187",
+      "isbn": "9782092529935",
+      "title": "Les animaux de la savane",
+      "author_details": "Guidoux, Valérie",
+      "previous_genre": "Documentaire animé sur la savane | Climat de la savane • Chasse des lions • Vitesse des animaux • Faune sauvage",
+      "age": "À partir de 6 ans",
+      "source": {
+        "site": "Livrenpoche · ISBN exact (6–9 ans)",
+        "url": "https://www.livrenpoche.com/fr-be/products/livre-les-animaux-de-la-savane-10"
+      }
+    },
+    {
+      "_id": "370",
+      "isbn": "9782381750019",
+      "title": "L’hôtel à insectes",
+      "author_details": "Walden, Libby|Robin, Clover",
+      "previous_genre": "Documentaire animé sur les insectes | Abris pour les petites bêtes • Abeilles solitaires • Papillons • Insectes du jardin",
+      "age": "À partir de 3 ans",
+      "source": {
+        "site": "Fnac · ISBN exact",
+        "url": "https://www.fnac.com/a15592697/Libby-Walden-L-hotel-a-insectes"
       }
     }
   ]
