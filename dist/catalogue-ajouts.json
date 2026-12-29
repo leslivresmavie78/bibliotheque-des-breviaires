@@ -13366,6 +13366,27 @@
       "author_details": "Hemingway, Ernest",
       "year": 1952,
       "source": "https://www.themorgan.org/printed-books/449371"
+    },
+    "123": {
+      "isbn": "9782494060050",
+      "title": "Mamoune, maman et moi au milieu",
+      "author_details": "Lacour, Nina|Juanita, Kaylani",
+      "year": 2022,
+      "source": "https://www.candlewick.com/9781536211511/mama-and-mommy-and-me-in-the-middle/"
+    },
+    "636": {
+      "isbn": "9782352947332",
+      "title": "Vlast",
+      "author_details": "Higgins, Peter",
+      "year": 2013,
+      "source": "https://www.hachettebookgroup.com/titles/peter-higgins/wolfhound-century/9780316219709/"
+    },
+    "728": {
+      "isbn": "9782020334976",
+      "title": "Une vie de chien",
+      "author_details": "Mayle, Peter",
+      "year": 1995,
+      "source": "https://obnb.uk/p8045055-a-dogs-life"
     }
   },
   "covers": {
@@ -16180,6 +16201,149 @@
         "site": "Centre national de la littérature pour la jeunesse · BnF",
         "url": "https://cnlj.bnf.fr/sites/default/files/bibliographies/boutavant_marc.pdf#page=6",
         "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "14",
+      "isbn": "9782744198434",
+      "title": "Les démons de Barton House",
+      "author_details": "Walters, Minette",
+      "previous_notes": "📰 Presse Publishers Weekly\nUn récit psychologique intense, construit de façon captivante. La critique salue une histoire de survie où le courage est indissociable de la reconquête de la liberté.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« Un tour de force intense, à la construction captivante, sur la survie. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/978-0-307-26462-6",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "123",
+      "isbn": "9782494060050",
+      "title": "Mamoune, maman et moi au milieu",
+      "author_details": "Lacour, Nina|Juanita, Kaylani",
+      "previous_notes": "📚 Avis du Comité de lecture APGL (synthèse)\nLe comité apprécie la manière de raconter le manque à hauteur d’enfant et la qualité des illustrations.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« Une histoire tendre qui touchera tout enfant à qui un être cher a déjà manqué. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/nina-lacour/mama-and-mommy-and-me-in-the-middle/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "308",
+      "isbn": "9782351780466",
+      "title": "Désolations",
+      "author_details": "Vann, David",
+      "previous_notes": "❤️ Avis libraire Page des libraires\nLa peur et le doute s’installent progressivement derrière les difficultés d’un couple et de sa famille. Une tragédie moderne dont la violence émotionnelle laisse le lecteur secoué.\n\n❤️ Avis libraire Decitre\nLa tension familiale est distillée comme un poison. Derrière les différentes formes de l’amour apparaissent le mépris, la jalousie et les stratégies de survie, qui éprouvent le lecteur.",
+      "notes": "📰 Presse · Télérama\n« Désolations n'en est pas moins fort, l'angoisse y est simplement plus insidieuse, elle se diffuse lentement jusqu'au choc d'une chute de plus en plus redoutée. »",
+      "source": {
+        "site": "Télérama",
+        "url": "https://www.telerama.fr/livres/desolations,73012.php",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "367",
+      "isbn": "9782856164525",
+      "title": "Hemlock, ou, Les poisons",
+      "author_details": "Wittkop-Ménardeau, Gabrielle",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice, habituellement séduite par cette autrice, reste déçue : les longueurs et le style chargé l’ont ennuyée.",
+      "notes": "📰 Presse · Télérama\n« une langue flamboyante, au lexique diaboliquement érudit, aux phrases torrentielles mais bizarrement délicates »",
+      "source": {
+        "site": "Télérama",
+        "url": "https://www.telerama.fr/livre/gabrielle-wittkop-ecrivaine-brillante-et-feroce-trop-longtemps-ignoree-6791325.php",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "483",
+      "isbn": "9782020982658",
+      "title": "Le Chinois",
+      "author_details": "Mankell, Henning",
+      "previous_notes": "📰 Presse L’Express\nMalgré le savoir-faire de Mankell et l’intérêt de ses intentions, le roman paraît déséquilibré. La critique estime que la démonstration géopolitique prend trop de place par rapport à la fiction.\n\n❤️ Avis libraire Page des libraires\nL’intrigue donne de l’ampleur à la critique du colonialisme, de la corruption et de la cruauté. La libraire regrette cependant que plusieurs énigmes restent sans réponse une fois le livre terminé.",
+      "notes": "📰 Presse · ActuaLitté\n« Un vrai tour de force, une fois de plus, pour Mankell »",
+      "source": {
+        "site": "ActuaLitté",
+        "url": "https://actualitte.com/article/41638/chroniques/le-chinois-henning-mankell",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "636",
+      "isbn": "9782352947332",
+      "title": "Vlast",
+      "author_details": "Higgins, Peter",
+      "previous_notes": "📚 Avis de lecture Le Bélial’ (synthèse)\nLa critique salue le portrait de Mirgorod, mais reproche au roman ses clichés, ses personnages peu approfondis et une intrigue répétitive.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« Des débuts puissants et d’une sombre étrangeté »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780316219679",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "728",
+      "isbn": "9782020334976",
+      "title": "Une vie de chien",
+      "author_details": "Mayle, Peter",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lecture qui a déclenché de vrais fous rires chez ce lecteur, au point de devenir l’un de ses livres préférés.",
+      "notes": "📰 Presse · Zéna Zalzal · L’Orient-Le Jour\n« A travers la chronique de ses menues aventures, Boy brosse un portrait sympathique, caustique et... mordant de ses maîtres. »",
+      "source": {
+        "site": "Zéna Zalzal · L’Orient-Le Jour",
+        "url": "https://www.lorientlejour.com/article/233182/Les_nouveautes_en_librairie_%2522Une_vie_de_chien_%2528Peter_Mayle_-_Nil_editions_%2529.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "890",
+      "isbn": "9782234052192",
+      "title": "Dimanche et autres nouvelles",
+      "author_details": "Némirovsky, Irène",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nMême peu habitué aux nouvelles, ce lecteur apprécie la façon dont Irène Némirovsky trouve les mots justes pour décrire les sentiments.",
+      "notes": "📰 Presse · Isabelle Martin · Le Temps\n« «M. Rose» est une belle leçon de vie et de courage donnée par un jeune homme »",
+      "source": {
+        "site": "Isabelle Martin · Le Temps",
+        "url": "https://www.letemps.ch/culture/irene-nemirovsky-dimanche-autres-nouvelles",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "968",
+      "isbn": "9782352948230",
+      "title": "L’Étrange cas de l’homme mécanique",
+      "author_details": "Hodder, Mark",
+      "previous_notes": "💬 Avis lecteur SensCritique (synthèse)\nUn divertissement steampunk inventif, avec un duo qui fonctionne et de nombreux clins d’œil. Le lecteur regrette toutefois des longueurs et une accumulation de références qui finit par alourdir le récit.",
+      "notes": "📰 Presse · Étienne Barillier · Bifrost\n« de l’aventure et de l’action dans un monde cohérent problématique, un mélange détonnant d’uchronie, de science-fiction et de fantasy. »",
+      "source": {
+        "site": "Étienne Barillier · Bifrost",
+        "url": "https://belial.fr/blog/l-etrange-cas-de-l-homme-mecanique",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "975",
+      "isbn": "9782070399345",
+      "title": "Le pianiste déchaîné",
+      "author_details": "Vonnegut, Kurt",
+      "previous_notes": "📰 Critique ActuSF (synthèse)\nUne satire sociale toujours percutante, portée par des personnages convaincants et un humour noir grinçant. La critique relève toutefois une écriture encore classique, moins singulière que dans les romans ultérieurs de Vonnegut.",
+      "notes": "📰 Presse · Stéphane Gourjault · ActuSF\n« ses personnages authentiques, son humour noir et grinçant, sa façon d’aborder sans concession, mais avec finesse, des sujets sensibles »",
+      "source": {
+        "site": "Stéphane Gourjault · ActuSF",
+        "url": "https://www.actusf.com/detail-d-un-article/le-pianiste-dechaine",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1101",
+      "isbn": "9782020215367",
+      "title": "Smilla et l’amour de la neige",
+      "author_details": "Høeg, Peter",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne première partie convaincante, ancrée dans l’ambiance des polars scandinaves et la réalité groenlandaise au Danemark. La suite, plus scientifique et tortueuse, a fait retomber l’intérêt de ce lecteur.",
+      "notes": "💬 Avis lecteur · Kimamori\n« Amateurs d’atmosphère glacée et enneigée des villes danoises et étendues du Groenland aimeront tout particulièrement ce polar haletant. »",
+      "source": {
+        "site": "Kimamori",
+        "url": "https://www.kimamori.fr/litterature-fiction/par-la-force-de-ma-volonte-legendaire/",
+        "kind": "💬 Avis lecteur"
       }
     }
   ],
