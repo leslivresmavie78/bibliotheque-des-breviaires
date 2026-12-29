@@ -13498,6 +13498,30 @@
       "author_details": "Houston, James",
       "year": 1965,
       "source": "https://epe.lac-bac.gc.ca/100/200/301/lac-bac.gc.ca/art_of_illustration-ef/www.lac-bac.gc.ca/3/10/t10-704-e.html?nodisclaimer=1"
+    },
+    "2715": {
+      "_id": "2715",
+      "isbn": "9782092831496",
+      "title": "Fiston et Gros-Papa",
+      "author_details": "Pussey, Gérard",
+      "year": 1983,
+      "source": "https://www.gerardpussey.fr/litt%C3%A9rature-jeunesse"
+    },
+    "2774": {
+      "_id": "2774",
+      "isbn": "9782092042076",
+      "title": "Julie-Égalité",
+      "author_details": "Mirande, Jacqueline",
+      "year": 1989,
+      "source": "https://www.ricochet-jeunes.org/auteurs/bibliographie/322857?page=2"
+    },
+    "3099": {
+      "_id": "3099",
+      "isbn": "9782847891836",
+      "title": "Jojo & Paco s’amusent au manège",
+      "author_details": "Wilsdorf, Isabelle",
+      "year": 2003,
+      "source": "https://www.bdbase.fr/bd/jojo-et-paco-tome-11-jojo-et-paco-s-amusent-au-manege"
     }
   },
   "covers": {
@@ -16902,6 +16926,84 @@
         "site": "The Wall Street Journal (via Simon & Schuster, traduit de l’anglais)",
         "url": "https://www.simonandschuster.com/books/Road-to-Tara/Anne-Edwards/9781589799004",
         "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "77",
+      "isbn": "9782072897153",
+      "title": "Street illusions",
+      "author_details": "Chrixcel, |Urbanus, Codex",
+      "previous_notes": "💬 Avis lecteur Rakuten (synthèse)\nUn lecteur apprécie ce bel ouvrage sur les artistes urbains qui jouent avec les effets visuels, les formes et les lettres.",
+      "notes": "📚 Conseil de lecture · Les Nuits de la lecture · CNL\n« on se délecte de ces plongées dans les œuvres forcément étonnantes de 23 artistes internationaux »",
+      "source": {
+        "site": "Les Nuits de la lecture · CNL",
+        "url": "https://www.nuitsdelalecture.fr/ressources/conseils-de-lecture/street-illusions",
+        "kind": "📚 Conseil de lecture"
+      }
+    },
+    {
+      "_id": "266",
+      "isbn": "9782246654018",
+      "title": "Tout sur mon frère",
+      "author_details": "Tuil, Karine",
+      "previous_notes": "💬 Avis lecteur Fnac\nLe roman permet d'entrer dans l'intimité familiale chère à Karine Tuil. Le lecteur apprécie cette dimension intime, même s'il considère ce titre moins abouti que d'autres romans de l'autrice.",
+      "notes": "📰 Presse · Le Parisien\n« On ne s’ennuie pas une seconde. »",
+      "source": {
+        "site": "Le Parisien",
+        "url": "https://www.leparisien.fr/culture-loisirs/le-joli-coup-de-karine-tuil-30-08-2003-2004350994.php",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "285",
+      "isbn": "9782258052550",
+      "title": "La Gasparine",
+      "author_details": "Thibaux, Jean-Michel",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLe cadre provençal et le secret de famille entretiennent l’intérêt, mais la romance paraît prévisible et chargée de clichés. Une lecture agréable, sans grand enthousiasme.",
+      "notes": "💬 Avis lecteur · Rakuten\n« celle-ci a la gout de la lavande »",
+      "source": {
+        "site": "Rakuten",
+        "url": "https://fr.shopping.rakuten.com/mfp/142722/la-gasparine-jean-michel-thibaux?pid=381251",
+        "kind": "💬 Avis lecteur"
+      }
+    },
+    {
+      "_id": "313",
+      "isbn": "9782259197793",
+      "title": "L’île de Pâques",
+      "author_details": "Vanderbes, Jennifer",
+      "previous_notes": "📰 Critique Kirkus Reviews (synthèse en français)\nLa rédaction salue la documentation et la tension née des mystères de l’île, tout en jugeant certains retours dans le passé un peu pesants.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« Des recherches impressionnantes, des détails convaincants : un premier roman destiné à devenir un favori des clubs de lecture. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/jennifer-vanderbes/easter-island/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2859",
+      "isbn": "9780152058104",
+      "title": "Mary Poppins",
+      "author_details": "Travers, Pamela Lyndon",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre vivement recommandé par ce lecteur, même lorsque l’on connaît déjà l’histoire.",
+      "notes": "📰 Presse · The New York Times (via Wellesley Books, traduit de l’anglais)\n« Quand Mary Poppins est là, ses jeunes protégés ne savent jamais où le monde réel rejoint l’imaginaire. Le lecteur non plus. »",
+      "source": {
+        "site": "The New York Times (via Wellesley Books, traduit de l’anglais)",
+        "url": "https://wellesleybooks.com/book/9780152058104",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "3109",
+      "isbn": "9782818930878",
+      "title": "C’est qui la best ?",
+      "author_details": "Cazenove, Christophe|Fenech, Philippe",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nUn humour sans vulgarité qui croque bien les contradictions de l’adolescence. Le lecteur y voit aussi une façon amusante, pour les parents, de mieux comprendre leurs filles.",
+      "notes": "📰 Presse spécialisée · David Neau, À voir à lire\n« une BD bon enfant qui ne vise qu’à vous détendre et qui y parvient... avec humour. »",
+      "source": {
+        "site": "David Neau, À voir à lire",
+        "url": "https://www.avoir-alire.com/mes-cop-s-t2-c-est-qui-la-best-la-chronique-bd",
+        "kind": "📰 Presse spécialisée"
       }
     }
   ],
@@ -35315,6 +35417,258 @@
       "source": {
         "site": "Fnac · Castor Poche, même œuvre, autre édition",
         "url": "https://www.fnac.com/a1219462/James-Houston-Tikta-liktak"
+      }
+    },
+    {
+      "_id": "2633",
+      "isbn": "9782010194191",
+      "title": "Thibault et Nicolette ou La première commune",
+      "author_details": "Soyez, Jean-Marc",
+      "previous_genre": "Roman jeunesse historique | Moyen Âge • Pouvoir seigneurial • Impôts • Naissance des communes",
+      "age": "À partir de 11 ans",
+      "source": {
+        "site": "Librairie Mollat · ISBN exact",
+        "url": "https://www.mollat.com/livres/1050104/jean-marc-soyez-thibault-et-nicolette-ou-la-premiere-commune"
+      }
+    },
+    {
+      "_id": "2696",
+      "isbn": "9782010182884",
+      "title": "Les vacances",
+      "author_details": "Ségur, Sophie de",
+      "previous_genre": "Roman jeunesse classique | Vacances au château • Cousins • Jeux dans la nature • Querelles • Accidents",
+      "age": "À partir de 8 ans (conseil de lecture)",
+      "source": {
+        "site": "Librairie Mollat · même œuvre, autre édition",
+        "url": "https://www.mollat.com/livres/1024881/sophie-de-segur-les-vacances"
+      }
+    },
+    {
+      "_id": "2706",
+      "isbn": "9782013214186",
+      "title": "Histoires au téléphone",
+      "author_details": "Rodari, Gianni",
+      "previous_genre": "Recueil de contes jeunesse | Histoires au téléphone • Relations père-fille • Magie • Mondes imaginaires",
+      "age": "À partir de 8 ans (conseil de lecture)",
+      "source": {
+        "site": "Librairie Mollat · même œuvre, autre édition",
+        "url": "https://www.mollat.com/livres/1024365/gianni-rodari-histoires-au-telephone"
+      }
+    },
+    {
+      "_id": "2715",
+      "isbn": "9782092831496",
+      "title": "Fiston et Gros-Papa",
+      "author_details": "Pussey, Gérard",
+      "previous_genre": "Roman jeunesse | Relation père-fils • Famille monoparentale • Protection parentale • Vie quotidienne",
+      "age": "À partir de 6 ans (conseil de lecture)",
+      "source": {
+        "site": "Éole · Médiathèque Valentin Haüy (5–8 ans)",
+        "url": "https://daisy.avh.asso.fr/fiston-et-gros-papa-0"
+      }
+    },
+    {
+      "_id": "2803",
+      "isbn": "9782012095700",
+      "title": "La nuit du scorpion",
+      "author_details": "Horowitz, Anthony",
+      "previous_genre": "Roman ado fantastique | Menace surnaturelle • Passage entre mondes • Pérou • Alliance entre jeunes et adultes",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Label Emmaüs · même œuvre, autre édition",
+        "url": "https://www.label-emmaus.co/fr/9782012097087-la-nuit-du-scorpion/"
+      }
+    },
+    {
+      "_id": "2823",
+      "isbn": "9782081622180",
+      "title": "Un si petit dinosaure",
+      "author_details": "Hall, Willis",
+      "previous_genre": "Roman jeunesse fantastique | Œuf de dinosaure • Élevage clandestin • Désaccord avec le père • Croissance d’un animal",
+      "age": "À partir de 9 ans",
+      "source": {
+        "site": "Chasse-aux-livres · ISBN exact, dès 9–10 ans",
+        "url": "https://www.chasse-aux-livres.fr/prix/2081622181/si-petit-dinosaure-un-humour-junior-des-9-10ans-9782081622180"
+      }
+    },
+    {
+      "_id": "2859",
+      "isbn": "9780152058104",
+      "title": "Mary Poppins",
+      "author_details": "Travers, Pamela Lyndon",
+      "previous_genre": "Roman jeunesse merveilleux | Gouvernante • Magie • Relations frère-sœur • Objets extraordinaires",
+      "age": "À partir de 10 ans",
+      "source": {
+        "site": "Wellesley Books · édition en anglais, ISBN exact",
+        "url": "https://wellesleybooks.com/book/9780152058104"
+      }
+    },
+    {
+      "_id": "2867",
+      "isbn": "2870530137",
+      "title": "Bonne nuit, Galopin",
+      "author_details": "Janosch,",
+      "previous_genre": "Album jeunesse humoristique | Aventures • Peur • Courage • Fantaisie",
+      "age": "À partir de 4 ans",
+      "source": {
+        "site": "BnF · Centre national de la littérature pour la jeunesse",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2778.pdf#page=5"
+      }
+    },
+    {
+      "_id": "2868",
+      "isbn": "",
+      "title": "Le peigne magique",
+      "author_details": "Jones, Miranda",
+      "previous_genre": "Roman jeunesse merveilleux | Sirènes • Peigne magique • Métamorphose • Gratitude",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "E.Leclerc · même œuvre, autre édition",
+        "url": "https://www.e.leclerc/fp/millie-et-le-royaume-des-sirenes-tome-01-le-peigne-magique-poche-9782266319034"
+      }
+    },
+    {
+      "_id": "2884",
+      "isbn": "9782070523320",
+      "title": "Le Noël du chien de berger",
+      "author_details": "Daniels, Lucy",
+      "previous_genre": "Roman jeunesse animalier | Noël • Soins vétérinaires • Chienne abandonnée • Entraide",
+      "age": "À partir de 8 ans",
+      "source": {
+        "site": "Librairie Mollat · ISBN exact",
+        "url": "https://www.mollat.com/livres/1013338/lucy-daniels-le-noel-du-chien-de-berger"
+      }
+    },
+    {
+      "_id": "2902",
+      "isbn": "9782010177224",
+      "title": "L’aigle de Mexico",
+      "author_details": "Weulersse, Odile",
+      "previous_genre": "Roman jeunesse historique | Civilisation aztèque • Sacrifices • Arrivée des Espagnols • Conquête du Mexique",
+      "age": "À partir de 11 ans (conseil de lecture)",
+      "source": {
+        "site": "BnF · Centre national de la littérature pour la jeunesse",
+        "url": "https://cnlj.bnf.fr/sites/default/files/bibliographies/DOSSIER_579.pdf#page=1"
+      }
+    },
+    {
+      "_id": "2948",
+      "isbn": "9782747038294",
+      "title": "Le fantôme de la plage",
+      "author_details": "Stine, R. L.",
+      "previous_genre": "Roman jeunesse d’épouvante | Vacances • Grotte mystérieuse • Fantôme • Enquête en bord de mer",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Label Emmaüs · même œuvre, autre édition",
+        "url": "https://www.label-emmaus.co/fr/9782227729087-le-fantome-de-la-plage/"
+      }
+    },
+    {
+      "_id": "3084",
+      "isbn": "9782010188459",
+      "title": "Indiana Jones Jr et la croix de rubis",
+      "author_details": "McCay, William",
+      "previous_genre": "Roman jeunesse d’aventure | New York • Suffragettes • Travail des immigrés • Croix mystérieuse",
+      "age": "À partir de 9 ans",
+      "source": {
+        "site": "E.Leclerc · ISBN exact",
+        "url": "https://www.e.leclerc/fp/indiana-jones-jr-et-la-croix-de-rubis-poche-9782010188459"
+      }
+    },
+    {
+      "_id": "3086",
+      "isbn": "9782012092624",
+      "title": "Le spectre des chevaux de bois",
+      "author_details": "Arthur, Robert",
+      "previous_genre": "Roman jeunesse | Enquête • Aventure • Pirates • Fantômes",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Chasse-aux-livres · ISBN exact",
+        "url": "https://www.chasse-aux-livres.fr/prix/2012092624/le-spectre-des-chevaux-de-bois-alfred-hitchcock-9782012092624"
+      }
+    },
+    {
+      "_id": "3099",
+      "isbn": "9782847891836",
+      "title": "Jojo & Paco s’amusent au manège",
+      "author_details": "Wilsdorf, Isabelle",
+      "previous_genre": "BD jeunesse humoristique | Farces • Jeux sportifs • Rivalité avec Madame Biscornue",
+      "age": "À partir de 5 ans",
+      "source": {
+        "site": "BnF · Centre national de la littérature pour la jeunesse",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_5194.pdf#page=1"
+      }
+    },
+    {
+      "_id": "3108",
+      "isbn": "9782818983300",
+      "title": "Cop’s modèles",
+      "author_details": "Cazenove, Christophe|Fenech, Philippe",
+      "previous_genre": "BD ado humoristique | Amitié entre adolescentes • Vie au lycée • Confidences • Réconciliation",
+      "age": "À partir de 12 ans (conseil de lecture)",
+      "source": {
+        "site": "Vivlio Kids · même album, édition numérique",
+        "url": "https://kids.vivlio.com/product/9782818928301_9782818928301_1/mes-cops-tome-3-cops-modeles"
+      }
+    },
+    {
+      "_id": "3142",
+      "isbn": "9782864970842",
+      "title": "Astérix et les Indiens",
+      "author_details": "Uderzo, Albert|Goscinny, René",
+      "previous_genre": "BD jeunesse d’aventure | Enlèvement d’un druide • Traversée de l’Atlantique • Peuples amérindiens • Sauvetage",
+      "age": "À partir de 10 ans",
+      "source": {
+        "site": "Leslibraires.ca · ISBN exact",
+        "url": "https://www.leslibraires.ca/livres/asterix-et-les-indiens-le-film-rene-goscinny-9782864970842.html"
+      }
+    },
+    {
+      "_id": "3330",
+      "isbn": "9782882580504",
+      "title": "Schubert",
+      "author_details": "Salem, Gemma",
+      "previous_genre": "Biographie jeunesse | Schubert • Solitude • Difficultés de reconnaissance • Histoire de la musique",
+      "age": "À partir de 7 ans (conseil de lecture)",
+      "source": {
+        "site": "Fnac · même œuvre, autre édition",
+        "url": "https://www.fnac.com/a7252219/Gemma-Salem-Franz-Schubert"
+      }
+    },
+    {
+      "_id": "3348",
+      "isbn": "9782092770481",
+      "title": "Méga histoire",
+      "author_details": "Dupré, Jean-Paul",
+      "previous_genre": "Encyclopédie jeunesse | Histoire mondiale • Grands événements • Personnages historiques",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Médiathèque de l’Institut français du Cambodge",
+        "url": "https://mediatheque.ifcambodge.com/index.php?id=140&l_typdoc=a%2Cm&lvl=publisher_see&nbr_lignes=230&page=4"
+      }
+    },
+    {
+      "_id": "3390",
+      "isbn": "9782010172502",
+      "title": "Au temps des Mayas, des Aztèques et des Incas",
+      "author_details": "Nougier, Louis-René",
+      "previous_genre": "Documentaire jeunesse historique | Mayas • Aztèques • Incas",
+      "age": "À partir de 11 ans",
+      "source": {
+        "site": "Librest · ISBN exact",
+        "url": "https://www.librest.com/livres/au-temps-des-mayas-des-azteques-et-des-incas-louis-rene-nougier-pierre-joubert_0-818945_9782010172502.html?ctx=785a10906b77104b81baa075c3e2b1d9"
+      }
+    },
+    {
+      "_id": "3425",
+      "isbn": "9782070530694",
+      "title": "La Révolution des savants",
+      "author_details": "Guedj, Denis",
+      "previous_genre": "Documentaire jeunesse historique | Révolution française • Système métrique • Inventions techniques • Mobilisation des savants",
+      "age": "À partir de 14 ans",
+      "source": {
+        "site": "BnF · Centre national de la littérature pour la jeunesse",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3182.pdf#page=2"
       }
     }
   ]
