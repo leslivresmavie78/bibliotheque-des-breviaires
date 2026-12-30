@@ -18087,6 +18087,188 @@
         "url": "https://www.climaginaire.com/chro/c22/22135.html",
         "kind": "📚 Chronique littéraire"
       }
+    },
+    {
+      "_id": "1431",
+      "isbn": "9782749110875",
+      "title": "Sonate cartésienne",
+      "author_details": "Gass, William Howard",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nLe lecteur souligne la profondeur de ces quatre récits sur la solitude et la variété de leurs formes narratives.",
+      "notes": "📰 Presse · ActuaLitté · Clément Solym\n« Sonate cartésienne est une expérience, une aventure littéraire. »",
+      "source": {
+        "site": "ActuaLitté · Clément Solym",
+        "url": "https://actualitte.com/article/42116/chroniques/sonate-cartesienne-william-h-gass",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2813",
+      "isbn": "9782013216340",
+      "title": "Le diable et son valet",
+      "author_details": "Horowitz, Anthony",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice l’a relu plusieurs fois et apprécie particulièrement l’ambiance londonienne. Elle le recommande aux jeunes lecteurs.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« Mais le livre est avant tout un roman qui se lit avec plaisir […] »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4171.pdf#page=5",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2163",
+      "isbn": "2211049311",
+      "title": "Les hamsters n’ont pas de voix",
+      "author_details": "Cherer, Sophie",
+      "previous_notes": "💬 Avis lecteur La Bataille des livres (synthèse)\nUne jeune lectrice apprécie l’histoire drôle, l’héroïne et les illustrations. Elle aime aussi les découvertes sur les hamsters, mais s’étonne de l’absence de numéros aux chapitres.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« Un petit récit sympathique. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4017.pdf#page=1",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2555",
+      "isbn": "9782081641464",
+      "title": "Félix Têtedeveau",
+      "author_details": "Desplat-Duc, Anne-Marie",
+      "previous_notes": "💬 Avis lecteur Délivrer des livres (synthèse)\nUne lectrice apprécie ce court roman facile à lire, plein d’humour et toujours actuel malgré son ancienneté.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« Un livre drôle qui aborde un problème réel. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3887.pdf#page=2",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2308",
+      "isbn": "9782745941831",
+      "title": "Le gardien de l’esprit sacré",
+      "author_details": "Uehashi, Nahoko",
+      "previous_notes": "💬 Avis lecteur Fnac\nUn roman d’aventure et de fantasy agréable, particulièrement adapté aux jeunes lecteurs. Le lecteur apprécie l’univers de Nahoko Uehashi et présente Le gardien de l’esprit sacré comme l’une des œuvres majeures de l’autrice, tout en soulignant la simplicité du récit et son accessibilité pour les 10-15 ans.",
+      "notes": "📚 Chronique littéraire · Ma petite Médiathèque · Bidib\n« Nahoko Uehashi a su créer un univers convaincant dans lequel s’intègre parfaitement cette aventure de « Balsa à la courte lance ». »",
+      "source": {
+        "site": "Ma petite Médiathèque · Bidib",
+        "url": "https://mapetitemediatheque.fr/2013/06/le-gardien-de-lesprit-sacre/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2675",
+      "isbn": "9782700200393",
+      "title": "Le bal des sorcières et autres contes de sorcières",
+      "author_details": "Surget, Alain",
+      "previous_notes": "💬 Avis lecteur Livraddict (synthèse)\nUne lectrice décrit ce livre comme un coup de cœur et apprécie surtout son humour.",
+      "notes": "📚 Chronique littéraire · Nevertwhere\n« […] un de ces livres qui explique sans doute beaucoup comment s’est formé mon goût pour les littératures de l’imaginaire […] »",
+      "source": {
+        "site": "Nevertwhere",
+        "url": "https://nevertwhere.blogspot.com/2016/08/le-bal-des-sorcieres-alain-surget.html",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2804",
+      "isbn": "9782070582655",
+      "title": "Rue de Paris",
+      "author_details": "Gutman, Claude",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLe lecteur est touché par ce récit de deuil et de reconstruction, où David mûrit et cherche à reprendre son destin en main. Il retient la note d’espoir finale.",
+      "notes": "💬 Avis de lecteur · Ricochet · internaute, 2007\n« Un livre émouvant et plein de sensibilité. »",
+      "source": {
+        "site": "Ricochet · internaute, 2007",
+        "url": "https://ricochet-jeunes.org/livres/rue-de-paris",
+        "kind": "💬 Avis de lecteur"
+      }
+    },
+    {
+      "_id": "2835",
+      "isbn": "9782211012829",
+      "title": "Rébecca",
+      "author_details": "Gordon, Sheila",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice se sent plongée dans le contexte de l’époque et garde souvent le cœur serré pendant cette lecture.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« Justesse de ton et simplicité. Deux qualités essentielles qui font du dernier roman de Sheila Gordon une réussite […] »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3420.pdf#page=4",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1340",
+      "isbn": "9782010173325",
+      "title": "Parole de médecin",
+      "author_details": "Cabrol, Christian",
+      "previous_notes": "",
+      "notes": "📚 Revue spécialisée · Histoire des sciences médicales\n« […] témoignage du passé, mais aussi message de foi et plaidoyer passionné, enthousiaste pour un métier qui ne sera jamais comme les autres. »",
+      "source": {
+        "site": "Histoire des sciences médicales",
+        "url": "https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx1992x026x001/HSMx1992x026x001.pdf#page=79",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2824",
+      "isbn": "9782266135726",
+      "title": "L’école qui n’existait pas",
+      "author_details": "Gudule,",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn roman apprécié par une jeune lectrice qui lit pourtant peu habituellement.",
+      "notes": "📚 Chronique littéraire · Christophe Boutier · professeur documentaliste\n« Une histoire qui donne à penser : une réflexion sur l’enfance et l’école que l’on souhaite à nos enfants… »",
+      "source": {
+        "site": "Christophe Boutier · professeur documentaliste",
+        "url": "https://litterature-jeunesse3.over-blog.com/article-gudule-l-ecole-qui-n-existait-pas-94514277.html",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2880",
+      "isbn": "2211034268",
+      "title": "Olga au ski",
+      "author_details": "Brisac, Geneviève",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice trouve cette petite histoire drôle et agréable, portée par l’humour d’Olga et des souvenirs de classe de neige.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« Un univers familial, anecdotique et chaleureux où la petite héroïne commence à percevoir les subtilités des relations humaines. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6458.pdf#page=5",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2605",
+      "isbn": "9782010179495",
+      "title": "La Tue-Mouche",
+      "author_details": "Malineau, Jean-Hugues",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie la poésie du style et la richesse du vocabulaire. L’histoire d’amour lui plaît sans la marquer durablement ; elle l’imagine plus touchante pour des adolescents.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« […] l’auteur décrit fort bien la nature, les jeunes amants, avec leurs pudeurs et leur sensualité […] »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2642.pdf#page=3",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2583",
+      "isbn": "9782266066457",
+      "title": "Mon prof s’allume dans le noir",
+      "author_details": "Coville, Bruce",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nCe lecteur apprécie un univers réussi et une histoire pleine d’humour.",
+      "notes": "📚 Revue spécialisée · Le blog Bifrost · Le Bélial\n« […] ce troisième volume prouve que l’auteur connaît son bréviaire de la SF. »",
+      "source": {
+        "site": "Le blog Bifrost · Le Bélial",
+        "url": "https://blog.belial.fr/post/2018/08/14/M-comme-Mon-prof-est-un-extraterrestre",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2729",
+      "isbn": "9782075090841",
+      "title": "L’évasion de Kamo",
+      "author_details": "Pennac, Daniel",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nL’écriture de Pennac reste appréciée, mais cette lectrice n’a pas accroché : elle trouve l’histoire trop tirée par les cheveux et les personnages trop extrêmes.",
+      "notes": "💬 Avis de lecteur · Critiques Libres · Marcel11\n« J’ai trouvé l’histoire drôle et amusante et le style est contemporain comme tous les livres de Daniel Pennac. »",
+      "source": {
+        "site": "Critiques Libres · Marcel11",
+        "url": "https://www.critiqueslibres.com/livre/20719-une-aventure-de-kamo-tome-4-l-evasion-de-kamo-pennac-daniel",
+        "kind": "💬 Avis de lecteur"
+      }
     }
   ],
   "recommendation_updates": [
@@ -19657,6 +19839,18 @@
       "source": {
         "site": "La P’tite Librairie · France Télévisions",
         "url": "https://www.youtube.com/watch?v=oiFEpwS7qGY",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2824",
+      "isbn": "9782266135726",
+      "title": "L’école qui n’existait pas",
+      "author_details": "Gudule,",
+      "quote": "Olivier Barrot présente ce roman de Gudule lors de sa chronique littéraire du 12 octobre 1994.",
+      "source": {
+        "site": "INA Culture · Olivier Barrot",
+        "url": "https://www.youtube.com/watch?v=mpan5Iq6tq0",
         "kind": "Avis vidéo"
       }
     }
