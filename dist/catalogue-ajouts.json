@@ -15866,6 +15866,94 @@
       "author_details": "Hachette,",
       "year": 2012,
       "source": "https://www.fnac.com/a4071591/Oui-Oui-La-maison-Collectif"
+    },
+    "2463": {
+      "_id": "2463",
+      "isbn": "9782747040105",
+      "title": "La crèche",
+      "author_details": "Bour, Danièle|Bour, Laura|Aubinais, Marie",
+      "year": 2013,
+      "source": "https://mediatheque90.territoiredebelfort.fr/ccvs/index.php?id=37320&lvl=author_see"
+    },
+    "2778": {
+      "_id": "2778",
+      "isbn": "9782070587391",
+      "title": "Jolly Roger et les pirates de \"l’Écu d’or\"",
+      "author_details": "McNaughton, Colin",
+      "year": 1988,
+      "source": "https://obnb.uk/p7712587-jolly-roger-and-the-pirates-of-abdul-the-skinhead"
+    },
+    "2797": {
+      "_id": "2797",
+      "isbn": "9782010204852",
+      "title": "Moi, je s’rai quelqu’un",
+      "author_details": "Irwin, Hadley",
+      "year": 1984,
+      "source": "https://www.kirkusreviews.com/book-reviews/a/hadley-irwin-2/i-be-somebody/"
+    },
+    "3083": {
+      "_id": "3083",
+      "isbn": "9782010188404",
+      "title": "Indiana Jones Jr contre les druides noirs",
+      "author_details": "McCay, William",
+      "year": 1990,
+      "source": "https://search.worldcat.org/title/Young-Indiana-Jones-and-the-circle-of-death/oclc/20827717"
+    },
+    "3095": {
+      "_id": "3095",
+      "isbn": "2010019954",
+      "title": "Le trombone du diable",
+      "author_details": "Arden, William",
+      "year": 1968,
+      "source": "https://obnb.uk/p10320578-alfred-hitchcock-and-the-three-investigators-in-the-mystery-of-the-moaning-cave"
+    },
+    "2550": {
+      "_id": "2550",
+      "isbn": "9782700204162",
+      "title": "Les trafiquants de mémoire",
+      "author_details": "Corgiat, Sylviane",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb349665356"
+    },
+    "2564": {
+      "_id": "2564",
+      "isbn": "9782010142277",
+      "title": "Le robot qui vivait sa vie",
+      "author_details": "Ebly, Philippe",
+      "year": 1978,
+      "source": "https://lesbibliothequesoubliees.fr/bibliotheque-verte/le-robot-qui-vivait-sa-vie/"
+    },
+    "2236": {
+      "_id": "2236",
+      "isbn": "9782226032348",
+      "title": "Neige de printemps",
+      "author_details": "Lacamp, Ysabelle|Galliand, Jean-Marie",
+      "year": 1988,
+      "source": "https://e.lavoisier.fr/produit/444485/9782402507073/neige-de-printemps"
+    },
+    "2276": {
+      "_id": "2276",
+      "isbn": "2211028047",
+      "title": "Le Retour du boa",
+      "author_details": "Noble, Trinka Hakes|Kellogg, Steven",
+      "year": 1984,
+      "source": "https://www.trinkahakesnoble.com/book/jimmys-boa-bounces-back/"
+    },
+    "2173": {
+      "_id": "2173",
+      "isbn": "9782700042702",
+      "title": "L’Égypte",
+      "author_details": "Hart, George",
+      "year": 1988,
+      "source": "https://www.si.edu/object/exploring-past-ancient-egypt-george-hart-illustrated-stephen-biesty%3Asiris_sil_417174"
+    },
+    "2620": {
+      "_id": "2620",
+      "isbn": "9782253037316",
+      "title": "Les mémoires de papa Moumine",
+      "author_details": "Jansson, Tove",
+      "year": 1950,
+      "source": "https://drawnandquarterly.com/books/the-memoirs-of-moominpappa/"
     }
   },
   "covers": {
@@ -21103,6 +21191,123 @@
         "site": "Les Notes",
         "url": "https://www.les-notes.fr/analyse/les-petites-betes/",
         "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2797",
+      "isbn": "9782010204852",
+      "title": "Moi, je s’rai quelqu’un",
+      "author_details": "Irwin, Hadley",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice est touchée par la curiosité et l’innocence de Rap, puis par sa découverte des réalités du monde. Sans en faire son roman préféré, elle ne regrette pas cette lecture.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Une histoire empreinte de compassion sur Rap, dix ans, et sa lutte contre le racisme au tournant du siècle. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/978-0-451-15303-6",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "2545",
+      "isbn": "9782211052023",
+      "title": "Ramona et son père",
+      "author_details": "Cleary, Beverly",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie un portrait de l’enfance à la fois drôle et réaliste, qui aborde les difficultés familiales sans les esquiver. Elle trouve toutefois la fin un peu précipitée.",
+      "notes": "📚 Revue spécialisée · Common Sense Media (traduit de l’anglais)\n« Le livre est drôle et réconfortant, et l’on partage les émotions de Ramona qui essaie de comprendre pourquoi sa famille est si malheureuse. »",
+      "source": {
+        "site": "Common Sense Media (traduit de l’anglais)",
+        "url": "https://www.commonsensemedia.org/book-reviews/ramona-and-her-father",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2670",
+      "isbn": "9782081646254",
+      "title": "On l’appelait Tempête",
+      "author_details": "Thiele, Colin",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn lecteur trouve ce récit très émouvant et adapté à ceux qui commencent à lire.",
+      "notes": "📚 Avis de lecture · Valentina Plisko · Compulsive Reader (traduit de l’anglais)\n« Sa façon d’écrire sur les personnages donne le sentiment d’être proche d’eux. »",
+      "source": {
+        "site": "Valentina Plisko · Compulsive Reader (traduit de l’anglais)",
+        "url": "https://compulsivereader.com/2019/02/18/a-review-of-storm-boy-by-colin-thiele/",
+        "kind": "📚 Avis de lecture"
+      }
+    },
+    {
+      "_id": "2620",
+      "isbn": "9782253037316",
+      "title": "Les mémoires de papa Moumine",
+      "author_details": "Jansson, Tove",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn lecteur considère ce volume comme son préféré des Moumine : il trouve l’histoire drôle, captivante et prend toujours plaisir à retrouver l’univers de Tove Jansson.",
+      "notes": "📰 Presse spécialisée · Kirkus Reviews (traduit de l’anglais)\n« Les mémoires de Papa Moumine sont charmants, et son langage délibérément solennel est un délice. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/tove-jansson/moominpappas-memoirs/",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "2173",
+      "isbn": "9782700042702",
+      "title": "L’Égypte",
+      "author_details": "Hart, George",
+      "previous_notes": "",
+      "notes": "📚 Revue spécialisée · Laurence Veyre · La Revue des livres pour enfants (BnF)\n« Le texte clair sans être simple, très documenté, permet au lecteur de pénétrer dans les complexités de la civilisation égyptienne. »",
+      "source": {
+        "site": "Laurence Veyre · La Revue des livres pour enfants (BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3176.pdf#page=8",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2823",
+      "isbn": "9782081622180",
+      "title": "Un si petit dinosaure",
+      "author_details": "Hall, Willis",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur estime que cette histoire a très bien vieilli et aimerait la voir adaptée au cinéma.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (BnF)\n« Comme les précédents livres de Willis Hall, celui-ci est facile à lire et parfumé à l’humour anglais. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3428.pdf#page=6",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2276",
+      "isbn": "2211028047",
+      "title": "Le Retour du boa",
+      "author_details": "Noble, Trinka Hakes|Kellogg, Steven",
+      "previous_notes": "Avis critique — La Revue des livres pour enfants, n° 105-106 (hiver 1985, synthèse) : une suite toujours loufoque, mais jugée moins réussie qu’Un boa à la ferme ; la critique regrette les changements de ton qui faisaient la force du premier épisode.",
+      "notes": "📚 Revue spécialisée · Scan · NSW Department of Education (traduit de l’anglais)\n« Les situations folles qui suivent donnent à Steven Kellogg l’occasion de créer de magnifiques illustrations aux couleurs pastel lumineuses, qui feront beaucoup rire les lecteurs. »",
+      "source": {
+        "site": "Scan · NSW Department of Education (traduit de l’anglais)",
+        "url": "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/professional-learning/scan/media/documents/archive-pdfs/vol1-10_1982-1991/Scan_1985_4_4_red.pdf#page=28",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2104",
+      "isbn": "9782020962292",
+      "title": "La stratégie des antilopes",
+      "author_details": "Hatzfeld, Jean",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (extrait)\n« Un livre très difficile et qui prend au ventre. »",
+      "notes": "📚 Revue spécialisée · Les Notes\n« L’auteur parvient à inscrire l’Histoire dans son contexte humain, à se faire le trait d’union entre l’Afrique et les Occidentaux désireux de comprendre. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/la-strategie-des-antilopes/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3075",
+      "isbn": "9782351421833",
+      "title": "Chocola & Vanilla",
+      "author_details": "Anno, Moyoko",
+      "previous_notes": "💬 Avis lecteur Fnac\n« La petite fille a adoré cette série de livres »",
+      "notes": "❤️ Avis libraire · Antoine · Fnac Parly 2\n« Chocola et Vanilla est un manga palpitant et magique. »",
+      "source": {
+        "site": "Antoine · Fnac Parly 2",
+        "url": "https://www.fnac.com/a1930635/Chocola-et-Vanilla-Tome-1-Tome-1-Chocola-et-Vanilla-Moyoco-Anno",
+        "kind": "❤️ Avis libraire"
       }
     }
   ],
@@ -37298,6 +37503,29 @@
           0,
           0,
           0,
+          11
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "3075",
+      "isbn": "9782351421833",
+      "title": "Chocola & Vanilla",
+      "author_details": "Anno, Moyoko",
+      "previous_rating": "5",
+      "rating": "4.69",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Chocola-et-Vanilla-Tome-1-Offre-decouverte/a17866609/avis",
+        "votes": 16,
+        "original": "4.69/5",
+        "scope": "Même manga, autre édition poche Offre Découverte du tome 1",
+        "distribution": [
+          0,
+          0,
+          0,
+          5,
           11
         ],
         "checked_on": "2026-12-30"
