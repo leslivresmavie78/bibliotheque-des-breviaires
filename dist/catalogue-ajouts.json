@@ -15626,6 +15626,46 @@
       "author_details": "Boissard, Janine",
       "year": 2001,
       "source": "https://www.bibliotheque-romanswiller.fr/index.php/catalogue?adv_Search=1&id=3057&task=hit&view=Book"
+    },
+    "1440": {
+      "_id": "1440",
+      "isbn": "9782738213570",
+      "title": "La route d’Horus",
+      "author_details": "Gedge, Pauline",
+      "year": 2000,
+      "source": "https://publications.gc.ca/collections/Collection/SN2-11-2000-08.pdf#page=23"
+    },
+    "1375": {
+      "_id": "1375",
+      "isbn": "9782253047094",
+      "title": "Marcel Pagnol",
+      "author_details": "Castans, Raymond",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb349711055"
+    },
+    "2055": {
+      "_id": "2055",
+      "isbn": "9782040270483",
+      "title": "Les roses anglaises",
+      "author_details": "Austin, David",
+      "year": 1993,
+      "source": "https://obnb.uk/p11393279-david-austins-english-roses"
+    },
+    "2067": {
+      "_id": "2067",
+      "isbn": "9782501038799",
+      "title": "Questions au vétérinaire : spécial chat",
+      "author_details": "Fogle, Bruce",
+      "year": 2002,
+      "source": "https://woodstock.bibliocommons.com/v2/record/S26C363956"
+    },
+    "1304": {
+      "_id": "1304",
+      "isbn": "9782221087893",
+      "title": "La Dame d’Abou Simbel / Sous l’acacia d’Occident",
+      "author_details": "Jacq, Christian",
+      "year": 1998,
+      "source": "https://www.fnac.com/a284865/Christian-Jacq-Ramses"
     }
   },
   "covers": {
@@ -20708,6 +20748,58 @@
         "url": "https://literaturkritik.de/public/rezension.php?rez_id=6215",
         "kind": "📚 Revue littéraire"
       }
+    },
+    {
+      "_id": "1440",
+      "isbn": "9782738213570",
+      "title": "La route d’Horus",
+      "author_details": "Gedge, Pauline",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne conclusion appréciée pour l’atmosphère de l’Égypte ancienne et des personnages fascinants, dont la lectrice dit presque ressentir les émotions.",
+      "notes": "📰 Presse · Meredith Renwick · Quill & Quire (traduit de l’anglais)\n« Sa prose est sobre mais élégante, et elle sait rendre le menu d’un repas royal aussi captivant qu’une scène de bataille épique. »",
+      "source": {
+        "site": "Meredith Renwick · Quill & Quire (traduit de l’anglais)",
+        "url": "https://quillandquire.com/review/the-horus-road-lords-of-the-two-lands-volume-three/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2055",
+      "isbn": "9782040270483",
+      "title": "Les roses anglaises",
+      "author_details": "Austin, David",
+      "previous_notes": "",
+      "notes": "📰 Presse · Robert Smaus · Los Angeles Times (traduit de l’anglais)\n« Les photographies de Clay Perry sont d’une beauté envoûtante, évoquant tantôt un tableau flamand, tantôt une fine estampe française, quoique les couleurs soient un peu exagérées. »",
+      "source": {
+        "site": "Robert Smaus · Los Angeles Times (traduit de l’anglais)",
+        "url": "https://www.latimes.com/archives/la-xpm-1993-12-12-re-1086-story.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2067",
+      "isbn": "9782501038799",
+      "title": "Questions au vétérinaire : spécial chat",
+      "author_details": "Fogle, Bruce",
+      "previous_notes": "🩺 Avis professionnel – Dr Michel, vétérinaire : « Clair, précis et très pratique. »",
+      "notes": "📚 Chronique de lecture · Froggy · Frogzine, technicienne en santé animale\n« C’est un bon livre de référence léger pour tous, autant les professionnels que monsieur tout le monde. »",
+      "source": {
+        "site": "Froggy · Frogzine, technicienne en santé animale",
+        "url": "https://frogzine.weebly.com/chroniqueslitteraires/questions-au-vtrinaires-spciale-chats-de-bruce-fogle",
+        "kind": "📚 Chronique de lecture"
+      }
+    },
+    {
+      "_id": "1670",
+      "isbn": "9782207250204",
+      "title": "Le Lit d’acajou",
+      "author_details": "Diwo, Jean",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nUn roman historique jugé très bien documenté, qui fait découvrir Paris, la Révolution et le travail du bois tout en faisant rire et pleurer.",
+      "notes": "📚 Bibliothèque · Médiathèque de l’Alliance française de Dubaï\n« Sur la base de l’histoire du faubourg Saint Antoine et de ses artistes ébénistes, un roman sur une saga familiale bien mené. »",
+      "source": {
+        "site": "Médiathèque de l’Alliance française de Dubaï",
+        "url": "https://mediatheque-afdubai.org/index.php?id=12940&lvl=notice_display",
+        "kind": "📚 Bibliothèque"
+      }
     }
   ],
   "recommendation_updates": [
@@ -22338,6 +22430,18 @@
       "source": {
         "site": "La P’tite Librairie · François Busnel",
         "url": "https://www.youtube.com/watch?v=XE8ZLPwQ534",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "3308",
+      "isbn": "9782070420070",
+      "title": "Le Vieil Homme et la Mer / The Old Man and the Sea",
+      "author_details": "Hemingway, Ernest",
+      "quote": "Nicolas Carreau conseille le classique d’Ernest Hemingway dans sa chronique culturelle d’été.",
+      "source": {
+        "site": "Europe 1 · Nicolas Carreau",
+        "url": "https://www.youtube.com/watch?v=WpEPSDR91Us",
         "kind": "Avis vidéo"
       }
     }
@@ -36557,6 +36661,144 @@
           1,
           0,
           7
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "24",
+      "isbn": "9782702130926",
+      "title": "Cadavre X",
+      "author_details": "Cornwell, Patricia",
+      "previous_rating": "5",
+      "rating": "3.77",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a1183759/Patricia-Cornwell-Cadavre-X",
+        "votes": 13,
+        "original": "3.77/5",
+        "scope": "Même roman, autre édition poche ISBN 9782253171829",
+        "distribution": [
+          0,
+          3,
+          2,
+          3,
+          5
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "1192",
+      "isbn": "9782709612623",
+      "title": "Racines",
+      "author_details": "Haley, Alex",
+      "previous_rating": "5",
+      "rating": "4.91",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a691657/Alex-Haley-Racines",
+        "votes": 11,
+        "original": "4.91/5",
+        "scope": "Même roman, autre édition poche ISBN 9782290053935",
+        "distribution": [
+          0,
+          0,
+          0,
+          1,
+          10
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "1322",
+      "isbn": "9782266025874",
+      "title": "Jamais sans ma fille",
+      "author_details": "Mahmoody, Betty|Hoffer, William",
+      "previous_rating": "5",
+      "rating": "4.92",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Jamais-sans-ma-fille-tome-1/a203436/avis",
+        "votes": 26,
+        "original": "4.92/5",
+        "scope": "Même récit original, tome 1, autre édition poche",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          24
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "1175",
+      "isbn": "9782511027356",
+      "title": "Un long dimanche de fiançailles",
+      "author_details": "Japrisot, Sébastien",
+      "previous_rating": "5",
+      "rating": "4.73",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a185894/Sebastien-Japrisot-Un-long-dimanche-de-fiancailles",
+        "votes": 26,
+        "original": "4.73/5",
+        "scope": "Même roman, autre édition poche",
+        "distribution": [
+          0,
+          0,
+          1,
+          5,
+          20
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "3308",
+      "isbn": "9782070420070",
+      "title": "Le Vieil Homme et la Mer / The Old Man and the Sea",
+      "author_details": "Hemingway, Ernest",
+      "previous_rating": "5",
+      "rating": "4.55",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a11550786/Ernest-Hemingway-Le-vieil-homme-et-la-mer",
+        "votes": 56,
+        "original": "4.55/5",
+        "scope": "Même roman, édition française non bilingue",
+        "distribution": [
+          2,
+          0,
+          4,
+          9,
+          41
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "565",
+      "isbn": "9782226078339",
+      "title": "Ce que vivent les roses",
+      "author_details": "Clark, Mary Higgins",
+      "previous_rating": "5",
+      "rating": "4.85",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a5925/Mary-Higgins-Clark-Ce-que-vivent-les-roses",
+        "votes": 13,
+        "original": "4.85/5",
+        "scope": "Même roman, autre édition poche",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          11
         ],
         "checked_on": "2026-12-30"
       }
