@@ -13642,6 +13642,30 @@
       "author_details": "Chaulet, Georges",
       "year": 1984,
       "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/DOSSIER_562.pdf#page=12"
+    },
+    "383": {
+      "_id": "383",
+      "isbn": "9782075174206",
+      "title": "Tout ce que vous pensez savoir sur les petites bêtes est faux !",
+      "author_details": "Crumpton, Nick|Scott, Gavin",
+      "year": 2022,
+      "source": "https://online.flipbuilder.com/nosycrow/uzqk/files/basic-html/page186.html"
+    },
+    "1613": {
+      "_id": "1613",
+      "isbn": "9782012023475",
+      "title": "La Trace",
+      "author_details": "Féret-Fleury, Christine",
+      "year": 2012,
+      "source": "https://www.bm-auxerre.fr/index.php/notices/trace-la"
+    },
+    "1359": {
+      "_id": "1359",
+      "isbn": "9782226077233",
+      "title": "Dans ma peau",
+      "author_details": "Lessing, Doris",
+      "year": 1994,
+      "source": "https://ci.nii.ac.jp/ncid/BA23764358"
     }
   },
   "covers": {
@@ -18269,6 +18293,188 @@
         "url": "https://www.critiqueslibres.com/livre/20719-une-aventure-de-kamo-tome-4-l-evasion-de-kamo-pennac-daniel",
         "kind": "💬 Avis de lecteur"
       }
+    },
+    {
+      "_id": "2348",
+      "isbn": "9782700229196",
+      "title": "Souviens-toi de Titus",
+      "author_details": "Nozière, Jean-Paul",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLes changements de point de vue et les personnages plaisent à cette lectrice, qui apprécie aussi la légère touche sentimentale de l’enquête.",
+      "notes": "💬 Avis de lecteur · Polars Pourpres\n« […] les deux dernières pages du livre réservent une « chute », au propre comme au figuré, assez mystérieuse et totalement inattendue. »",
+      "source": {
+        "site": "Polars Pourpres",
+        "url": "https://polars.pourpres.net/polar-6766-votes",
+        "kind": "💬 Avis de lecteur"
+      }
+    },
+    {
+      "_id": "2643",
+      "isbn": "9782070332878",
+      "title": "La Sorcière des neiges",
+      "author_details": "Livingstone, Ian",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nLe lecteur apprécie les nombreux chemins possibles et trouve cette aventure accessible aux débutants, sans être dépourvue d’intérêt pour les habitués.",
+      "notes": "💬 Avis de lecteur · Planète LDVELH · Aragorn\n« L’histoire en général se révèle assez palpitante et le livre vous tiendra sans problème en haleine jusqu’au paragraphe 400. »",
+      "source": {
+        "site": "Planète LDVELH · Aragorn",
+        "url": "https://www.planete-ldvelh.com/page/defi9.html",
+        "kind": "💬 Avis de lecteur"
+      }
+    },
+    {
+      "_id": "2645",
+      "isbn": "9782070332670",
+      "title": "L’île du roi lézard",
+      "author_details": "Livingstone, Ian",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres (synthèse)\nUne aventure aux paysages variés et à l’atmosphère réussie, malgré des combats nombreux et répétitifs.",
+      "notes": "📚 Chronique littéraire · Le journal de Feanor\n« De plus, le dépaysement – l’aventure à lieu dans une île tropicale – est pour beaucoup pour l’intérêt de ce livre jeu. »",
+      "source": {
+        "site": "Le journal de Feanor",
+        "url": "https://feanor-journal.blogspot.com/2012/08/lile-du-roi-lezard.html",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2270",
+      "isbn": "2211053696",
+      "title": "Histoire d’Édouard",
+      "author_details": "Dumas, Philippe",
+      "previous_notes": "Avis critique — La Revue des livres pour enfants, n° 186 (avril 1999, synthèse) : la revue salue le charme des dessins à la plume et à l’aquarelle, ainsi que la profondeur et la simplicité du récit, qui ont fait de cet album un classique.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« L’agrément de l’histoire, c’est qu’elle échappe à la convention et aux habituelles morales. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2434.pdf#page=6",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2535",
+      "isbn": "9782081617490",
+      "title": "L’année du mistouflon",
+      "author_details": "Chapouton, Anne-Marie",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres (synthèse)\nUn récit fantastique jugé régalant et adapté aux plus jeunes.",
+      "notes": "📚 Revue spécialisée · Littérature & Jeunesse · Anne-Marie Mercier\n« Les illustrations de Gérad Franquin sont… du Franquin : parfaites pour accompagner ce récit loufoque. »",
+      "source": {
+        "site": "Littérature & Jeunesse · Anne-Marie Mercier",
+        "url": "https://www.lietje.fr/2014/10/18/lannee-du-mistouflon/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2513",
+      "isbn": "9782070564941",
+      "title": "Le Muet du roi Salomon",
+      "author_details": "Beaude, Pierre-Marie",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue apprécie la richesse de ce roman initiatique et philosophique. Elle juge la lecture exigeante, mais passionnante, notamment dans sa réflexion sur le pouvoir et l’écriture.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · BnF\n« Un beau roman philosophique et initiatique : de la solitude à la mort, du pouvoir à la corruption […] »",
+      "source": {
+        "site": "La Revue des livres pour enfants · BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3328.pdf#page=6",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2243",
+      "isbn": "9782871421009",
+      "title": "La maman et le bébé terrible",
+      "author_details": "Lindgren, Barbro|Erikson, Eva",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lectrice très déçue de retrouver une histoire modifiée par rapport au livre de son enfance. Elle regrette aussi le petit format de cette édition.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Le propos est soutenu des illustrations dynamiques et tendres qui renforcent le comique des situations. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/la-maman-et-le-bebe-terrible",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "383",
+      "isbn": "9782075174206",
+      "title": "Tout ce que vous pensez savoir sur les petites bêtes est faux !",
+      "author_details": "Crumpton, Nick|Scott, Gavin",
+      "previous_notes": "📚 Avis libraire / bibliothèque Les libraires (synthèse)\nLa revue apprécie la manière dont ce documentaire démonte les idées reçues sur les petites bêtes, avec des dessins colorés et dynamiques qui renforcent les explications.",
+      "notes": "📚 Revue spécialisée · Tout lire · Petites bêtes de papier\n« […] un formidable catalogue qui déconstruit les idées reçues. »",
+      "source": {
+        "site": "Tout lire · Petites bêtes de papier",
+        "url": "https://toutlire.ca/petites-betes-de-papier/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1613",
+      "isbn": "9782012023475",
+      "title": "La Trace",
+      "author_details": "Féret-Fleury, Christine",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne écriture vive et entraînante, mais une lectrice déçue par l’ambiance très sombre et les personnages peu approfondis. Elle attendait davantage de romance et de fantastique.",
+      "notes": "📚 Chronique littéraire · Délivrer des livres · Hérisson\n« […] j’ai eu un coup de coeur pour la partie road trip, pour les histoires humaines et les confrontations avec la réalité. »",
+      "source": {
+        "site": "Délivrer des livres · Hérisson",
+        "url": "https://delivrer-des-livres.fr/la-trace/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "974",
+      "isbn": "9782207260463",
+      "title": "Soldat des brumes ; soldat d’Aretê",
+      "author_details": "Wolfe, Gene",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur a adoré le premier roman et son idée de départ. Il apprécie aussi le second, mais le trouve plus confus et moins rythmé, surtout à la fin.",
+      "notes": "📚 Revue spécialisée · ActuSF\n« […] tous ces éléments donnent au texte le même souffle que les plus grandes épopées. »",
+      "source": {
+        "site": "ActuSF",
+        "url": "https://www.actusf.com/detail-d-un-article/soldat-des-brumes-l-integrale-1-et",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1359",
+      "isbn": "9782226077233",
+      "title": "Dans ma peau",
+      "author_details": "Lessing, Doris",
+      "previous_notes": "📰 Critique Kirkus Reviews (synthèse en français)\nUne autobiographie saluée pour son écriture claire et intelligente et pour la franchise avec laquelle l’autrice examine son parcours, sans complaisance envers elle-même.",
+      "notes": "📰 Presse · Kirkus Reviews (traduit de l’anglais)\n« […] ce premier volume de son autobiographie reflète toutes ses qualités remarquables. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/doris-lessing/under-my-skin/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2790",
+      "isbn": "2070331342",
+      "title": "Les petites filles modèles",
+      "author_details": "Ségur, Sophie de",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nUne lectrice retrouve la qualité de l’écriture et la magie de son souvenir d’enfance, tout en étant moins enchantée par cette relecture adulte.",
+      "notes": "📚 Chronique littéraire · La bibliothèque de Bénédicte\n« […] il est tout à fait intéressant de s’y pencher avec un regard adulte pour mieux se représenter le quotidien de cette époque. »",
+      "source": {
+        "site": "La bibliothèque de Bénédicte",
+        "url": "https://labibliothequedebenedicte.wordpress.com/2024/04/10/les-petites-filles-modeles-comtesse-de-segur/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2493",
+      "isbn": "9782013225298",
+      "title": "Le cheval sans tête",
+      "author_details": "Berna, Paul",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur peu convaincu, qui a eu du mal à avancer dans le livre et n’a commencé à accrocher que vers la fin.",
+      "notes": "💬 Avis de lecteur · Ricochet · internaute\n« Un livre parfait pour ceux qui aiment les mystères, mais il y a du vieux français parfois difficile à comprendre. »",
+      "source": {
+        "site": "Ricochet · internaute",
+        "url": "https://ricochet-jeunes.org/livres/le-cheval-sans-tete-0",
+        "kind": "💬 Avis de lecteur"
+      }
+    },
+    {
+      "_id": "1227",
+      "isbn": "9782070381050",
+      "title": "La Métamorphose et autres récits",
+      "author_details": "Kafka, Franz",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne découverte utile pour sa culture générale, mais qui n’a pas procuré beaucoup de plaisir à ce lecteur.",
+      "notes": "📚 Revue spécialisée · Larousse · La Métamorphose\n« Le choc que ce texte provoque chez le lecteur naît de la manière dont Kafka transpose sur le plan physique l’aliénation de son héros […] »",
+      "source": {
+        "site": "Larousse · La Métamorphose",
+        "url": "https://www.larousse.fr/encyclopedie/litterature/Franz_Kafka/174353",
+        "kind": "📚 Revue spécialisée"
+      }
     }
   ],
   "recommendation_updates": [
@@ -19851,6 +20057,18 @@
       "source": {
         "site": "INA Culture · Olivier Barrot",
         "url": "https://www.youtube.com/watch?v=mpan5Iq6tq0",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1227",
+      "isbn": "9782070381050",
+      "title": "La Métamorphose et autres récits",
+      "author_details": "Kafka, Franz",
+      "quote": "Marie-Pierre Poulin, bibliothécaire au Goethe-Institut Montréal, recommande ce classique toujours actuel. Première vidéo, en anglais sous-titrée en français.",
+      "source": {
+        "site": "Goethe-Institut · Marie-Pierre Poulin",
+        "url": "https://www.goethe.de/ins/fr/fr/m/kul/li/lit/kaf/25564926.html",
         "kind": "Avis vidéo"
       }
     }
