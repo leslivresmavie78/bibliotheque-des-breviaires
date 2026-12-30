@@ -15802,6 +15802,70 @@
       "author_details": "Clark, Mary Higgins",
       "year": 1980,
       "source": "https://openlibrary.org/books/OL4092123M/The_Cradle_Will_Fall?show_page_status=1"
+    },
+    "2146": {
+      "_id": "2146",
+      "isbn": "9782755804492",
+      "title": "Les chevaliers",
+      "author_details": "Buquet, Samuel|Le Bel, Blanche",
+      "year": 2013,
+      "source": "https://www.mollat.com/livres/1057909/blanche-le-bel-les-chevaliers"
+    },
+    "2215": {
+      "_id": "2215",
+      "isbn": "9782070652143",
+      "title": "Les petites bêtes",
+      "author_details": "Gravier-Badreddine, Delphine",
+      "year": 2013,
+      "source": "https://www.bm-auxerre.fr/node/16338612"
+    },
+    "2391": {
+      "_id": "2391",
+      "isbn": "9782266233118",
+      "title": "Hunger Games : la trilogie",
+      "author_details": "Collins, Suzanne",
+      "year": 2010,
+      "source": "https://www.goodreads.com/work/editions/11349083-the-hunger-games-box-set"
+    },
+    "2783": {
+      "_id": "2783",
+      "isbn": "9782266179515",
+      "title": "La minispionne se jette à l’eau",
+      "author_details": "Marshall, Jill",
+      "year": 2006,
+      "source": "https://natlib.govt.nz/records/20626848"
+    },
+    "2923": {
+      "_id": "2923",
+      "isbn": "9782014648836",
+      "title": "Jusqu’au bout du rêve...",
+      "author_details": "Company, Walt Disney",
+      "year": 2014,
+      "source": "https://www.livreshebdo.fr/livres/violetta-saison-1-lintegrale-volume-1-jusquau-bout-du-reve-hachette-jeunesse-collection"
+    },
+    "3255": {
+      "_id": "3255",
+      "isbn": "9782218969751",
+      "title": "Pas touche à mon coussin !",
+      "author_details": "Moncomble, Gérard",
+      "year": 2008,
+      "source": "https://mediatheque.ccpvm.fr/index.php?id=88968&lvl=author_see"
+    },
+    "3268": {
+      "_id": "3268",
+      "isbn": "9782218969768",
+      "title": "Jamais vu un cadeau aussi nul !",
+      "author_details": "Moncomble, Gérard",
+      "year": 2008,
+      "source": "https://mediatheques-ifv.org/index.php?id=21798&lvl=notice_display"
+    },
+    "2439": {
+      "_id": "2439",
+      "isbn": "9782012274419",
+      "title": "Oui-Oui — La Maison",
+      "author_details": "Hachette,",
+      "year": 2012,
+      "source": "https://www.fnac.com/a4071591/Oui-Oui-La-maison-Collectif"
     }
   },
   "covers": {
@@ -20986,6 +21050,58 @@
       "source": {
         "site": "Danielle Bertrand · Ricochet",
         "url": "https://www.ricochet-jeunes.org/livres/premier-arrive-premier-servi",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2783",
+      "isbn": "9782266179515",
+      "title": "La minispionne se jette à l’eau",
+      "author_details": "Marshall, Jill",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne suite très appréciée par ce lecteur, qui recommande d’avoir lu le premier tome pour bien comprendre les aventures de Jane.",
+      "notes": "📚 Revue spécialisée · LoveReading4Kids (traduit de l’anglais)\n« De l’action, des gadgets incroyables, une intrigue échevelée : une aventure non-stop du début à la fin. »",
+      "source": {
+        "site": "LoveReading4Kids (traduit de l’anglais)",
+        "url": "https://www.lovereading4kids.co.uk/book/1700/Jane-Blonde-Spies-Trouble-by-Jill-Marshall.html",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2801",
+      "isbn": "9782203011755",
+      "title": "Comment faire bouillir un dragon",
+      "author_details": "Cowell, Cressida",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn lecteur apprécie ce nouveau tome et y ressent davantage le danger et l’urgence.",
+      "notes": "📚 Revue spécialisée · Climaginaire\n« En somme, un cinquième tome vitaminé, rythmé et très drôle, qui séduira les lecteurs comme l'avaient fait les premiers. »",
+      "source": {
+        "site": "Climaginaire",
+        "url": "https://www.climaginaire.com/chro/c37/37854.html",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2821",
+      "isbn": "9782211200981",
+      "title": "J’élève ma poupée",
+      "author_details": "Honoré, Christophe",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre jugé drôle et subtil, sans mièvrerie, qui peut plaire autant aux parents qu’aux enfants.",
+      "notes": "📰 Presse · Télérama\n« Bref, le livre devrait faire autorité dans les cours de récré. »",
+      "source": {
+        "site": "Télérama",
+        "url": "https://www.telerama.fr/livres/jeleve-ma-poupee,57071.php",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2215",
+      "isbn": "9782070652143",
+      "title": "Les petites bêtes",
+      "author_details": "Gravier-Badreddine, Delphine",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nLa lampe magique a éveillé la curiosité d’un enfant peu attiré par les livres scientifiques. Son parent regrette toutefois qu’elle serve sur un nombre limité de pages.",
+      "notes": "📚 Revue spécialisée · Les Notes\n« la collection fait comme toujours la part belle aux illustrations, complétées de textes concis bien adaptés aux enfants de 3 à 7 ans. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/les-petites-betes/",
         "kind": "📚 Revue spécialisée"
       }
     }
@@ -37091,6 +37207,98 @@
           5,
           11,
           36
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "2304",
+      "isbn": "9782266208178",
+      "title": "Une Sombre Prophétie",
+      "author_details": "Hunter, Erin",
+      "previous_rating": "5",
+      "rating": "4.88",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a2998564/La-Guerre-Des-Clans-Cycle-I-Livre-VI-Tome-06-La-guerre-des-Clans-cycle-I-tome-6-Une-sombre-prophetie-poche-Erin-Hunter",
+        "votes": 48,
+        "original": "4.88/5",
+        "scope": "Édition exacte ISBN 9782266208178, cycle I tome 6",
+        "distribution": [
+          0,
+          0,
+          0,
+          6,
+          42
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "2287",
+      "isbn": "9782266206426",
+      "title": "Coucher de soleil",
+      "author_details": "Hunter, Erin",
+      "previous_rating": "5",
+      "rating": "4.78",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a3400220/La-Guerre-Des-Clans-La-derniere-prophetie-Cycle-II-Livre-VI-Tome-06-La-guerre-des-Clans-cycle-II-La-derniere-prophetie-tome-6-Coucher-de-soleil-Erin-Hunter",
+        "votes": 18,
+        "original": "4.78/5",
+        "scope": "Édition exacte ISBN 9782266206426, cycle II tome 6",
+        "distribution": [
+          0,
+          0,
+          1,
+          2,
+          15
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "2288",
+      "isbn": "9782266176996",
+      "title": "Minuit",
+      "author_details": "Hunter, Erin",
+      "previous_rating": "5",
+      "rating": "4.86",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a2419178/La-Guerre-Des-Clans-La-derniere-prophetie-Cycle-II-Livre-I-Tome-01-La-guerre-des-Clans-cycle-II-La-derniere-prophetie-tome-1-Minuit-Erin-Hunter",
+        "votes": 22,
+        "original": "4.86/5",
+        "scope": "Édition exacte ISBN 9782266176996, cycle II tome 1",
+        "distribution": [
+          0,
+          0,
+          1,
+          1,
+          20
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "2812",
+      "isbn": "9782013224215",
+      "title": "Le faucon malté",
+      "author_details": "Horowitz, Anthony",
+      "previous_rating": "5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a7589539/Anthony-Horowitz-Les-Freres-Diamant-Le-faucon-malte",
+        "votes": 11,
+        "original": "5.00/5",
+        "scope": "Même roman, autre édition poche ISBN 9782017297437, tome 1",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          11
         ],
         "checked_on": "2026-12-30"
       }
