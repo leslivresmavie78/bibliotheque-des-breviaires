@@ -15666,6 +15666,142 @@
       "author_details": "Jacq, Christian",
       "year": 1998,
       "source": "https://www.fnac.com/a284865/Christian-Jacq-Ramses"
+    },
+    "277": {
+      "_id": "277",
+      "isbn": "9782070705726",
+      "title": "La goutte d’or",
+      "author_details": "Tournier, Michel",
+      "year": 1985,
+      "source": "https://data.bnf.fr/fr/ark:/12148/cb12098154f"
+    },
+    "59": {
+      "_id": "59",
+      "isbn": "9782215134565",
+      "title": "Loin des yeux, près du cœur",
+      "author_details": "Guilbault, Geneviève|Addison, Marilou",
+      "year": 2016,
+      "source": "https://www.communication-jeunesse.qc.ca/createurs/addison-marilou/"
+    },
+    "1730": {
+      "_id": "1730",
+      "isbn": "9782130651987",
+      "title": "Ma vie : Esquisse de quelques souvenirs",
+      "author_details": "Andreas-Salomé, Lou",
+      "year": 1951,
+      "source": "https://www.helveticarchives.admin.ch/detail.aspx?ID=1327000"
+    },
+    "716": {
+      "_id": "716",
+      "isbn": "9782505115458",
+      "title": "Le projet Semaille",
+      "author_details": "Gondaira, Hitsuji",
+      "year": 2021,
+      "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-882709-4"
+    },
+    "2260": {
+      "_id": "2260",
+      "isbn": "9782211236676",
+      "title": "Premier arrivé, premier servi !",
+      "author_details": "Ōmura, Tomoko",
+      "year": 2017,
+      "source": "https://www.poplar.co.jp/book/search/result/archive/2610043.html"
+    },
+    "127": {
+      "_id": "127",
+      "isbn": "9782386141744",
+      "title": "Métronome - L’histoire de France au rythme du métro parisien",
+      "author_details": "Breuil-Salles, Marine|Gay, Laurence|Deutsch, Lorànt",
+      "year": 2025,
+      "source": "https://www.quellehistoire.com/produit/le-metronome/"
+    },
+    "2159": {
+      "_id": "2159",
+      "isbn": "9782490129508",
+      "title": "Les Super-Légumes",
+      "author_details": "Chefclub,",
+      "year": 2022,
+      "source": "https://www.chefclub.tv/story/"
+    },
+    "57": {
+      "_id": "57",
+      "isbn": "9782700249392",
+      "title": "Vive la 6e !",
+      "author_details": "Valente, Ségolène",
+      "year": 2015,
+      "source": "https://mediatheque-ifm.org/index.php?id=43855&lvl=notice_display"
+    },
+    "3285": {
+      "_id": "3285",
+      "isbn": "9782218996382",
+      "title": "Ratus chez les cow-boys",
+      "author_details": "Guion, Jeanine|Guion, Jean",
+      "year": 2010,
+      "source": "https://jeunesse.mabibli.be/node/11480883"
+    },
+    "2443": {
+      "_id": "2443",
+      "isbn": "9782747061759",
+      "title": "Petit Ours Brun découvre le ski",
+      "author_details": "Aubinais, Marie|Bour, Danièle",
+      "year": 2016,
+      "source": "https://education.persee.fr/authority/1795828"
+    },
+    "139": {
+      "_id": "139",
+      "isbn": "2017144606",
+      "title": "Super-Héros - 52 Histoires pour l’année",
+      "author_details": "Marvel,",
+      "year": 2021,
+      "source": "https://www.hachette.fr/livre/marvel-52-histoires-pour-lannee-super-heros-9782017144601/"
+    },
+    "2168": {
+      "_id": "2168",
+      "isbn": "9782017236863",
+      "title": "Au secours des dinosaures",
+      "author_details": "Studios, Universal",
+      "year": 2023,
+      "source": "https://www.hachette.fr/livre/jurassic-world-la-colo-du-cretace-18-au-secours-des-dinosaures-9782017236863/"
+    },
+    "3082": {
+      "_id": "3082",
+      "isbn": "9782011801401",
+      "title": "Docteur Orchidée mène l’enquête (Cluedo, tome 14)",
+      "author_details": "Quenot, Katherine",
+      "year": 2017,
+      "source": "https://www.mollat.com/livres/1052355/katherine-quenot-cluedo-docteur-orchidee-mene-l-enquete"
+    },
+    "2984": {
+      "_id": "2984",
+      "isbn": "9782011801135",
+      "title": "Seconde chance",
+      "author_details": "Kalengula, Catherine",
+      "year": 2016,
+      "source": "https://bm-grenoble.fr/detailstatic.aspx?RSC_BASE=SYRACUSE&RSC_DOCID=762714&TITLE=soy-luna-2-seconde-chance-disney&_lg=fr-FR"
+    },
+    "2985": {
+      "_id": "2985",
+      "isbn": "9782011801388",
+      "title": "Amour ou amitié ?",
+      "author_details": "Kalengula, Catherine",
+      "year": 2016,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb451159874"
+    },
+    "2986": {
+      "_id": "2986",
+      "isbn": "9782011801463",
+      "title": "Une finale en or",
+      "author_details": "Kalengula, Catherine",
+      "year": 2016,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb451303641"
+    },
+    "549": {
+      "_id": "549",
+      "isbn": "9782226011503",
+      "title": "La clinique du docteur H.",
+      "author_details": "Clark, Mary Higgins",
+      "year": 1980,
+      "source": "https://openlibrary.org/books/OL4092123M/The_Cradle_Will_Fall?show_page_status=1"
     }
   },
   "covers": {
@@ -20800,6 +20936,58 @@
         "url": "https://mediatheque-afdubai.org/index.php?id=12940&lvl=notice_display",
         "kind": "📚 Bibliothèque"
       }
+    },
+    {
+      "_id": "1730",
+      "isbn": "9782130651987",
+      "title": "Ma vie : Esquisse de quelques souvenirs",
+      "author_details": "Andreas-Salomé, Lou",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur apprécie l’intelligence et la liberté de cette autobiographie, ainsi que les éclairages apportés sur Nietzsche, Rilke et Freud.",
+      "notes": "📰 Revue spécialisée · Jean-Pierre Deschepper · Revue Philosophique de Louvain\n« Toute biographie devrait s'inspirer de celle-ci, qui échappe à toutes les tentations de la facilité du récit-récitation asservi à la chronologie. »",
+      "source": {
+        "site": "Jean-Pierre Deschepper · Revue Philosophique de Louvain",
+        "url": "https://www.persee.fr/doc/phlou_0035-3841_1978_num_76_32_6004_t1_0498_0000_2",
+        "kind": "📰 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "370",
+      "isbn": "9782381750019",
+      "title": "L’hôtel à insectes",
+      "author_details": "Walden, Libby|Robin, Clover",
+      "previous_notes": "💬 Avis lecteur\nBienvenue dans un superbe hôtel réservé aux insectes et à de petits animaux. Abeilles, chenille et papillons, scarabées, petits serpents, araignées, coccinelles sont observés, le texte donne de nombreux éléments documentaires sur chacun et le lecteur en trouvera bien d'autres encore sous les volets à soulever. Le livre donne également les caractéristiques de base de la partie d'hôtel convenant à chacun des hôtes. Des apprentissages ludiques avec de nombreux volets à soulever.",
+      "notes": "📚 Avis enseignant · Lucy Newton, enseignante · ReadingZone (traduit de l’anglais)\n« Le livre regorge de belles illustrations, avec des rabats qui dissimulent encore plus d’informations. »",
+      "source": {
+        "site": "Lucy Newton, enseignante · ReadingZone (traduit de l’anglais)",
+        "url": "https://www.readingzone.com/books/bug-hotel/",
+        "kind": "📚 Avis enseignant"
+      }
+    },
+    {
+      "_id": "1475",
+      "isbn": "9782707306951",
+      "title": "L’amant",
+      "author_details": "Duras, Marguerite",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Un texte d'une intensité rare, devenu un classique de la littérature contemporaine. »\n\n📰 Presse Le Monde des Livres\n« Un chef-d'œuvre d'émotion et de dépouillement. »\n\n💬 Avis lecteur Fnac\n« Un roman bouleversant, porté par une écriture unique et inoubliable. »",
+      "notes": "❤️ Avis libraire · Jérôme · Fnac Créteil\n« Servie aussi par une écriture blanche dénuée de fioritures et quasi organique, fondamentale. Laissez-vous aimanter par ce diamant qu'est L'Amant ! »",
+      "source": {
+        "site": "Jérôme · Fnac Créteil",
+        "url": "https://www.fnac.com/a155174/Marguerite-Duras-L-amant?CtoPid=228802&oref=f29f6f63-2590-d9c1-3a0a-fe93d3b1c56a",
+        "kind": "❤️ Avis libraire"
+      }
+    },
+    {
+      "_id": "2260",
+      "isbn": "9782211236676",
+      "title": "Premier arrivé, premier servi !",
+      "author_details": "Ōmura, Tomoko",
+      "previous_notes": "❤️ Avis libraire Fnac\n« Bravez la pluie, les oiseaux et suivez cette farandole d'insectes »\n\n💬 Avis lecteur Fnac\n« Très bon livre amusant avec les insectes. »",
+      "notes": "📚 Revue spécialisée · Danielle Bertrand · Ricochet\n« On ne le saura qu’à la toute fin puisque Tomoko Ohmura ménage habilement le suspense dans cet album au format surprenant. »",
+      "source": {
+        "site": "Danielle Bertrand · Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/premier-arrive-premier-servi",
+        "kind": "📚 Revue spécialisée"
+      }
     }
   ],
   "recommendation_updates": [
@@ -22442,6 +22630,18 @@
       "source": {
         "site": "Europe 1 · Nicolas Carreau",
         "url": "https://www.youtube.com/watch?v=WpEPSDR91Us",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "1475",
+      "isbn": "9782707306951",
+      "title": "L’amant",
+      "author_details": "Duras, Marguerite",
+      "quote": "François Busnel recommande L’Amant parmi dix classiques à redécouvrir (à 10 min 45).",
+      "source": {
+        "site": "La P’tite Librairie · François Busnel",
+        "url": "https://www.youtube.com/watch?v=SUHvjGNVgug&t=645s",
         "kind": "Avis vidéo"
       }
     }
@@ -36799,6 +36999,98 @@
           0,
           2,
           11
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "241",
+      "isbn": "9782253040828",
+      "title": "Ces messieurs de Saint-Malo",
+      "author_details": "Simiot, Bernard",
+      "previous_rating": "5",
+      "rating": "4.52",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a245337/Bernard-Simiot-Ces-messieurs-de-St-Malo-Ces-messieurs-de-St-Malo-Tome-1",
+        "votes": 27,
+        "original": "4.52/5",
+        "scope": "Édition exacte ISBN 9782253040828, tome 1",
+        "distribution": [
+          0,
+          0,
+          2,
+          9,
+          16
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "2413",
+      "isbn": "9782377312184",
+      "title": "Midi pile",
+      "author_details": "Dautremer, Rébecca",
+      "previous_rating": "5",
+      "rating": "5.00",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a13368099/Rebecca-Dautremer-Midi-pile",
+        "votes": 39,
+        "original": "5.00/5",
+        "scope": "Édition exacte ISBN 9782377312184",
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          39
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "549",
+      "isbn": "9782226011503",
+      "title": "La clinique du docteur H.",
+      "author_details": "Clark, Mary Higgins",
+      "previous_rating": "5",
+      "rating": "4.82",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a59506/Mary-Higgins-Clark-La-Clinique-du-docteur-H?oref=c961261b-857c-9546-9049-594a49b18c9a",
+        "votes": 17,
+        "original": "4.82/5",
+        "scope": "Même roman, autre édition poche ISBN 9782253029335",
+        "distribution": [
+          0,
+          0,
+          1,
+          1,
+          15
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "1475",
+      "isbn": "9782707306951",
+      "title": "L’amant",
+      "author_details": "Duras, Marguerite",
+      "previous_rating": "5",
+      "rating": "4.55",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a155174/Marguerite-Duras-L-amant?CtoPid=228802&oref=f29f6f63-2590-d9c1-3a0a-fe93d3b1c56a",
+        "votes": 53,
+        "original": "4.55/5",
+        "scope": "Édition Minuit broché ISBN 9782707306951",
+        "distribution": [
+          0,
+          1,
+          5,
+          11,
+          36
         ],
         "checked_on": "2026-12-30"
       }
