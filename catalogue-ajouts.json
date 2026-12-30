@@ -15554,6 +15554,78 @@
       "author_details": "Bougrain Dubourg, Allain",
       "year": 2026,
       "source": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001425929&titre_livre=Dictionnaire_amoureux_illustr%C3%A9_des_oiseaux"
+    },
+    "1528": {
+      "_id": "1528",
+      "isbn": "9782352947189",
+      "title": "Red Flag",
+      "author_details": "Grant, Mira",
+      "year": 2012,
+      "source": "https://www.orbit-books.co.uk/titles/mira-grant/blackout/9781841499000/"
+    },
+    "1185": {
+      "_id": "1185",
+      "isbn": "9782843045271",
+      "title": "Nouvelles du jour et de la nuit : La nuit",
+      "author_details": "Haddad, Hubert",
+      "year": 2011,
+      "source": "https://www.zulma.fr/livre/nouvelles-du-jour-et-de-la-nuit-la-nuit/"
+    },
+    "2367": {
+      "_id": "2367",
+      "isbn": "9782278068616",
+      "title": "The Consultant",
+      "author_details": "Morgan, Rupert",
+      "year": 2010,
+      "source": "https://www.mollat.com/livres/15118/rupert-morgan-the-consultant"
+    },
+    "399": {
+      "_id": "399",
+      "isbn": "9782906128194",
+      "title": "Animature : Ouvrez les yeux !",
+      "author_details": "Marseault, Laurent|Vigouroux, Jean-Pierre",
+      "year": 2006,
+      "source": "https://fdsbiblio.net/mceinfo/opac_css/index.php?id=2070&lvl=notice_display"
+    },
+    "1229": {
+      "_id": "1229",
+      "isbn": "9782714440365",
+      "title": "Voyage à Trulala",
+      "author_details": "Kaminer, Vladimir",
+      "year": 2002,
+      "source": "https://www.goethe.de/ins/cz/de/kul/ser/uak/bue.cfm?publicationId=2632"
+    },
+    "1841": {
+      "_id": "1841",
+      "isbn": "9782280093743",
+      "title": "La femme secrète",
+      "author_details": "Baxter, Mary Lynn",
+      "year": 1992,
+      "source": "https://www.livraddict.com/biblio/livre/la-femme-secrete-1.html"
+    },
+    "312": {
+      "_id": "312",
+      "isbn": "9782845630444",
+      "title": "Le chant du Grand Nord",
+      "author_details": "Vanier, Nicolas",
+      "year": 2002,
+      "source": "https://xoeditions.com/livres/le-chant-du-grand-nord-2/"
+    },
+    "938": {
+      "_id": "938",
+      "isbn": "9782702434017",
+      "title": "Un pied au paradis",
+      "author_details": "Rash, Ron",
+      "year": 2002,
+      "source": "https://catalog.wake.gov/Record/382188?page=&recordIndex=1&searchId="
+    },
+    "1765": {
+      "_id": "1765",
+      "isbn": "9782738217950",
+      "title": "Charlotte et Millie",
+      "author_details": "Boissard, Janine",
+      "year": 2001,
+      "source": "https://www.bibliotheque-romanswiller.fr/index.php/catalogue?adv_Search=1&id=3057&task=hit&view=Book"
     }
   },
   "covers": {
@@ -20571,6 +20643,71 @@
         "url": "https://www.cpourlesparents.com/cp-loisirs/cp-livres/bd/bandes-dessinees/les-sisters-21-a-la-sauce-marinade",
         "kind": "📚 Revue spécialisée"
       }
+    },
+    {
+      "_id": "1528",
+      "isbn": "9782352947189",
+      "title": "Red Flag",
+      "author_details": "Grant, Mira",
+      "previous_notes": "📰 Critique Fantastinet (synthèse)\nLe chroniqueur apprécie une conclusion efficace et garde un excellent avis sur la trilogie, tout en trouvant ce dernier tome moins rythmé que les précédents.",
+      "notes": "📰 Presse · Publishers Weekly (traduit de l’anglais)\n« Grant conclut sa trilogie de l’apocalypse zombie par un nouveau récit énergique et réfléchi de la vie et de la politique parmi les morts et les pas-tout-à-fait morts. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780316081078",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1185",
+      "isbn": "9782843045271",
+      "title": "Nouvelles du jour et de la nuit : La nuit",
+      "author_details": "Haddad, Hubert",
+      "previous_notes": "Avis de presse — Thierry Guinhut, Le Matricule des Anges, n° 121 (mars 2011), sur les coffrets Le Jour et La Nuit : il apprécie une écriture vive, précise et évocatrice, ainsi que l’art de raconter des histoires où le réel rejoint l’étrange et le fantastique.",
+      "notes": "📰 Presse · Thierry Guinhut · Le Matricule des Anges (cité par Zulma)\n« Des nouvelles aux saveurs secrètes et aux clartés baroques. »",
+      "source": {
+        "site": "Thierry Guinhut · Le Matricule des Anges (cité par Zulma)",
+        "url": "https://www.zulma.fr/livre/nouvelles-du-jour-et-de-la-nuit-la-nuit/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "312",
+      "isbn": "9782845630444",
+      "title": "Le chant du Grand Nord",
+      "author_details": "Vanier, Nicolas",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres (synthèse)\nLes grands espaces et la vie au grand air plaisent, mais le récit présente quelques longueurs.",
+      "notes": "📰 Presse · Le Parisien (cité par XO Éditions)\n« C’est peu de dire que Nicolas Vanier a le sens de la saga. »",
+      "source": {
+        "site": "Le Parisien (cité par XO Éditions)",
+        "url": "https://xoeditions.com/livres/le-chant-du-grand-nord-2/",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2877",
+      "isbn": "9782404006116",
+      "title": "La Prairie",
+      "author_details": "Cooper, James Fenimore",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nLe lecteur y voit presque un document anthropologique, un témoignage sur la naissance des temps modernes.",
+      "notes": "📚 Revue littéraire · Revue des Romans (1839)\n« Ce roman est regardé comme un des meilleurs ouvrages de Cooper. »",
+      "source": {
+        "site": "Revue des Romans (1839)",
+        "url": "https://fr.wikisource.org/wiki/Revue_des_Romans/James_Fenimore_Cooper",
+        "kind": "📚 Revue littéraire"
+      }
+    },
+    {
+      "_id": "1229",
+      "isbn": "9782714440365",
+      "title": "Voyage à Trulala",
+      "author_details": "Kaminer, Vladimir",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre qui fait voyager et rêver. Le lecteur apprécie ces aventures où la frontière entre réalité et fiction devient incertaine.",
+      "notes": "📚 Revue littéraire · Malte Horrer · Literaturkritik (traduit de l’allemand)\n« Il y parvient dans une langue à la fois belle et accessible, avec une agréable dose d’autodérision. »",
+      "source": {
+        "site": "Malte Horrer · Literaturkritik (traduit de l’allemand)",
+        "url": "https://literaturkritik.de/public/rezension.php?rez_id=6215",
+        "kind": "📚 Revue littéraire"
+      }
     }
   ],
   "recommendation_updates": [
@@ -22189,6 +22326,18 @@
       "source": {
         "site": "La P’tite Librairie · François Busnel",
         "url": "https://www.youtube.com/watch?v=rswIB4fnRSg",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "2361",
+      "isbn": "9782382747513",
+      "title": "Vingt mille lieues sous les mers",
+      "author_details": "Verne, Jules",
+      "quote": "François Busnel présente le classique de Jules Verne dans La P’tite Librairie.",
+      "source": {
+        "site": "La P’tite Librairie · François Busnel",
+        "url": "https://www.youtube.com/watch?v=XE8ZLPwQ534",
         "kind": "Avis vidéo"
       }
     }
@@ -36295,6 +36444,121 @@
           106
         ],
         "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "_id": "2053",
+      "isbn": "9782738136411",
+      "title": "Dormez tranquilles jusqu’en 2100 – Et autres malentendus sur le climat et l’énergie",
+      "author_details": "Jancovici, Jean-Marc",
+      "previous_rating": "5",
+      "rating": "4.75",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10308734/Jean-Marc-Jancovici-Dormez-tranquilles-jusqu-en-2100",
+        "votes": 28,
+        "original": "4.75/5",
+        "scope": "Édition correspondante, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          0,
+          7,
+          21
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "938",
+      "isbn": "9782702434017",
+      "title": "Un pied au paradis",
+      "author_details": "Rash, Ron",
+      "previous_rating": "5",
+      "rating": "4.13",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/49006935",
+        "votes": 5885,
+        "original": "4.13/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé, moyenne également confirmée par le résultat récent",
+        "distribution": [
+          44,
+          137,
+          920,
+          2674,
+          2110
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "499",
+      "isbn": "9782743614812",
+      "title": "Shutter Island",
+      "author_details": "Lehane, Dennis",
+      "previous_rating": "5",
+      "rating": "4.83",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a17632698/Dennis-Lehane-Shutter-Island",
+        "votes": 12,
+        "original": "4.83/5",
+        "scope": "Même roman, autre édition poche ISBN 9782743672751",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          10
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "260",
+      "isbn": "9782878581836",
+      "title": "La porte",
+      "author_details": "Szabó, Magda",
+      "previous_rating": "5",
+      "rating": "4.57",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10102038/Magda-Szabo-La-Porte",
+        "votes": 30,
+        "original": "4.57/5",
+        "scope": "Même roman, autre édition poche ISBN 9782253070221",
+        "distribution": [
+          0,
+          1,
+          2,
+          6,
+          21
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "1862",
+      "isbn": "9782714445643",
+      "title": "Mano a mano",
+      "author_details": "Bourdin, Françoise",
+      "previous_rating": "5",
+      "rating": "4.10",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Mano-a-mano/a3611146/avis",
+        "votes": 10,
+        "original": "4.10/5",
+        "scope": "Même roman, édition poche",
+        "distribution": [
+          1,
+          1,
+          1,
+          0,
+          7
+        ],
+        "checked_on": "2026-12-30"
       }
     }
   ],
