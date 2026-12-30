@@ -15954,6 +15954,86 @@
       "author_details": "Jansson, Tove",
       "year": 1950,
       "source": "https://drawnandquarterly.com/books/the-memoirs-of-moominpappa/"
+    },
+    "2257": {
+      "_id": "2257",
+      "isbn": "9783314218712",
+      "title": "Arc-en-ciel et le diamant bleu",
+      "author_details": "Pfister, Marcus",
+      "year": 2006,
+      "source": "https://www.buchzentrum.ch/de/detail/ISBN-9783314015045/Pfister-Marcus/Regenbogenfisch---Der-Regenbogenfisch-kehrt-zur%C3%BCck"
+    },
+    "2926": {
+      "_id": "2926",
+      "isbn": "9782226149541",
+      "title": "Des vacances de rêve à la pension Bellerate",
+      "author_details": "Stilton, Geronimo",
+      "year": 2000,
+      "source": "https://geronimostilton.com/php/dl.php?id=41947&md=170&n_code=GB#page=5"
+    },
+    "2634": {
+      "_id": "2634",
+      "isbn": "9782215052142",
+      "title": "Un cheval pour la vie",
+      "author_details": "Langlois, Didier|Castello, Barbara|Quenot, Katherine",
+      "year": 2003,
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgDesdevisesduDezert/index.php?id=5538&lvl=notice_display"
+    },
+    "2749": {
+      "_id": "2749",
+      "isbn": "9782843042560",
+      "title": "Le Ranch de la Pleine Lune — Rodéo Rocky",
+      "author_details": "Oldfield, Jenny",
+      "year": 1999,
+      "source": "https://www.obnb.uk/a00055684-jenny-oldfield"
+    },
+    "2245": {
+      "_id": "2245",
+      "isbn": "9782210989511",
+      "title": "Sindbad le marin",
+      "author_details": "Mercier, Julie",
+      "year": 2002,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb389225996"
+    },
+    "2178": {
+      "_id": "2178",
+      "isbn": "9782012006553",
+      "title": "Pourquoi moi ?",
+      "author_details": "Anguerrand, Shirley",
+      "year": 2001,
+      "source": "https://biblio.brussels/node/6908481"
+    },
+    "2554": {
+      "_id": "2554",
+      "isbn": "9782070512492",
+      "title": "La rentrée de Lili Graffiti",
+      "author_details": "Danziger, Paula",
+      "year": 1995,
+      "source": "https://www.kirkusreviews.com/book-reviews/paula-danziger/amber-brown-goes-fourth/"
+    },
+    "2885": {
+      "_id": "2885",
+      "isbn": "9782747004053",
+      "title": "Les larmes du dauphin",
+      "author_details": "Daniels, Lucy",
+      "year": 1998,
+      "source": "https://search.worldcat.org/title/40340093?tab=details"
+    },
+    "3011": {
+      "_id": "3011",
+      "isbn": "9782227738409",
+      "title": "Blagues et gags pour rigoler à la récré",
+      "author_details": "Muscat, Bruno",
+      "year": 1998,
+      "source": "https://bibli-stcyr.numerian.fr/opac_css/index.php?id=10480&lvl=author_see"
+    },
+    "3310": {
+      "_id": "3310",
+      "isbn": "9782081638303",
+      "title": "Les conquérants du ciel",
+      "author_details": "Coué, Jean",
+      "year": 1997,
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgAriane/index.php?id=4808&lvl=author_see"
     }
   },
   "covers": {
@@ -21308,6 +21388,58 @@
         "site": "Antoine · Fnac Parly 2",
         "url": "https://www.fnac.com/a1930635/Chocola-et-Vanilla-Tome-1-Tome-1-Chocola-et-Vanilla-Moyoco-Anno",
         "kind": "❤️ Avis libraire"
+      }
+    },
+    {
+      "_id": "2554",
+      "isbn": "9782070512492",
+      "title": "La rentrée de Lili Graffiti",
+      "author_details": "Danziger, Paula",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn parent trouve le livre très bien écrit pour les enfants et indique que sa fille l’adore.",
+      "notes": "📰 Presse spécialisée · Kirkus Reviews (traduit de l’anglais)\n« À la fois léger et émouvant, ce livre poursuit avec intelligence la narration humoristique des hauts et des bas du quotidien de Lili. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/paula-danziger/amber-brown-goes-fourth/",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "2489",
+      "isbn": "9782700226041",
+      "title": "La plus grosse bêtise",
+      "author_details": "Brisou-Pellen, Évelyne",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre que l’enfant de ce lecteur a beaucoup aimé et relu plusieurs fois.",
+      "notes": "📚 Revue spécialisée · V.P. et N.G. · Les Notes\n« L’écriture est vivante, les observations de l’animal font rire l’homme qui s’y retrouve et tiennent en haleine. »",
+      "source": {
+        "site": "V.P. et N.G. · Les Notes",
+        "url": "https://www.les-notes.fr/analyse/la-plus-grosse-betise/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2253",
+      "isbn": "9782211064736",
+      "title": "Baobonbon",
+      "author_details": "Ichikawa, Satomi",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne fable d’entraide et d’écologie jugée inattendue et très réussie par ce lecteur.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Entre conte et magie, un album alerte, un brin naïf, sur un sujet porteur. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/baobonbon",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2749",
+      "isbn": "9782843042560",
+      "title": "Le Ranch de la Pleine Lune — Rodéo Rocky",
+      "author_details": "Oldfield, Jenny",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue pense que les passionnés de chevaux entreront facilement dans cette série. Elle relève toutefois une intrigue assez familière, malgré le complément consacré au comportement des chevaux.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Pour tous les amoureux des chevaux, avec en fin d’ouvrage un petit cahier pratique intitulé « Aborder le cheval avec psychologie ». »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/rodeo-rocky-1",
+        "kind": "📚 Revue spécialisée"
       }
     }
   ],
@@ -37527,6 +37659,29 @@
           0,
           5,
           11
+        ],
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "2282",
+      "isbn": "9782259195966",
+      "title": "Le papillon des abîmes",
+      "author_details": "Brussolo, Serge",
+      "previous_rating": "5",
+      "rating": "4.75",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Peggy-sue-et-les-fantomes-t03-le-papillon-desabimes/a1305022/avis",
+        "votes": 12,
+        "original": "4.75/5",
+        "scope": "Même roman Peggy Sue et les fantômes, tome 3",
+        "distribution": [
+          0,
+          0,
+          1,
+          1,
+          10
         ],
         "checked_on": "2026-12-30"
       }
