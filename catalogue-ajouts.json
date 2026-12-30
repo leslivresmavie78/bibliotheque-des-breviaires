@@ -14322,6 +14322,582 @@
       "author_details": "Zamiatine, Eugène",
       "year": 1929,
       "source": "https://editions-sillage.fr/?page_id=1691"
+    },
+    "353": {
+      "_id": "353",
+      "isbn": "9782714427953",
+      "title": "Un mariage à Lyon",
+      "author_details": "Zweig, Stefan",
+      "year": 1992,
+      "source": "https://www.mediatheques.strasbourg.eu/doc/IGUANA_2/9399/un-mariage-a-lyon-nouvelles"
+    },
+    "361": {
+      "_id": "361",
+      "isbn": "9782919547388",
+      "title": "Les intéressants",
+      "author_details": "Wolitzer, Meg",
+      "year": 2013,
+      "source": "https://www.penguinrandomhouse.com/books/310196/the-interestings-by-meg-wolitzer/9781101602034/"
+    },
+    "371": {
+      "_id": "371",
+      "isbn": "9782408007737",
+      "title": "Les insectes",
+      "author_details": "Hédelin, Pascale",
+      "year": 2019,
+      "source": "https://www.editionsmilan.com/livres/45222-les-insectes/"
+    },
+    "378": {
+      "_id": "378",
+      "isbn": "9782383220336",
+      "title": "Léonie veut se faire des amis",
+      "author_details": "Kaduji, Raahat",
+      "year": 2022,
+      "source": "https://world-shop.scholastic.co.uk/products/138621"
+    },
+    "405": {
+      "_id": "405",
+      "isbn": "9782253126928",
+      "title": "Le Combat des ombres",
+      "author_details": "Japp, Andrea H.",
+      "year": 2008,
+      "source": "https://www.calmann-levy.fr/livre/la-dame-sans-terre-t4-le-combat-des-ombres-9782702138762/"
+    },
+    "432": {
+      "_id": "432",
+      "isbn": "9782402173971",
+      "title": "Les routes de Pékin",
+      "author_details": "Sulitzer, Paul-Loup|Cuny, Marie-Thérèse",
+      "year": 1989,
+      "source": "https://consus-france.fr/product/les-routes-de-pekin-by-paul-loup-sulitzer-le-grand-livre-du-mois-depot-legal-1989/"
+    },
+    "440": {
+      "_id": "440",
+      "isbn": "9782877306768",
+      "title": "Messieurs Ma, père et fils",
+      "author_details": "She, Lao",
+      "year": 1929,
+      "source": "https://cdn.penguin.co.uk/dam-assets/books/9780241579558/9780241579558-sample.pdf#page=5"
+    },
+    "443": {
+      "_id": "443",
+      "isbn": "9782903950415",
+      "title": "Les Beaux Messieurs de Bois-Doré",
+      "author_details": "Sand, George",
+      "year": 1857,
+      "source": "https://rezdechaussee.uwaterloo.ca/oeuvre/beaux-messieurs-de-bois-dore-les"
+    },
+    "485": {
+      "_id": "485",
+      "isbn": "9782226134042",
+      "title": "Un Coupable trop parfait",
+      "author_details": "MacDonald, Patricia J.",
+      "year": 2001,
+      "source": "https://www.kirkusreviews.com/book-reviews/patricia-macdonald/not-guilty-3/"
+    },
+    "487": {
+      "_id": "487",
+      "isbn": "9782268059198",
+      "title": "Alice en danger",
+      "author_details": "McBain, Ed",
+      "year": 2005,
+      "source": "https://books.google.com/books/about/Alice_in_Jeopardy.html?id=RCdhC5PE2moC"
+    },
+    "490": {
+      "_id": "490",
+      "isbn": "9782020235822",
+      "title": "La fille aux yeux de Botticelli",
+      "author_details": "Lieberman, Herbert",
+      "year": 1996,
+      "source": "https://www.goodreads.com/book/show/829291.The_Girl_With_the_Botticelli_Eyes"
+    },
+    "517": {
+      "_id": "517",
+      "isbn": "9782330090449",
+      "title": "Mélancolie des corbeaux",
+      "author_details": "Rutés, Sébastien",
+      "year": 2011,
+      "source": "https://k-libre.fr/livre/melancolie-des-corbeaux/"
+    },
+    "539": {
+      "_id": "539",
+      "isbn": "9782246811916",
+      "title": "Il faut tuer Peter Pan",
+      "author_details": "Verdon, John",
+      "year": 2014,
+      "source": "https://www.penguinrandomhouse.com/books/225052/peter-pan-must-die-dave-gurney-no-4-by-john-verdon/ebook/"
+    },
+    "552": {
+      "_id": "552",
+      "isbn": "9782253025481",
+      "title": "La nuit du renard",
+      "author_details": "Clark, Mary Higgins",
+      "year": 1977,
+      "source": "https://search.worldcat.org/title/3380058"
+    },
+    "578": {
+      "_id": "578",
+      "isbn": "9782264053787",
+      "title": "La chasse sauvage",
+      "author_details": "Bourgeois, Laetitia",
+      "year": 2010,
+      "source": "https://k-libre.fr/livre/la-chasse-sauvage/"
+    },
+    "593": {
+      "_id": "593",
+      "isbn": "9782253170457",
+      "title": "Risque mortel",
+      "author_details": "Cook, Robin",
+      "year": 1995,
+      "source": "https://penguinrandomhousebacklistvault.com/book/?isbn=9780425151860"
+    },
+    "612": {
+      "_id": "612",
+      "isbn": "9782743639150",
+      "title": "Lune sanglante",
+      "author_details": "Ellroy, James",
+      "year": 1984,
+      "source": "https://sfpl.bibliocommons.com/v2/record/S93C2645917"
+    },
+    "617": {
+      "_id": "617",
+      "isbn": "9782743639143",
+      "title": "Le jeu des trente",
+      "author_details": "Kotzwinkle, William",
+      "year": 1994,
+      "source": "https://www.kirkusreviews.com/book-reviews/william-kotzwinkle/the-game-of-thirty/"
+    },
+    "634": {
+      "_id": "634",
+      "isbn": "9782259202565",
+      "title": "Une erreur judiciaire",
+      "author_details": "Holt, Anne",
+      "year": 2001,
+      "source": "https://scylla.fr/legacy/a/anne-holt/une-erreur-judiciaire"
+    },
+    "638": {
+      "_id": "638",
+      "isbn": "9782847201369",
+      "title": "Les cerfs-volants",
+      "author_details": "Hesseldahl, Morten",
+      "year": 2007,
+      "source": "https://nord.unistra.fr/websites/lge/Recherche/UR1341/divers/Ballu_hela_pdf.pdf#page=179"
+    },
+    "644": {
+      "_id": "644",
+      "isbn": "9782743612481",
+      "title": "Couleur franche",
+      "author_details": "Harvey, John",
+      "year": 2001,
+      "source": "https://books.google.com/books?id=L095QgAACAAJ"
+    },
+    "667": {
+      "_id": "667",
+      "isbn": "9782352878216",
+      "title": "Jusqu’à ce que la mort nous sépare",
+      "author_details": "Gardner, Lisa",
+      "year": 1997,
+      "source": "https://www.lisagardner.com/books/fbi-profiler/the-perfect-husband/"
+    },
+    "726": {
+      "_id": "726",
+      "isbn": "9782264024480",
+      "title": "Mr Ashenden, agent secret",
+      "author_details": "Maugham, William Somerset",
+      "year": 1928,
+      "source": "https://gutenberg.ca/ebooks/maughamws-ashenden/maughamws-ashenden-00-e.html"
+    },
+    "729": {
+      "_id": "729",
+      "isbn": "9782841146208",
+      "title": "Le Journal de Ma Yan",
+      "author_details": "Ma, Yan",
+      "year": 2002,
+      "source": "https://www.villaformose.tw/livres/le-journal-de-ma-yan/"
+    },
+    "770": {
+      "_id": "770",
+      "isbn": "9782910030605",
+      "title": "Le nouveau monde",
+      "author_details": "Moberg, Vilhelm",
+      "year": 1956,
+      "source": "https://www.albertbonniersforlag.se/bocker/161500/nybyggarna/"
+    },
+    "771": {
+      "_id": "771",
+      "isbn": "9782910030568",
+      "title": "La Saga des émigrants",
+      "author_details": "Moberg, Vilhelm",
+      "year": 1949,
+      "source": "https://vilhelmmobergsallskapet.se/verk/utvandrarna-1949/"
+    },
+    "772": {
+      "_id": "772",
+      "isbn": "9782910030575",
+      "title": "La traversée",
+      "author_details": "Moberg, Vilhelm",
+      "year": 1952,
+      "source": "https://www.albertbonniersforlag.se/bocker/160256/invandrarna/"
+    },
+    "812": {
+      "_id": "812",
+      "isbn": "9782848761947",
+      "title": "J’ai réussi à rester en vie",
+      "author_details": "Oates, Joyce Carol",
+      "year": 2011,
+      "source": "https://www.kirkusreviews.com/book-reviews/joyce-carol-oates/widows-story/"
+    },
+    "813": {
+      "_id": "813",
+      "isbn": "9782848764221",
+      "title": "Maudits",
+      "author_details": "Oates, Joyce Carol",
+      "year": 2013,
+      "source": "https://search.worldcat.org/title/The-accursed/oclc/1244212149"
+    },
+    "852": {
+      "_id": "852",
+      "isbn": "9782246692010",
+      "title": "Nœuds et dénouement",
+      "author_details": "Proulx, Annie",
+      "year": 1993,
+      "source": "https://www.fedpo.com/BookDetail.php/Shipping-News"
+    },
+    "927": {
+      "_id": "927",
+      "isbn": "9782353150823",
+      "title": "L’Héritage impossible",
+      "author_details": "Ragde, Anne Birkefeldt",
+      "year": 2007,
+      "source": "https://oktober.no/Anne-Birkefeldt_Ragde2"
+    },
+    "948": {
+      "_id": "948",
+      "isbn": "9782823604795",
+      "title": "L’homme-dé",
+      "author_details": "Rhinehart, Luke",
+      "year": 1971,
+      "source": "https://obnb.uk/p11602042-the-dice-man"
+    },
+    "951": {
+      "_id": "951",
+      "isbn": "9782351780473",
+      "title": "Un parfum de jitterbug",
+      "author_details": "Robbins, Tom",
+      "year": 1984,
+      "source": "https://www.burnsiderarebooks.com/pages/books/140947475/tom-robbins/jitterbug-perfume"
+    },
+    "971": {
+      "_id": "971",
+      "isbn": "9782754407441",
+      "title": "Enfant de la Terre",
+      "author_details": "Tubb, Edwin Charles",
+      "year": 2008,
+      "source": "https://www.hachette.co.uk/titles/e-c-tubb/child-of-earth/9780575107137/"
+    },
+    "977": {
+      "_id": "977",
+      "isbn": "9782916141671",
+      "title": "L’homme que les arbres aimaient",
+      "author_details": "Blackwood, Algernon",
+      "year": 1912,
+      "source": "https://www.gutenberg.org/cache/epub/11377/pg11377.html"
+    },
+    "1061": {
+      "_id": "1061",
+      "isbn": "9782800130569",
+      "title": "Avant que le cor ne m’use",
+      "author_details": "Cauvin, Raoul|Bercovici, Philippe",
+      "year": 1996,
+      "source": "https://www.dupuis.com/catalogue/avant-que-le-cor-ne-muse/"
+    },
+    "1070": {
+      "_id": "1070",
+      "isbn": "9782755693249",
+      "title": "Lore Olympus",
+      "author_details": "Smythe, Rachel",
+      "year": 2021,
+      "source": "https://www.penguin.co.uk/books/446833/lore-olympus-volume-one-by-smythe-rachel/9781529150445"
+    },
+    "1148": {
+      "_id": "1148",
+      "isbn": "9782226052605",
+      "title": "L’habitude d’aimer",
+      "author_details": "Lessing, Doris",
+      "year": 1957,
+      "source": "https://ci.nii.ac.jp/ncid/BC18808313"
+    },
+    "1164": {
+      "_id": "1164",
+      "isbn": "9782258073937",
+      "title": "L’enfant de personne",
+      "author_details": "Link, Charlotte",
+      "year": 2009,
+      "source": "https://www.jpc.de/jpcng/books/detail/-/art/Charlotte-Link-Das-andere-Kind/hnum/2111254"
+    },
+    "1191": {
+      "_id": "1191",
+      "isbn": "9782253157052",
+      "title": "Le Goût des pépins de pomme",
+      "author_details": "Hagena, Katharina",
+      "year": 2008,
+      "source": "https://www.kiwi-verlag.de/buch/katharina-hagena-der-geschmack-von-apfelkernen-9783462039702"
+    },
+    "1192": {
+      "_id": "1192",
+      "isbn": "9782709612623",
+      "title": "Racines",
+      "author_details": "Haley, Alex",
+      "year": 1976,
+      "source": "https://www.themorgan.org/printed-books/91193"
+    },
+    "1198": {
+      "_id": "1198",
+      "isbn": "9782264051615",
+      "title": "Attentat à la mangue",
+      "author_details": "Hanif, Mohammed",
+      "year": 2008,
+      "source": "https://thebookerprizes.com/the-booker-library/books/a-case-of-exploding-mangoes"
+    },
+    "1210": {
+      "_id": "1210",
+      "isbn": "9782020555562",
+      "title": "Les Amantes",
+      "author_details": "Jelinek, Elfriede",
+      "year": 1975,
+      "source": "https://femlit.eu/werke/die-liebhaberinnen/"
+    },
+    "1223": {
+      "_id": "1223",
+      "isbn": "9782714451811",
+      "title": "Écarlate",
+      "author_details": "Jordan, Hillary",
+      "year": 2011,
+      "source": "https://www.kirkusreviews.com/book-reviews/hillary-jordan/when-she-woke/"
+    },
+    "1252": {
+      "_id": "1252",
+      "isbn": "9782702153925",
+      "title": "Les montagnes chantaient la liberté",
+      "author_details": "Legrais, Hélène",
+      "year": 2014,
+      "source": "https://www.calmann-levy.fr/livre/les-montagnes-chantaient-la-liberte-9782702153925/"
+    },
+    "1272": {
+      "_id": "1272",
+      "isbn": "9782290150054",
+      "title": "Les noces de la passion",
+      "author_details": "Guhrke, Laura Lee",
+      "year": 2005,
+      "source": "https://books.google.com/books?id=NbTelwEACAAJ"
+    },
+    "1322": {
+      "_id": "1322",
+      "isbn": "9782266025874",
+      "title": "Jamais sans ma fille",
+      "author_details": "Mahmoody, Betty|Hoffer, William",
+      "year": 1987,
+      "source": "https://obnb.uk/p12874825-not-without-my-daughter"
+    },
+    "1331": {
+      "_id": "1331",
+      "isbn": "",
+      "title": "Le discret Monsieur Genardy",
+      "author_details": "Hammesfahr, Petra",
+      "year": 1993,
+      "source": "https://www.krimi-couch.de/titel/715-der-stille-herr-genardy/"
+    },
+    "1332": {
+      "_id": "1332",
+      "isbn": "9780440339250",
+      "title": "Hannibal",
+      "author_details": "Harris, Thomas",
+      "year": 1999,
+      "source": "https://obnb.uk/p12627585-hannibal"
+    },
+    "1334": {
+      "_id": "1334",
+      "isbn": "9782848760667",
+      "title": "Shakespeare – La biographie",
+      "author_details": "Ackroyd, Peter",
+      "year": 2005,
+      "source": "https://www.penguin.co.uk/books/372777/shakespeare---the-biography-vol-i-by-ackroyd-peter/9781846575020"
+    },
+    "1410": {
+      "_id": "1410",
+      "isbn": "9782709607148",
+      "title": "Léonard de Vinci - 1452-1519",
+      "author_details": "Bramly, Serge",
+      "year": 1988,
+      "source": "https://www.monalira.org/biblio/livre?biblionumber=27305"
+    },
+    "1419": {
+      "_id": "1419",
+      "isbn": "9782207250945",
+      "title": "Mon père couleur de nuit",
+      "author_details": "Friedman, Carl",
+      "year": 1991,
+      "source": "https://www.bibliotheek.nl/catalogus/titel.419028013.html/tralievader/"
+    },
+    "1439": {
+      "_id": "1439",
+      "isbn": "9782738212740",
+      "title": "L’Oasis",
+      "author_details": "Gedge, Pauline",
+      "year": 1999,
+      "source": "https://openlibrary.org/books/OL18812662M/L%27_oasis"
+    },
+    "1460": {
+      "_id": "1460",
+      "isbn": "9782710328810",
+      "title": "L’affaire Lolita",
+      "author_details": "Fitzgerald, Penelope",
+      "year": 1978,
+      "source": "https://thebookerprizes.com/the-booker-library/books/the-bookshop"
+    },
+    "1463": {
+      "_id": "1463",
+      "isbn": "9782714307675",
+      "title": "Quelques nobles causes pour rébellions en panne",
+      "author_details": "Faye, Éric",
+      "year": 2002,
+      "source": "https://lmda.net/2002-06-mat03942-quelques_nobles_causes?debut_articles=%402942"
+    },
+    "1473": {
+      "_id": "1473",
+      "isbn": "9782917035191",
+      "title": "Rivage",
+      "author_details": "Dupin, Sylvie",
+      "year": 2011,
+      "source": "https://www.mollat.com/livres/130293/sylvie-dupin/rivage"
+    },
+    "1482": {
+      "_id": "1482",
+      "isbn": "9782266188326",
+      "title": "Ma voix pour la liberté",
+      "author_details": "Drolma, Chöying|Debril, Laurence",
+      "year": 2008,
+      "source": "https://xoeditions.com/en/livres/my-voice-for-freedom/"
+    },
+    "1610": {
+      "_id": "1610",
+      "isbn": "9782714443786",
+      "title": "La disparue du désert",
+      "author_details": "Ferraris, Zoë",
+      "year": 2008,
+      "source": "https://search.worldcat.org/title/1020527318"
+    },
+    "1630": {
+      "_id": "1630",
+      "isbn": "9782267018530",
+      "title": "La vie qui m’entoure par Ellen Foster",
+      "author_details": "Gibbons, Kaye",
+      "year": 1987,
+      "source": "https://search.worldcat.org/title/14167235"
+    },
+    "1679": {
+      "_id": "1679",
+      "isbn": "2080649299",
+      "title": "Catherine de Médicis",
+      "author_details": "Orieux, Jean",
+      "year": 1986,
+      "source": "https://www.bibliotheque.nat.tn/BNTK/detailstatic.aspx?RSC_BASE=SYRACUSE&RSC_DOCID=612567&TITLE=catherine-de-medicis-ou-la-reine-noire&_lg=fr-FR"
+    },
+    "1680": {
+      "_id": "1680",
+      "isbn": "UOM:39015002969312",
+      "title": "Jean Moulin (En préface, discours d’André Malraux au Panthéon le 19 décembre 1964)",
+      "author_details": "Moulin, Laure",
+      "year": 1969,
+      "source": "https://www.chrd.lyon.fr/chrd/objet-phare-musee/laure-moulin-jean-moulin-editions-des-presses-de-la-cite-1969"
+    },
+    "1776": {
+      "_id": "1776",
+      "isbn": "9782070119554",
+      "title": "Chemins de croix",
+      "author_details": "Bruen, Ken",
+      "year": 2007,
+      "source": "https://dwn.alza.cz/ebook/nahled/pdf/EK10329#page=4"
+    },
+    "1777": {
+      "_id": "1777",
+      "isbn": "9782070775637",
+      "title": "Le dramaturge",
+      "author_details": "Bruen, Ken",
+      "year": 2004,
+      "source": "https://catalog.freelibrary.org/Author/Home?author=Bruen%2C+Ken"
+    },
+    "1781": {
+      "_id": "1781",
+      "isbn": "9782286107260",
+      "title": "Mais t’as tout pour être heureuse !",
+      "author_details": "Buron, Nicole de",
+      "year": 1996,
+      "source": "https://bibliotheque.braille.be/fr/catalogue/litterature/romans/100809-mais-t-as-tout-pour-etre-heureuse"
+    },
+    "1783": {
+      "_id": "1783",
+      "isbn": "9782266126878",
+      "title": "Le Lit d’Aliénor",
+      "author_details": "Calmel, Mireille",
+      "year": 2002,
+      "source": "https://xoeditions.com/livres/le-lit-dalienor/"
+    },
+    "1784": {
+      "_id": "1784",
+      "isbn": "9782266126885",
+      "title": "Le Lit d’Aliénor",
+      "author_details": "Calmel, Mireille",
+      "year": 2002,
+      "source": "https://www.bnfa.fr/livre?biblionumber=21556"
+    },
+    "1818": {
+      "_id": "1818",
+      "isbn": "9782859409463",
+      "title": "Cache-cache",
+      "author_details": "Collins, Wilkie",
+      "year": 1854,
+      "source": "https://www.gutenberg.org/files/53118/53118-h/53118-h.htm"
+    },
+    "1824": {
+      "_id": "1824",
+      "isbn": "9782742758852",
+      "title": "L’Immeuble Yacoubian",
+      "author_details": "El Aswany, Alaa",
+      "year": 2002,
+      "source": "https://api.pageplace.de/preview/DT0400.9781617974014_A23429397/preview-9781617974014_A23429397.pdf#page=5"
+    },
+    "1916": {
+      "_id": "1916",
+      "isbn": "9782365691659",
+      "title": "La voix des vagues",
+      "author_details": "Copleton, Jackie",
+      "year": 2015,
+      "source": "https://www.knjizara.com/pdf/147364.pdf#page=2"
+    },
+    "1944": {
+      "_id": "1944",
+      "isbn": "9782266252652",
+      "title": "Une île sous le vent",
+      "author_details": "Benzoni, Juliette",
+      "year": 2014,
+      "source": "https://www.juliette-benzoni-officiel.com/liste-des-ouvrages-2"
+    },
+    "1952": {
+      "_id": "1952",
+      "isbn": "2724239911",
+      "title": "Les Cendres de la gloire",
+      "author_details": "Carrière, Jean",
+      "year": 1987,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb34973243g"
+    },
+    "1960": {
+      "_id": "1960",
+      "isbn": "9782876915183",
+      "title": "Pourquoi les hommes n’écoutent jamais rien et les femmes ne savent pas lire les cartes routières",
+      "author_details": "Pease, Allan|Pease, Barbara",
+      "year": 1998,
+      "source": "https://cir.nii.ac.jp/crid/1971149384780308496"
     }
   },
   "covers": {
@@ -19274,6 +19850,32 @@
         "url": "https://evemaglemagdesfilles.wordpress.com/2016/12/09/ratus-pere-noel-un-petit-livre-tout-rigolo-pour-les-fetes/",
         "kind": "📚 Chronique littéraire"
       }
+    },
+    {
+      "_id": "361",
+      "isbn": "9782919547388",
+      "title": "Les intéressants",
+      "author_details": "Wolitzer, Meg",
+      "previous_notes": "❤️ Avis libraire Page des libraires\nUne fresque captivante où chaque vie garde sa place dans l’histoire collective. Avec sensibilité et ironie, Meg Wolitzer observe les rêves auxquels on renonce et le prix de la réussite.\n\n💬 Avis lecteur Critiques Libres\nL’écriture agréable et les personnages attachants font suivre cette bande d’amis avec plaisir. La lectrice émet surtout une réserve sur une fin qu’elle trouve un peu trop moralisatrice.",
+      "notes": "📚 Avis libraire · Page des Libraires\n« Meg Wolitzer nous livre une grande fresque où chaque personnage a une place importante et où chaque histoire personnelle entre dans une plus grande histoire. »",
+      "source": {
+        "site": "Page des Libraires",
+        "url": "https://www.pagedeslibraires.fr/livre/les-interessants",
+        "kind": "📚 Avis libraire"
+      }
+    },
+    {
+      "_id": "487",
+      "isbn": "9782268059198",
+      "title": "Alice en danger",
+      "author_details": "McBain, Ed",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (extrait)\n« ce thriller psychologique est plutôt de teneur rare […] Seul bémol, la fin peu crédible qui pourra décevoir. »",
+      "notes": "📚 Revue spécialisée · k-libre\n« Avec Alice en danger, il réalise un bon thriller, captivant, très rapide sans un instant pour souffler ni même se reposer. »",
+      "source": {
+        "site": "k-libre",
+        "url": "https://k-libre.fr/livre/alice-en-danger/",
+        "kind": "📚 Revue spécialisée"
+      }
     }
   ],
   "recommendation_updates": [
@@ -20868,6 +21470,18 @@
       "source": {
         "site": "Goethe-Institut · Marie-Pierre Poulin",
         "url": "https://www.goethe.de/ins/fr/fr/m/kul/li/lit/kaf/25564926.html",
+        "kind": "Avis vidéo"
+      }
+    },
+    {
+      "_id": "552",
+      "isbn": "9782253025481",
+      "title": "La nuit du renard",
+      "author_details": "Clark, Mary Higgins",
+      "quote": "« Livre à lire absolument, je le recommande plus que tout. »",
+      "source": {
+        "site": "Miss Emma (Emma Moreau)",
+        "url": "https://www.youtube.com/watch?v=g9En2YUtKWo",
         "kind": "Avis vidéo"
       }
     }
