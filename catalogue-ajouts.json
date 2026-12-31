@@ -16610,6 +16610,94 @@
       "author_details": "Caselli, Giovanni",
       "year": 1986,
       "source": "https://obnb.uk/a00032767-giovanni-caselli"
+    },
+    "385": {
+      "_id": "385",
+      "isbn": "9782368087657",
+      "title": "Insectes et petites bêtes",
+      "author_details": "French, Jess|McElfatrick, Claire",
+      "year": 2020,
+      "source": "https://dk.com/products/9780241450451-the-book-of-brilliant-bugs"
+    },
+    "2426": {
+      "_id": "2426",
+      "isbn": "9782013910965",
+      "title": "Franklin et le nouveau professeur",
+      "author_details": "Bourgeois, Paulette|Clark, Brenda",
+      "year": 2004,
+      "source": "https://books.google.com/books/about/Franklin_and_the_New_Teacher.html?id=boorAQAAMAAJ"
+    },
+    "2494": {
+      "_id": "2494",
+      "isbn": "9782092831076",
+      "title": "Charlotte Parlotte",
+      "author_details": "Bond, Michael",
+      "year": 1971,
+      "source": "https://www.lovereading4kids.co.uk/extract/11911/Olga-Da-Polga-by-Michael-Bond.html#page=2"
+    },
+    "2525": {
+      "_id": "2525",
+      "isbn": "9782747006767",
+      "title": "Carton rouge !",
+      "author_details": "Bruno, Patrick",
+      "year": 2002,
+      "source": "https://www.bnfa.fr/livre?biblionumber=17999"
+    },
+    "2548": {
+      "_id": "2548",
+      "isbn": "9782010200878",
+      "title": "Un sacré menteur",
+      "author_details": "Clements, Bruce",
+      "year": 1974,
+      "source": "https://www.kirkusreviews.com/book-reviews/a/bruce-clements-4/i-tell-a-lie-every-so-often/"
+    },
+    "2622": {
+      "_id": "2622",
+      "isbn": "9782253038696",
+      "title": "Les cahiers bleus de Zozo la tornade",
+      "author_details": "Lindgren, Astrid",
+      "year": 1970,
+      "source": "https://www.astridlindgren.com/se/an-lever-emil-i-lonneberga-900061"
+    },
+    "2686": {
+      "_id": "2686",
+      "isbn": "9782012041332",
+      "title": "Lightning Rod et les cyclopes",
+      "author_details": "Beakman, Onk",
+      "year": 2013,
+      "source": "https://www.penguin.co.uk/books/192096/skylanders-mask-of-power-lightning-rod-faces-the-cyclops-queen-by-onk-beakman/9781409392019"
+    },
+    "2745": {
+      "_id": "2745",
+      "isbn": "9782010161353",
+      "title": "Mon vélo",
+      "author_details": "Oz, Amos",
+      "year": 1978,
+      "source": "https://www.suhrkamp.de/buch/amos-oz-sumchi-t-9783518223475"
+    },
+    "2792": {
+      "_id": "2792",
+      "isbn": "9782745901743",
+      "title": "Le journal intime d’une chipie",
+      "author_details": "Kallok, Emma",
+      "year": 1999,
+      "source": "https://openlibrary.org/books/OL31367M/The_diary_of_Chickabiddy_Baby"
+    },
+    "2927": {
+      "_id": "2927",
+      "isbn": "9782226173881",
+      "title": "Un Vrai Gentil Rat Ne Pue Pas",
+      "author_details": "Stilton, Geronimo",
+      "year": 2002,
+      "source": "https://www.ibs.it/vero-gentiltopo-non-fa-spuzzette-libro-geronimo-stilton/e/9788838472732"
+    },
+    "2933": {
+      "_id": "2933",
+      "isbn": "9782226394866",
+      "title": "Le mystère du violon disparu",
+      "author_details": "Stilton, Geronimo",
+      "year": 2016,
+      "source": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros_contenido/arxius/35/34362_Misterio_violin_desaparecido.pdf#page=3"
     }
   },
   "covers": {
@@ -23282,6 +23370,45 @@
         "site": "Ricochet",
         "url": "https://www.ricochet-jeunes.org/livres/odilon-le-grillon",
         "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "385",
+      "isbn": "9782368087657",
+      "title": "Insectes et petites bêtes",
+      "author_details": "French, Jess|McElfatrick, Claire",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur trouve ce documentaire scientifique à la fois amusant et instructif. Il apprécie une découverte accessible du monde des insectes, qu’il pense particulièrement plaisante pour les enfants.",
+      "notes": "📚 Revue spécialisée · School Library Journal (citation reproduite par Penguin Random House, traduite de l’anglais)\n« Les lecteurs qui souhaitent en savoir plus sur les petites bêtes trouveront une foule d’informations claires, abondamment illustrées et présentées dans des pages bien conçues. »",
+      "source": {
+        "site": "School Library Journal (citation reproduite par Penguin Random House, traduite de l’anglais)",
+        "url": "https://penguinrandomhouseelementaryeducation.com/book/?isbn=9781465489821",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2548",
+      "isbn": "9782010200878",
+      "title": "Un sacré menteur",
+      "author_details": "Clements, Bruce",
+      "previous_notes": "📖 Avis de lecture CNLJ – BnF (synthèse)\nLa revue juge le roman peu convaincant et les personnages puritains ennuyeux lorsqu’ils ne sont pas redoutables.",
+      "notes": "📚 Revue spécialisée · Kirkus Reviews (1974, traduit de l’anglais)\n« Racontée par Henry, sympathique et ouvert d’esprit, une histoire picaresque de naïfs enthousiastes sur le Mississippi, plus drôle que de coutume. »",
+      "source": {
+        "site": "Kirkus Reviews (1974, traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/a/bruce-clements-4/i-tell-a-lie-every-so-often/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2494",
+      "isbn": "9782092831076",
+      "title": "Charlotte Parlotte",
+      "author_details": "Bond, Michael",
+      "previous_notes": "💬 Avis lecteur Rakuten (synthèse)\nUne lectrice garde un bon souvenir de cette lecture d’enfance, mais constate que ses filles l’ont moins appréciée.",
+      "notes": "❤️ Avis bibliothécaire · Mélanie McGilloway · Library Mice (traduit de l’anglais ; exemplaire de presse d’une réédition)\n« La vie n’est certainement pas ennuyeuse avec Charlotte Parlotte ! »",
+      "source": {
+        "site": "Mélanie McGilloway · Library Mice (traduit de l’anglais ; exemplaire de presse d’une réédition)",
+        "url": "https://librarymice.com/the-tales-of-olga-da-polga/",
+        "kind": "❤️ Avis bibliothécaire"
       }
     }
   ],
@@ -39605,6 +39732,29 @@
           0,
           2,
           11
+        ],
+        "checked_on": "2026-12-31"
+      }
+    },
+    {
+      "_id": "public-9782070519262",
+      "isbn": "9782070519262",
+      "title": "Antonin le poussin",
+      "author_details": "Krings, Antoon",
+      "previous_rating": "",
+      "rating": "4.82",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10476655/Les-Droles-de-Petites-Betes-Tome-31-Antonin-le-poussin-Antoon-Krings",
+        "votes": 11,
+        "original": "4.82/5",
+        "scope": "Même album, édition Gallimard Jeunesse de 2017, tome 31",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          9
         ],
         "checked_on": "2026-12-31"
       }
