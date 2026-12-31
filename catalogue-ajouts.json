@@ -16034,6 +16034,70 @@
       "author_details": "Coué, Jean",
       "year": 1997,
       "source": "https://applications.ac-normandie.fr/pmb/opac_clgAriane/index.php?id=4808&lvl=author_see"
+    },
+    "170": {
+      "_id": "170",
+      "isbn": "9782756402741",
+      "title": "Le diamant des Moghols",
+      "author_details": "Rutherford, Alex",
+      "year": 2009,
+      "source": "https://obnb.uk/p14926662-raiders-from-the-north"
+    },
+    "400": {
+      "_id": "400",
+      "isbn": "9782737123887",
+      "title": "Accueillir la biodiversité dans son jardin",
+      "author_details": "Dewulf, Lucile|Flandin, Jonathan",
+      "year": 2024,
+      "source": "https://www.arb-idf.fr/nos-travaux/publications/accueillir-la-biodiversite-dans-son-jardin/"
+    },
+    "1586": {
+      "_id": "1586",
+      "isbn": "9782889490103",
+      "title": "Un Jour de l’An Demain",
+      "author_details": "Elbhar, Eric",
+      "year": 2017,
+      "source": "https://charybde.alwaysdata.net/a/eric-elbhar/un-jour-de-l-an-demain"
+    },
+    "1371": {
+      "_id": "1371",
+      "isbn": "9782715224728",
+      "title": "Journal",
+      "author_details": "Mugnier, Arthur",
+      "year": 1985,
+      "source": "https://www.persee.fr/doc/rhef_0048-7988_2005_num_91_227_4238_t19_0473_0000_2"
+    },
+    "2826": {
+      "_id": "2826",
+      "isbn": "9782227722385",
+      "title": "L’atroce monsieur Terroce",
+      "author_details": "Hirsching, Nicolas de",
+      "year": 1988,
+      "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/bloch_serge.pdf#page=15"
+    },
+    "2761": {
+      "_id": "2761",
+      "isbn": "9782013214803",
+      "title": "Un kilo d’oranges",
+      "author_details": "Morel, Roselyne",
+      "year": 1989,
+      "source": "https://ricochet-jeunes.org/index.php/livres/un-kilo-doranges"
+    },
+    "2089": {
+      "_id": "2089",
+      "isbn": "9782226331137",
+      "title": "Parents, osez dire non !",
+      "author_details": "Delaroche, Patrick",
+      "year": 1996,
+      "source": "https://www.documentation-irts-fc.fr/Record.htm?confirm=on&idlist=1&record=19103259124919214319"
+    },
+    "2607": {
+      "_id": "2607",
+      "isbn": "9782211015936",
+      "title": "Pour l’amour de Mike",
+      "author_details": "Lawrence, Ronald Douglas",
+      "year": 1989,
+      "source": "https://kawarthalakeswriters.com/2022/12/04/lawrence-r-d/"
     }
   },
   "covers": {
@@ -21439,6 +21503,110 @@
       "source": {
         "site": "Ricochet",
         "url": "https://www.ricochet-jeunes.org/livres/rodeo-rocky-1",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1686",
+      "isbn": "9782072057786",
+      "title": "L’ombre de Robespierre",
+      "author_details": "Gascar, Pierre",
+      "previous_notes": "📖 Presse Annales historiques de la Révolution française, sur Persée (synthèse)\nLe compte rendu apprécie la richesse des lettres de Rosalie Jullien, mais reproche au livre de laisser les mouvements populaires derrière les individus.",
+      "notes": "📰 Avis presse · Gaston Bonheur · Le Monde\n« Vous comprendrez que ce superbe livre va jusqu’au bout du feuilleton et de la réflexion. »",
+      "source": {
+        "site": "Gaston Bonheur · Le Monde",
+        "url": "https://www.lemonde.fr/archives/article/1979/03/09/l-ombre-de-robespierre_2769331_1819218.html",
+        "kind": "📰 Avis presse"
+      }
+    },
+    {
+      "_id": "2879",
+      "isbn": "2266307746",
+      "title": "Starlight",
+      "author_details": "Chiperi, Cristina",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice apprécie la relation entre Ethan et Daisy ainsi que le suspense final, mais se montre beaucoup moins convaincue par le comportement de leur amie Noemi.",
+      "notes": "📚 Revue littéraire · Gabriele Scandolaro · Gli Amanti dei Libri (traduit de l’italien)\n« L’histoire de Daisy et Ethan est complexe, intrigante et très bien construite. »",
+      "source": {
+        "site": "Gabriele Scandolaro · Gli Amanti dei Libri (traduit de l’italien)",
+        "url": "https://www.gliamantideilibri.it/cristina-chiperi/",
+        "kind": "📚 Revue littéraire"
+      }
+    },
+    {
+      "_id": "1277",
+      "isbn": "9782213686530",
+      "title": "Camus, l’art de la révolte",
+      "author_details": "Malik, Abd al",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne approche de Camus jugée sensible, intelligente et inattendue. Le lecteur apprécie aussi la qualité de la langue d’Abd Al Malik.",
+      "notes": "❤️ Coup de cœur bibliothèque · Bibliothèques de Colmar · Le Kiosque colmarien\n« Une belle déclaration d’amour et de vie pour celui qui, « comme un tuteur, permet à l’éternel exilé, à tous les déracinés, de pousser droit ». »",
+      "source": {
+        "site": "Bibliothèques de Colmar · Le Kiosque colmarien",
+        "url": "https://lpc.colmar.tv/n_257/Culture/Camus-art-la-revolte-00098.html",
+        "kind": "❤️ Coup de cœur bibliothèque"
+      }
+    },
+    {
+      "_id": "973",
+      "isbn": "9782207260470",
+      "title": "Soldat de Sidon",
+      "author_details": "Wolfe, Gene",
+      "previous_notes": "📚 Avis de lecture SciFi-Universe (synthèse)\nSciFi-Universe apprécie le voyage dans l’Égypte antique, l’atmosphère intrigante et les personnages mystérieux. Le critique relève néanmoins des répétitions liées à la perte de mémoire du héros.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Le voyage de Latro donne un roman lent et onirique, à l’allure de maison hantée, qui plonge brillamment le lecteur dans les croyances de l’époque. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/978-0-765-31664-6",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "2110",
+      "isbn": "9782847347715",
+      "title": "Versailles, côté jardins",
+      "author_details": "Newton, William Ritchey",
+      "previous_notes": "📰 Critique La Cliothèque (synthèse)\nLa critique salue une lecture agréable, bien structurée et fondée sur une documentation impressionnante. Elle regrette toutefois que certains travaux universitaires récents n’aient pas été utilisés.",
+      "notes": "📚 Revue spécialisée · Pascale Mormiche · La Cliothèque\n« C’est un livre très agréable à lire, aux chapitres bien segmentés, chacun construit autour d’une unité. »",
+      "source": {
+        "site": "Pascale Mormiche · La Cliothèque",
+        "url": "https://clio-cr.clionautes.org/versailles-cote-jardins-splendeurs-et-miseres-de-louis-xiv-a-la-revolution.html",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1999",
+      "isbn": "9782259210539",
+      "title": "La révolution de l’amour",
+      "author_details": "Ferry, Luc",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn parcours philosophique jugé passionnant, clair et facile à comprendre, même sans être spécialiste.",
+      "notes": "📚 Revue spécialisée · Les Notes\n« Une écriture, structurée, n’excluant ni redites ni anticipations, cherche à clarifier une réflexion riche en contrastes et ouvertures. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/la-revolution-de-lamour-pour-une-spiritualite-laique/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2593",
+      "isbn": "9782211022620",
+      "title": "Ma mère est impossible",
+      "author_details": "Fine, Anne",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lecture originale partagée avec plaisir par un parent et son enfant. Seule réserve : des chapitres jugés un peu longs.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · CNLJ/BnF\n« Cette petite chronique de la vie moderne au quotidien est rassurante, chaleureuse et pleine d’humour. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · CNLJ/BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3654.pdf#page=1",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2108",
+      "isbn": "9782221048290",
+      "title": "Dossiers secrets de la France contemporaine : La guerre éclair, 10 mai-24 juin 1940",
+      "author_details": "Paillat, Claude|Boulnois, Francis",
+      "previous_notes": "Avis critique — Jean Delmas, Revue historique des Armées (1986, synthèse) : une documentation solide et un récit vivant, servi par des photographies intéressantes et des cartes précises. Le critique réserve son jugement sur une indignation parfois trop facile à distance des événements.",
+      "notes": "📚 Revue spécialisée · Jean Delmas · Revue historique des Armées\n« Beaucoup de photos intéressantes (en particulier en provenance du Bundesarchiv de Coblence), des cartes précises illustrent ce récit de 40 jours qui ébranlèrent la France. »",
+      "source": {
+        "site": "Jean Delmas · Revue historique des Armées",
+        "url": "https://www.persee.fr/doc/rharm_0035-3299_1986_num_162_1_6503_t1_0134_0000_10",
         "kind": "📚 Revue spécialisée"
       }
     }
