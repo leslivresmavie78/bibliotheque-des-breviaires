@@ -16482,6 +16482,62 @@
       "author_details": "Wilsdorf, Isabelle",
       "year": 2002,
       "source": "https://bibliotheque.sarrebourg.fr/index.php?id=1413&lvl=coll_see"
+    },
+    "783": {
+      "_id": "783",
+      "isbn": "9782221003046",
+      "title": "Tennis : la technique, la tactique, l’entraînement",
+      "author_details": "Deniau, Georges",
+      "year": 1974,
+      "source": "https://www.senscritique.com/livre/Tennis_la_technique_la_tactique_l_entrainement/19005702/details"
+    },
+    "398": {
+      "_id": "398",
+      "isbn": "9782906128163",
+      "title": "Animature : à vos outils !",
+      "author_details": "Marseault, Laurent|Vigouroux, Jean-Pierre",
+      "year": 2004,
+      "source": "https://bibliotheque.graine-nouvelle-aquitaine.fr/index.php?id=554&lvl=publisher_see"
+    },
+    "1984": {
+      "_id": "1984",
+      "isbn": "9782842919597",
+      "title": "Leçons d’introduction à la psychanalyse de Freud – Avec le texte intégral de la XXIe leçon",
+      "author_details": "Bourdin, Dominique",
+      "year": 2004,
+      "source": "https://www.mollat.com/livres/1506618/sigmund-freud-lecons-d-introduction-a-la-psychanalyse-avec-le-texte-integral-de-la-xxie-lecon"
+    },
+    "2768": {
+      "_id": "2768",
+      "isbn": "9782867385902",
+      "title": "L’ami Crados",
+      "author_details": "Mondoloni, Jacques",
+      "year": 1991,
+      "source": "https://www.editions-harmattan.fr/catalogue/auteur/jacques-mondoloni/24031"
+    },
+    "2480": {
+      "_id": "2480",
+      "isbn": "",
+      "title": "Maeyel L’armée des orphelins",
+      "author_details": "Elbhar, Thierry",
+      "year": 2020,
+      "source": "https://www.coollibri.com/bibliotheque-en-ligne/thierry-elbhar/maeyel-copie-copie_136448"
+    },
+    "2087": {
+      "_id": "2087",
+      "isbn": "OCLC:1400358739",
+      "title": "Les plantes et les fleurs dans la maison",
+      "author_details": "Jacobi, Karlheinz",
+      "year": 1981,
+      "source": "https://excerpts.numilog.com/books/9782092598016.pdf#page=5"
+    },
+    "2269": {
+      "_id": "2269",
+      "isbn": "9782253043867",
+      "title": "La carpe de Noël",
+      "author_details": "Procházka, Jan",
+      "year": 1966,
+      "source": "https://static.epagine.fr/mediaweb3/2593/pdf/23_Librairie-compagnie-Tche-slov-Dictionnaire_.pdf#page=152"
     }
   },
   "covers": {
@@ -23037,6 +23093,32 @@
         "site": "Planète BD",
         "url": "https://www.planetebd.com/bd/dargaud/retour-sur-aldebaran/retour-sur-aldebaran-t2/38986.html",
         "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2226",
+      "isbn": "9782020208178",
+      "title": "Les yeux de maman",
+      "author_details": "Koechlin, Lionel",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue apprécie la construction répétitive du texte et l’énergie ludique apportée par les couleurs vives.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · CNLJ – BnF\n« Le texte fonctionne comme une randonnée ; les couleurs acidulées possèdent un caractère dynamique et ludique. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · CNLJ – BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3635.pdf#page=3",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2244",
+      "isbn": "9782226070890",
+      "title": "Sur la piste des loups",
+      "author_details": "Kitamura, Satoshi",
+      "previous_notes": "",
+      "notes": "📰 Avis presse · Publishers Weekly · édition originale anglaise, traduction française\n« L’intrigue savamment tissée de Kitamura comporte plus de rebondissements qu’une pelote de laine. »",
+      "source": {
+        "site": "Publishers Weekly · édition originale anglaise, traduction française",
+        "url": "https://www.publishersweekly.com/9780374367800",
+        "kind": "📰 Avis presse"
       }
     }
   ],
@@ -42605,6 +42687,54 @@
       "source": {
         "site": "Fnac · même roman, autre édition, dès 9 ans",
         "url": "https://www.fnac.com/a1514319/Sophie-Comtesse-de-Segur-Le-mauvais-genie"
+      }
+    },
+    {
+      "_id": "717",
+      "isbn": "9782261024063",
+      "title": "Mille et une questions et réponses",
+      "author_details": "Ardley, Bridget|Ardley, Neil",
+      "previous_genre": "Documentaire jeunesse | Sciences • Plantes • Arts • Astronomie",
+      "age": "À partir de 8 ans (conseil de lecture)",
+      "source": {
+        "site": "Bibliothèque communale · autre édition du même ouvrage, conseil de lecture",
+        "url": "https://v2.hiboutheque.fr/index.php/mediatheque/2960-bibliotheque-communale/documents/?deweycategorie=700&nature%5B0%5D=documentaire&page=4&recherchetype=dewey&support%5B0%5D=livre"
+      }
+    },
+    {
+      "_id": "2225",
+      "isbn": "OCLC:462196137",
+      "title": "Je cherche les mots avec... Firmin le poussin",
+      "author_details": "Rainaud, Jacqueline|Rainaud, Michel",
+      "previous_genre": "Imagier narratif pour la jeunesse | Vocabulaire • Reconnaissance des images • Lecture participative • Personnage d’un poussin",
+      "age": "À partir de 3 ans (conseil de lecture)",
+      "source": {
+        "site": "BabelBooks · même imagier, destiné aux tout-petits, conseil de lecture accompagnée",
+        "url": "https://www.babelbooks.com.au/collections/baby-5-french/products/je-cherche-les-mots-avec-firmin-le-poussin"
+      }
+    },
+    {
+      "_id": "2774",
+      "isbn": "9782092042076",
+      "title": "Julie-Égalité",
+      "author_details": "Mirande, Jacqueline",
+      "previous_genre": "Roman jeunesse historique | Révolution française • Égalité • Vie quotidienne pendant la Révolution",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Fnac · même roman, rubrique 9 à 13 ans",
+        "url": "https://www.fnac.com/o11878379/Julie-Egalite/w-4"
+      }
+    },
+    {
+      "_id": "2881",
+      "isbn": "",
+      "title": "Michel chez les gardians",
+      "author_details": "Bayard, Georges",
+      "previous_genre": "Roman jeunesse | Aventure • Camargue • Gardians",
+      "age": "À partir de 8 ans (conseil de lecture)",
+      "source": {
+        "site": "Chasse-aux-livres · même roman, autre édition",
+        "url": "https://www.chasse-aux-livres.fr/prix/2010155688/michel-chez-les-gardians-georges-bayard-9782010155680"
       }
     }
   ]
