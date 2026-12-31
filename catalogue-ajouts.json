@@ -16218,6 +16218,94 @@
       "author_details": "Kiley, Dan",
       "year": 1983,
       "source": "https://openlibrary.org/works/OL2020643W/The_Peter_Pan_syndrome"
+    },
+    "2039": {
+      "_id": "2039",
+      "isbn": "9782738203984",
+      "title": "Les troubles scolaires : comment les vaincre",
+      "author_details": "Tomatis, Alfred|Sellin, Loïc",
+      "year": 1988,
+      "source": "https://alfred-tomatis.fr/en/livres/1988-troubles-scolaires/"
+    },
+    "2050": {
+      "_id": "2050",
+      "isbn": "9782756520742",
+      "title": "Comment créer vos propres cadres : Décorez votre intérieur avec plus de 50 compositions originales",
+      "author_details": "Díaz, María Luisa",
+      "year": 2007,
+      "source": "https://www.alfaomega.es/libros/como-crear-tus-propios-marcos/9788475565149/"
+    },
+    "2074": {
+      "_id": "2074",
+      "isbn": "9782737702518",
+      "title": "Alzheimer",
+      "author_details": "Roach, Marion",
+      "year": 1985,
+      "source": "https://www.albany.edu/writers-inst/webpages4/archives/roach_baden.html"
+    },
+    "2075": {
+      "_id": "2075",
+      "isbn": "9782883534643",
+      "title": "Hold-up sur la santé",
+      "author_details": "Choffat, François",
+      "year": 2005,
+      "source": "https://catalogue.non-violence.ch/catalogue/index.php?id=5923&lvl=notice_display"
+    },
+    "2094": {
+      "_id": "2094",
+      "isbn": "9782090355741",
+      "title": "Odyssée. Méthode de français. Niveau A2. Livre du professeur",
+      "author_details": "Bredelet, Aline|Bufferne, M.|Mègre, Bruno|Rodrigues, Walmir Mike",
+      "year": 2021,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb46864396k"
+    },
+    "2097": {
+      "_id": "2097",
+      "isbn": "9782090355710",
+      "title": "Odyssée livre du professeur niveau A1",
+      "author_details": "Abi Mansour, Dolly|Anthony, Stéphanie|Fenoglio, P.|Papin, K.|Soucé, A.|Vergues, M.",
+      "year": 2021,
+      "source": "https://books.google.com/books/about/Odyss%C3%A9e_M%C3%A9thode_de_fran%C3%A7ais_Niveau_A1.html?id=wXmHzgEACAAJ"
+    },
+    "2721": {
+      "_id": "2721",
+      "isbn": "9782070514205",
+      "title": "Le scarabée d’or",
+      "author_details": "Poe, Edgar Allan",
+      "year": 1843,
+      "source": "https://www.retronews.fr/arts/echo-de-presse/2017/03/17/le-scarabee-dor-dedgar-allan-poe"
+    },
+    "3129": {
+      "_id": "3129",
+      "isbn": "9782800154503",
+      "title": "Chen et moi",
+      "author_details": "Laudec, |Cauvin, Raoul",
+      "year": 2012,
+      "source": "https://www.bdbase.fr/bd/cedric-cauvin-laudec-recueil-de-gags-chen-et-moi-recueil-de-flops-amoureux"
+    },
+    "3258": {
+      "_id": "3258",
+      "isbn": "9782747005463",
+      "title": "Quand j’étais p’tit !",
+      "author_details": "Berthommier, Martin",
+      "year": 2002,
+      "source": "https://www.mediatheques.strasbourg.eu/doc/IGUANA_2/118716/quand-j-etais-p-tit"
+    },
+    "3266": {
+      "_id": "3266",
+      "isbn": "9782226319654",
+      "title": "Toto, un copain en or",
+      "author_details": "Ravier, Fabrice",
+      "year": 2016,
+      "source": "https://www.mollat.com/livres/1021458/fabrice-ravier-les-blagues-de-toto-toto-un-copain-en-or"
+    },
+    "3362": {
+      "_id": "3362",
+      "isbn": "2731226153",
+      "title": "Les momies et leurs fascinants secrets",
+      "author_details": "Perès, Anne-Sophie",
+      "year": 2002,
+      "source": "https://bibliotheque.seminaire-tournai.be/index.php?dcote=&id=30&lcote=0&location=1&lvl=section_see&main=&nb_per_page_custom=200&nbr_lignes=21600&nc=0&page=64&plettreaut=&ssub=0"
     }
   },
   "covers": {
@@ -21962,6 +22050,71 @@
         "site": "Le Monde des livres · 8 juillet 2005",
         "url": "https://ddooss.org/uploads/files/resenas/670651_sup1.pdf#page=2",
         "kind": "📰 Avis presse"
+      }
+    },
+    {
+      "_id": "2721",
+      "isbn": "9782070514205",
+      "title": "Le scarabée d’or",
+      "author_details": "Poe, Edgar Allan",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nÀ propos du récit Le Scarabée d’or : Une nouvelle que ce lecteur trouve captivante, portée par une écriture très maîtrisée et un registre différent des récits les plus sombres de Poe.",
+      "notes": "📰 Avis presse · La Lanterne · 1er août 1886, archives RetroNews (BnF)\n« Le Scarabée d’or est certes l’une des plus charmantes, des plus bizarres et des plus typiques de ces récits pleins d’humour […] »",
+      "source": {
+        "site": "La Lanterne · 1er août 1886, archives RetroNews (BnF)",
+        "url": "https://www.retronews.fr/arts/echo-de-presse/2017/03/17/le-scarabee-dor-dedgar-allan-poe",
+        "kind": "📰 Avis presse"
+      }
+    },
+    {
+      "_id": "3129",
+      "isbn": "9782800154503",
+      "title": "Chen et moi",
+      "author_details": "Laudec, |Cauvin, Raoul",
+      "previous_notes": "📚 Avis de lecture Krinein (synthèse)\nKrinein trouve les gags bien choisis, drôles et plaisants pour découvrir Cédric. Le critique souligne que ce best of apporte peu aux lecteurs qui possèdent déjà les albums.",
+      "notes": "📚 Revue spécialisée · Pierre Burssens · BD-Best\n« […] ce qui fait la richesse de la série, un univers familial bien construit et les échanges amusants entre ses protagonistes. »",
+      "source": {
+        "site": "Pierre Burssens · BD-Best",
+        "url": "https://www.bd-best.com/critiques.php?critiqueid=7703",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3125",
+      "isbn": "9782302002098",
+      "title": "Eckmül le bûcheron",
+      "author_details": "Arleston, Christophe|Tota, Ciro",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn tome moins convaincant que le premier pour ce lecteur : le scénario l’ennuie et l’absence d’humour le déçoit, malgré une fin un peu meilleure.",
+      "notes": "📚 Revue spécialisée · Le Club de l’imaginaire\n« Au final, un tome que les fans de la série devraient apprécier sans problème […] »",
+      "source": {
+        "site": "Le Club de l’imaginaire",
+        "url": "https://www.climaginaire.com/chro/c27/27136.html",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3303",
+      "isbn": "9782070330447",
+      "title": "Les Oiseaux de feu et autres contes peaux-rouges",
+      "author_details": "Camus, William|Héron, Bernard",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue apprécie la force des légendes et l’humour des contes moraux. Elle trouve la langue moins convaincante dans les récits mythologiques, qui auraient mérité davantage de souffle.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · CNLJ, BnF\n« Ces dix-sept légendes […] sont d’une grande puissance et d’une grande beauté […] »",
+      "source": {
+        "site": "La Revue des livres pour enfants · CNLJ, BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2504.pdf#page=8",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3271",
+      "isbn": "9782075077828",
+      "title": "Je suis pas amoureux !",
+      "author_details": "Bréchet, Mathilde|Laprun, Amandine",
+      "previous_notes": "💬 Avis lecteur Arcanes ouvertes (synthèse)\nUne lectrice trouve ce récit simple et adorable, et apprécie la justesse avec laquelle il évoque les premiers sentiments amoureux.",
+      "notes": "📚 Chronique littéraire · Arcanes Ouvertes\n« C’est tout simple, mais absolument adorable, tout en évoquant avec justesse les premiers sentiments amoureux. »",
+      "source": {
+        "site": "Arcanes Ouvertes",
+        "url": "https://arcanesouvertes.wordpress.com/2018/04/19/je-suis-pas-amoureux/",
+        "kind": "📚 Chronique littéraire"
       }
     }
   ],
