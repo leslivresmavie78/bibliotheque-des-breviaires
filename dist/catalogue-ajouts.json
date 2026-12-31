@@ -16306,6 +16306,182 @@
       "author_details": "Perès, Anne-Sophie",
       "year": 2002,
       "source": "https://bibliotheque.seminaire-tournai.be/index.php?dcote=&id=30&lcote=0&location=1&lvl=section_see&main=&nb_per_page_custom=200&nbr_lignes=21600&nc=0&page=64&plettreaut=&ssub=0"
+    },
+    "401": {
+      "_id": "401",
+      "isbn": "9782017901587",
+      "title": "Guide des Pokémon méga-évolués",
+      "author_details": "Company, The Pokémon",
+      "year": 2025,
+      "source": "https://www.hachette-jeunesse.com/livre/pokemon-le-guide-des-pokemon-mega-evolues-9782017901587/"
+    },
+    "614": {
+      "_id": "614",
+      "isbn": "9782264028358",
+      "title": "Mort d’une duchesse",
+      "author_details": "Staynes, Jill|Storey, Margaret",
+      "year": 1991,
+      "source": "https://www.encyclopedia.com/arts/educational-magazines/staynes-jill"
+    },
+    "643": {
+      "_id": "643",
+      "isbn": "9782246576617",
+      "title": "Crimes au labo",
+      "author_details": "Hartzmark, Gini",
+      "year": 1998,
+      "source": "https://www.fictiondb.com/book/fatal-reaction~gini-hartzmark~63035.htm"
+    },
+    "670": {
+      "_id": "670",
+      "isbn": "9782355841835",
+      "title": "Qui ?",
+      "author_details": "Expert, Jacques",
+      "year": 2013,
+      "source": "https://www.cbpt44.com/index.php?id=36329&lvl=notice_display"
+    },
+    "1051": {
+      "_id": "1051",
+      "isbn": "9782221112779",
+      "title": "La rivière espérance - Trilogie",
+      "author_details": "Signol, Christian",
+      "year": 2007,
+      "source": "https://www.eyrolles.com/Litterature/Livre/la-riviere-esperance-trilogie-9782221109724/"
+    },
+    "1059": {
+      "_id": "1059",
+      "isbn": "9782205079388",
+      "title": "Retour sur Aldébaran",
+      "author_details": "Léo,",
+      "year": 2019,
+      "source": "https://www.dargaud.com/bd/les-mondes-daldebaran/retour-sur-aldebaran/retour-sur-aldebaran-tome-2-episode-2-bda5274490"
+    },
+    "1109": {
+      "_id": "1109",
+      "isbn": "9782253118732",
+      "title": "Terre des oublis",
+      "author_details": "Dương, Thu Hương",
+      "year": 2005,
+      "source": "https://www.les-notes.fr/analyse/terre-des-oublis/"
+    },
+    "1603": {
+      "_id": "1603",
+      "isbn": "9782847200898",
+      "title": "Le rêveur de Palestine",
+      "author_details": "Fogtdal, Peter H.",
+      "year": 1998,
+      "source": "https://bibliotek.dk/materiale/droemmeren-fra-palaestina_peter-fogtdal/work-of%3A870970-basis%3A22223852"
+    },
+    "1913": {
+      "_id": "1913",
+      "isbn": "9782864323136",
+      "title": "Sœurs",
+      "author_details": "Comencini, Cristina",
+      "year": 1997,
+      "source": "https://www.lafeltrinelli.it/cappotto-del-turco-libro-cristina-comencini/e/9788807015144"
+    },
+    "2058": {
+      "_id": "2058",
+      "isbn": "9782913574878",
+      "title": "Contes et légendes des Yvelines",
+      "author_details": "Prat, Christophe|Fréon, Marie-Claude|Bétis, Emérance|Fouasse, Marie-Pascale|Noël, Sophie|Rosset, Sylvie|Chaumet, Dominique|Blot, Anne-Gaëlle|Chesneau, Éric|Breugnot, Mireille|Pinta, Arthur|Babin, Monique|Rochette, Philippe|Bianchi, Jean-Pierre|Goldman, Maïti|Da Ronch, Sylvie|Parent, Colette|Bernot, Régine|Watier, Franck|Menochet-Monath, Françoise|La Tirehaie, Jean de|Bigoin, Florence|Jean-Louis, Laure|Guiddir, Déborah|Grard, Georges|Mauclair, Denys",
+      "year": 2015,
+      "source": "https://www.fnac.com/a10571802/Collectif-Contes-et-legendes-des-yvelines"
+    },
+    "2251": {
+      "_id": "2251",
+      "isbn": "9782736627034",
+      "title": "Les autres et moi",
+      "author_details": "Thévenin, André",
+      "year": 1990,
+      "source": "https://bcd.ville-issy.fr/index.php?id=10&lvl=indexint_see"
+    },
+    "2531": {
+      "_id": "2531",
+      "isbn": "9782700200164",
+      "title": "Un Train pour Tachkent",
+      "author_details": "Golowanjuk, Jascha",
+      "year": 1965,
+      "source": "https://runeberg.org/sfl/5/0475.html"
+    },
+    "2577": {
+      "_id": "2577",
+      "isbn": "9782070521869",
+      "title": "Le lionceau abandonné",
+      "author_details": "Daniels, Lucy",
+      "year": 1997,
+      "source": "https://openlibrary.org/books/OL10627419M/Lion_by_the_Lake_(Animal_Ark_Series_24)_(Animal_Ark_in_Africa)"
+    },
+    "2687": {
+      "_id": "2687",
+      "isbn": "9782012036581",
+      "title": "Skylanders Universe 01 - Spyro et les monstres géants",
+      "author_details": "Beakman, Onk",
+      "year": 2012,
+      "source": "https://grpl.bibliocommons.com/v2/record/S152C52208"
+    },
+    "2694": {
+      "_id": "2694",
+      "isbn": "9782266079518",
+      "title": "Le pays des ténèbres",
+      "author_details": "Pike, Christopher",
+      "year": 1996,
+      "source": "https://bdfi.net/series/pages/spooksville.php"
+    },
+    "2803": {
+      "_id": "2803",
+      "isbn": "9782012095700",
+      "title": "La nuit du scorpion",
+      "author_details": "Horowitz, Anthony",
+      "year": 1985,
+      "source": "https://obnb.uk/p12620369-the-night-of-the-scorpion"
+    },
+    "2868": {
+      "_id": "2868",
+      "isbn": "",
+      "title": "Le peigne magique",
+      "author_details": "Jones, Miranda",
+      "year": 2017,
+      "source": "https://www.manga-news.com/index.php/actus/2022/04/07/Millie-et-le-royaume-des-sirenes-un-light-novel-pour-le-jeune-public-chez-Pocket"
+    },
+    "2931": {
+      "_id": "2931",
+      "isbn": "9782226193520",
+      "title": "Le secret du lac disparu",
+      "author_details": "Stilton, Geronimo",
+      "year": 2009,
+      "source": "https://www.ibs.it/segreto-del-lago-scomparso-libro-geronimo-stilton/e/9788838474118"
+    },
+    "2995": {
+      "_id": "2995",
+      "isbn": "9782227738386",
+      "title": "Pour l’amour d’un cheval",
+      "author_details": "Bryant, Bonnie",
+      "year": 1993,
+      "source": "https://donnybooks.com.au/p/autumn-trail"
+    },
+    "3055": {
+      "_id": "3055",
+      "isbn": "9782373492668",
+      "title": "Train de nuit dans la voie lactée",
+      "author_details": "Kino, Hinata|Miyazawa, Kenji",
+      "year": 2015,
+      "source": "https://www.manga-news.com/index.php/serie/Train-de-Nuit-Dans-la-Voie-Lactee"
+    },
+    "3057": {
+      "_id": "3057",
+      "isbn": "9782373493153",
+      "title": "Cléopâtre",
+      "author_details": "Mukai, Natsumi",
+      "year": 2013,
+      "source": "https://www.cdjapan.co.jp/product/NEOBK-1524262"
+    },
+    "3098": {
+      "_id": "3098",
+      "isbn": "9782840558170",
+      "title": "Jojo & Paco jouent la samba",
+      "author_details": "Wilsdorf, Isabelle",
+      "year": 2002,
+      "source": "https://bibliotheque.sarrebourg.fr/index.php?id=1413&lvl=coll_see"
     }
   },
   "covers": {
@@ -18421,6 +18597,66 @@
       "source": "https://openlibrary.org/books/OL63676084M/Le_Retour_du_Fantome",
       "image_source": "https://covers.openlibrary.org/b/id/15592553-L.jpg",
       "checked_on": "2026-12-29"
+    },
+    "303": {
+      "_id": "303",
+      "isbn": "9782258022553",
+      "title": "Une femme en enfer",
+      "author_details": "Vallée, Brian",
+      "series_details": "",
+      "width": 280,
+      "height": 409,
+      "sha256": "6e1e11b77130a66d16ef88d72f8abf321c66791576c1749f099dd622c4c57ad3",
+      "src": "book-covers/6e1e11b77130a66d16ef88d72f8abf321c66791576c1749f099dd622c4c57ad3.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.ammareal.fr/livre/1707787-une-femme-en-enfer",
+      "image_source": "https://static.ammareal.fr/covers/book/MjI1ODAyMjU1WA/une-femme-en-enfer.webp",
+      "checked_on": "2026-12-31"
+    },
+    "708": {
+      "_id": "708",
+      "isbn": "9782744165894",
+      "title": "Une chance de trop",
+      "author_details": "Coben, Harlan",
+      "series_details": "",
+      "width": 347,
+      "height": 540,
+      "sha256": "2a4faf2b48e1baf2217ea6e9c2e6b8e77b053b335dadac00856aca9fd8fe4ab5",
+      "src": "book-covers/2a4faf2b48e1baf2217ea6e9c2e6b8e77b053b335dadac00856aca9fd8fe4ab5.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.label-emmaus.co/fr/9782744165894-une-chance-de-trop/",
+      "image_source": "https://www.label-emmaus.co/media/ext/540x540/d1kvfoyrif6wzg.cloudfront.net/assets/images/56/12005/none_d40a4e9c2096d11dd69ae90fdd1411d3_d40a4e9.JPEG.webp",
+      "checked_on": "2026-12-31"
+    },
+    "809": {
+      "_id": "809",
+      "isbn": "2724233549",
+      "title": "Dimanches d’août",
+      "author_details": "Modiano, Patrick",
+      "series_details": "",
+      "width": 280,
+      "height": 407,
+      "sha256": "a57a1543934fd911122bcf753e5c0c22e354127dbc83befcafb7639045504092",
+      "src": "book-covers/a57a1543934fd911122bcf753e5c0c22e354127dbc83befcafb7639045504092.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.ammareal.fr/livre/559970-dimanches-d-aout",
+      "image_source": "https://static.ammareal.fr/covers/book/MjcyNDIzMzU0OQ/dimanches-d-aout.webp",
+      "checked_on": "2026-12-31"
+    },
+    "1201": {
+      "_id": "1201",
+      "isbn": "9782286004156",
+      "title": "Le château des oliviers",
+      "author_details": "Hébrard, Frédérique",
+      "series_details": "",
+      "width": 308,
+      "height": 500,
+      "sha256": "8c8ffa245a52a510efc62d8ca6dd4ea9a3600ec16d490a1265147c98287aa092",
+      "src": "book-covers/8c8ffa245a52a510efc62d8ca6dd4ea9a3600ec16d490a1265147c98287aa092.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.livrensemble.be/produit/le-chateau-des-oliviers/",
+      "image_source": "https://www.livrensemble.be/wp-content/uploads/2026/12/41rW9NArUIL.jpg.webp",
+      "checked_on": "2026-12-31"
     }
   },
   "rating_sources": {
@@ -22115,6 +22351,32 @@
         "site": "Arcanes Ouvertes",
         "url": "https://arcanesouvertes.wordpress.com/2018/04/19/je-suis-pas-amoureux/",
         "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "1913",
+      "isbn": "9782864323136",
+      "title": "Sœurs",
+      "author_details": "Comencini, Cristina",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (extrait)\n« J'ai beaucoup apprécié ce roman pour la fluidité de l'écriture. Il nous emmène ailleurs, dans l'Italie des années 50/70. »",
+      "notes": "📰 Avis presse · Valérie Marin La Meslée · Le Point, 10 septembre 1999\n« Avec ce troisième roman, Cristina Comencini confirme ses dons d’observation de la famille. En finesse. »\n\n💬 Avis lecteur Critiques Libres (extrait)\n« J'ai beaucoup apprécié ce roman pour la fluidité de l'écriture. Il nous emmène ailleurs, dans l'Italie des années 50/70. »",
+      "source": {
+        "site": "Valérie Marin La Meslée · Le Point, 10 septembre 1999",
+        "url": "https://editions-verdier.fr/2014/05/08/le-point-10-septembre-1999-par-valerie-marin-la-meslee/",
+        "kind": "📰 Avis presse"
+      }
+    },
+    {
+      "_id": "1059",
+      "isbn": "9782205079388",
+      "title": "Retour sur Aldébaran",
+      "author_details": "Léo,",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Bon deuxième tome de la série. »\n\n💬 Avis lecteur Fnac\n« Une belle saga de plus en plus palpitante »",
+      "notes": "📚 Revue spécialisée · Planète BD\n« Deuxième épisode d’une trilogie très bien faite, dans le prolifique univers des Mondes d’Aldebaran. »\n\n💬 Avis lecteur Fnac\n« Bon deuxième tome de la série. »\n\n💬 Avis lecteur Fnac\n« Une belle saga de plus en plus palpitante »",
+      "source": {
+        "site": "Planète BD",
+        "url": "https://www.planetebd.com/bd/dargaud/retour-sur-aldebaran/retour-sur-aldebaran-t2/38986.html",
+        "kind": "📚 Revue spécialisée"
       }
     }
   ],
