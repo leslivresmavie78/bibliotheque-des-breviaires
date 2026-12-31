@@ -19227,6 +19227,96 @@
       "source": "https://www.livrenpoche.com/products/livre-les-trafiquants-de-memoire",
       "image_source": "https://www.livrenpoche.com/cdn/shop/files/0167096.jpg?v=1742436268",
       "checked_on": "2026-12-31"
+    },
+    "2648": {
+      "_id": "2648",
+      "isbn": "9782253039525",
+      "title": "La nuit des dragons",
+      "author_details": "Kupferman, Fred|Kupferman, Sigrid",
+      "series_details": "",
+      "width": 236,
+      "height": 350,
+      "sha256": "b699d7929eed08900eca766b88bd2119c0d47465fc97dded24ca641f848526a6",
+      "src": "book-covers/b699d7929eed08900eca766b88bd2119c0d47465fc97dded24ca641f848526a6.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.cybersfere.com/livre-de-poche-jeunesse-00236-kupferman-la-nuit-des-dragons-xml-32311_34257_34373_34990-230436.html",
+      "image_source": "https://www.cybersfere.com/images/Image/pict/ref/CYBER/123095.jpg",
+      "checked_on": "2026-12-31"
+    },
+    "2108": {
+      "_id": "2108",
+      "isbn": "9782221048290",
+      "title": "Dossiers secrets de la France contemporaine : La guerre éclair, 10 mai-24 juin 1940",
+      "author_details": "Paillat, Claude|Boulnois, Francis",
+      "series_details": "",
+      "width": 280,
+      "height": 413,
+      "sha256": "d148cc3bfe87249f9a5fbefc1524b700be0aeb7c1ca0215b512170055a24a448",
+      "src": "book-covers/d148cc3bfe87249f9a5fbefc1524b700be0aeb7c1ca0215b512170055a24a448.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.ammareal.fr/livre/988215-dossiers-secrets-de-la-france-contemporaine-tome-5-le-desastre-de-1940-la-guerre-eclair-10-mai-24-juin-1940",
+      "image_source": "https://static.ammareal.fr/covers/book/MjIyMTA0ODI5Ng/dossiers-secrets-de-la-france-contemporaine-tome-5-le-desastre-de-1940-la-guerre-eclair-10-mai-24-juin-1940.webp",
+      "checked_on": "2026-12-31"
+    },
+    "3314": {
+      "_id": "3314",
+      "isbn": "9782733301043",
+      "title": "6e manuel des Castors Juniors",
+      "author_details": "Disney, Walt|Calame, Raymond",
+      "series_details": "",
+      "width": 489,
+      "height": 740,
+      "sha256": "738275d650bc6f23b6b45590778c26c944713f57cee167b62358cb75f5666773",
+      "src": "book-covers/738275d650bc6f23b6b45590778c26c944713f57cee167b62358cb75f5666773.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.bandedessinee.info/Manuel-des-Castors-Juniors-6-bd",
+      "image_source": "https://www.bandedessinee.info/IMG/logo/9/6/b/editionon122099.jpg",
+      "checked_on": "2026-12-31"
+    },
+    "2871": {
+      "_id": "2871",
+      "isbn": "2040105468",
+      "title": "Ferdinand le magnifique",
+      "author_details": "Kern, Ludwik Jerzy",
+      "series_details": "",
+      "width": 200,
+      "height": 292,
+      "sha256": "8a8196cff64b63d2d4ab2f8c809dfaae50047b2178f6902fad0c1f887d349cbb",
+      "src": "book-covers/8a8196cff64b63d2d4ab2f8c809dfaae50047b2178f6902fad0c1f887d349cbb.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.livrenpoche.com/products/livre-ferdinand-le-magnifique",
+      "image_source": "https://www.livrenpoche.com/cdn/shop/files/0176991.jpg?v=1742446989",
+      "checked_on": "2026-12-31"
+    },
+    "2828": {
+      "_id": "2828",
+      "isbn": "9782070330119",
+      "title": "Les malheurs de Sophie",
+      "author_details": "Ségur, Sophie de",
+      "series_details": "Fleurville (1)",
+      "width": 200,
+      "height": 336,
+      "sha256": "9f0b4a17d30a7fa8f70b98112288b425106ab0a4a8f853c049531d6c52ddb6dd",
+      "src": "book-covers/9f0b4a17d30a7fa8f70b98112288b425106ab0a4a8f853c049531d6c52ddb6dd.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.livrenpoche.com/products/livre-les-malheurs-de-sophie-14",
+      "image_source": "https://www.livrenpoche.com/cdn/shop/products/0059104_af772837-4de2-4255-92b9-b5b85b5c95ed.jpg?v=1699518164",
+      "checked_on": "2026-12-31"
+    },
+    "1700": {
+      "_id": "1700",
+      "isbn": "9782227320031",
+      "title": "André Sève interroge Brassens : Toute une vie pour la chanson (Les Interviews)",
+      "author_details": "Sève, André|Brassens, Georges",
+      "series_details": "",
+      "width": 280,
+      "height": 429,
+      "sha256": "85bb12f39b6f0ece7369ab241653ffca2643cbb2d9c0500690d5f70d46659498",
+      "src": "book-covers/85bb12f39b6f0ece7369ab241653ffca2643cbb2d9c0500690d5f70d46659498.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.ammareal.fr/livre/1496249-andre-seve-interroge-brassens-toute-une-vie-pour-la-chanson-les-interviews",
+      "image_source": "https://static.ammareal.fr/covers/book/MjIyNzMyMDAzNg/andre-seve-interroge-brassens-toute-une-vie-pour-la-chanson-les-interviews.webp",
+      "checked_on": "2026-12-31"
     }
   },
   "rating_sources": {
@@ -42227,6 +42317,294 @@
       "source": {
         "site": "Fnac · ISBN exact",
         "url": "https://www.fnac.com/a15592697/Libby-Walden-L-hotel-a-insectes"
+      }
+    },
+    {
+      "_id": "2052",
+      "isbn": "9782021365740",
+      "title": "Le Changement climatique expliqué à ma fille",
+      "author_details": "Jancovici, Jean-Marc",
+      "previous_genre": "Documentaire scientifique pour adolescents | Changement climatique • Raréfaction du pétrole • Modes de consommation • Transports et habitat",
+      "age": "À partir de 12 ans (conseil de lecture)",
+      "source": {
+        "site": "Amnesty International · même œuvre, édition originale",
+        "url": "https://jeunes.amnesty.be/IMG/pdf/2022_fiche_a_voir_a_lire_climat_et_dh_def_bd.pdf#page=6"
+      }
+    },
+    {
+      "_id": "3109",
+      "isbn": "9782818930878",
+      "title": "C’est qui la best ?",
+      "author_details": "Cazenove, Christophe|Fenech, Philippe",
+      "previous_genre": "BD ado humoristique | Amitié entre adolescentes • Organisation de sorties • Disputes • Réconciliation",
+      "age": "À partir de 12 ans (conseil de lecture)",
+      "source": {
+        "site": "Liyah · chronique des six premiers tomes, dont le tome 2",
+        "url": "https://www.liyah.fr/bande-dessinees-mes-cops/"
+      }
+    },
+    {
+      "_id": "2463",
+      "isbn": "9782747040105",
+      "title": "La crèche",
+      "author_details": "Bour, Danièle|Bour, Laura|Aubinais, Marie",
+      "previous_genre": "Imagier jeunesse tactile sur la collectivité | Jeux à la crèche • Activités manuelles • Doudou • Découverte des sensations",
+      "age": "À partir de 1 ans (conseil de lecture)",
+      "source": {
+        "site": "Chasse-aux-livres · ISBN exact (0–3 ans, conseil pour la lecture accompagnée)",
+        "url": "https://www.chasse-aux-livres.fr/prix/2747040100/la-creche-petit-ours-brun-9782747040105"
+      }
+    },
+    {
+      "_id": "3349",
+      "isbn": "9782745907066",
+      "title": "Pourquoi la guerre ? Les Conflits d’hier et d’aujourd’hui",
+      "author_details": "Bernard, Frédéric",
+      "previous_genre": "Documentaire jeunesse | Histoire des guerres • Violences entre peuples • Conflits contemporains • Pacifisme",
+      "age": "À partir de 9 ans",
+      "source": {
+        "site": "Association Thucydide · sélection jeunesse",
+        "url": "https://thucydide.com/realisations/lire/litt_jeune/theme1.htm"
+      }
+    },
+    {
+      "_id": "3325",
+      "isbn": "9782215063407",
+      "title": "L’imagerie du cirque",
+      "author_details": "Redoulès, Stéphanie",
+      "previous_genre": "Documentaire jeunesse | Acrobaties • Dressage • Travail en équipe • Histoire du cirque",
+      "age": "À partir de 6 ans",
+      "source": {
+        "site": "Librairie William Crocodile · ISBN exact",
+        "url": "https://williamcrocodile.com/products/limagerie-du-cirque-9782215063407"
+      }
+    },
+    {
+      "_id": "2827",
+      "isbn": "9782012098848",
+      "title": "Cœur de guimauve",
+      "author_details": "Gudule,",
+      "previous_genre": "Roman ado | Handicap moteur • Entraide • Respect de l’autonomie • Relations entre élèves",
+      "age": "À partir de 8 ans (conseil de lecture)",
+      "source": {
+        "site": "BCD Gerson · même texte, édition 2000, rayon 8–10 ans",
+        "url": "https://v2.hiboutheque.fr/index.php/mediatheque/2459-e-p-pr-gerson-31-rue-de-la-pompe/documents/?affichage=etendu&page=241"
+      }
+    },
+    {
+      "_id": "2916",
+      "isbn": "9782012099623",
+      "title": "Trop jeune pour moi",
+      "author_details": "Wittlinger, Ellen",
+      "previous_genre": "Roman ado sentimental | Différence d’âge • Amour • Solitude • Déménagement près de Boston",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Fnac · collection Vertige Coup de Foudre",
+        "url": "https://www.fnac.com/c37240/Vertige-Coup-De-Foudre"
+      }
+    },
+    {
+      "_id": "3011",
+      "isbn": "9782227738409",
+      "title": "Blagues et gags pour rigoler à la récré",
+      "author_details": "Muscat, Bruno",
+      "previous_genre": "Recueil de blagues jeunesse | École • Animaux • Restaurant • Devinettes",
+      "age": "À partir de 6 ans",
+      "source": {
+        "site": "Librairie William Crocodile · ISBN exact",
+        "url": "https://williamcrocodile.com/products/blagues-et-gags-pour-rigoler-a-la-recre-9782227738409"
+      }
+    },
+    {
+      "_id": "3087",
+      "isbn": "9782010193361",
+      "title": "L’aigle qui n’avait plus qu’une tête",
+      "author_details": "Carey, Mary Virginia",
+      "previous_genre": "Roman jeunesse policier | Disparition d’un potier • Légende d’un aigle • Enquête à trois",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Chasse-aux-livres · ISBN exact, lecteurs 9–12 ans",
+        "url": "https://www.chasse-aux-livres.fr/prix/2010193369/l-aigle-qui-n-avait-plus-qu-une-tete-alfred-hitchcock-9782010193361"
+      }
+    },
+    {
+      "_id": "3085",
+      "isbn": "9782012093560",
+      "title": "Treize bustes pour Auguste",
+      "author_details": "Arthur, Robert",
+      "previous_genre": "Roman jeunesse policier | Héritage • Enquête à trois • Messages codés • Latin",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Chasse-aux-livres · ISBN exact, lecteurs 9–12 ans",
+        "url": "https://www.chasse-aux-livres.fr/prix/2012093566/treize-bustes-pour-auguste-alfred-hitchcock-9782012093560"
+      }
+    },
+    {
+      "_id": "3088",
+      "isbn": "9782012093263",
+      "title": "Le Chinois qui verdissait",
+      "author_details": "Arthur, Robert",
+      "previous_genre": "Roman jeunesse policier | Enquête • Phénomènes prétendument surnaturels • Perles mystérieuses • Rencontre d’un centenaire",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Médiathèque Valentin Haüy · Éole, même titre",
+        "url": "https://eole.avh.asso.fr/le-chinois-qui-verdissait"
+      }
+    },
+    {
+      "_id": "3131",
+      "isbn": "9782800123776",
+      "title": "Pépé se mouille",
+      "author_details": "Cauvin, Raoul|Laudec,",
+      "previous_genre": "BD jeunesse humoristique | École • Relations avec le grand-père • Premiers sentiments amoureux • Vie familiale",
+      "age": "À partir de 7 ans (conseil de lecture)",
+      "source": {
+        "site": "Ammareal · même album, édition 1994",
+        "url": "https://www.ammareal.fr/livre/638968-cedric-tome-7-pepe-se-mouille"
+      }
+    },
+    {
+      "_id": "2735",
+      "isbn": "9782070587384",
+      "title": "Réponses bêtes à des questions idiotes",
+      "author_details": "Pef,",
+      "previous_genre": "Recueil jeunesse humoristique | Questions absurdes • Explications fantaisistes • Animaux • Inventions",
+      "age": "À partir de 6 ans (conseil de lecture)",
+      "source": {
+        "site": "Chasse-aux-livres · ISBN exact, lecteurs 6–9 ans",
+        "url": "https://www.chasse-aux-livres.fr/prix/207058738X/reponses-betes-a-des-questions-idiotes-pef-9782070587384"
+      }
+    },
+    {
+      "_id": "public-9782841130795",
+      "isbn": "9782841130795",
+      "title": "Le cheval, libre comme le vent",
+      "author_details": "Delaborde, Gilles",
+      "previous_genre": "Documentaire jeunesse | Chevaux • Nature • Animaux",
+      "age": "À partir de 6 ans (conseil de lecture)",
+      "source": {
+        "site": "Bibliothèque associative · catalogue 2020",
+        "url": "https://www.bamccgam.fr/uploads/1/3/1/9/131960671/liste_des_notices_-_2020-06-24.pdf#page=51"
+      }
+    },
+    {
+      "_id": "3360",
+      "isbn": "9782070549108",
+      "title": "La monarchie triomphante",
+      "author_details": "Biet, Christian|Brighelli, Jean-Paul|Desroches, Jean-Paul",
+      "previous_genre": "Documentaire jeunesse historique | Monarchies • XVIIe siècle • Histoire mondiale",
+      "age": "À partir de 10 ans",
+      "source": {
+        "site": "Chasse-aux-livres · ISBN exact, collection Découvertes junior",
+        "url": "https://www.chasse-aux-livres.fr/prix/2070549100/la-monarchie-triomphante-collectifs-jeunesse-9782070549108"
+      }
+    },
+    {
+      "_id": "3399",
+      "isbn": "9782700045437",
+      "title": "Gandhi raconte sa vie et son époque",
+      "author_details": "Ventura, Piero",
+      "previous_genre": "Biographie jeunesse | Gandhi • Inde • Engagement politique",
+      "age": "À partir de 9 ans",
+      "source": {
+        "site": "Librairie Kavita Garg · ISBN exact",
+        "url": "https://www.kavitagarg.com/gandhi-sa-vie-son-epoque-occasion-c2x42011572"
+      }
+    },
+    {
+      "_id": "3388",
+      "isbn": "9782010157998",
+      "title": "Au temps des Indiens d’Amérique : à l’époque de la conquête",
+      "author_details": "Jacquin, Philippe",
+      "previous_genre": "Documentaire jeunesse historique | Peuples autochtones d’Amérique du Nord • Conquête européenne • Vie quotidienne",
+      "age": "À partir de 8 ans",
+      "source": {
+        "site": "BCD école élémentaire Jules Ferry · ISBN exact",
+        "url": "https://v2.hiboutheque.fr/index.php/mediatheque/320-ecole-elementaire-jules-ferry/documents/?affichage=etendu&auteurtitreresumemotclef=&page=83&recherchetype=simple&support%5B0%5D=livre&tri=pertinence"
+      }
+    },
+    {
+      "_id": "3406",
+      "isbn": "9782010047565",
+      "title": "Au temps de la Grèce ancienne…",
+      "author_details": "Miquel, Pierre|Plantain, Paul-Henry",
+      "previous_genre": "Documentaire jeunesse historique | Grèce antique • Divinités grecques • Métiers • Techniques de guerre",
+      "age": "À partir de 6 ans",
+      "source": {
+        "site": "Librest · ISBN exact",
+        "url": "https://www.librest.com/livres/au-temps-de-la-grece-ancienne--les-animaux-en-ce-temps-la-paul-henry-plantain_0-662163_9782010047565.html?ctx=785a10906b77104b81baa075c3e2b1d9"
+      }
+    },
+    {
+      "_id": "711",
+      "isbn": "9782253025573",
+      "title": "Arsène Lupin",
+      "author_details": "Leblanc, Maurice",
+      "previous_genre": "Recueil jeunesse de nouvelles d’aventure policière | Cambriolages • Usurpation d’identité • Défis à la police • Ruses d’Arsène Lupin",
+      "age": "À partir de 10 ans (conseil de lecture)",
+      "source": {
+        "site": "Hachette Romans · même texte intégral, autre édition",
+        "url": "https://www.hachetteromans.fr/livre/arsene-lupin-gentleman-cambrioleur-texte-integral-9782012202313/"
+      }
+    },
+    {
+      "_id": "2857",
+      "isbn": "2070331288",
+      "title": "L’Île au trésor",
+      "author_details": "Stevenson, Robert Louis",
+      "previous_genre": "Roman jeunesse d’aventures | Pirates • Carte au trésor • Mutinerie • Trahison • Navigation",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Ricochet · même roman, autre édition",
+        "url": "https://ricochet-jeunes.org/index.php/livres/lile-au-tresor-11"
+      }
+    },
+    {
+      "_id": "1004",
+      "isbn": "9782843796326",
+      "title": "Félin pour l’Autre",
+      "author_details": "Bousquet, Scot|Bousquet, Patrick",
+      "previous_genre": "Roman jeunesse humoristique | Chat écrivain • Vie avec les humains • Utilisation clandestine d’un ordinateur • Affection pour ses maîtres",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Chasse-aux-livres · ISBN exact, 9–12 ans",
+        "url": "https://www.chasse-aux-livres.fr/prix/2843796326/felin-pour-l-autre-scot-bousquet-9782843796326"
+      }
+    },
+    {
+      "_id": "3339",
+      "isbn": "9782215066002",
+      "title": "L’imagerie français-anglais",
+      "author_details": "Beaumont, Emilie",
+      "previous_genre": "Imagier bilingue jeunesse | Français • Anglais • Vocabulaire du quotidien",
+      "age": "À partir de 2 ans (conseil de lecture)",
+      "source": {
+        "site": "Fnac · ISBN exact, éditeur dès 18 mois, conseil arrondi à 2 ans",
+        "url": "https://www.fnac.com/a1252873/Emile-Beaumont-Imagerie-francais-anglais"
+      }
+    },
+    {
+      "_id": "3083",
+      "isbn": "9782010188404",
+      "title": "Indiana Jones Jr contre les druides noirs",
+      "author_details": "McCay, William",
+      "previous_genre": "Roman jeunesse d’aventure | Stonehenge • Druides • Rites sanglants • Enquête",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Cultura · ISBN exact, 9–11 ans",
+        "url": "https://www.cultura.com/p-indiana-jones-jr-contre-les-druides-noirs-9782010188404.html"
+      }
+    },
+    {
+      "_id": "2698",
+      "isbn": "9782010182976",
+      "title": "Le mauvais génie",
+      "author_details": "Ségur, Sophie de",
+      "previous_genre": "Roman jeunesse | Mauvaises influences • Honnêteté • Vie à la ferme",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Fnac · même roman, autre édition, dès 9 ans",
+        "url": "https://www.fnac.com/a1514319/Sophie-Comtesse-de-Segur-Le-mauvais-genie"
       }
     }
   ]
