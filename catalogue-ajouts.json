@@ -16098,6 +16098,54 @@
       "author_details": "Lawrence, Ronald Douglas",
       "year": 1989,
       "source": "https://kawarthalakeswriters.com/2022/12/04/lawrence-r-d/"
+    },
+    "251": {
+      "_id": "251",
+      "isbn": "9782750900526",
+      "title": "J’ai caressé l’aile de l’ange",
+      "author_details": "Sow, Simone",
+      "year": 2004,
+      "source": "https://aflit.arts.uwa.edu.au/SowSimone.html"
+    },
+    "788": {
+      "_id": "788",
+      "isbn": "9782756100715",
+      "title": "Le Royaume Minuscule",
+      "author_details": "Moreau, Natashka",
+      "year": 2007,
+      "source": "https://www.tropismes.com/livres/litterature-francaise/6588-le-royaume-minuscule"
+    },
+    "1115": {
+      "_id": "1115",
+      "isbn": "9782738209658",
+      "title": "Si près du paradis",
+      "author_details": "Isaacs, Susan",
+      "year": 1984,
+      "source": "https://openlibrary.org/works/OL15407147W/Almost_paradise"
+    },
+    "817": {
+      "_id": "817",
+      "isbn": "9782258039919",
+      "title": "L’Exilée",
+      "author_details": "O'Brian, Patrick",
+      "year": 1992,
+      "source": "https://catalog.etoncollege.com/B22375"
+    },
+    "488": {
+      "_id": "488",
+      "isbn": "9782246600411",
+      "title": "Le Pacte de Cassandre",
+      "author_details": "Ludlum, Robert|Shelby, Philip",
+      "year": 2001,
+      "source": "https://robertludlum.com/books/the-cassandra-compact/"
+    },
+    "764": {
+      "_id": "764",
+      "isbn": "9782724247701",
+      "title": "Une Héritière de haut vol",
+      "author_details": "Michael, Judith",
+      "year": 1988,
+      "source": "https://www.kirkusreviews.com/book-reviews/a/judith-michael-3/inheritance-31/"
     }
   },
   "covers": {
@@ -21608,6 +21656,123 @@
         "site": "Jean Delmas · Revue historique des Armées",
         "url": "https://www.persee.fr/doc/rharm_0035-3299_1986_num_162_1_6503_t1_0134_0000_10",
         "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "272",
+      "isbn": "9782259190572",
+      "title": "Avant que tu ne t’endormes",
+      "author_details": "Ullmann, Linn",
+      "previous_notes": "📰 Presse Le Monde (synthèse)\nLe journal salue le rythme, les personnages et le mélange du réel et de l’imaginaire. Quelques imperfections de construction subsistent, mais Linn Ullmann impose déjà un ton personnel.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Ullmann apporte toujours de fins détails de contexte, mais ce sont les irrépressibles femmes Blom qui attirent la sympathie du lecteur. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780670886982",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "430",
+      "isbn": "2744170542",
+      "title": "La dernière promesse",
+      "author_details": "Sussman, Ellen",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice entre facilement dans l’histoire et apprécie des personnages crédibles. Malgré la place de la mort, elle trouve le récit sincère, optimiste et sans excès de larmes.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Évitant de tomber dans le pathos, Sussman fait preuve d’une remarquable retenue dans sa description d’un amour qui transforme les derniers jours d’une femme mourante en célébration de la vie. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/978-0-446-53141-2",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "509",
+      "isbn": "9782265085602",
+      "title": "La Chrysalide",
+      "author_details": "Terrell, Heather",
+      "previous_notes": "📰 Critique Les Notes (synthèse)\nLa critique juge le mélange d’enquête, d’histoire sentimentale et d’explications juridiques peu convaincant, avec une construction maladroite et des personnages qui manquent de crédibilité.",
+      "notes": "📰 Presse spécialisée · Kirkus Reviews (traduit de l’anglais)\n« Comme le tableau, le premier roman de Terrell regorge de beaux détails, des paysages hollandais à l’élégante famille Baum des années 1940. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/heather-terrell/the-chrysalis/",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "520",
+      "isbn": "9782070428601",
+      "title": "Bus de nuit",
+      "author_details": "Rigosi, Giampiero",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie l’ensemble des personnages, qu’elle trouve bien dessinés et tous utiles à l’intrigue. Elle aime la façon dont leurs trajectoires se croisent et s’entremêlent.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Même si la fin est un peu prévisible, c’est un voyage palpitant pour ceux que ne rebute pas une certaine violence. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9781904738114",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "526",
+      "isbn": "9782840986676",
+      "title": "Un soupçon de vérité",
+      "author_details": "Pickard, Nancy",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn polar court et agréable, dont le lecteur a envie de connaître le dénouement. L’intrigue lui paraît plus simple que celle des polars récents.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Pickard délaisse sa série Jenny Cain pour un thriller au rythme effréné qui commence littéralement en fanfare. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://secure.publishersweekly.com/9780671887957",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "567",
+      "isbn": "9782234056954",
+      "title": "Le dernier adieu",
+      "author_details": "Arvin, Reed",
+      "previous_notes": "📰 Critique Kirkus Reviews (synthèse en français)\nUn thriller juridique vif et divertissant pour la rédaction, malgré des rebondissements très invraisemblables et des personnages parfois familiers aux habitués du genre.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Les lecteurs qui apprécient l’intelligence, une belle écriture et l’action trouveront tout cela dans ce remarquable roman. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780060555511",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "764",
+      "isbn": "9782724247701",
+      "title": "Une Héritière de haut vol",
+      "author_details": "Michael, Judith",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice raconte avoir été happée dès la première page et souhaite découvrir d’autres livres de l’auteur.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Malgré des rebondissements prévisibles, les personnages vivants et le style fluide et assuré font de ce roman un divertissement de premier ordre. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780671541057",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "817",
+      "isbn": "9782258039919",
+      "title": "L’Exilée",
+      "author_details": "O'Brian, Patrick",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice trouve ce volume inhabituellement sombre. Les tensions à bord prennent beaucoup de place et les affrontements maritimes restent limités.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Cet épisode de la série maritime d’O’Brian ravira les amateurs, tout en offrant aux nouveaux lecteurs un bon point de départ. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www2.publishersweekly.com/978-0-393-31016-0",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "869",
+      "isbn": "9782072591969",
+      "title": "Au plaisir de Dieu",
+      "author_details": "Ormesson, Jean d'",
+      "previous_notes": "Avis lecteur Fnac (27 novembre 2006, synthèse ; même roman, autre édition) : le lecteur est convaincu par le réalisme de la chronique et par la variété des personnages, qui montrent une famille aristocratique confrontée aux transformations du monde moderne.",
+      "notes": "📰 Avis presse · Le Monde\n« Dans Au plaisir de Dieu, peut-être son œuvre la plus touchante (\"Folio\" n° 1243), il raconte la fin d’un monde, celui de sa famille. »",
+      "source": {
+        "site": "Le Monde",
+        "url": "https://www.lemonde.fr/archives/article/2003/01/23/les-temps-de-jean-d-ormesson_306608_1819218.html",
+        "kind": "📰 Avis presse"
       }
     }
   ],
