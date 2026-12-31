@@ -16146,6 +16146,78 @@
       "author_details": "Michael, Judith",
       "year": 1988,
       "source": "https://www.kirkusreviews.com/book-reviews/a/judith-michael-3/inheritance-31/"
+    },
+    "1380": {
+      "_id": "1380",
+      "isbn": "9782709606806",
+      "title": "Gainsbourg",
+      "author_details": "Salgues, Yves",
+      "year": 1989,
+      "source": "https://www.editions-jclattes.fr/livre/gainsbourg-9782709606806/"
+    },
+    "1687": {
+      "_id": "1687",
+      "isbn": "9782402297769",
+      "title": "La vie passionnée de Schubert",
+      "author_details": "Bourtembourg, Pierre",
+      "year": 1960,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb32931044p"
+    },
+    "1793": {
+      "_id": "1793",
+      "isbn": "9782258093669",
+      "title": "Étranges vérités",
+      "author_details": "Caspary, Vera",
+      "year": 2011,
+      "source": "https://www.bnfa.fr/livre?biblionumber=43887"
+    },
+    "1853": {
+      "_id": "1853",
+      "isbn": "9782868699619",
+      "title": "Récits de l’exil",
+      "author_details": "Berberova, Nina Nikolaevna",
+      "year": 1993,
+      "source": "https://www.mollat.com/livres/210551/nina-nikolaevna-berberova-recits-de-l-exil-vol-1"
+    },
+    "1884": {
+      "_id": "1884",
+      "isbn": "9782070360284",
+      "title": "Un Homme",
+      "author_details": "Fallaci, Oriana",
+      "year": 1979,
+      "source": "https://orianafallaci.scripta.unisi.it/items/browse?sort_field=Dublin+Core%2CCreator"
+    },
+    "1938": {
+      "_id": "1938",
+      "isbn": "9782914139816",
+      "title": "Eaux troubles et sourires khmers",
+      "author_details": "Colle, Pierre",
+      "year": 2001,
+      "source": "https://www.mollat.com/livres/143501/pierre-colle-eaux-troubles-et-sourires-khmers"
+    },
+    "1988": {
+      "_id": "1988",
+      "isbn": "9782868046444",
+      "title": "Un médium avec nous",
+      "author_details": "Derlich, Didier",
+      "year": 1989,
+      "source": "https://www.mollat.com/livres/723443/didier-derlich-un-medium-avec-vous"
+    },
+    "1969": {
+      "_id": "1969",
+      "isbn": "9782738103147",
+      "title": "Comment ne pas élever des enfants parfaits",
+      "author_details": "Purves, Libby",
+      "year": 1991,
+      "source": "https://obnb.uk/a00050070-libby-purves"
+    },
+    "1980": {
+      "_id": "1980",
+      "isbn": "9782221043882",
+      "title": "Le syndrome de Peter Pan",
+      "author_details": "Kiley, Dan",
+      "year": 1983,
+      "source": "https://openlibrary.org/works/OL2020643W/The_Peter_Pan_syndrome"
     }
   },
   "covers": {
@@ -21772,6 +21844,123 @@
       "source": {
         "site": "Le Monde",
         "url": "https://www.lemonde.fr/archives/article/2003/01/23/les-temps-de-jean-d-ormesson_306608_1819218.html",
+        "kind": "📰 Avis presse"
+      }
+    },
+    {
+      "_id": "1194",
+      "isbn": "9782259213943",
+      "title": "Histoire d’une passion",
+      "author_details": "Halimi, Gisèle",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lectrice déçue, qui trouve ce livre moins profond que les autres ouvrages de Gisèle Halimi qu’elle connaît.",
+      "notes": "📰 Avis presse · Pleine Vie · cité par Gilles Paris\n« Ce témoignage, qui interroge le rôle et le statut des grands-parents, vous arrachera des larmes. »",
+      "source": {
+        "site": "Pleine Vie · cité par Gilles Paris",
+        "url": "https://www.gillesparis.com/histoire_d_une_passion",
+        "kind": "📰 Avis presse"
+      }
+    },
+    {
+      "_id": "1321",
+      "isbn": "0864924054",
+      "title": "Pélagie",
+      "author_details": "Maillet, Antonine",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn roman jugé intéressant pour son évocation de l’exil des Acadiens.",
+      "notes": "📰 Presse spécialisée · Kirkus Reviews (traduit de l’anglais)\n« Même s’il est loin d’être subtil, il transforme les conventions du folklore transmis de bouche en bouche en un récit simple mais plein de vie. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/a/antonine-maillet/pelagie/",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "1369",
+      "isbn": "9782700310313",
+      "title": "Tamata et l’alliance",
+      "author_details": "Moitessier, Bernard",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nUne autobiographie qui se lit comme un récit épique, en éclairant les rêves et les convictions du navigateur. L’aventure maritime s’accompagne d’un appel à la conscience écologique.",
+      "notes": "📚 Revue spécialisée · Jean-Alain Berlaud · Les Amis du Musée maritime\n« C’est un message d’humanité et de solidarité qui nous dit qu’aucun rêve n’est totalement utopique. »",
+      "source": {
+        "site": "Jean-Alain Berlaud · Les Amis du Musée maritime",
+        "url": "https://lesamisdumuseemaritime.fr/tamata-et-lalliance/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1398",
+      "isbn": "9782847345865",
+      "title": "Arthur Rimbaud",
+      "author_details": "Steinmetz, Jean-Luc",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur apprécie une biographie très documentée et riche en informations. Il trouve toutefois le récit parfois moins fluide et moins divertissant que d’autres biographies de Rimbaud.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« Steinmetz réussit à restituer les alternances d’amour et de haine de soi qui semblent avoir animé l’existence de Rimbaud […] »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9781566491068",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "1407",
+      "isbn": "9782258039780",
+      "title": "Liz",
+      "author_details": "Heymann, C. David",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice trouve la lecture répétitive et s’interroge sur la place accordée aux opinions rapportées sur Elizabeth Taylor, qu’elle juge insuffisantes pour établir des faits.",
+      "notes": "📰 Presse spécialisée · Publishers Weekly (traduit de l’anglais)\n« […] Le portrait dressé par Heymann captivera les admirateurs de Taylor. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9781559722674",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "1817",
+      "isbn": "9782221085271",
+      "title": "Frissons",
+      "author_details": "Collins, Jackie",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn roman que cette lectrice trouve prenant de la première à la dernière page, sans envie de le refermer avant la fin.",
+      "notes": "📰 Presse spécialisée · Kirkus Reviews (traduit de l’anglais)\n« Collins tisse une nouvelle fois sa toile de romance et d’intrigues hollywoodiennes, dans un dix-septième roman qui saura séduire ses fans les plus fervents. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/jackie-collins/thrill-2/",
+        "kind": "📰 Presse spécialisée"
+      }
+    },
+    {
+      "_id": "1823",
+      "isbn": "9782253043171",
+      "title": "Les funérailles de la sardine",
+      "author_details": "Combescot, Pierre",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice trouve le style trop lourd : selon elle, cette écriture pesante finit par gâcher l’histoire et rend la lecture désagréable.",
+      "notes": "📰 Avis presse · Le Monde · Prix Médicis 1986\n« Ce texte ambitieux, à la construction habile, où l’auteur mène un jeu judicieux avec le narrateur et les personnages […] »",
+      "source": {
+        "site": "Le Monde · Prix Médicis 1986",
+        "url": "https://www.lemonde.fr/archives/article/1986/11/25/medicis-pierre-combescot-pour-les-funerailles-de-la-sardine_2927338_1819218.html",
+        "kind": "📰 Avis presse"
+      }
+    },
+    {
+      "_id": "1832",
+      "isbn": "9782298019704",
+      "title": "La femme qui en savait trop",
+      "author_details": "Bale, Tom",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice apprécie le suspense et une fin qui l’a tenue en haleine. Elle regrette toutefois des changements de point de vue difficiles à suivre et signale plusieurs scènes éprouvantes.",
+      "notes": "📚 Revue spécialisée · Paul Blackburn · Euro Crime (traduit de l’anglais)\n« Un excellent premier roman policier de Tom Bale, et je me demande où sa prochaine intrigue le mènera. »",
+      "source": {
+        "site": "Paul Blackburn · Euro Crime (traduit de l’anglais)",
+        "url": "https://www.eurocrime.co.uk/reviews/Skin_and_Bones.html",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1918",
+      "isbn": "9782226159779",
+      "title": "Les gens du pays",
+      "author_details": "Cornaille, Didier",
+      "previous_notes": "📖 Presse Le Monde (synthèse)\nLe Monde salue la construction du personnage de Julien et la façon claire dont le roman mêle enfance, parcours d’un harki et difficultés du retour à la terre.",
+      "notes": "📰 Avis presse · Le Monde des livres · 8 juillet 2005\n« Avec le personnage de Julien, Didier Cornaille réussit une composition d’une complexité qu’il sait rendre claire […] »",
+      "source": {
+        "site": "Le Monde des livres · 8 juillet 2005",
+        "url": "https://ddooss.org/uploads/files/resenas/670651_sup1.pdf#page=2",
         "kind": "📰 Avis presse"
       }
     }
