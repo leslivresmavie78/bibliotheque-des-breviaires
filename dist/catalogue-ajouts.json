@@ -19701,6 +19701,22 @@
       "source": "https://www.ammareal.fr/livre/1496249-andre-seve-interroge-brassens-toute-une-vie-pour-la-chanson-les-interviews",
       "image_source": "https://static.ammareal.fr/covers/book/MjIyNzMyMDAzNg/andre-seve-interroge-brassens-toute-une-vie-pour-la-chanson-les-interviews.webp",
       "checked_on": "2026-12-31"
+    },
+    "2868": {
+      "_id": "2868",
+      "isbn": "",
+      "title": "Le peigne magique",
+      "author_details": "Jones, Miranda",
+      "series_details": "",
+      "width": 400,
+      "height": 569,
+      "sha256": "c573ca0840a1482d04c3c67cd6bded89be23a856d98178545ef82a5f7c311a9b",
+      "src": "book-covers/c573ca0840a1482d04c3c67cd6bded89be23a856d98178545ef82a5f7c311a9b.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.mollat.com/livres/2609996/miranda-jones-millie-et-le-royaume-des-sirenes-vol-1-le-peigne-magique",
+      "image_source": "https://media.electre-ng.com/images/image-id/ecfc28c3303704773d59f98f0ed24c8e5995bdebc8857c917c1af4dfd5c96965.webp",
+      "checked_on": "2026-12-31",
+      "cover_isbn": "9782266319034"
     }
   },
   "rating_sources": {
@@ -23641,6 +23657,97 @@
       "source": {
         "site": "Booklist (reproduit par Penguin Random House, traduit de l’anglais)",
         "url": "https://www.penguinrandomhouse.com/books/287775/midnight-bayou-by-nora-roberts/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2442",
+      "isbn": "9782211086936",
+      "title": "Zou à vélo",
+      "author_details": "Gay, Michel",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne histoire simple et facile à comprendre, appréciée pour ses beaux dessins par un parent dont la fille aime beaucoup Zou.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · B.A. (CNLJ-BnF)\n« Une histoire toute simple qui aborde avec justesse la peur […] que peuvent ressentir les très jeunes enfants à l’égard des gens très âgés »",
+      "source": {
+        "site": "La Revue des livres pour enfants · B.A. (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6670.pdf#page=2",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2501",
+      "isbn": "9782010165054",
+      "title": "L’enfant transparent",
+      "author_details": "Bawden, Nina",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue apprécie la façon dont ce roman aborde un sujet grave en conservant une bonne dose d’humour.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« Malgré une certaine invraisemblance dans la situation, un roman très prenant sur la quête de soi et la mémoire d’enfance, sur l’amitié aussi. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6419.pdf#page=4",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2516",
+      "isbn": "9782020579193",
+      "title": "La quatrième fille du docteur Klein",
+      "author_details": "Brami, Elisabeth",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne histoire que ce lecteur trouve plus facile et plus amusante que Les Quatre Filles du docteur March, avec une héroïne dans laquelle les jeunes lectrices peuvent se reconnaître.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« C’est assez bien vu, facile à lire avec des chapitres très courts et agréablement illustrés. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4995.pdf#page=12",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2544",
+      "isbn": "9782211031578",
+      "title": "Ramona l’intrépide",
+      "author_details": "Cleary, Beverly",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn lecteur trouve ce livre simple, efficace et facile à lire.",
+      "notes": "📚 Revue spécialisée · Kirkus Reviews (1975, traduit de l’anglais)\n« Une fois de plus, Beverly Cleary nous fait entrer directement dans la tête de Ramona. »",
+      "source": {
+        "site": "Kirkus Reviews (1975, traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/beverly-cleary/ramona-the-brave/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2549",
+      "isbn": "9782081647978",
+      "title": "Le Quai des secrets",
+      "author_details": "Coppin, Brigitte",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur qui n’a pas aimé ce roman et dit avoir eu du mal à comprendre et à suivre l’histoire.",
+      "notes": "📚 Chronique littéraire · Histoire d’en lire (même roman, édition 2020)\n« Comme lui, chacun des personnages a des traits de caractère très fort, ce qui donne beaucoup de rythme au récit. »",
+      "source": {
+        "site": "Histoire d’en lire (même roman, édition 2020)",
+        "url": "https://www.histoiredenlire.com/epoque-moderne/quai-des-secrets.php",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2552",
+      "isbn": "9782081630567",
+      "title": "Les chiens en mission",
+      "author_details": "Desplat-Duc, Anne-Marie",
+      "previous_notes": "📚 Avis de lecture Ricochet (synthèse)\nRicochet apprécie les rebondissements et la connaissance du métier de pompier. La revue juge toutefois les abréviations techniques trop nombreuses pour le lecteur.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« La série, qui en est déjà à son quatrième tome, insère l’univers des pompiers dans un récit aux nombreux rebondissements. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://ricochet-jeunes.org/livres/les-heros-du-18-les-chiens-en-mission",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2572",
+      "isbn": "9782253035305",
+      "title": "Le Premier Chien",
+      "author_details": "Déjean, Jean-Luc",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne histoire originale pour ce lecteur, qui apprécie la représentation des animaux sauvages et le voyage dans un monde préhistorique hostile, malgré une réserve sur la domestication évoquée.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« Un excellent roman préhistorique, au ton sensible et juste, à la langue sobre. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2928.pdf#page=9",
         "kind": "📚 Revue spécialisée"
       }
     }
