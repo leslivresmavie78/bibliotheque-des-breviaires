@@ -16538,6 +16538,78 @@
       "author_details": "Procházka, Jan",
       "year": 1966,
       "source": "https://static.epagine.fr/mediaweb3/2593/pdf/23_Librairie-compagnie-Tche-slov-Dictionnaire_.pdf#page=152"
+    },
+    "2537": {
+      "_id": "2537",
+      "isbn": "9782010087103",
+      "title": "Les Lestrygons",
+      "author_details": "Chalopin, Jean|Wolmark, Nina",
+      "year": 1982,
+      "source": "https://www.uspto.report/copyright/registration/TX0000982501"
+    },
+    "2553": {
+      "_id": "2553",
+      "isbn": "9782266114851",
+      "title": "Le Petit Poucet",
+      "author_details": "Saint-Martin, Isabelle",
+      "year": 2001,
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb37695810z"
+    },
+    "2591": {
+      "_id": "2591",
+      "isbn": "9782070566372",
+      "title": "Les aventures de Papagayo",
+      "author_details": "Farré, Marie-Raymond",
+      "year": 1983,
+      "source": "https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=11923199&typeNotice=p"
+    },
+    "2642": {
+      "_id": "2642",
+      "isbn": "9782266077798",
+      "title": "Laisse ton cœur s’ouvrir à la vie",
+      "author_details": "Lamb, John Lowry",
+      "year": 1995,
+      "source": "https://openlibrary.org/books/OL1120406M/The_end_of_summer"
+    },
+    "2676": {
+      "_id": "2676",
+      "isbn": "9782266058346",
+      "title": "Lucie récidive",
+      "author_details": "Strong, Jeremy",
+      "year": 1987,
+      "source": "https://obnb.uk/p7412191-lightning-lucy-storms-ahead"
+    },
+    "2818": {
+      "_id": "2818",
+      "isbn": "9782012098329",
+      "title": "La morsure",
+      "author_details": "Harlen, Jonathan",
+      "year": 1996,
+      "source": "https://forums.bdfi.net/viewtopic.php?id=4774"
+    },
+    "2841": {
+      "_id": "2841",
+      "isbn": "9782215051633",
+      "title": "Avis de tempête",
+      "author_details": "Genson, Cathy|Daniel, Jacques|Tesson, Stéphanie|Viau, Emmanuel|Deloche, Pascal|Castello, Barbara",
+      "year": 2000,
+      "source": "https://www.fr.fnac.be/a1097102/Collectif-Sauvetage-avis-de-tempete"
+    },
+    "2898": {
+      "_id": "2898",
+      "isbn": "9782070519071",
+      "title": "Sauvons Ruby, le petit cochon !",
+      "author_details": "Daniels, Lucy",
+      "year": 1994,
+      "source": "https://obnb.uk/p11312991-piglet-in-a-playpen"
+    },
+    "3397": {
+      "_id": "3397",
+      "isbn": "9782010123337",
+      "title": "Une Famille de marchands de la Renaissance",
+      "author_details": "Caselli, Giovanni",
+      "year": 1986,
+      "source": "https://obnb.uk/a00032767-giovanni-caselli"
     }
   },
   "covers": {
@@ -23119,6 +23191,97 @@
         "site": "Publishers Weekly · édition originale anglaise, traduction française",
         "url": "https://www.publishersweekly.com/9780374367800",
         "kind": "📰 Avis presse"
+      }
+    },
+    {
+      "_id": "2538",
+      "isbn": "9782010197970",
+      "title": "Ils ont arrêté mon père",
+      "author_details": "Carmi, Daniella",
+      "previous_notes": "",
+      "notes": "📚 Revue spécialisée · CNLJ – BnF · Israël dans la littérature de jeunesse\n« Très fort dans sa simplicité. »",
+      "source": {
+        "site": "CNLJ – BnF · Israël dans la littérature de jeunesse",
+        "url": "https://cnlj.bnf.fr/sites/default/files/bibliographies/DOSSIER_593.pdf#page=3",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2578",
+      "isbn": "9782266086233",
+      "title": "Un amour de crocodile",
+      "author_details": "Dearsley, Linda",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice qui l’avait adoré enfant le trouve toujours aussi agréable à relire.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · CNLJ – BnF\n« Une petite histoire rigolote, presque un album, avec une très bonne chute. Dommage que les illustrations de Franck Rodgers manquent un peu d’originalité. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · CNLJ – BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3568.pdf#page=1",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2691",
+      "isbn": "9782081622487",
+      "title": "Un chat venu de l’espace",
+      "author_details": "Sheldon, Dyan",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn lecteur apprécie cette belle histoire et son humour bien présent.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants · CNLJ – BnF\n« D’où le charme de ce roman facile à lire et amusant. »",
+      "source": {
+        "site": "La Revue des livres pour enfants · CNLJ – BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3442.pdf#page=5",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3404",
+      "isbn": "9782740411827",
+      "title": "Le Moyen Âge",
+      "author_details": "Auger, Antoine|Casali, Dimitri",
+      "previous_notes": "",
+      "notes": "📚 Revue spécialisée · O.P. · La Revue des livres pour enfants (CNLJ – BnF)\n« Un tour d’horizon rapide en 47 pages, mais l’essentiel est dit, avec séduction et efficacité. »\nLa revue signale toutefois quelques imprécisions chronologiques.",
+      "source": {
+        "site": "O.P. · La Revue des livres pour enfants (CNLJ – BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4559.pdf#page=8",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "public-9782298039566",
+      "isbn": "9782298039566",
+      "title": "3096 jours",
+      "author_details": "Kampusch, Natascha",
+      "previous_notes": "",
+      "notes": "❤️ Avis libraire · Lucie Coppin · Les apprenti·es libraires de Lille\n« Le sujet est terrible, l’écriture fluide, la lecture facile et la force qui s’en dégage, mémorable. »",
+      "source": {
+        "site": "Lucie Coppin · Les apprenti·es libraires de Lille",
+        "url": "https://lesapprentislibraireslille.wordpress.com/2023/12/20/coup-de-%E2%9D%A4-de-lulu-2/",
+        "kind": "❤️ Avis libraire"
+      }
+    },
+    {
+      "_id": "public-9782070612673",
+      "isbn": "9782070612673",
+      "title": "Le Poney rouge",
+      "author_details": "Steinbeck, John",
+      "previous_notes": "",
+      "notes": "📚 Revue spécialisée · Maud Sirois · La Revue des livres pour enfants (1977), CNLJ – BnF\n« Cette nouvelle, parmi les plus belles de Steinbeck, est plus que l’histoire d’une amitié liant un enfant et un cheval. »",
+      "source": {
+        "site": "Maud Sirois · La Revue des livres pour enfants (1977), CNLJ – BnF",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2464.pdf#page=6",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "public-9782070554881",
+      "isbn": "9782070554881",
+      "title": "Odilon le grillon",
+      "author_details": "Krings, Antoon",
+      "previous_notes": "",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Un petit album coloré et des animaux attachants qui emmèneront les petits à travers différents sentiments au gré des rencontres d’Odilon. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/odilon-le-grillon",
+        "kind": "📚 Revue spécialisée"
       }
     }
   ],
@@ -39375,6 +39538,75 @@
           10
         ],
         "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "_id": "public-9782298039566",
+      "isbn": "9782298039566",
+      "title": "3096 jours",
+      "author_details": "Kampusch, Natascha",
+      "previous_rating": "",
+      "rating": "4.71",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/3096-jours/a3086215/avis",
+        "votes": 24,
+        "original": "4.71/5",
+        "scope": "Même témoignage, édition brochée JC Lattès 2010 ; 24 avis",
+        "distribution": [
+          0,
+          1,
+          1,
+          2,
+          20
+        ],
+        "checked_on": "2026-12-31"
+      }
+    },
+    {
+      "_id": "public-9782070585717",
+      "isbn": "9782070585717",
+      "title": "Marie la fourmi",
+      "author_details": "Krings, Antoon",
+      "previous_rating": "",
+      "rating": "4.85",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a10098368/Les-Droles-de-Petites-Betes-Tome-6-Marie-la-fourmi-Antoon-Krings",
+        "votes": 13,
+        "original": "4.85/5",
+        "scope": "Même album, autre édition Gallimard Jeunesse de 2016, tome 6",
+        "distribution": [
+          0,
+          0,
+          1,
+          0,
+          12
+        ],
+        "checked_on": "2026-12-31"
+      }
+    },
+    {
+      "_id": "public-9782070585694",
+      "isbn": "9782070585694",
+      "title": "Camille la chenille",
+      "author_details": "Krings, Antoon",
+      "previous_rating": "",
+      "rating": "4.85",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/Camille-la-chenille/a10638068/avis",
+        "votes": 13,
+        "original": "4.85/5",
+        "scope": "Même album, autre édition Gallimard Jeunesse de 2017, tome 5",
+        "distribution": [
+          0,
+          0,
+          0,
+          2,
+          11
+        ],
+        "checked_on": "2026-12-31"
       }
     }
   ],
