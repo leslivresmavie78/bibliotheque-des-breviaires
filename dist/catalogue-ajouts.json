@@ -2698,6 +2698,110 @@
       "author_details": "Robinson, Jeffrey",
       "series_details": "",
       "source": "https://mabibli.be/node/684411"
+    },
+    {
+      "_id": "1460",
+      "isbn": "9782710328810",
+      "title": "L’affaire Lolita",
+      "author_details": "Fitzgerald, Penelope",
+      "series_details": "",
+      "source": "https://bibliotheque.ensfea.fr/index.php?id=50252&lvl=notice_display"
+    },
+    {
+      "_id": "1521",
+      "isbn": "9782253241539",
+      "title": "Octobre",
+      "author_details": "Sveistrup, Søren",
+      "series_details": "Naia Thulin et Mark Hess (1)",
+      "source": "https://www.albin-michel.fr/octobre-9782226438997"
+    },
+    {
+      "_id": "1528",
+      "isbn": "9782352947189",
+      "title": "Red Flag",
+      "author_details": "Grant, Mira",
+      "series_details": "Feed (3)",
+      "source": "https://www.decitre.fr/livres/feed-tome-3-red-flag-9782352947189.html"
+    },
+    {
+      "_id": "1577",
+      "isbn": "9782070368822",
+      "title": "Un barrage contre le Pacifique",
+      "author_details": "Duras, Marguerite",
+      "series_details": "",
+      "source": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio/Un-barrage-contre-le-Pacifique"
+    },
+    {
+      "_id": "1650",
+      "isbn": "9782070362400",
+      "title": "Le Hussard sur le toit",
+      "author_details": "Giono, Jean",
+      "series_details": "Le Cycle du Hussard",
+      "source": "https://www.larousse.fr/encyclopedie/personnage/Jean_Giono/121466"
+    },
+    {
+      "_id": "1704",
+      "isbn": "207029417X",
+      "title": "Le Plus grand",
+      "author_details": "Ali, Muhammad|Durham, Richard",
+      "series_details": "",
+      "source": "https://booksrun.com/9782070294176-le-plus-grand-hors-serie-litterature"
+    },
+    {
+      "_id": "1783",
+      "isbn": "9782266126878",
+      "title": "Le Lit d’Aliénor",
+      "author_details": "Calmel, Mireille",
+      "series_details": "Le Lit d’Aliénor (1/2, édition en deux volumes)",
+      "source": "https://www.dolpo.fr/livre/mireille-calmel-le-lit-d-alienor-tome-1"
+    },
+    {
+      "_id": "1784",
+      "isbn": "9782266126885",
+      "title": "Le Lit d’Aliénor",
+      "author_details": "Calmel, Mireille",
+      "series_details": "Le Lit d’Aliénor (2/2, édition en deux volumes)",
+      "source": "https://www.chasse-aux-livres.fr/prix/2266126881/le-lit-d-alienor-tome-2-mireille-calmel-9782266126885"
+    },
+    {
+      "_id": "1819",
+      "isbn": "9782869306950",
+      "title": "Le mort à vif",
+      "author_details": "Raymond, Derek",
+      "series_details": "L’Usine (5)",
+      "source": "https://polars.pourpres.net/polar-9293"
+    },
+    {
+      "_id": "1919",
+      "isbn": "9782258062603",
+      "title": "L’archer du Roi : roman",
+      "author_details": "Cornwell, Bernard",
+      "series_details": "La Quête du Graal (2)",
+      "source": "https://www.mollat.com/livres/183470/bernard-cornwell-la-quete-du-graal-vol-2-l-archer-du-roi"
+    },
+    {
+      "_id": "1974",
+      "isbn": "9782226108395",
+      "title": "Doit-on céder aux adolescents ?",
+      "author_details": "Delaroche, Patrick",
+      "series_details": "",
+      "source": "https://www.mollat.com/livres/471613/patrick-delaroche-doit-on-ceder-aux-adolescents"
+    },
+    {
+      "_id": "2006",
+      "isbn": "9782234084445",
+      "title": "Chaque jour compte",
+      "author_details": "Cazeneuve, Bernard",
+      "series_details": "",
+      "source": "https://www.editions-stock.fr/livre/chaque-jour-compte-9782234084445/"
+    },
+    {
+      "_id": "2076",
+      "isbn": "9782862747118",
+      "title": "Médecin-chef à la prison de la Santé",
+      "author_details": "Vasseur, Véronique",
+      "series_details": "",
+      "source": "https://www.ch-poitiers.fr/opac_css/index.php?id=15208&lvl=author_see"
     }
   ],
   "years": {
@@ -16176,8 +16280,8 @@
       "isbn": "9782267018530",
       "title": "La vie qui m’entoure par Ellen Foster",
       "author_details": "Gibbons, Kaye",
-      "year": 1987,
-      "source": "https://search.worldcat.org/title/14167235"
+      "year": 2005,
+      "source": "https://www.penguinrandomhouse.com/books/59522/the-life-all-around-me-by-ellen-foster-by-kaye-gibbons/"
     },
     "1679": {
       "_id": "1679",
@@ -18745,7 +18849,7 @@
       "isbn": "207029417X",
       "title": "Le Plus grand",
       "author_details": "Ali, Muhammad|Durham, Richard",
-      "series_details": "HORS SERIE LITTERATURE",
+      "series_details": "",
       "width": 342,
       "height": 550,
       "src": "book-covers/1434696c78863b1d01e108526d47bae858e8b12d7ed71372384cdc964baa5972.webp",
@@ -23706,6 +23810,197 @@
       "sha256": "61bb34bfcd1b9335bcfba841f380d6c2458a447fe2abeda6853bda2d4bfa3dca",
       "source_type": "bookcatalogue",
       "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1460": {
+      "_id": "1460",
+      "isbn": "9782710328810",
+      "title": "L’affaire Lolita",
+      "author_details": "Fitzgerald, Penelope",
+      "series_details": "",
+      "src": "book-covers/f1b221c2fa697adb90fdeaae87139dd3c16222cb18ef7349069dbc98c4ce310f.jpg",
+      "width": 400,
+      "height": 662,
+      "sha256": "f1b221c2fa697adb90fdeaae87139dd3c16222cb18ef7349069dbc98c4ce310f",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a1822896/Penelope-Fitzgerald-L-affaire-Lolita-roman",
+      "image_source": "https://static.fnac-static.com/multimedia/Images/FR/NR/b0/d0/1b/1822896/1507-1/tsp20200903143618/L-affaire-Lolita-roman.jpg",
+      "checked_on": "2026-11-30",
+      "research_year": 2006,
+      "cover_isbn": "9782710328810",
+      "alternate_edition": false,
+      "cohort_basis": "catalogue_edition_date",
+      "catalogue_edition_date": "2006"
+    },
+    "1521": {
+      "_id": "1521",
+      "isbn": "9782253241539",
+      "title": "Octobre",
+      "author_details": "Sveistrup, Søren",
+      "series_details": "Naia Thulin et Mark Hess (1)",
+      "width": 865,
+      "height": 1400,
+      "sha256": "dbd0dd674d18f9f9fb455e8a69df809887747da7922d32a341b4e31bf34dfb40",
+      "source": "https://www.eyrolles.com/Litterature/Livre/octobre-9782253241539/",
+      "image_source": "https://servimg.eyrolles.com/static/media/1539/9782253241539_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2020,
+      "cover_isbn": "9782253241539",
+      "alternate_edition": false,
+      "src": "book-covers/dbd0dd674d18f9f9fb455e8a69df809887747da7922d32a341b4e31bf34dfb40.jpg",
+      "checked_on": "2026-11-27"
+    },
+    "1528": {
+      "_id": "1528",
+      "isbn": "9782352947189",
+      "title": "Red Flag",
+      "author_details": "Grant, Mira",
+      "series_details": "Feed (3)",
+      "src": "book-covers/598d4e9c9157e01bd0308cabc8978f81c62d866ae24e16843cadf0dba35811e9.jpg",
+      "width": 98,
+      "height": 152,
+      "sha256": "598d4e9c9157e01bd0308cabc8978f81c62d866ae24e16843cadf0dba35811e9",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "1577": {
+      "_id": "1577",
+      "isbn": "9782070368822",
+      "title": "Un barrage contre le Pacifique",
+      "author_details": "Duras, Marguerite",
+      "series_details": "",
+      "src": "book-covers/f436faec3c1cad9ec0a4b0728e20480996cc0455ff35b27f880ec18e181dbc0e.jpg",
+      "width": 299,
+      "height": 475,
+      "sha256": "f436faec3c1cad9ec0a4b0728e20480996cc0455ff35b27f880ec18e181dbc0e",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1650": {
+      "_id": "1650",
+      "isbn": "9782070362400",
+      "title": "Le Hussard sur le toit",
+      "author_details": "Giono, Jean",
+      "series_details": "Le Cycle du Hussard",
+      "src": "book-covers/a04d1f2ba178f45ba5748eb47676904b90d1a9cfdcf025e7cd027e7d12a03b64.jpg",
+      "width": 600,
+      "height": 988,
+      "sha256": "a04d1f2ba178f45ba5748eb47676904b90d1a9cfdcf025e7cd027e7d12a03b64",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/400/9782070362400_1_75.jpg",
+      "image_source": "https://images.epagine.fr/400/9782070362400_1_75.jpg",
+      "cover_isbn": "9782070362400",
+      "research_year": 2026,
+      "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "1783": {
+      "_id": "1783",
+      "isbn": "9782266126878",
+      "title": "Le Lit d’Aliénor",
+      "author_details": "Calmel, Mireille",
+      "series_details": "Le Lit d’Aliénor (1/2, édition en deux volumes)",
+      "src": "book-covers/92dcb20d901b03848a7b7a3ed1627091b01c7b091f79c85f5dae57425a4696ac.jpg",
+      "width": 308,
+      "height": 500,
+      "sha256": "92dcb20d901b03848a7b7a3ed1627091b01c7b091f79c85f5dae57425a4696ac",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1784": {
+      "_id": "1784",
+      "isbn": "9782266126885",
+      "title": "Le Lit d’Aliénor",
+      "author_details": "Calmel, Mireille",
+      "series_details": "Le Lit d’Aliénor (2/2, édition en deux volumes)",
+      "src": "book-covers/2f0eb2e3ee1ae7b1a2e0e82a6051b87657bcffcf87d4328c34a904dea0944ff4.jpg",
+      "width": 306,
+      "height": 500,
+      "sha256": "2f0eb2e3ee1ae7b1a2e0e82a6051b87657bcffcf87d4328c34a904dea0944ff4",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1819": {
+      "_id": "1819",
+      "isbn": "9782869306950",
+      "title": "Le mort à vif",
+      "author_details": "Raymond, Derek",
+      "series_details": "L’Usine (5)",
+      "src": "book-covers/46ad58af516f8a4b149cab0d49a912643b1a983c8843dc0c7ec7d971f4aabed2.jpg",
+      "width": 315,
+      "height": 500,
+      "sha256": "46ad58af516f8a4b149cab0d49a912643b1a983c8843dc0c7ec7d971f4aabed2",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "1919": {
+      "_id": "1919",
+      "isbn": "9782258062603",
+      "title": "L’archer du Roi : roman",
+      "author_details": "Cornwell, Bernard",
+      "series_details": "La Quête du Graal (2)",
+      "src": "book-covers/a1dfa5abd9544cd248dfbfee18f3fbb8fb8d06ee06ec3482ad0587bdadac5093.jpg",
+      "width": 400,
+      "height": 642,
+      "sha256": "a1dfa5abd9544cd248dfbfee18f3fbb8fb8d06ee06ec3482ad0587bdadac5093",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a1535763/Bernard-Cornwell-L-archer-du-roi",
+      "image_source": "https://static.fnac-static.com/multimedia/images_produits/ZoomPE/3/0/6/9782258062603/tsp20130828073547/L-archer-du-roi.jpg",
+      "checked_on": "2026-11-30",
+      "research_year": 2004,
+      "cover_isbn": "9782258062603",
+      "alternate_edition": false,
+      "cohort_basis": "catalogue_edition_date",
+      "catalogue_edition_date": "2004-05-06"
+    },
+    "1974": {
+      "_id": "1974",
+      "isbn": "9782226108395",
+      "title": "Doit-on céder aux adolescents ?",
+      "author_details": "Delaroche, Patrick",
+      "series_details": "",
+      "src": "book-covers/80fd0fe1715511465a201247003e585b084f2c9351bbc1cc75e616816af09593.jpg",
+      "width": 322,
+      "height": 500,
+      "sha256": "80fd0fe1715511465a201247003e585b084f2c9351bbc1cc75e616816af09593",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2006": {
+      "_id": "2006",
+      "isbn": "9782234084445",
+      "title": "Chaque jour compte",
+      "author_details": "Cazeneuve, Bernard",
+      "series_details": "",
+      "src": "book-covers/17f33f8f7f10331c8fe12c0884e30ecdfec5c0ffdeb69ffb943d386621aa67cf.jpg",
+      "width": 600,
+      "height": 962,
+      "sha256": "17f33f8f7f10331c8fe12c0884e30ecdfec5c0ffdeb69ffb943d386621aa67cf",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/445/9782234084445_1_75.jpg",
+      "image_source": "https://images.epagine.fr/445/9782234084445_1_75.jpg",
+      "cover_isbn": "9782234084445",
+      "research_year": 2026,
+      "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "2076": {
+      "_id": "2076",
+      "isbn": "9782862747118",
+      "title": "Médecin-chef à la prison de la Santé",
+      "author_details": "Vasseur, Véronique",
+      "series_details": "",
+      "src": "book-covers/61d19b23fb106aa9317c9a94d6879c148d53bcdcdac4df413262ec8051324483.jpg",
+      "width": 303,
+      "height": 475,
+      "sha256": "61d19b23fb106aa9317c9a94d6879c148d53bcdcdac4df413262ec8051324483",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
     }
   },
   "rating_sources": {
@@ -28336,6 +28631,32 @@
         "site": "BD-Best (sur Le Rayon du mystère, dont L’Éruption du Karamako est le second volet)",
         "url": "https://www.bd-best.com/critiques.php?serie=2688",
         "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1590",
+      "isbn": "9782867462023",
+      "title": "Qui va à la chasse...",
+      "author_details": "Eberhart, Mignon Good",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice apprécie l’écriture et l’atmosphère étouffante de ce huis clos, mais trouve les toutes dernières pages trop sages.",
+      "notes": "📚 Bibliothèque · Nebraska Center for the Book (sélection 2023, traduit de l’anglais)\n« Des personnages hauts en couleur et une intrigue qui continue de surprendre et de tenir le lecteur en haleine. »",
+      "source": {
+        "site": "Nebraska Center for the Book (sélection 2023, traduit de l’anglais)",
+        "url": "https://nlcblogs.nebraska.gov/ncb/tag/nebraska-author/",
+        "kind": "📚 Bibliothèque"
+      }
+    },
+    {
+      "_id": "1704",
+      "isbn": "207029417X",
+      "title": "Le Plus grand",
+      "author_details": "Ali, Muhammad|Durham, Richard",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice très enthousiaste, qui apprécie autant le parcours du boxeur que le récit de sa vie et de son combat contre le racisme.",
+      "notes": "📰 Presse · The New York Times (citation reproduite par Graymalkin Media, traduction)\n« Un splendide ouragan d’action ! Rien d’une autobiographie sportive ordinaire. »",
+      "source": {
+        "site": "The New York Times (citation reproduite par Graymalkin Media, traduction)",
+        "url": "https://www.graymalkin.com/titles/p/milk-dip-cup-92wf6-gc7e4-ctxtn-mk6jk-6xb7z-zkmp6-pj8mg-4tdch",
+        "kind": "📰 Presse"
       }
     }
   ],
