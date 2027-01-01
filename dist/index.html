@@ -123,10 +123,50 @@
 <style>
 #home-rentree[hidden]{display:none!important}.rentree-preview-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:12px 0 16px}.rentree-preview-book{display:flex;flex-direction:column;align-items:flex-start;color:inherit;text-decoration:none;background:#fff;border:1px solid #d5e3e9;border-radius:8px;padding:10px;gap:6px;min-width:0}.rentree-preview-book img{width:100%;height:160px;object-fit:contain;display:block}.rentree-preview-book strong{font-size:.92rem;line-height:1.3}.rentree-preview-book span{font-size:.84rem;color:#506871}.rentree-preview-book:hover strong{text-decoration:underline}@media(max-width:600px){.rentree-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.rentree-preview-book img{height:130px}}
 </style>
+<style id="new-year-2027-modern">
+/* The Jan 1–7 celebration uses the existing seasonal clock. */
+.library-new-year-banner { display:none; }
+html[data-library-season="new-year"] .library-new-year-banner {
+  display:block;position:relative;isolation:isolate;overflow:hidden;
+  color:#fff9eb;background:linear-gradient(112deg,#0f3446 0%,#15516a 49%,#0f3446 100%);
+  border-bottom:1px solid #e8c98245;
+}
+html[data-library-season="new-year"] .site-header .library-season-snow,
+html[data-library-season="new-year"] .site-header .brand .library-season-greeting {display:none;}
+.library-new-year-inner {
+  position:relative;min-height:64px;display:flex;align-items:center;justify-content:center;
+  padding:11px 20px;gap:15px;max-width:1000px;margin:auto;
+}
+.library-new-year-wordmark {
+  margin:0;font:600 clamp(1.42rem,3.8vw,2.1rem)/1.08 var(--sans);letter-spacing:-.035em;
+  white-space:nowrap;animation:new-year-glide 3.6s cubic-bezier(.16,.76,.25,1) both;
+}
+.library-new-year-wordmark strong {color:#ffd98b;font-weight:700;letter-spacing:-.02em;}
+.library-new-year-spark {width:24px;height:24px;flex:none;color:#f4d18c;filter:drop-shadow(0 0 2px #f4d18c66);animation:new-year-spark 4.5s .1s ease-in-out both;}
+.library-new-year-spark:last-child {width:18px;height:18px;animation-delay:.3s;}
+.library-new-year-banner::before,.library-new-year-banner::after {
+  content:"";position:absolute;z-index:-1;pointer-events:none;width:155px;height:155px;
+  border:1px solid #e8c98228;border-radius:50%;top:-85px;
+  box-shadow:0 0 0 23px #fff3da09,0 0 0 44px #fff3da06;
+}
+.library-new-year-banner::before {left:4%;}.library-new-year-banner::after {right:4%;top:20px;}
+@keyframes new-year-glide {0%{transform:translateX(100vw);opacity:0;}18%{opacity:1;}78%,100%{transform:translateX(0);opacity:1;}}
+@keyframes new-year-spark {0%{opacity:.55;transform:scale(.85);filter:drop-shadow(0 0 0 #f4d18c00);}23%,63%{opacity:1;transform:scale(1.2);filter:drop-shadow(0 0 7px #ffdc8cbb);}43%,83%{opacity:.52;transform:scale(.88);filter:drop-shadow(0 0 1px #f4d18c44);}100%{opacity:1;transform:scale(1);filter:drop-shadow(0 0 2px #f4d18c66);}}
+@media(max-width:560px){.library-new-year-inner{min-height:51px;gap:10px;padding:10px 12px}.library-new-year-spark{width:20px;height:20px}.library-new-year-spark:last-child{width:15px;height:15px}}
+@media(prefers-reduced-motion:reduce){.library-new-year-wordmark,.library-new-year-spark{animation:none!important;transform:none!important;opacity:1!important;}}
+@media print{.library-new-year-banner{display:none!important;}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#home-title">Aller au contenu</a>
   <header class="site-header">
+    <div class="library-new-year-banner">
+      <div class="library-new-year-inner">
+        <svg class="library-new-year-spark" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><path d="M16 1.5c0 8.5 6 14.5 14.5 14.5C22 16 16 22 16 30.5 16 22 10 16 1.5 16 10 16 16 10 16 1.5Z" fill="currentColor"/><circle cx="27" cy="5" r="1.5" fill="#fff9eb"/></svg>
+        <p class="library-new-year-wordmark">Bonne année <strong>2027</strong> !</p>
+        <svg class="library-new-year-spark" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><path d="M16 1.5c0 8.5 6 14.5 14.5 14.5C22 16 16 22 16 30.5 16 22 10 16 1.5 16 10 16 16 10 16 1.5Z" fill="currentColor"/><circle cx="27" cy="5" r="1.5" fill="#fff9eb"/></svg>
+      </div>
+    </div>
     <div class="library-season-garland" aria-hidden="true">
       <svg height="22" width="100%" aria-hidden="true" focusable="false">
         <defs>
