@@ -2610,6 +2610,94 @@
       "author_details": "Christie, Agatha",
       "series_details": "Parker Pyne (recueil de nouvelles)",
       "source": "https://www.agathachristie.com/en/stories/parker-pyne-investigates"
+    },
+    {
+      "_id": "791",
+      "isbn": "9782267007428",
+      "title": "Beloved",
+      "author_details": "Morrison, Toni",
+      "series_details": "Trilogie Beloved (1)",
+      "source": "https://www.mollat.com/dossiers/hommage-a-toni-morrison"
+    },
+    {
+      "_id": "860",
+      "isbn": "9782710303657",
+      "title": "Le soleil de la Perse",
+      "author_details": "Rachet, Guy",
+      "series_details": "",
+      "source": "https://eole.avh.asso.fr/le-soleil-de-la-perse"
+    },
+    {
+      "_id": "948",
+      "isbn": "9782823604795",
+      "title": "L’homme-dé",
+      "author_details": "Rhinehart, Luke",
+      "series_details": "L’Homme-dé (1)",
+      "source": "https://auxforgesdevulcain.fr/a/luke-rhinehart/le-fils-de-l-homme-de"
+    },
+    {
+      "_id": "966",
+      "isbn": "9782352947226",
+      "title": "Coups de feu",
+      "author_details": "Hamilton, Laurell K.",
+      "series_details": "Anita Blake, tueuse de vampires (19)",
+      "source": "https://www.mollat.com/Recherche/Serie/0-296601/une-aventure-d-anita-blake-tueuse-de-vampires"
+    },
+    {
+      "_id": "1042",
+      "isbn": "9782840114505",
+      "title": "La Bourbonnaise",
+      "author_details": "Hermary-Vieille, Catherine",
+      "series_details": "La Bourbonnaise (2/2, édition grands caractères)",
+      "source": "https://www.ammareal.fr/livre/431562-la-bourbonnaise-tome-2"
+    },
+    {
+      "_id": "1122",
+      "isbn": "9782246692812",
+      "title": "Le roman des Jardin",
+      "author_details": "Jardin, Alexandre",
+      "series_details": "Trilogie familiale (2)",
+      "source": "https://www.grasset.fr/livre/chaque-femme-est-un-roman-9782246713616/"
+    },
+    {
+      "_id": "1269",
+      "isbn": "9782709606813",
+      "title": "Samarcande",
+      "author_details": "Maalouf, Amin",
+      "series_details": "",
+      "source": "https://bibliotheques-rocheauxfees.fr/index.php?id=42369&lvl=notice_display"
+    },
+    {
+      "_id": "1322",
+      "isbn": "9782266025874",
+      "title": "Jamais sans ma fille",
+      "author_details": "Mahmoody, Betty|Hoffer, William",
+      "series_details": "Jamais sans ma fille (1)",
+      "source": "https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=TOUS3&listeAffinages=GFRMConstr_11935764_%3BGFRMConstr_11976851_&motRecherche=&nbResultParPage=100&numNotice=34228117&triResultParPage=5&trouveDansFiltre=NoticePUB&typeNotice=C"
+    },
+    {
+      "_id": "1348",
+      "isbn": "9782277239611",
+      "title": "Marlene Dietrich par sa fille",
+      "author_details": "Riva, Maria",
+      "series_details": "Marlene Dietrich par sa fille (2, édition J’ai lu)",
+      "source": "https://www.abebooks.com/9782277239611/Marl%C3%A8ne-Dietrich-Fille-Vol-2-2277239615/plp"
+    },
+    {
+      "_id": "1350",
+      "isbn": "9782080674036",
+      "title": "Juliette Drouet",
+      "author_details": "Troyat, Henri",
+      "series_details": "",
+      "source": "https://pmb.ccnigerien.org/opac_css/index.php?id=155328&lvl=notice_display"
+    },
+    {
+      "_id": "1383",
+      "isbn": "9782841870288",
+      "title": "Grace et Rainier",
+      "author_details": "Robinson, Jeffrey",
+      "series_details": "",
+      "source": "https://mabibli.be/node/684411"
     }
   ],
   "years": {
@@ -23478,6 +23566,146 @@
       "cover_isbn": "9782702400555",
       "research_year": 2026,
       "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "791": {
+      "_id": "791",
+      "isbn": "9782267007428",
+      "title": "Beloved",
+      "author_details": "Morrison, Toni",
+      "series_details": "Trilogie Beloved (1)",
+      "src": "book-covers/2e240f0e6dcc4cc2992abebd844b6e25ae21fd1ec81fd6b75317fd4c635cbb33.jpg",
+      "width": 307,
+      "height": 475,
+      "sha256": "2e240f0e6dcc4cc2992abebd844b6e25ae21fd1ec81fd6b75317fd4c635cbb33",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "860": {
+      "_id": "860",
+      "isbn": "9782710303657",
+      "title": "Le soleil de la Perse",
+      "author_details": "Rachet, Guy",
+      "series_details": "",
+      "src": "book-covers/22218818876d7cdd2f53182f2a5a794cb1d3a62447b92d15456b2fe9ffc2b346.jpg",
+      "width": 329,
+      "height": 500,
+      "sha256": "22218818876d7cdd2f53182f2a5a794cb1d3a62447b92d15456b2fe9ffc2b346",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "948": {
+      "_id": "948",
+      "isbn": "9782823604795",
+      "title": "L’homme-dé",
+      "author_details": "Rhinehart, Luke",
+      "series_details": "L’Homme-dé (1)",
+      "src": "book-covers/14402c72cad515dc3231636c4981c6010c1299152bce24a3e91d70fea186d0ee.jpg",
+      "width": 98,
+      "height": 143,
+      "sha256": "14402c72cad515dc3231636c4981c6010c1299152bce24a3e91d70fea186d0ee",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "966": {
+      "_id": "966",
+      "isbn": "9782352947226",
+      "title": "Coups de feu",
+      "author_details": "Hamilton, Laurell K.",
+      "series_details": "Anita Blake, tueuse de vampires (19)",
+      "src": "book-covers/de6b2a6a504797c62b5588fa65a3121ed9e7132139ced5d53880c16b02b26030.jpg",
+      "width": 304,
+      "height": 500,
+      "sha256": "de6b2a6a504797c62b5588fa65a3121ed9e7132139ced5d53880c16b02b26030",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1042": {
+      "_id": "1042",
+      "isbn": "9782840114505",
+      "title": "La Bourbonnaise",
+      "author_details": "Hermary-Vieille, Catherine",
+      "series_details": "La Bourbonnaise (2/2, édition grands caractères)",
+      "src": "book-covers/a0c0080126a37b3c2f2f546051bd389b2ab316ac508d89389509f59851e35420.jpg",
+      "width": 400,
+      "height": 383,
+      "sha256": "a0c0080126a37b3c2f2f546051bd389b2ab316ac508d89389509f59851e35420",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a1219653/Catherine-Hermary-Vieille-La-Bourbonnaise",
+      "image_source": "https://static.fnac-static.com/multimedia/Images/FR/NR/45/9c/12/1219653/1507-1/tsp20191114145129/La-Bourbonnaise.jpg",
+      "checked_on": "2026-11-30",
+      "research_year": 2002,
+      "cover_isbn": "9782226126658",
+      "alternate_edition": true,
+      "cohort_basis": "catalogue_edition_date",
+      "catalogue_edition_date": "2002-05"
+    },
+    "1122": {
+      "_id": "1122",
+      "isbn": "9782246692812",
+      "title": "Le roman des Jardin",
+      "author_details": "Jardin, Alexandre",
+      "series_details": "Trilogie familiale (2)",
+      "src": "book-covers/cabbd1f4c36129706753bba5186f5c689966bc248937233e6b56c0832d38e6e3.jpg",
+      "width": 298,
+      "height": 475,
+      "sha256": "cabbd1f4c36129706753bba5186f5c689966bc248937233e6b56c0832d38e6e3",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1269": {
+      "_id": "1269",
+      "isbn": "9782709606813",
+      "title": "Samarcande",
+      "author_details": "Maalouf, Amin",
+      "series_details": "",
+      "src": "book-covers/6fcdf08920b1fca2f1b2c870ff66f82ac09fa0e70c25e6ba0a0736fd5c3c0dcd.jpg",
+      "width": 310,
+      "height": 500,
+      "sha256": "6fcdf08920b1fca2f1b2c870ff66f82ac09fa0e70c25e6ba0a0736fd5c3c0dcd",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1322": {
+      "_id": "1322",
+      "isbn": "9782266025874",
+      "title": "Jamais sans ma fille",
+      "author_details": "Mahmoody, Betty|Hoffer, William",
+      "series_details": "Jamais sans ma fille (1)",
+      "src": "book-covers/91c12cda737ae164a5b5ba39a8237d689c418430a21c2fbf4044efd7a52471ae.jpg",
+      "width": 294,
+      "height": 475,
+      "sha256": "91c12cda737ae164a5b5ba39a8237d689c418430a21c2fbf4044efd7a52471ae",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1348": {
+      "_id": "1348",
+      "isbn": "9782277239611",
+      "title": "Marlene Dietrich par sa fille",
+      "author_details": "Riva, Maria",
+      "series_details": "Marlene Dietrich par sa fille (2, édition J’ai lu)",
+      "src": "book-covers/8683fc8eea7ce215542f6d611556b9b585837b1b5145963167c8d8c97a014350.jpg",
+      "width": 332,
+      "height": 500,
+      "sha256": "8683fc8eea7ce215542f6d611556b9b585837b1b5145963167c8d8c97a014350",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1350": {
+      "_id": "1350",
+      "isbn": "9782080674036",
+      "title": "Juliette Drouet",
+      "author_details": "Troyat, Henri",
+      "series_details": "",
+      "src": "book-covers/61bb34bfcd1b9335bcfba841f380d6c2458a447fe2abeda6853bda2d4bfa3dca.jpg",
+      "width": 285,
+      "height": 475,
+      "sha256": "61bb34bfcd1b9335bcfba841f380d6c2458a447fe2abeda6853bda2d4bfa3dca",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
     }
   },
   "rating_sources": {
