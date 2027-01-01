@@ -1330,6 +1330,70 @@
       "author_details": "Reynaud, Florence",
       "series_details": "Yona, fille de la préhistoire (8)",
       "source": "https://www.decitre.fr/livres/yona-fille-de-la-prehistoire-tome-8-le-voyage-au-bout-du-monde-9782266171823.html"
+    },
+    {
+      "_id": "3086",
+      "isbn": "9782012092624",
+      "title": "Le spectre des chevaux de bois",
+      "author_details": "Arthur, Robert",
+      "series_details": "Classic Three Investigators (6)",
+      "source": "https://sonderbooks.com/blog/?p=24669"
+    },
+    {
+      "_id": "3095",
+      "isbn": "2010019954",
+      "title": "Le trombone du diable",
+      "author_details": "Arden, William",
+      "series_details": "Classic Three Investigators (10)",
+      "source": "https://openlibrary.org/books/OL22456220M/The_Three_Investigators_in_the_mystery_of_the_moaning_cave"
+    },
+    {
+      "_id": "3096",
+      "isbn": "9782740408865",
+      "title": "Ventre à terre",
+      "author_details": "Coudray, Philippe",
+      "series_details": "L’Ours Barnabé (5)",
+      "source": "https://www.bandedessinee.info/Ours-Barnabe-L-5-bd"
+    },
+    {
+      "_id": "3097",
+      "isbn": "9782740416327",
+      "title": "L’Ours Barnabé — Ça baigne !",
+      "author_details": "Coudray, Philippe",
+      "series_details": "L’Ours Barnabé (8)",
+      "source": "https://www.bandedessinee.info/Ours-Barnabe-L-8-bd"
+    },
+    {
+      "_id": "3239",
+      "isbn": "9782344007204",
+      "title": "Chi a des soucis",
+      "author_details": "Konami, Kanata|Pétronille,",
+      "series_details": "Chi, une vie de chat (romans) (12)",
+      "source": "https://www.glenat.com/glenat-jeunesse/chi-poche-tome-12-9782344007204/"
+    },
+    {
+      "_id": "3245",
+      "isbn": "9782344007181",
+      "title": "Les bêtises de Chi",
+      "author_details": "Konami, Kanata|Pétronille,",
+      "series_details": "Chi, une vie de chat (romans) (10)",
+      "source": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/2447175/les-betises-de-chi-konami-kanata"
+    },
+    {
+      "_id": "3361",
+      "isbn": "9782010159060",
+      "title": "Les châteaux forts",
+      "author_details": "Luxardo, Hervé",
+      "series_details": "Réponses aux petits curieux",
+      "source": "https://applications.ac-normandie.fr/pmb/opac_clgLaChaussonniere/index.php?id=203816&lvl=categ_see"
+    },
+    {
+      "_id": "3389",
+      "isbn": "9782010194306",
+      "title": "Au temps des mousquetaires : 1610-1690 : [les puissances européennes au siècle de Richelieu]",
+      "author_details": "Miquel, Pierre",
+      "series_details": "La vie privée des Hommes",
+      "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2576.pdf#page=4"
     }
   ],
   "years": {
@@ -16914,6 +16978,14 @@
       "author_details": "Gripari, Pierre",
       "year": 1982,
       "source": "https://www.grasset.fr/livre/la-sorciere-et-le-commissaire-9782246268413/"
+    },
+    "3071": {
+      "_id": "3071",
+      "isbn": "2752201621",
+      "title": "Little queen",
+      "author_details": "Kim, Yeon-Joo",
+      "year": 2003,
+      "source": "https://www.manga-news.com/index.php/manga/Little-Queen/vol-1"
     }
   },
   "covers": {
@@ -19783,6 +19855,134 @@
       "alternate_edition": false,
       "src": "book-covers/89c868062a67851cf56a9f0d1b7c1369f10fb685c7e579d506ab4a117a57499b.jpg",
       "checked_on": "2026-11-28"
+    },
+    "3086": {
+      "_id": "3086",
+      "isbn": "9782012092624",
+      "title": "Le spectre des chevaux de bois",
+      "author_details": "Arthur, Robert",
+      "series_details": "Classic Three Investigators (6)",
+      "src": "book-covers/b39139745b4b1d8556245f1fae0b6ebb738d21714a2fa0402f4872e4c5212e88.jpg",
+      "width": 97,
+      "height": 160,
+      "sha256": "b39139745b4b1d8556245f1fae0b6ebb738d21714a2fa0402f4872e4c5212e88",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "3095": {
+      "_id": "3095",
+      "isbn": "2010019954",
+      "title": "Le trombone du diable",
+      "author_details": "Arden, William",
+      "series_details": "Classic Three Investigators (10)",
+      "src": "book-covers/25460d40d82220fe1585a85f34e4f3b9f36ea7fe99c20ff6fb713aa3af85e200.jpg",
+      "width": 200,
+      "height": 300,
+      "sha256": "25460d40d82220fe1585a85f34e4f3b9f36ea7fe99c20ff6fb713aa3af85e200",
+      "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782010019951",
+      "image_source": "https://pictures.abebooks.com/isbn/9782010019951-us._SL300_.jpg",
+      "source_type": "bookseller",
+      "cover_isbn": "9782010019951",
+      "alternate_edition": false,
+      "checked_on": "2026-12-11",
+      "identity_evidence": "ISBN exact 9782010019951 sur la fiche consultée ; visuel réel du titre « Le trombone du diable » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 200×300."
+    },
+    "3096": {
+      "_id": "3096",
+      "isbn": "9782740408865",
+      "title": "Ventre à terre",
+      "author_details": "Coudray, Philippe",
+      "series_details": "L’Ours Barnabé (5)",
+      "src": "book-covers/9d407a6f2a419373c2b3b7ea274ec682b33005b3db380b286c0d6215e4f7ae57.jpg",
+      "width": 333,
+      "height": 475,
+      "sha256": "9d407a6f2a419373c2b3b7ea274ec682b33005b3db380b286c0d6215e4f7ae57",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "3097": {
+      "_id": "3097",
+      "isbn": "9782740416327",
+      "title": "L’Ours Barnabé — Ça baigne !",
+      "author_details": "Coudray, Philippe",
+      "series_details": "L’Ours Barnabé (8)",
+      "src": "book-covers/685f4096a1b2de207c4732ef32c88ea50fc1f351a188b1f8fd47dce35a4a5de0.jpg",
+      "width": 333,
+      "height": 475,
+      "sha256": "685f4096a1b2de207c4732ef32c88ea50fc1f351a188b1f8fd47dce35a4a5de0",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "3239": {
+      "_id": "3239",
+      "isbn": "9782344007204",
+      "title": "Chi a des soucis",
+      "author_details": "Konami, Kanata|Pétronille,",
+      "series_details": "Chi, une vie de chat (romans) (12)",
+      "src": "book-covers/76539758ccdfe3ce2f82d8e07d5d0d92f80804ec833f57306b568690c50d8b74.jpg",
+      "width": 400,
+      "height": 360,
+      "sha256": "76539758ccdfe3ce2f82d8e07d5d0d92f80804ec833f57306b568690c50d8b74",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a8852613/Chi-Une-Vie-De-Chat-Chi-a-des-soucis-Tome-12-Chi-Poche-Konami-Kanata",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/bb/80/6f/7307451/1507-1/tsp20260324013644/Chi-Poche-Tome-12.jpg",
+      "cover_isbn": "9782344007204",
+      "alternate_edition": false,
+      "research_year": 2015,
+      "checked_on": "2026-12-02"
+    },
+    "3245": {
+      "_id": "3245",
+      "isbn": "9782344007181",
+      "title": "Les bêtises de Chi",
+      "author_details": "Konami, Kanata|Pétronille,",
+      "series_details": "Chi, une vie de chat (romans) (10)",
+      "src": "book-covers/588cf126ecdd0864663288cb0c2d457e22a5884360c38f76113d3726cc73fdc9.jpg",
+      "width": 400,
+      "height": 361,
+      "sha256": "588cf126ecdd0864663288cb0c2d457e22a5884360c38f76113d3726cc73fdc9",
+      "source_type": "bookseller",
+      "source": "https://www.fnac.com/a7965764/Chi-Une-Vie-De-Chat-Les-betises-de-Chi-Tome-10-Chi-Poche-Konami-Kanata",
+      "image_source": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/28/3e/63/6503976/1507-1/tsp20260222180548/Chi-Poche-Tome-10.jpg",
+      "cover_isbn": "9782344007181",
+      "alternate_edition": false,
+      "research_year": 2015,
+      "checked_on": "2026-12-02"
+    },
+    "3361": {
+      "_id": "3361",
+      "isbn": "9782010159060",
+      "title": "Les châteaux forts",
+      "author_details": "Luxardo, Hervé",
+      "series_details": "Réponses aux petits curieux",
+      "src": "book-covers/353587ddfdfef08a71c28d0b1cd0245a1a0131cb7705717189c963e0df3ae2c2.jpg",
+      "width": 349,
+      "height": 500,
+      "sha256": "353587ddfdfef08a71c28d0b1cd0245a1a0131cb7705717189c963e0df3ae2c2",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "3389": {
+      "_id": "3389",
+      "isbn": "9782010194306",
+      "title": "Au temps des mousquetaires : 1610-1690 : [les puissances européennes au siècle de Richelieu]",
+      "author_details": "Miquel, Pierre",
+      "series_details": "La vie privée des Hommes",
+      "src": "book-covers/204c9ffc15756cd04af480d71ba2ddaa814ddb02353207e3fade32280ff67c26.jpg",
+      "width": 913,
+      "height": 1080,
+      "sha256": "204c9ffc15756cd04af480d71ba2ddaa814ddb02353207e3fade32280ff67c26",
+      "source_type": "reader",
+      "source": "https://unkapart.fr/la-vie-privee-des-hommes/",
+      "checked_on": "2026-12-02",
+      "image_source": "https://unkapart.fr/wp-content/uploads/2024/12/temps-mousquetaires.jpg",
+      "cover_isbn": "",
+      "alternate_edition": true,
+      "research_year": 1978,
+      "identity_evidence": "Photographie du même ouvrage de La Vie privée des hommes : titre, auteur, collection et illustrations concordants ; ISBN de la photographie non publié. Aucune attribution de l’ISBN de l’exemplaire à cette autre couverture."
     }
   },
   "rating_sources": {
@@ -24087,6 +24287,71 @@
       "source": {
         "site": "La Revue des livres pour enfants (CNLJ-BnF)",
         "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3204.pdf#page=2",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3054",
+      "isbn": "9782373493276",
+      "title": "Mozart",
+      "author_details": "Asabuki, Mari|Wada, Natsuko",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur recommande cette série pour éveiller la curiosité des enfants envers les personnages historiques à travers la bande dessinée.",
+      "notes": "📚 Revue spécialisée · Planète BD\n« C’est bien fait, avec un ton simple et très facile d’accès, chacun peut s’y plonger sans avoir de connaissances musicales […]. »",
+      "source": {
+        "site": "Planète BD",
+        "url": "https://www.planetebd.com/manga/nobi-nobi/mozart/mozart/43213.html",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3064",
+      "isbn": "9782505115441",
+      "title": "Les Yozakura passent à l’attaque",
+      "author_details": "Gondaira, Hitsuji",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn manga que ce lecteur dit adorer.",
+      "notes": "📚 Revue spécialisée · Manga News (Takato, tome 8)\n« Ce qui aurait pu être une banale phase d’entraînement devient alors un teasing alléchant de la suite de la trame […]. »",
+      "source": {
+        "site": "Manga News (Takato, tome 8)",
+        "url": "https://www.manga-news.com/index.php/manga/critique/Mission-Yozakura-Family/vol-8",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3118",
+      "isbn": "9782845653733",
+      "title": "Trolls de Troy",
+      "author_details": "Arleston, Christophe",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice a beaucoup aimé cette aventure indépendante, ses jeux de mots et son clin d’œil aux soirées télé.",
+      "notes": "📚 Revue spécialisée · SciFi-Universe (Incal, tome 6)\n« […] totalement déjantée, bourrée de gags, de clins d’œil et de trouvailles visuelles en tout genre. On en redemande !! »",
+      "source": {
+        "site": "SciFi-Universe (Incal, tome 6)",
+        "url": "https://www.scifi-universe.com/critiques/119/trolls-dans-la-brume",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3123",
+      "isbn": "9782877647120",
+      "title": "Trolls de Troy",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur qui prend toujours autant de plaisir à retrouver l’univers de cette bande dessinée.",
+      "notes": "📚 Chronique littéraire · Mikl Mayer (tome 2)\n« L’humour très potache ne conviendra évidemment pas à tout le monde, mais l’énergie de Mourier et le sens du rythme d’Arleston font merveille. »",
+      "source": {
+        "site": "Mikl Mayer (tome 2)",
+        "url": "https://www.miklmayer.fr/critique-bd/le-scalp-du-venerable/",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "3354",
+      "isbn": "9782218025686",
+      "title": "Histoire de France",
+      "author_details": "Restellini, Patrick|Yannakakis, Ilios",
+      "previous_notes": "Avis lecteur Decitre : « constituent une excellente synthèse de l'époque ou du thème abordés. »",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF, sélection 1991)\n« Une réédition bienvenue de cet ouvrage avec une remise à jour succincte des années 80-90 […]. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF, sélection 1991)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6450.pdf#page=1",
         "kind": "📚 Revue spécialisée"
       }
     }
