@@ -1418,6 +1418,38 @@
       "author_details": "Hugo, Victor",
       "series_details": "Les Misérables (3)",
       "source": "https://www.mediatheque-tiflap-pouldergat.fr/index.php/catalogue?adv_Search=1&id=2018&task=hit&view=Book"
+    },
+    {
+      "_id": "69",
+      "isbn": "9782266055734",
+      "title": "La bonne vie !",
+      "author_details": "Davis, Jim",
+      "series_details": "Garfield (9)",
+      "source": "https://www.bandedessinee.info/Garfield-La-bonne-vie-9-bd"
+    },
+    {
+      "_id": "2101",
+      "isbn": "9782715221796",
+      "title": "Mémoires de la comtesse de Boigne, née d’Osmond : De 1820 à 1848",
+      "author_details": "Boigne, Éléonore-Adèle d'Osmond",
+      "series_details": "Mémoires de la comtesse de Boigne (2)",
+      "source": "https://www.chasse-aux-livres.fr/prix/2715221797/memoires-comtesse-de-boigne-9782715221796"
+    },
+    {
+      "_id": "2102",
+      "isbn": "9782715221789",
+      "title": "Mémoires de la comtesse de Boigne, née d’Osmond : Du règne de Louis XVI à 1820",
+      "author_details": "Boigne, Éléonore-Adèle d'Osmond",
+      "series_details": "Mémoires de la comtesse de Boigne (1)",
+      "source": "https://www.decitre.fr/livres/memoires-de-la-comtesse-de-boigne-nee-d-osmond-9782715221789.html"
+    },
+    {
+      "_id": "2536",
+      "isbn": "9782070332984",
+      "title": "Le mercenaire de l’espace",
+      "author_details": "Chapman, Andrew",
+      "series_details": "Défis fantastiques (12)",
+      "source": "https://www.decitre.fr/livres/defis-fantastiques-tome-12-le-mercenaire-de-l-espace-9782070332984.html"
     }
   ],
   "years": {
@@ -17042,6 +17074,30 @@
       "author_details": "Gold, Gerald",
       "year": 1983,
       "source": "https://catalog.library.tamu.edu/Record/in00000525578/Description"
+    },
+    "69": {
+      "_id": "69",
+      "isbn": "9782266055734",
+      "title": "La bonne vie !",
+      "author_details": "Davis, Jim",
+      "year": 1988,
+      "source": "https://www.bandedessinee.info/Garfield-La-bonne-vie-9-bd"
+    },
+    "2101": {
+      "_id": "2101",
+      "isbn": "9782715221796",
+      "title": "Mémoires de la comtesse de Boigne, née d’Osmond : De 1820 à 1848",
+      "author_details": "Boigne, Éléonore-Adèle d'Osmond",
+      "year": 1971,
+      "source": "https://www.chateauversailles-recherche.fr/corpus/article1459.html"
+    },
+    "2102": {
+      "_id": "2102",
+      "isbn": "9782715221789",
+      "title": "Mémoires de la comtesse de Boigne, née d’Osmond : Du règne de Louis XVI à 1820",
+      "author_details": "Boigne, Éléonore-Adèle d'Osmond",
+      "year": 1971,
+      "source": "https://www.chateauversailles-recherche.fr/corpus/article1459.html"
     }
   },
   "covers": {
@@ -20073,6 +20129,63 @@
       "source": "Sauvegarde Book Catalogue du 05-12-2026",
       "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
       "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "69": {
+      "_id": "69",
+      "isbn": "9782266055734",
+      "title": "La bonne vie !",
+      "author_details": "Davis, Jim",
+      "series_details": "Garfield (9)",
+      "src": "book-covers/34a0f2064a249e9746ed94919deffb0e41e0d36219e33fba025a73acc6d9e494.jpg",
+      "width": 294,
+      "height": 500,
+      "sha256": "34a0f2064a249e9746ed94919deffb0e41e0d36219e33fba025a73acc6d9e494",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2101": {
+      "_id": "2101",
+      "isbn": "9782715221796",
+      "title": "Mémoires de la comtesse de Boigne, née d’Osmond : De 1820 à 1848",
+      "author_details": "Boigne, Éléonore-Adèle d'Osmond",
+      "series_details": "Mémoires de la comtesse de Boigne (2)",
+      "src": "book-covers/f1d1ae690af5e26a67352702491db2827e67ed99b42cf6daaf59399a804b9df4.jpg",
+      "width": 281,
+      "height": 475,
+      "sha256": "f1d1ae690af5e26a67352702491db2827e67ed99b42cf6daaf59399a804b9df4",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2102": {
+      "_id": "2102",
+      "isbn": "9782715221789",
+      "title": "Mémoires de la comtesse de Boigne, née d’Osmond : Du règne de Louis XVI à 1820",
+      "author_details": "Boigne, Éléonore-Adèle d'Osmond",
+      "series_details": "Mémoires de la comtesse de Boigne (1)",
+      "src": "book-covers/4d77464bc2296c81cc7e5b31edda5e774fde48993a4cde814d81ee05988c436c.jpg",
+      "width": 621,
+      "height": 1024,
+      "sha256": "4d77464bc2296c81cc7e5b31edda5e774fde48993a4cde814d81ee05988c436c",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/789/9782715221789_1_75.jpg",
+      "image_source": "https://images.epagine.fr/789/9782715221789_1_75.jpg",
+      "cover_isbn": "9782715221789",
+      "research_year": 2026,
+      "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "2536": {
+      "_id": "2536",
+      "isbn": "9782070332984",
+      "title": "Le mercenaire de l’espace",
+      "author_details": "Chapman, Andrew",
+      "series_details": "Défis fantastiques (12)",
+      "src": "book-covers/c91de939ac235bb16d3917c00a7b8c8e63f9ae554b696634728ec21dea726e63.jpg",
+      "width": 301,
+      "height": 500,
+      "sha256": "c91de939ac235bb16d3917c00a7b8c8e63f9ae554b696634728ec21dea726e63",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
     }
   },
   "rating_sources": {
@@ -24624,6 +24737,84 @@
       "source": {
         "site": "La Cliothèque (avec une réserve sur un détail concernant Velázquez)",
         "url": "https://clio-cr.clionautes.org/le-brasier-le-louvre-incendie-par-la-commune.html",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1222",
+      "isbn": "9782253033059",
+      "title": "La Vieille Dame de Djerba",
+      "author_details": "Joffo, Joseph",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice dit retrouver la même émotion à chaque relecture et garde un très grand attachement à ce livre.",
+      "notes": "📰 Presse · Aînés (R. Sch., octobre 1979)\n« L’auteur se renouvelle totalement, il retrouve la verve de la grande tradition des conteurs. »",
+      "source": {
+        "site": "Aînés (R. Sch., octobre 1979)",
+        "url": "https://www.e-periodica.ch/cntmng?pid=gep-001%3A1979%3A9%3A%3A913#page=2",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1697",
+      "isbn": "9782226001344",
+      "title": "Moi, un comédien",
+      "author_details": "Charon, Jacques",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nLe lecteur prend plaisir à suivre le quotidien du comédien et apprécie les détails sur le théâtre français et ses acteurs des années 1950.",
+      "notes": "📰 Presse · Le Monde (Olivier Merlin, 23 janvier 1975)\n« des anecdotes et des compagnonnages extrêmement savoureux qui jalonnent ses trente-trois ans de carrière au Théâtre français »",
+      "source": {
+        "site": "Le Monde (Olivier Merlin, 23 janvier 1975)",
+        "url": "https://www.lemonde.fr/archives/article/1975/01/23/le-paradoxe-du-comedien-vu-par-jacques-charon_2602629_1819218.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1942",
+      "isbn": "2277240583",
+      "title": "Le souffle du temps",
+      "author_details": "Archer, Jeffrey",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn récit très prenant pour ce lecteur, impatient de connaître la suite, malgré des portraits successifs des personnages qui lui donnent parfois une impression de longueur.",
+      "notes": "📚 Revue spécialisée · Publishers Weekly (1991, sur l’original anglais, traduction)\n« Archer tisse un récit captivant, aux personnages bien dessinés, au rythme plein de suspense et aux détails intéressants sur les classes sociales anglaises. »",
+      "source": {
+        "site": "Publishers Weekly (1991, sur l’original anglais, traduction)",
+        "url": "https://www.publishersweekly.com/9780060179144",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2101",
+      "isbn": "9782715221796",
+      "title": "Mémoires de la comtesse de Boigne, née d’Osmond : De 1820 à 1848",
+      "author_details": "Boigne, Éléonore-Adèle d'Osmond",
+      "previous_notes": "",
+      "notes": "📰 Presse · Le Monde (Gilbert Comte, 16 octobre 1971, sur l’ensemble des mémoires, avec des réserves sur les préjugés politiques)\n« une description désenchantée mais lucide et brillante du faubourg Saint-Germain »",
+      "source": {
+        "site": "Le Monde (Gilbert Comte, 16 octobre 1971, sur l’ensemble des mémoires, avec des réserves sur les préjugés politiques)",
+        "url": "https://www.lemonde.fr/archives/article/1971/10/16/memoires-de-la-comtesse-de-boigne_2473900_1819218.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2102",
+      "isbn": "9782715221789",
+      "title": "Mémoires de la comtesse de Boigne, née d’Osmond : Du règne de Louis XVI à 1820",
+      "author_details": "Boigne, Éléonore-Adèle d'Osmond",
+      "previous_notes": "",
+      "notes": "📰 Presse · Le Monde (Gilbert Comte, 16 octobre 1971, sur l’ensemble des mémoires, avec des réserves sur les préjugés politiques)\n« ces souvenirs abondent en drôleries, anecdotes pétillantes »",
+      "source": {
+        "site": "Le Monde (Gilbert Comte, 16 octobre 1971, sur l’ensemble des mémoires, avec des réserves sur les préjugés politiques)",
+        "url": "https://www.lemonde.fr/archives/article/1971/10/16/memoires-de-la-comtesse-de-boigne_2473900_1819218.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "3114",
+      "isbn": "9782203311046",
+      "title": "L’Éruption du Karamako",
+      "author_details": "Hergé,",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (synthèse)\nUne aventure où l’on ne s’ennuie pas, portée par les dessins d’Hergé. Le lecteur trouve cependant les péripéties assez tirées par les cheveux.",
+      "notes": "📚 Revue spécialisée · BD-Best (sur Le Rayon du mystère, dont L’Éruption du Karamako est le second volet)\n« Les aventures de Jo et Zette, toujours d’une grande fraîcheur, mettent une fois encore en évidence l’exceptionnel génie créateur d’Hergé. »",
+      "source": {
+        "site": "BD-Best (sur Le Rayon du mystère, dont L’Éruption du Karamako est le second volet)",
+        "url": "https://www.bd-best.com/critiques.php?serie=2688",
         "kind": "📚 Revue spécialisée"
       }
     }
