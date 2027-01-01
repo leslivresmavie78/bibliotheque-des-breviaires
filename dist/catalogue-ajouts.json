@@ -1394,6 +1394,22 @@
       "author_details": "Miquel, Pierre",
       "series_details": "La vie privée des Hommes",
       "source": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2576.pdf#page=4"
+    },
+    {
+      "_id": "744",
+      "isbn": "9782877061377",
+      "title": "Fortune de France ; En nos vertes années",
+      "author_details": "Merle, Robert",
+      "series_details": "Fortune de France (1-2)",
+      "source": "https://mediatheques.agglo-larochelle.fr/Default/doc/SYRACUSE/455781/fortune-de-france-en-nos-vertes-annees-robert-merle"
+    },
+    {
+      "_id": "1218",
+      "isbn": "9782221057780",
+      "title": "Le vrai goût de la vie",
+      "author_details": "Jeury, Michel",
+      "series_details": "Les Promesses de la Terre (1)",
+      "source": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/1830021/le-vrai-gout-de-la-vie-michel-jeury"
     }
   ],
   "years": {
@@ -16986,6 +17002,30 @@
       "author_details": "Kim, Yeon-Joo",
       "year": 2003,
       "source": "https://www.manga-news.com/index.php/manga/Little-Queen/vol-1"
+    },
+    "495": {
+      "_id": "495",
+      "isbn": "9782253157878",
+      "title": "Théorie du chiffon",
+      "author_details": "Lambron, Marc",
+      "year": 2010,
+      "source": "https://www.hachette.fr/livre/theorie-du-chiffon-9782246763710/"
+    },
+    "744": {
+      "_id": "744",
+      "isbn": "9782877061377",
+      "title": "Fortune de France ; En nos vertes années",
+      "author_details": "Merle, Robert",
+      "year": 1992,
+      "source": "https://mediatheques.agglo-larochelle.fr/Default/doc/SYRACUSE/455781/fortune-de-france-en-nos-vertes-annees-robert-merle"
+    },
+    "745": {
+      "_id": "745",
+      "isbn": "9782877061384",
+      "title": "Paris ma bonne ville • Le Prince que voilà",
+      "author_details": "Merle, Robert",
+      "year": 1992,
+      "source": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/455782"
     }
   },
   "covers": {
@@ -19983,6 +20023,24 @@
       "alternate_edition": true,
       "research_year": 1978,
       "identity_evidence": "Photographie du même ouvrage de La Vie privée des hommes : titre, auteur, collection et illustrations concordants ; ISBN de la photographie non publié. Aucune attribution de l’ISBN de l’exemplaire à cette autre couverture."
+    },
+    "744": {
+      "_id": "744",
+      "isbn": "9782877061377",
+      "title": "Fortune de France ; En nos vertes années",
+      "author_details": "Merle, Robert",
+      "series_details": "Fortune de France (1-2)",
+      "src": "book-covers/8ac2c72e2acc1aae8c54d177ff6b8101e55bad35f0829903517a7dd4a1ce3320.jpg",
+      "width": 382,
+      "height": 583,
+      "sha256": "8ac2c72e2acc1aae8c54d177ff6b8101e55bad35f0829903517a7dd4a1ce3320",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/377/9782877061377_1_75.jpg",
+      "image_source": "https://images.epagine.fr/377/9782877061377_1_75.jpg",
+      "cover_isbn": "9782877061377",
+      "research_year": 2026,
+      "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
     }
   },
   "rating_sources": {
@@ -24353,6 +24411,123 @@
         "site": "La Revue des livres pour enfants (CNLJ-BnF, sélection 1991)",
         "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6450.pdf#page=1",
         "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "170",
+      "isbn": "9782756402741",
+      "title": "Le diamant des Moghols",
+      "author_details": "Rutherford, Alex",
+      "previous_notes": "💬 Avis lecteur SensCritique (synthèse)\nUn lecteur trouve cette aventure historique agréable à lire, mais estime que le destin de Babur et la naissance de l’Empire moghol auraient mérité une écriture plus aboutie.",
+      "notes": "📚 Revue spécialisée · Historical Novel Society (Mike Ashworth, traduit de l’anglais)\n« Je dois avouer que je connaissais peu la dynastie moghole, mais Alex Rutherford fait revivre la période et l’histoire de la région. »",
+      "source": {
+        "site": "Historical Novel Society (Mike Ashworth, traduit de l’anglais)",
+        "url": "https://historicalnovelsociety.org/reviews/empire-of-the-moghul-raiders-from-the-north/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "252",
+      "isbn": "9782070728954",
+      "title": "Le secret",
+      "author_details": "Sollers, Philippe",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nMalgré quelques passages brillants, un lecteur reste dérouté par ce récit et peine à comprendre le lien entre ses réflexions sur la politique, l’Église et les réseaux secrets.",
+      "notes": "📰 Presse · Le Nouvel Observateur (Jean-Paul Enthoven, 14 janvier 1993, reproduit par Pileface)\n« Divertissement garanti, aucune longueur, zapping intégré dans le programme. »",
+      "source": {
+        "site": "Le Nouvel Observateur (Jean-Paul Enthoven, 14 janvier 1993, reproduit par Pileface)",
+        "url": "https://www.pileface.com/sollers/article.php3?id_article=540",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "421",
+      "isbn": "NWU:35556007979578",
+      "title": "Remorques",
+      "author_details": "Vercel, Roger",
+      "previous_notes": "📚 Avis libraire / bibliothèque Charybde 27 (synthèse)\nLe libraire salue une aventure maritime intense, attentive aux usages du sauvetage en haute mer et à ses enjeux humains. Il apprécie aussi la place des amitiés et des amours dans ce récit.",
+      "notes": "📰 Presse · ActuaLitté, Les Ensablés (Carl Aderhold)\n« Vercel consacre des pages magnifiques à décrire la violence de la tempête, bien qu’il ne soit pas lui-même un familier des mers ! »",
+      "source": {
+        "site": "ActuaLitté, Les Ensablés (Carl Aderhold)",
+        "url": "https://actualitte.com/article/21961/ensables/les-ensables-remorques-1935-de-roger-vercel-1894-1957",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "433",
+      "isbn": "2020059568",
+      "title": "Un amour infini",
+      "author_details": "Spencer, Scott",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice apprécie cette histoire d’amour passionnel entre deux jeunes prêts à tout pour rester ensemble.",
+      "notes": "📰 Presse · The New York Times Book Review (Edward Rothstein, 23 septembre 1979, reproduit par eNotes, traduit de l’anglais)\n« Parfois il tombe dans les clichés romantiques […] mais son langage est généralement captivant, subtilement rythmé, finement accordé. »",
+      "source": {
+        "site": "The New York Times Book Review (Edward Rothstein, 23 septembre 1979, reproduit par eNotes, traduit de l’anglais)",
+        "url": "https://www.enotes.com/topics/scott-spencer/criticism/edward-rothstein",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "495",
+      "isbn": "9782253157878",
+      "title": "Théorie du chiffon",
+      "author_details": "Lambron, Marc",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur déçu par une critique du monde de la mode qu’il trouve trop verbeuse et rapidement ennuyeuse.",
+      "notes": "📰 Presse · Le Figaro littéraire\n« Ce ne sont plus les mannequins qui défilent : c’est l’époque. »",
+      "source": {
+        "site": "Le Figaro littéraire",
+        "url": "https://www.lefigaro.fr/livres/2010/01/21/03005-20100121ARTFIG00517-materialisme-hysterique-.php",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "851",
+      "isbn": "9782890524668",
+      "title": "Appalaches",
+      "author_details": "Pronovost, André",
+      "previous_notes": "📰 Presse Lettres québécoises (synthèse)\nLa revue apprécie la réédition de ce récit de marche, qu’elle trouve troublant, singulier et fascinant.",
+      "notes": "📚 Revue spécialisée · Lettres québécoises (Yvon Paré, hiver 2011, à propos de la réédition)\n« L’écrivain a eu raison de rééditer ce récit échevelé, troublant et unique. Absolument fascinant. »",
+      "source": {
+        "site": "Lettres québécoises (Yvon Paré, hiver 2011, à propos de la réédition)",
+        "url": "https://www.erudit.org/fr/revues/lq/2011-n144-lq1828694/65694ac.pdf#page=3",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "881",
+      "isbn": "9782738114471",
+      "title": "Autobiographie d’un virus",
+      "author_details": "Nataf, Éric",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn thriller médical dont le lecteur apprécie l’originalité, au point de le recommander avec enthousiasme.",
+      "notes": "📰 Presse · Le Parisien (25 novembre 2004)\n« Le scénario et l’intrigue de ce polar intitulé « Autobiographie d’un virus » font froid dans le dos. »",
+      "source": {
+        "site": "Le Parisien (25 novembre 2004)",
+        "url": "https://www.leparisien.fr/societe/et-si-les-hommes-riches-ne-pouvaient-plus-se-reproduire-25-11-2004-2005484321.php",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1108",
+      "isbn": "9782915320664",
+      "title": "Le chemin des peurs",
+      "author_details": "Crew, Cheryl Howard",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice trouve le point de départ intéressant, mais juge la réalisation peu convaincante et quelque peu forcée.",
+      "notes": "📚 Revue spécialisée · Publishers Weekly (traduit de l’anglais)\n« Une importatrice californienne de produits exotiques entreprend une périlleuse mission de sauvetage […] dans ce premier roman vibrant, plein d’aventures. »",
+      "source": {
+        "site": "Publishers Weekly (traduit de l’anglais)",
+        "url": "https://www.publishersweekly.com/9780312326487",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1215",
+      "isbn": "9782020122184",
+      "title": "L’ange aveugle",
+      "author_details": "Ben Jelloun, Tahar",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur apprécie la prose et certains passages captivants, mais reste souvent perplexe sur la portée du récit, qu’il réduit parfois à une histoire de mafia.",
+      "notes": "📰 Presse · Le Monde diplomatique (François Vitrani, juin 1992)\n« Tahar Ben Jelloun s’attache à présenter, de manière saisissante, la détresse quotidienne des victimes de la Mafia et de ceux qui la combattent […]. »",
+      "source": {
+        "site": "Le Monde diplomatique (François Vitrani, juin 1992)",
+        "url": "https://www.monde-diplomatique.fr/1992/06/VITRANI/44443",
+        "kind": "📰 Presse"
       }
     }
   ],
