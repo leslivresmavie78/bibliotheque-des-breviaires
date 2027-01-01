@@ -2802,6 +2802,102 @@
       "author_details": "Vasseur, Véronique",
       "series_details": "",
       "source": "https://www.ch-poitiers.fr/opac_css/index.php?id=15208&lvl=author_see"
+    },
+    {
+      "_id": "2147",
+      "isbn": "9782012017948",
+      "title": "La colère de François 1er",
+      "author_details": "Marvaud, Sophie",
+      "series_details": "Le Château des fantômes – Ghost Secret (8)",
+      "source": "https://www.fnac.com/a2611878/Ghost-secret-Tome-8-La-colere-de-Francois-Ier-Sophie-Marvaud"
+    },
+    {
+      "_id": "2175",
+      "isbn": "9782070617456",
+      "title": "La meilleure entraîneuse de foot",
+      "author_details": "Demers, Dominique",
+      "series_details": "Une aventure de Mlle Charlotte (6)",
+      "source": "https://www.mollat.com/livres/1012760/dominique-demers-une-aventure-de-mlle-charlotte-la-meilleure-entraineuse-de-foot"
+    },
+    {
+      "_id": "2197",
+      "isbn": "9782070357031",
+      "title": "Le Chat",
+      "author_details": "Bourgoing, Pascale de",
+      "series_details": "Mes premières découvertes (7)",
+      "source": "https://ci.nii.ac.jp/ncid/BA64151600"
+    },
+    {
+      "_id": "2204",
+      "isbn": "9782070357147",
+      "title": "Sous la terre",
+      "author_details": "Bourgoing, Pascale de",
+      "series_details": "Mes premières découvertes (10)",
+      "source": "https://ci.nii.ac.jp/ncid/BA64152294"
+    },
+    {
+      "_id": "2223",
+      "isbn": "9782841136452",
+      "title": "Tibert et Romuald",
+      "author_details": "Jonas, Anne|Crozat, François",
+      "series_details": "",
+      "source": "https://www.chasse-aux-livres.fr/prix/2841136450/tibert-et-romuald-francois-crozat-9782841136452"
+    },
+    {
+      "_id": "2295",
+      "isbn": "9782203015753",
+      "title": "Rue de la Mandragore",
+      "author_details": "Bottet, Béatrice",
+      "series_details": "Le Grimoire au Rubis – Cycle III (1)",
+      "source": "https://www.label-emmaus.co/fr/9782203015753-le-grimoire-au-rubis-cycle-3-tome-1-rue-de-la-mandragore/"
+    },
+    {
+      "_id": "2296",
+      "isbn": "9782203020832",
+      "title": "Le Château de la Dame blanche",
+      "author_details": "Bottet, Béatrice",
+      "series_details": "Le Grimoire au Rubis – Cycle III (2)",
+      "source": "https://www.ricochet-jeunes.org/livres/le-grimoire-au-rubis-cycle-3-tome-2-le-chateau-de-la-dame-blanche"
+    },
+    {
+      "_id": "2309",
+      "isbn": "9782268054858",
+      "title": "La tour de la fin du monde",
+      "author_details": "Strickland, Brad",
+      "series_details": "Kévin et les magiciens (9)",
+      "source": "https://www.label-emmaus.co/fr/9782268054858-kevin-et-les-magiciens-tome-9-la-tour-de-la-fin-du-monde/"
+    },
+    {
+      "_id": "2335",
+      "isbn": "9782070551613",
+      "title": "Quatre filles et un jean",
+      "author_details": "Brashares, Ann",
+      "series_details": "Quatre filles et un jean (1)",
+      "source": "https://mediatheques.montpellier3m.fr/doc/CAMO/2263"
+    },
+    {
+      "_id": "2348",
+      "isbn": "9782700229196",
+      "title": "Souviens-toi de Titus",
+      "author_details": "Nozière, Jean-Paul",
+      "series_details": "",
+      "source": "https://lecho.kremlinbicetre.fr/Default/doc/SYRACUSE/93454/souviens-toi-de-titus-jean-paul-noziere"
+    },
+    {
+      "_id": "2374",
+      "isbn": "9782070503988",
+      "title": "Le secret des coloriés",
+      "author_details": "Jardin, Alexandre",
+      "series_details": "Sans adultes (2)",
+      "source": "https://mediatheques-ifv.org/index.php?id=31321&lvl=notice_display"
+    },
+    {
+      "_id": "2375",
+      "isbn": "9782070559626",
+      "title": "La révolte des coloriés sans adultes",
+      "author_details": "Jardin, Alexandre",
+      "series_details": "Sans adultes (1)",
+      "source": "https://www.label-emmaus.co/fr/9782070559626-la-revolte-des-colories-sans-adultes-tome-1/"
     }
   ],
   "years": {
@@ -16616,8 +16712,8 @@
       "isbn": "9782012017641",
       "title": "Journal d’un vampire",
       "author_details": "Smith, L. J.",
-      "year": 1991,
-      "source": "https://data.bnf.fr/ark:/12148/cb181949311"
+      "year": 2007,
+      "source": "https://books.google.com/books/about/The_Vampire_Diaries_The_Awakening_and_Th.html?id=idWnzgEACAAJ"
     },
     "2411": {
       "_id": "2411",
@@ -18450,6 +18546,38 @@
       "author_details": "Boigne, Éléonore-Adèle d'Osmond",
       "year": 1971,
       "source": "https://www.chateauversailles-recherche.fr/corpus/article1459.html"
+    },
+    "2176": {
+      "_id": "2176",
+      "isbn": "9782012005228",
+      "title": "C’est pô croyab’",
+      "author_details": "Zep,",
+      "year": 2000,
+      "source": "https://bibliotheques-rocheauxfees.fr/index.php?id=133167&lvl=notice_display"
+    },
+    "2196": {
+      "_id": "2196",
+      "isbn": "9782070631490",
+      "title": "La nuit polaire",
+      "author_details": "Fuhr, Ute|Delafosse, Claude|Sautai, Raoul",
+      "year": 2010,
+      "source": "https://www.mediatheque-saintgenislaval.fr/index.php?id=89230&lvl=notice_display"
+    },
+    "2208": {
+      "_id": "2208",
+      "isbn": "9782070616671",
+      "title": "Le corps humain",
+      "author_details": "Delafosse, Claude",
+      "year": 1998,
+      "source": "https://www.decitre.fr/livres/j-observe-le-corps-humain-9782070518920.html"
+    },
+    "2387": {
+      "_id": "2387",
+      "isbn": "9782012017627",
+      "title": "Journal d’un vampire",
+      "author_details": "Smith, L. J.",
+      "year": 2007,
+      "source": "https://search.worldcat.org/title/The-fury-and-Dark-reunion/oclc/241303924"
     }
   },
   "covers": {
@@ -24001,6 +24129,197 @@
       "sha256": "61d19b23fb106aa9317c9a94d6879c148d53bcdcdac4df413262ec8051324483",
       "source_type": "bookcatalogue",
       "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2147": {
+      "_id": "2147",
+      "title": "La colère de François 1er",
+      "author_details": "Marvaud, Sophie",
+      "isbn": "9782012017948",
+      "series_details": "Le Château des fantômes – Ghost Secret (8)",
+      "width": 400,
+      "height": 574,
+      "sha256": "68f98855a5747bd4f8b3285bb2c7955134c5db521cdfa1e625b7d281b647163b",
+      "source": "https://www.mollat.com/livres/1018001/sophie-marvaud-ghost-secret-vol-8-la-colere-de-francois-ier",
+      "image_source": "https://media.electre-ng.com/images/image-id/4f51e708be30a74ff899c0b6f2cc3032bd2e88ba75898bdd949e23b902eef547.webp",
+      "source_type": "bookseller",
+      "research_year": 2009,
+      "cover_isbn": "9782012017948",
+      "alternate_edition": false,
+      "src": "book-covers/68f98855a5747bd4f8b3285bb2c7955134c5db521cdfa1e625b7d281b647163b.webp",
+      "checked_on": "2026-11-28"
+    },
+    "2175": {
+      "_id": "2175",
+      "isbn": "9782070617456",
+      "title": "La meilleure entraîneuse de foot",
+      "author_details": "Demers, Dominique",
+      "series_details": "Une aventure de Mlle Charlotte (6)",
+      "src": "book-covers/d28f423e3483f4eba6a52e4948b0c087b1ee47a70e55deac594ec83a75d52ba8.jpg",
+      "width": 340,
+      "height": 500,
+      "sha256": "d28f423e3483f4eba6a52e4948b0c087b1ee47a70e55deac594ec83a75d52ba8",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2197": {
+      "_id": "2197",
+      "isbn": "9782070357031",
+      "title": "Le Chat",
+      "author_details": "Bourgoing, Pascale de",
+      "series_details": "Mes premières découvertes (7)",
+      "src": "book-covers/5740bc5c6c9e9b5ffc46790d22bbdf5a528b65d0ca858c43a39b838eb80fcb8d.jpg",
+      "width": 407,
+      "height": 475,
+      "sha256": "5740bc5c6c9e9b5ffc46790d22bbdf5a528b65d0ca858c43a39b838eb80fcb8d",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2204": {
+      "_id": "2204",
+      "isbn": "9782070357147",
+      "title": "Sous la terre",
+      "author_details": "Bourgoing, Pascale de",
+      "series_details": "Mes premières découvertes (10)",
+      "src": "book-covers/6e4ec316803951716b2f1cf0b75e23fcaf59de7401ce54bebfebc98c065f150a.jpg",
+      "width": 414,
+      "height": 475,
+      "sha256": "6e4ec316803951716b2f1cf0b75e23fcaf59de7401ce54bebfebc98c065f150a",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2223": {
+      "_id": "2223",
+      "isbn": "9782841136452",
+      "title": "Tibert et Romuald",
+      "author_details": "Jonas, Anne|Crozat, François",
+      "series_details": "",
+      "src": "book-covers/473824695ceeafebb83e448b0168e7228ff8c8a84d7ff35a557f277e7656bea4.jpg",
+      "width": 387,
+      "height": 500,
+      "sha256": "473824695ceeafebb83e448b0168e7228ff8c8a84d7ff35a557f277e7656bea4",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2295": {
+      "_id": "2295",
+      "title": "Rue de la Mandragore",
+      "author_details": "Bottet, Béatrice",
+      "isbn": "9782203015753",
+      "series_details": "Le Grimoire au Rubis – Cycle III (1)",
+      "width": 600,
+      "height": 800,
+      "sha256": "684cda552ab8d984310242e2c366f90ad2e826984796c7f7df98603d5e149c6e",
+      "source": "https://www.eyrolles.com/Litterature/Livre/rue-de-la-mandragore-9782203015753/",
+      "image_source": "https://servimg.eyrolles.com/static/media/5753/9782203015753_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2008,
+      "cover_isbn": "9782203015753",
+      "alternate_edition": false,
+      "src": "book-covers/684cda552ab8d984310242e2c366f90ad2e826984796c7f7df98603d5e149c6e.jpg",
+      "checked_on": "2026-11-28"
+    },
+    "2296": {
+      "_id": "2296",
+      "title": "Le Château de la Dame blanche",
+      "author_details": "Bottet, Béatrice",
+      "isbn": "9782203020832",
+      "series_details": "Le Grimoire au Rubis – Cycle III (2)",
+      "width": 600,
+      "height": 863,
+      "sha256": "1e50624453bb6ca40266ce910d174f8c9734285e94fe559ea5a720def6a124d2",
+      "source": "https://www.eyrolles.com/Litterature/Livre/le-chateau-de-la-dame-blanche-9782203020832/",
+      "image_source": "https://servimg.eyrolles.com/static/media/0832/9782203020832_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2009,
+      "cover_isbn": "9782203020832",
+      "alternate_edition": false,
+      "src": "book-covers/1e50624453bb6ca40266ce910d174f8c9734285e94fe559ea5a720def6a124d2.jpg",
+      "checked_on": "2026-11-28"
+    },
+    "2309": {
+      "_id": "2309",
+      "isbn": "9782268054858",
+      "title": "La tour de la fin du monde",
+      "author_details": "Strickland, Brad",
+      "series_details": "Kévin et les magiciens (9)",
+      "src": "book-covers/f37b6905876436ca4e3e9ff33b51c77579bb1bc19ef99aa659504fb658786cdd.jpg",
+      "width": 376,
+      "height": 634,
+      "sha256": "f37b6905876436ca4e3e9ff33b51c77579bb1bc19ef99aa659504fb658786cdd",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/858/9782268054858_1_75.jpg",
+      "image_source": "https://images.epagine.fr/858/9782268054858_1_75.jpg",
+      "cover_isbn": "9782268054858",
+      "research_year": 2026,
+      "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "2335": {
+      "_id": "2335",
+      "isbn": "9782070551613",
+      "title": "Quatre filles et un jean",
+      "author_details": "Brashares, Ann",
+      "series_details": "Quatre filles et un jean (1)",
+      "src": "book-covers/4a1aab467d60fa85d381bf9bcc0a2cdc3b4be29900617ee129c8a3d25cb42d68.jpg",
+      "width": 312,
+      "height": 475,
+      "sha256": "4a1aab467d60fa85d381bf9bcc0a2cdc3b4be29900617ee129c8a3d25cb42d68",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2348": {
+      "_id": "2348",
+      "title": "Souviens-toi de Titus",
+      "author_details": "Nozière, Jean-Paul",
+      "isbn": "9782700229196",
+      "series_details": "",
+      "width": 600,
+      "height": 877,
+      "sha256": "4b5f6cb5e808b0266d9249847b56f346c27a4652951e236f674dbb5b2ab405c5",
+      "source": "https://www.eyrolles.com/Litterature/Livre/souviens-toi-de-titus-9782700229196/",
+      "image_source": "https://servimg.eyrolles.com/static/media/9196/9782700229196_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2004,
+      "cover_isbn": "9782700229196",
+      "alternate_edition": false,
+      "src": "book-covers/4b5f6cb5e808b0266d9249847b56f346c27a4652951e236f674dbb5b2ab405c5.jpg",
+      "checked_on": "2026-11-28"
+    },
+    "2374": {
+      "_id": "2374",
+      "title": "Le secret des coloriés",
+      "author_details": "Jardin, Alexandre",
+      "isbn": "9782070503988",
+      "series_details": "Sans adultes (2)",
+      "width": 199,
+      "height": 320,
+      "sha256": "455794ec136e6166b3fa8c155f5136ca09864b646131be5bc64ee211a7b2da63",
+      "source": "https://www.eyrolles.com/Litterature/Livre/sans-adultes-ii-nbsp-nbsp-le-secret-des-colories-9782070503988/",
+      "image_source": "https://servimg.eyrolles.com/static/media/3988/9782070503988_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2004,
+      "cover_isbn": "9782070503988",
+      "alternate_edition": false,
+      "src": "book-covers/455794ec136e6166b3fa8c155f5136ca09864b646131be5bc64ee211a7b2da63.jpg",
+      "checked_on": "2026-11-28"
+    },
+    "2375": {
+      "_id": "2375",
+      "title": "La révolte des coloriés sans adultes",
+      "author_details": "Jardin, Alexandre",
+      "isbn": "9782070559626",
+      "series_details": "Sans adultes (1)",
+      "width": 868,
+      "height": 1400,
+      "sha256": "68ee1e0d2019ce556128a941c3d196186b995d544b3570e0a21e8a3eeaa9d6f4",
+      "source": "https://www.eyrolles.com/Litterature/Livre/sans-adultes-i-nbsp-nbsp-la-revolte-des-colories-9782070559626/",
+      "image_source": "https://servimg.eyrolles.com/static/media/9626/9782070559626_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2004,
+      "cover_isbn": "9782070559626",
+      "alternate_edition": false,
+      "src": "book-covers/68ee1e0d2019ce556128a941c3d196186b995d544b3570e0a21e8a3eeaa9d6f4.jpg",
+      "checked_on": "2026-11-28"
     }
   },
   "rating_sources": {
@@ -28657,6 +28976,71 @@
         "site": "The New York Times (citation reproduite par Graymalkin Media, traduction)",
         "url": "https://www.graymalkin.com/titles/p/milk-dip-cup-92wf6-gc7e4-ctxtn-mk6jk-6xb7z-zkmp6-pj8mg-4tdch",
         "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "2196",
+      "isbn": "9782070631490",
+      "title": "La nuit polaire",
+      "author_details": "Fuhr, Ute|Delafosse, Claude|Sautai, Raoul",
+      "previous_notes": "",
+      "notes": "📚 Bibliothèque · Services documentaires multimédia, via Centre de ressources pédagogiques (avis sur la série documentaire)\n« Une excellente série documentaire au visuel particulièrement soigné: qualité du papier, des illustrations, de l’impression et de la mise en pages. »",
+      "source": {
+        "site": "Services documentaires multimédia, via Centre de ressources pédagogiques (avis sur la série documentaire)",
+        "url": "https://ressourcespedagogiques.cssphares.gouv.qc.ca/trp-0104-papille-decouvre-loceanie-et-les-poles/",
+        "kind": "📚 Bibliothèque"
+      }
+    },
+    {
+      "_id": "2214",
+      "isbn": "9782070666164",
+      "title": "La petite encyclopédie des pourquoi ?",
+      "author_details": "Lamoureux, Sophie",
+      "previous_notes": "💬 Avis lecteur Fnac\n« Beau livre, beaucoup d'images et des sujets variés ! »\n\n❤️ Avis libraire Fnac\n« c'est un livre complet et accessible. Parfait pour encourager l'apprentissage. »",
+      "notes": "💬 Avis lecteur Fnac\n« Beau livre, beaucoup d'images et des sujets variés ! »\n\n❤️ Avis libraire Fnac\n« c'est un livre complet et accessible. Parfait pour encourager l'apprentissage. »\n\n📚 Revue spécialisée · Marion Caliyannis, La Revue des livres pour enfants (CNLJ/BnF)\n« Une synthèse réussie et agrémentée d’un mini quiz pour se divertir. »",
+      "source": {
+        "site": "Marion Caliyannis, La Revue des livres pour enfants (CNLJ/BnF)",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb44431259s",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2295",
+      "isbn": "9782203015753",
+      "title": "Rue de la Mandragore",
+      "author_details": "Bottet, Béatrice",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne lectrice apprécie les aventures et les mystères de ce tome, qu’elle dit avoir lu plusieurs fois.",
+      "notes": "📚 Revue spécialisée · Histoire d’en lire (avis sur le cycle III)\n« C’est ce qu’on apprécie dans cette série, on y trouve de tout : aventures, histoire, magie, romance, enquête. »",
+      "source": {
+        "site": "Histoire d’en lire (avis sur le cycle III)",
+        "url": "https://www.histoiredenlire.com/19e-siecle/grimoire-au-rubis-cycle3.php",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2301",
+      "isbn": "9782266174206",
+      "title": "La révolte des dragons",
+      "author_details": "Brussolo, Serge",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn tome fantastique apprécié par ce lecteur, qui conseille d’avoir lu les volumes précédents pour en profiter.",
+      "notes": "📚 Revue spécialisée · Le Club de l’imaginaire\n« Le style qui implique le lecteur dans certains choix du récit témoigne du succès de cette série. »",
+      "source": {
+        "site": "Le Club de l’imaginaire",
+        "url": "https://www.climaginaire.com/chro/c25/25476.html",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2289",
+      "isbn": "9782732458373",
+      "title": "Projet Adam",
+      "author_details": "Applegate, Katherine|Grant, Michael",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres\n« Un roman plein de rebondissements, qui développe avec humour des problématiques de la recherche scientifique actuelle et des questions éthiques. »",
+      "notes": "📚 Revue spécialisée · Ricochet (regrette toutefois un manque de profondeur)\n« Cependant, les piques d’humour sympathiques, les secrets de famille tristes et les rebondissements inattendus font de Projet Adam une lecture assurément distrayante. »",
+      "source": {
+        "site": "Ricochet (regrette toutefois un manque de profondeur)",
+        "url": "https://ricochet-jeunes.org/livres/projet-adam",
+        "kind": "📚 Revue spécialisée"
       }
     }
   ],
