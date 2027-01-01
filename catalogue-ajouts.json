@@ -1410,6 +1410,14 @@
       "author_details": "Jeury, Michel",
       "series_details": "Les Promesses de la Terre (1)",
       "source": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/1830021/le-vrai-gout-de-la-vie-michel-jeury"
+    },
+    {
+      "_id": "3294",
+      "isbn": "9782253010418",
+      "title": "Les Misérables 3",
+      "author_details": "Hugo, Victor",
+      "series_details": "Les Misérables (3)",
+      "source": "https://www.mediatheque-tiflap-pouldergat.fr/index.php/catalogue?adv_Search=1&id=2018&task=hit&view=Book"
     }
   ],
   "years": {
@@ -17026,6 +17034,14 @@
       "author_details": "Merle, Robert",
       "year": 1992,
       "source": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/455782"
+    },
+    "1693": {
+      "_id": "1693",
+      "isbn": "9781557048400",
+      "title": "Gandhi",
+      "author_details": "Gold, Gerald",
+      "year": 1983,
+      "source": "https://catalog.library.tamu.edu/Record/in00000525578/Description"
     }
   },
   "covers": {
@@ -20041,6 +20057,22 @@
       "cover_isbn": "9782877061377",
       "research_year": 2026,
       "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "3294": {
+      "_id": "3294",
+      "isbn": "9782253010418",
+      "title": "Les Misérables 3",
+      "author_details": "Hugo, Victor",
+      "series_details": "Les Misérables (3)",
+      "src": "book-covers/9e8be6e0aca01d06655155f658fcafd23290ec127a2631bafafc4c12a03a20ad.jpg",
+      "width": 97,
+      "height": 160,
+      "sha256": "9e8be6e0aca01d06655155f658fcafd23290ec127a2631bafafc4c12a03a20ad",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
     }
   },
   "rating_sources": {
@@ -24528,6 +24560,71 @@
         "site": "Le Monde diplomatique (François Vitrani, juin 1992)",
         "url": "https://www.monde-diplomatique.fr/1992/06/VITRANI/44443",
         "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1578",
+      "isbn": "9782020089272",
+      "title": "Petit Louis dit XIV",
+      "author_details": "Duneton, Claude",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie l’utilisation des écrits d’un ancien valet de la reine, mais trouve le titre trompeur : le récit s’attarde surtout sur la période précédant la naissance de Louis XIV.",
+      "notes": "📚 Revue spécialisée · Histoire de l’éducation (1986, critique du roman, avec réserve sur la place de l’enfance du roi)\n« Quelques touches d’ethnographie de l’enfance parsèment ce récit par ailleurs allègre. »",
+      "source": {
+        "site": "Histoire de l’éducation (1986, critique du roman, avec réserve sur la place de l’enfance du roi)",
+        "url": "https://www.persee.fr/doc/hedu_0221-6280_1986_num_29_1_1390",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1678",
+      "isbn": "9781781688953",
+      "title": "Freud",
+      "author_details": "Mannoni, Octave",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUn lecteur a du mal à suivre ce livre : il trouve la prose parfois obscure et les commentaires psychanalytiques difficiles à distinguer du récit historique.",
+      "notes": "📰 Presse · Le Monde (Robert Higgins, 11 janvier 1969, sur l’original français)\n« Ici, au contraire, nous touchons du doigt les tensions, la complexité de la recherche freudienne. »",
+      "source": {
+        "site": "Le Monde (Robert Higgins, 11 janvier 1969, sur l’original français)",
+        "url": "https://www.lemonde.fr/archives/article/1969/01/11/freud-par-octave-mannoni_2423906_1819218.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1682",
+      "isbn": "9782226025623",
+      "title": "La Princesse Palatine",
+      "author_details": "Lebigre, Arlette",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice trouve cette biographie intéressante pour découvrir la princesse Palatine, dont elle apprécie l’humour, l’esprit et la joie de vivre malgré les difficultés de son existence.",
+      "notes": "📚 Revue spécialisée · Cahiers Saint-Simon (Raymonde Nollet, 1986)\n« La lecture achevée, c’est à regret qu’on referme le livre, Madame reste présente tant l’ouvrage […] est vivant et attachant. »",
+      "source": {
+        "site": "Cahiers Saint-Simon (Raymonde Nollet, 1986)",
+        "url": "https://www.persee.fr/doc/simon_0409-8846_1986_num_14_1_1088_t1_0075_0000_1",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "1692",
+      "isbn": "2246263719",
+      "title": "Sacha Guitry : cinquante ans de spectacle",
+      "author_details": "Desanti, Dominique",
+      "previous_notes": "",
+      "notes": "📰 Presse · Le Monde (Jean de Baroncelli, 16 septembre 1982)\n« Le livre de Dominique Desanti, c’est également, sur les pas de Guitry, un demi-siècle de vie parisienne. »",
+      "source": {
+        "site": "Le Monde (Jean de Baroncelli, 16 septembre 1982)",
+        "url": "https://www.lemonde.fr/archives/article/1982/09/16/entre-cour-et-jardin_2895364_1819218.html",
+        "kind": "📰 Presse"
+      }
+    },
+    {
+      "_id": "1911",
+      "isbn": "9782330027650",
+      "title": "Le brasier",
+      "author_details": "Chaudun, Nicolas",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres (synthèse)\nUn récit qui se lit d’une traite, jugé instructif sur le sauvetage des collections.",
+      "notes": "📚 Revue spécialisée · La Cliothèque (avec une réserve sur un détail concernant Velázquez)\n« Ce récit saisissant et palpitant possède en définitive tous les atouts d’une proposition de lecture non seulement instructive mais bigrement séduisante. »",
+      "source": {
+        "site": "La Cliothèque (avec une réserve sur un détail concernant Velázquez)",
+        "url": "https://clio-cr.clionautes.org/le-brasier-le-louvre-incendie-par-la-commune.html",
+        "kind": "📚 Revue spécialisée"
       }
     }
   ],
