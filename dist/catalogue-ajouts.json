@@ -1314,6 +1314,22 @@
       "title": "Le mystérieux cercle Bénédict et le périlleux voyage",
       "author_details": "Stewart, Trenton Lee",
       "series_details": "Le Mystérieux Cercle Bénédict (2)"
+    },
+    {
+      "_id": "2606",
+      "isbn": "9782203163034",
+      "title": "Perceval le Gallois",
+      "author_details": "Johan, François",
+      "series_details": "Les Chevaliers de la Table ronde (3)",
+      "source": "https://bibliotheque.sarrebourg.fr/index.php?id=7361&lvl=coll_see"
+    },
+    {
+      "_id": "2712",
+      "isbn": "9782266171823",
+      "title": "Le voyage au bout du monde",
+      "author_details": "Reynaud, Florence",
+      "series_details": "Yona, fille de la préhistoire (8)",
+      "source": "https://www.decitre.fr/livres/yona-fille-de-la-prehistoire-tome-8-le-voyage-au-bout-du-monde-9782266171823.html"
     }
   ],
   "years": {
@@ -13140,8 +13156,8 @@
       "isbn": "9782740403464",
       "title": "Peau-de-Rousse",
       "author_details": "Murail, Marie-Aude",
-      "year": 1994,
-      "source": "https://www.ricochet-jeunes.org/livres/peau-de-rousse-0"
+      "year": 1989,
+      "source": "https://cnlj.bnf.fr/sites/default/files/bibliographies/murail_marie-aude.pdf#page=6"
     },
     "2759": {
       "_id": "2759",
@@ -16866,6 +16882,30 @@
       "author_details": "Kerr, Philip",
       "year": 1993,
       "source": "https://obnb.uk/p11310487-berlin-noir"
+    },
+    "878": {
+      "_id": "878",
+      "isbn": "9782070721832",
+      "title": "La Vénitienne et autres nouvelles ; précédé de, Le rire et les rêves ; et de, Bois laqué",
+      "author_details": "Nabokov, Vladimir",
+      "year": 1990,
+      "source": "https://www.bnfa.fr/livre?biblionumber=18361"
+    },
+    "974": {
+      "_id": "974",
+      "isbn": "9782207260463",
+      "title": "Soldat des brumes ; soldat d’Aretê",
+      "author_details": "Wolfe, Gene",
+      "year": 2003,
+      "source": "https://us.macmillan.com/books/9780765302946/latrointhemist/"
+    },
+    "2025": {
+      "_id": "2025",
+      "isbn": "9782070362363",
+      "title": "La Cantatrice chauve / La Leçon",
+      "author_details": "Ionesco, Eugène",
+      "year": 1954,
+      "source": "https://bibliotheque.letangsale.fr/doc/SYRACUSE/80203"
     }
   },
   "covers": {
@@ -19717,6 +19757,24 @@
       "image_source": "https://media.electre-ng.com/images/image-id/ecfc28c3303704773d59f98f0ed24c8e5995bdebc8857c917c1af4dfd5c96965.webp",
       "checked_on": "2026-12-31",
       "cover_isbn": "9782266319034"
+    },
+    "2712": {
+      "_id": "2712",
+      "title": "Le voyage au bout du monde",
+      "author_details": "Reynaud, Florence",
+      "isbn": "9782266171823",
+      "series_details": "Yona, fille de la préhistoire (8)",
+      "width": 400,
+      "height": 673,
+      "sha256": "89c868062a67851cf56a9f0d1b7c1369f10fb685c7e579d506ab4a117a57499b",
+      "source": "https://www.eyrolles.com/Litterature/Livre/yona-fille-de-la-prehistoire-tome-8-le-voyage-au-bout-du-monde-9782266171823/",
+      "image_source": "https://servimg.eyrolles.com/static/media/1823/9782266171823_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2007,
+      "cover_isbn": "9782266171823",
+      "alternate_edition": false,
+      "src": "book-covers/89c868062a67851cf56a9f0d1b7c1369f10fb685c7e579d506ab4a117a57499b.jpg",
+      "checked_on": "2026-11-28"
     }
   },
   "rating_sources": {
@@ -23748,6 +23806,149 @@
       "source": {
         "site": "La Revue des livres pour enfants (CNLJ-BnF)",
         "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2928.pdf#page=9",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2606",
+      "isbn": "9782203163034",
+      "title": "Perceval le Gallois",
+      "author_details": "Johan, François",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUn lecteur voit dans cette aventure une manière agréable de découvrir les légendes du roi Arthur.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF, les trois récits)\n« Suite des récits de la Table ronde, bien adaptés par François Johan […]. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF, les trois récits)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2650.pdf#page=3",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2615",
+      "isbn": "9782081617599",
+      "title": "Tikta’liktak",
+      "author_details": "Houston, James",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLe lecteur retient une description simple et précise des coutumes inuites et de la vie dans le froid extrême, à travers un récit de survie.",
+      "notes": "📚 Revue spécialisée · Kirkus Reviews (1965, traduit de l’anglais)\n« Le texte conserve une sensibilité lyrique et fait naître des images très nettes. »",
+      "source": {
+        "site": "Kirkus Reviews (1965, traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/a/james-a-houston/tiktaliktak-an-eskimo-legend/",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2642",
+      "isbn": "9782266077798",
+      "title": "Laisse ton cœur s’ouvrir à la vie",
+      "author_details": "Lamb, John Lowry",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue apprécie l’habileté du récit, qui plonge dans les pensées de l’enfant. Elle reste toutefois gênée par une philosophie jugée confuse et par le malaise que laisse la lecture.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« Un roman très habile, qui happe le lecteur à l’intérieur de la conscience d’un enfant et l’amène à voir le monde […] »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4171.pdf#page=9",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2667",
+      "isbn": "9782700223934",
+      "title": "Le sorcier aux loups",
+      "author_details": "Thiès, Paul",
+      "previous_notes": "💬 Avis lecteur Ricochet (avis internaute) (synthèse)\nUne jeune lectrice trouve ce roman très intéressant et indique l’avoir choisi pour un travail scolaire.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« Un bon roman dans une atmosphère fantastique. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3146.pdf#page=6",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2673",
+      "isbn": "9782266077804",
+      "title": "Le petit garçon dans l’île",
+      "author_details": "Taylor, Theodore",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue apprécie une histoire d’apprentissage qui se lit facilement, portée par des personnages confrontés à des épreuves exceptionnelles.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« Une histoire d’apprentissage qui se lit bien, avec des personnages qui vivent des situations exceptionnelles. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4045.pdf#page=6",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2712",
+      "isbn": "9782266171823",
+      "title": "Le voyage au bout du monde",
+      "author_details": "Reynaud, Florence",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne belle saga pour ce lecteur, qui apprécie l’écriture et le travail de recherche.",
+      "notes": "📚 Chronique littéraire · Histoire d’en lire (tome 8)\n« La fin de ce tome est rempli de suspense ! »",
+      "source": {
+        "site": "Histoire d’en lire (tome 8)",
+        "url": "https://www.histoiredenlire.com/prehistoire/yona-fille-prehistoire-voyage-bout-monde.php",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2737",
+      "isbn": "9782070582365",
+      "title": "Leçons de géoravie",
+      "author_details": "Pef,",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre court et drôle, mais dont les mots déformés compliquent la lecture pour l’enfant de ce lecteur.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF, deux titres Motordu)\n« Deux titres très gais au succès assuré. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF, deux titres Motordu)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3540.pdf#page=1",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2757",
+      "isbn": "9782740403464",
+      "title": "Peau-de-Rousse",
+      "author_details": "Murail, Marie-Aude",
+      "previous_notes": "📰 Critique Ricochet (synthèse)\nRicochet salue un récit simple et émouvant autour d’un premier amour de vacances.",
+      "notes": "📚 Revue spécialisée · Ricochet\n« Un premier amour de vacances simple et émouvant. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/peau-de-rousse-0",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2785",
+      "isbn": "2211063683",
+      "title": "Prune princesse de Monaco Créteil",
+      "author_details": "Moissard, Boris",
+      "previous_notes": "💬 Avis lecteur Ricochet (avis internaute) (synthèse)\nUn internaute dit avoir adoré ce roman.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« C’est drôle et dynamique. Les illustrations accompagnent et complètent le texte, tout en renforçant le côté humoristique de cette aventure […]. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4301.pdf#page=6",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2806",
+      "isbn": "9782070564453",
+      "title": "La maison vide",
+      "author_details": "Gutman, Claude",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur qui recommande ce livre.",
+      "notes": "📚 Chronique littéraire · Histoire d’en lire (même roman, édition 2010)\n« Nous l’avons trouvé d’une certaine dureté, on ressent toute la douleur qu’éprouve le narrateur David. »",
+      "source": {
+        "site": "Histoire d’en lire (même roman, édition 2010)",
+        "url": "https://www.histoiredenlire.com/20e-siecle/maison-vide.php",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2807",
+      "isbn": "9782070565894",
+      "title": "L’hôtel du retour",
+      "author_details": "Gutman, Claude",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLe lecteur retrouve avec émotion la colère et la tristesse de David. Il trouve cette suite toujours aussi belle, avec une écriture plus linéaire et plus facile à suivre.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« Plus linéaire dans sa construction que La Maison vide, un beau récit dont la dernière partie est bouleversante. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6446.pdf#page=8",
         "kind": "📚 Revue spécialisée"
       }
     }
