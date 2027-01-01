@@ -16906,6 +16906,14 @@
       "author_details": "Ionesco, Eugène",
       "year": 1954,
       "source": "https://bibliotheque.letangsale.fr/doc/SYRACUSE/80203"
+    },
+    "2843": {
+      "_id": "2843",
+      "isbn": "9782010136603",
+      "title": "La Sorcière et le commissaire",
+      "author_details": "Gripari, Pierre",
+      "year": 1982,
+      "source": "https://www.grasset.fr/livre/la-sorciere-et-le-commissaire-9782246268413/"
     }
   },
   "covers": {
@@ -23949,6 +23957,136 @@
       "source": {
         "site": "La Revue des livres pour enfants (CNLJ-BnF)",
         "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6446.pdf#page=8",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2808",
+      "isbn": "9782203004719",
+      "title": "Le Robinson du métro",
+      "author_details": "Holman, Felice",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne belle histoire, jugée bien racontée et riche en émotions. Le lecteur dit s’être facilement glissé dans la peau du personnage.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« L’écriture en est simple et directe, des détails concrets soutiennent l’attention du lecteur […]. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_2493.pdf#page=6",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2825",
+      "isbn": "9782013220019",
+      "title": "Les douze pendules de Théodule",
+      "author_details": "Arthur, Robert",
+      "previous_notes": "💬 Avis lecteur Goodreads (synthèse)\nUne lectrice apprécie les énigmes difficiles à deviner, l’écriture et les échanges entre les trois enquêteurs. Elle classe cet épisode parmi ses préférés de la série.",
+      "notes": "📚 Chronique littéraire · Sonderbooks (édition originale, traduit de l’anglais)\n« Cette histoire de jeunes qui suivent les indices et résolvent intelligemment une énigme au rythme de l’action tient toujours la route après presque cinquante ans. »",
+      "source": {
+        "site": "Sonderbooks (édition originale, traduit de l’anglais)",
+        "url": "https://sonderbooks.com/blog/?p=24599",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2833",
+      "isbn": "9782266130912",
+      "title": "Oma, ma grand-mère à moi",
+      "author_details": "Härtling, Peter",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUne histoire qui a touché les élèves de ce lecteur : ils se sont facilement identifiés au personnage principal.",
+      "notes": "📚 Revue spécialisée · CNLJ-BnF (bibliographie Peter Härtling)\n« Tout est concret, saisi et restitué sans sensiblerie, au niveau de perception d’un enfant. »",
+      "source": {
+        "site": "CNLJ-BnF (bibliographie Peter Härtling)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/bibliographies/hartling-peter.pdf#page=2",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2838",
+      "isbn": "9782010190674",
+      "title": "Martin Luther King",
+      "author_details": "Féron Romano, José",
+      "previous_notes": "",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« […] nous restitue avec honnêteté le combat quotidien d’un apôtre de la non violence […]. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3482.pdf#page=2",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2843",
+      "isbn": "9782010136603",
+      "title": "La Sorcière et le commissaire",
+      "author_details": "Gripari, Pierre",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nLa lectrice apprécie surtout le style décalé, l’humour et les jeux de mots, tout en restant moins convaincue par une intrigue qu’elle trouve assez simple.",
+      "notes": "📚 Revue spécialisée · Ricochet (le même conte, édition avec audio 2004)\n« « La sorcière et le commissaire » bouscule le lecteur, le décoiffe par sa bonne humeur et son ton humoristique. »",
+      "source": {
+        "site": "Ricochet (le même conte, édition avec audio 2004)",
+        "url": "https://www.ricochet-jeunes.org/index.php/livres/la-sorciere-et-le-commissaire",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2847",
+      "isbn": "9782010168796",
+      "title": "Mozart",
+      "author_details": "Féron Romano, José",
+      "previous_notes": "Avis critique — La Revue des livres pour enfants (synthèse) : une révision réussie, allégée des lourdeurs historiques et plus attentive à la création des œuvres de Mozart. La critique apprécie les illustrations renouvelées et la mise en page aérée.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF, réédition 1991)\n« De nouvelles illustrations et des photos valorisées par une mise en pages aérée, une bibliographie succincte mais honnête. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF, réédition 1991)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6374.pdf#page=4",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2904",
+      "isbn": "9782013221269",
+      "title": "Le chevalier de Jérusalem",
+      "author_details": "Weulersse, Odile",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur très déçu, qui trouve cette lecture particulièrement lassante.",
+      "notes": "📚 Chronique littéraire · Histoire d’en lire (même roman)\n« Histoire, aventure, voyage, amour sont associés avec justesse pour faire de ce roman un incontournable sur l’histoire du Moyen Age. »",
+      "source": {
+        "site": "Histoire d’en lire (même roman)",
+        "url": "https://www.histoiredenlire.com/moyen-age/chevalier-de-jerusalem.php",
+        "kind": "📚 Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2911",
+      "isbn": "9782013216067",
+      "title": "Danger sur le fleuve",
+      "author_details": "Willis, Patricia",
+      "previous_notes": "📚 Avis de lecture CNLJ – BnF (synthèse)\nLa revue apprécie un bon roman d’aventures dans l’esprit de Tom Sawyer et Huckleberry Finn, autour de trois enfants livrés aux dangers de l’Ohio.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« Un bon roman d’aventures de Patricia Willis : Danger sur le fleuve […]. Dans la veine de Huckleberry Finn et Tom Sawyer […]. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4105.pdf#page=4",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2912",
+      "isbn": "9782070547302",
+      "title": "Lulu bouche-cousue",
+      "author_details": "Wilson, Jacqueline",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice apprécie ce livre, tout en le trouvant très court et vite terminé.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« Une belle histoire d’amour, dans laquelle une famille se construit par petites touches, avec des sentiments vécus et partagés. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4790.pdf#page=4",
+        "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "2991",
+      "isbn": "9782700210132",
+      "title": "Superman contre CE2",
+      "author_details": "Missonnier, Catherine",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn lecteur recommande cette histoire aux enfants de huit ans ; l’ayant aimée enfant, il l’a choisie pour sa belle-fille.",
+      "notes": "📚 Revue spécialisée · La Revue des livres pour enfants (CNLJ-BnF)\n« […] n’est peut-être pas très vraisemblable […], mais c’est une histoire qui rebondit et qui amuse. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (CNLJ-BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3204.pdf#page=2",
         "kind": "📚 Revue spécialisée"
       }
     }
