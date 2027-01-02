@@ -18938,6 +18938,22 @@
       "author_details": "Ponti, Claude",
       "year": 1994,
       "source": "https://www.ecoledesloisirs.fr/sites/default/files/auteurs_pdf/livret_ponti_bd.pdf#page=47"
+    },
+    "2510": {
+      "_id": "2510",
+      "title": "Le secret de la grotte",
+      "author_details": "Chambers, Aidan",
+      "isbn": "9782211012669",
+      "year": 1980,
+      "source": "https://aidanchambers.co.uk/translations.htm"
+    },
+    "3084": {
+      "_id": "3084",
+      "title": "Indiana Jones Jr et la croix de rubis",
+      "author_details": "McCay, William",
+      "isbn": "9782010188459",
+      "year": 1991,
+      "source": "https://bpl.bibliocommons.com/v2/record/S75C2497091"
     }
   },
   "covers": {
@@ -30251,6 +30267,19 @@
         "kind": "Presse",
         "site": "Le Monde des Livres",
         "url": "https://www.lemonde.fr/archives/article/2003/12/18/une-selection-d-albums-jeunesse-pour-noel_346503_1819218.html"
+      }
+    },
+    {
+      "_id": "2916",
+      "title": "Trop jeune pour moi",
+      "author_details": "Wittlinger, Ellen",
+      "isbn": "9782012099623",
+      "previous_notes": "Lecteur Booknode : « J'ai beaucoup aimé ce livre quand j'étais jeune et il m'arrive parfois encore de relire des passages de celui ci! »",
+      "notes": "Revue littéraire · La Revue des livres pour enfants (BnF)\n« Les portraits sont justes, l’atmosphère très américaine bien rendue, mais le roman n’évite pas les longueurs. »",
+      "source": {
+        "kind": "Revue littéraire",
+        "site": "La Revue des livres pour enfants (BnF), n°185",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4149.pdf#page=8"
       }
     }
   ],
@@ -49107,6 +49136,834 @@
         ],
         "checked_on": "2027-01-02"
       }
+    },
+    {
+      "_id": "2185",
+      "title": "La ferme",
+      "author_details": "Peyrols, Sylvaine",
+      "isbn": "9782070566990",
+      "previous_rating": "5",
+      "rating": "4.17",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/13355128",
+        "votes": 12,
+        "original": "4.17/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          3,
+          4,
+          5
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2197",
+      "title": "Le Chat",
+      "author_details": "Bourgoing, Pascale de",
+      "isbn": "9782070357031",
+      "previous_rating": "5",
+      "rating": "3.83",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2289717",
+        "votes": 36,
+        "original": "3.83/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          3,
+          10,
+          13,
+          10
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2259",
+      "title": "Ernest et Célestine au cirque",
+      "author_details": "Vincent, Gabrielle",
+      "isbn": "9782203040113",
+      "previous_rating": "5",
+      "rating": "3.69",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/67917666-ernest-et-c-lestine-au-cirque",
+        "votes": 64,
+        "original": "3.69/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          11,
+          16,
+          15,
+          21
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2510",
+      "title": "Le secret de la grotte",
+      "author_details": "Chambers, Aidan",
+      "isbn": "9782211012669",
+      "previous_rating": "0",
+      "rating": "2.77",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/19582238-seal-secret",
+        "votes": 39,
+        "original": "2.77/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          10,
+          18,
+          5,
+          2
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2540",
+      "title": "Rêves Amers",
+      "author_details": "Condé, Maryse",
+      "isbn": "9782747019101",
+      "previous_rating": "5",
+      "rating": "3.65",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/210457733-r-ves-amers",
+        "votes": 161,
+        "original": "3.65/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          12,
+          52,
+          66,
+          28
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2554",
+      "title": "La rentrée de Lili Graffiti",
+      "author_details": "Danziger, Paula",
+      "isbn": "9782070512492",
+      "previous_rating": "5",
+      "rating": "3.90",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/44179033-amber-brown-goes-fourth",
+        "votes": 2499,
+        "original": "3.90/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          58,
+          155,
+          647,
+          747,
+          892
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2581",
+      "title": "Loup solitaire, numéro 20",
+      "author_details": "Dever, Joe",
+      "isbn": "9782070506910",
+      "previous_rating": "5",
+      "rating": "3.95",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/12432269",
+        "votes": 191,
+        "original": "3.95/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          11,
+          48,
+          63,
+          67
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2593",
+      "title": "Ma mère est impossible",
+      "author_details": "Fine, Anne",
+      "isbn": "9782211022620",
+      "previous_rating": "5",
+      "rating": "3.52",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/1265997.Ma_m_re_est_impossible",
+        "votes": 211,
+        "original": "3.52/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          22,
+          91,
+          48,
+          46
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2630",
+      "title": "Un Pacte avec le diable",
+      "author_details": "Lenain, Thierry",
+      "isbn": "9782867382376",
+      "previous_rating": "5",
+      "rating": "3.33",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/14667790-un-pacte-avec-le-diable",
+        "votes": 451,
+        "original": "3.33/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          38,
+          70,
+          144,
+          104,
+          95
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2640",
+      "title": "Compte les étoiles",
+      "author_details": "Lowry, Lois",
+      "isbn": "9782211034364",
+      "previous_rating": "5",
+      "rating": "4.20",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/136253529-compte-les-etoiles",
+        "votes": 639218,
+        "original": "4.20/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          6687,
+          19908,
+          101007,
+          223015,
+          288601
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2643",
+      "title": "La Sorcière des neiges",
+      "author_details": "Livingstone, Ian",
+      "isbn": "9782070332878",
+      "previous_rating": "5",
+      "rating": "3.66",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/67576918",
+        "votes": 634,
+        "original": "3.66/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          6,
+          62,
+          210,
+          217,
+          139
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2644",
+      "title": "Le Labyrinthe de la mort",
+      "author_details": "Livingstone, Ian",
+      "isbn": "9782070332724",
+      "previous_rating": "5",
+      "rating": "4.05",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/5790551-le-labyrinthe-de-la-mort",
+        "votes": 1178,
+        "original": "4.05/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          6,
+          46,
+          238,
+          480,
+          408
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2652",
+      "title": "Le secret du quai 13",
+      "author_details": "Ibbotson, Eva",
+      "isbn": "9782013228046",
+      "previous_rating": "5",
+      "rating": "3.95",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/38718433-the-secret-of-platform-13",
+        "votes": 15348,
+        "original": "3.95/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          163,
+          664,
+          3754,
+          5974,
+          4793
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2658",
+      "title": "L’homme des vagues",
+      "author_details": "Verlomme, Hugo",
+      "isbn": "9782070515257",
+      "previous_rating": "5",
+      "rating": "3.95",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2121028.L_HOMME_DES_VAGUES",
+        "votes": 22,
+        "original": "3.95/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          2,
+          7,
+          3,
+          10
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2711",
+      "title": "Alice entre deux eaux",
+      "author_details": "Naylor, Phyllis Reynolds",
+      "isbn": "9782266081139",
+      "previous_rating": "5",
+      "rating": "4.01",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/127722865",
+        "votes": 1915,
+        "original": "4.01/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          5,
+          60,
+          488,
+          726,
+          636
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2724",
+      "title": "Mon je-me-parle",
+      "author_details": "Pernusch, Sandrine",
+      "isbn": "9782203117471",
+      "previous_rating": "5",
+      "rating": "3.50",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/64034490-mon-je-me-parle",
+        "votes": 16,
+        "original": "3.50/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          2,
+          5,
+          4,
+          4
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2729",
+      "title": "L’évasion de Kamo",
+      "author_details": "Pennac, Daniel",
+      "isbn": "9782075090841",
+      "previous_rating": "5",
+      "rating": "3.78",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/46013541-l-vasion-de-kamo",
+        "votes": 218,
+        "original": "3.78/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          11,
+          79,
+          66,
+          60
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2744",
+      "title": "La pipelette bavarde",
+      "author_details": "Park, Barbara",
+      "isbn": "9782266119238",
+      "previous_rating": "5",
+      "rating": "4.03",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/20813228-la-pipelette-bavarde",
+        "votes": 14363,
+        "original": "4.03/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          394,
+          853,
+          3068,
+          3669,
+          6379
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2787",
+      "title": "Même les princesses doivent aller à l’école",
+      "author_details": "Morgenstern, Susie",
+      "isbn": "2211032281",
+      "previous_rating": "5",
+      "rating": "3.85",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/69184964",
+        "votes": 87,
+        "original": "3.85/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          5,
+          22,
+          29,
+          28
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2806",
+      "title": "La maison vide",
+      "author_details": "Gutman, Claude",
+      "isbn": "9782070564453",
+      "previous_rating": "5",
+      "rating": "3.30",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/6732321",
+        "votes": 92,
+        "original": "3.30/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          13,
+          38,
+          29,
+          9
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2829",
+      "title": "En attendant la pluie",
+      "author_details": "Gordon, Sheila",
+      "isbn": "9782070564026",
+      "previous_rating": "5",
+      "rating": "3.58",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/67348265-en-attendant-la-pluie",
+        "votes": 591,
+        "original": "3.58/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          14,
+          72,
+          188,
+          193,
+          124
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2884",
+      "title": "Le Noël du chien de berger",
+      "author_details": "Daniels, Lucy",
+      "isbn": "9782070523320",
+      "previous_rating": "5",
+      "rating": "3.97",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/1413406",
+        "votes": 1077,
+        "original": "3.97/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          15,
+          55,
+          304,
+          272,
+          431
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2898",
+      "title": "Sauvons Ruby, le petit cochon !",
+      "author_details": "Daniels, Lucy",
+      "isbn": "9782070519071",
+      "previous_rating": "0",
+      "rating": "3.78",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/52676149",
+        "votes": 426,
+        "original": "3.78/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          36,
+          138,
+          120,
+          128
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2916",
+      "title": "Trop jeune pour moi",
+      "author_details": "Wittlinger, Ellen",
+      "isbn": "9782012099623",
+      "previous_rating": "5",
+      "rating": "3.89",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/4308641-lombardo-s-law",
+        "votes": 123,
+        "original": "3.89/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          8,
+          35,
+          35,
+          43
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2935",
+      "title": "Alerte aux chiens !",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747033060",
+      "previous_rating": "5",
+      "rating": "3.37",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/41152600-my-hairiest-adventure",
+        "votes": 5139,
+        "original": "3.37/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          234,
+          835,
+          1927,
+          1064,
+          1079
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2939",
+      "title": "L’horloge maudite",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747033022",
+      "previous_rating": "5",
+      "rating": "3.66",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/3767348",
+        "votes": 9353,
+        "original": "3.66/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          227,
+          986,
+          3076,
+          2535,
+          2529
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2942",
+      "title": "Le pantin maléfique",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747032995",
+      "previous_rating": "5",
+      "rating": "3.74",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/44581896-le-pantin-mal-fique",
+        "votes": 9986,
+        "original": "3.74/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          222,
+          879,
+          3094,
+          2860,
+          2931
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2980",
+      "title": "Les trois font la paire",
+      "author_details": "Bryant, Bonnie",
+      "isbn": "9782227738300",
+      "previous_rating": "5",
+      "rating": "3.91",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/6677658",
+        "votes": 3467,
+        "original": "3.91/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          76,
+          224,
+          971,
+          844,
+          1352
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2997",
+      "title": "Le fantôme d’à côté",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782227729254",
+      "previous_rating": "5",
+      "rating": "3.79",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/12217464-le-fant-me-d-c-t",
+        "votes": 14254,
+        "original": "3.79/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          236,
+          1117,
+          4322,
+          4344,
+          4235
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2999",
+      "title": "Rue maudite",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747033046",
+      "previous_rating": "5",
+      "rating": "3.62",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/33184507",
+        "votes": 5940,
+        "original": "3.62/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          177,
+          651,
+          1917,
+          1681,
+          1514
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3002",
+      "title": "La colère de la momie",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782227729315",
+      "previous_rating": "5",
+      "rating": "3.54",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/17607734",
+        "votes": 7308,
+        "original": "3.54/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          199,
+          856,
+          2723,
+          1875,
+          1655
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3084",
+      "title": "Indiana Jones Jr et la croix de rubis",
+      "author_details": "McCay, William",
+      "isbn": "9782010188459",
+      "previous_rating": "5",
+      "rating": "3.55",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2528414.Young_Indiana_Jones_and_the_Curse_of_the_Ruby_Cross",
+        "votes": 123,
+        "original": "3.55/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          12,
+          50,
+          34,
+          25
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3131",
+      "title": "Pépé se mouille",
+      "author_details": "Cauvin, Raoul|Laudec,",
+      "isbn": "9782800123776",
+      "previous_rating": "5",
+      "rating": "3.88",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/68245036-c-dric-num-ro-7",
+        "votes": 90,
+        "original": "3.88/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          28,
+          42,
+          19
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3253",
+      "title": "Il y a un alligator sous mon lit",
+      "author_details": "Mayer, Mercer",
+      "isbn": "9782070633364",
+      "previous_rating": "5",
+      "rating": "4.15",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2627635",
+        "votes": 4590,
+        "original": "4.15/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          74,
+          159,
+          892,
+          1338,
+          2127
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3318",
+      "title": "Mozart, aimé des dieux",
+      "author_details": "Parouty, Michel",
+      "isbn": "9782070530625",
+      "previous_rating": "5",
+      "rating": "4.18",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/36189147-mozart",
+        "votes": 17,
+        "original": "4.18/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          3,
+          8,
+          6
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3374",
+      "title": "L’eau",
+      "author_details": "Valat, Pierre-Marie",
+      "isbn": "9782070616596",
+      "previous_rating": "5",
+      "rating": "4.19",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2289718",
+        "votes": 21,
+        "original": "4.19/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          4,
+          9,
+          8
+        ],
+        "checked_on": "2027-01-02"
+      }
     }
   ],
   "summary_corrections": [
@@ -51479,6 +52336,71 @@
       "source": {
         "site": "Decitre",
         "url": "https://www.decitre.fr/livres/chair-de-poule-tome-45-danger-chat-mechant-9782227738683.html",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2554",
+      "title": "La rentrée de Lili Graffiti",
+      "author_details": "Danziger, Paula",
+      "isbn": "9782070512492",
+      "display_title": "La rentrée de Lili Graffiti",
+      "display_series": "Les aventures de Lili Graffiti (3)",
+      "source": {
+        "site": "Decitre",
+        "url": "https://www.decitre.fr/livres/les-aventures-de-lili-graffiti-tome-3-la-rentree-de-lili-graffiti-9782070512492.html",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2581",
+      "title": "Loup solitaire, numéro 20",
+      "author_details": "Dever, Joe",
+      "isbn": "9782070506910",
+      "display_title": "La Malédiction de Naar",
+      "display_series": "Loup solitaire (20)",
+      "source": {
+        "site": "Decitre",
+        "url": "https://www.decitre.fr/livres/loup-solitaire-tome-20-la-malediction-de-naar-9782070506910.html",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3002",
+      "title": "La colère de la momie",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782227729315",
+      "display_title": "La colère de la momie",
+      "display_series": "Chair de poule (22)",
+      "source": {
+        "site": "CDI Henri-Dunant",
+        "url": "https://applications.ac-normandie.fr/pmb/opac_clgHenriDunant/index.php?id=57&lvl=notice_display",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2980",
+      "title": "Les trois font la paire",
+      "author_details": "Bryant, Bonnie",
+      "isbn": "9782227738300",
+      "display_title": "Les trois font la paire",
+      "display_series": "Grand Galop (1)",
+      "source": {
+        "site": "Bayard Jeunesse",
+        "url": "https://tout.bayard-jeunesse.com/livres/91421-les-trois-font-la-paire/",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2898",
+      "title": "Sauvons Ruby, le petit cochon !",
+      "author_details": "Daniels, Lucy",
+      "isbn": "9782070519071",
+      "display_title": "Sauvons Rubis, le petit cochon !",
+      "display_series": "Animaux (8)",
+      "source": {
+        "site": "Bibliothèque du Centre culturel Pyepoudre",
+        "url": "https://bibliotheques.fokal.org/pyepoudre/opac_css/index.php?id=622&lvl=coll_see",
         "checked_on": "2027-01-02"
       }
     }
