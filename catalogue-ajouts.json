@@ -3034,6 +3034,102 @@
       "author_details": "Jones, Diana Wynne",
       "series_details": "Les Mondes de Chrestomanci (1)",
       "source": "https://www.decitre.fr/livres/les-mondes-de-chrestomanci-tome-1-ma-soeur-est-une-sorciere-9782070519729.html"
+    },
+    {
+      "_id": "3056",
+      "isbn": "9782918857617",
+      "title": "Les trois mousquetaires",
+      "author_details": "Dumas, Alexandre|Russkey,",
+      "series_details": "",
+      "source": "https://www.hachette.fr/livre/les-trois-mousquetaires-9782918857617/"
+    },
+    {
+      "_id": "3089",
+      "isbn": "9782010161766",
+      "title": "Le testament énigmatique",
+      "author_details": "Arden, William",
+      "series_details": "Les Trois Jeunes Détectives (22)",
+      "source": "https://www.threeinvestigatorsbooks.com/DeadMansRiddle.html"
+    },
+    {
+      "_id": "3113",
+      "isbn": "9782203311022",
+      "title": "Destination New York",
+      "author_details": "Hergé,",
+      "series_details": "Les Aventures de Jo, Zette et Jocko (2)",
+      "source": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/477939/le-stratonef-h-22-vingt-deux-2-destination-new-york-herge"
+    },
+    {
+      "_id": "3117",
+      "isbn": "2203011416",
+      "title": "Les aventures de Tintin - Les sept boules de cristal",
+      "author_details": "Hergé,",
+      "series_details": "Tintin (13)",
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb40351620j"
+    },
+    {
+      "_id": "3149",
+      "isbn": "9782700229233",
+      "title": "La sorcière de midi",
+      "author_details": "Honaker, Michel",
+      "series_details": "",
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb39186522k"
+    },
+    {
+      "_id": "3230",
+      "isbn": "9782755508529",
+      "title": "Bartleby, le scribe",
+      "author_details": "Melville, Herman",
+      "series_details": "",
+      "source": "https://www.fayard.fr/livre/bartleby-9782755508529/"
+    },
+    {
+      "_id": "3300",
+      "isbn": "9782253005865",
+      "title": "Michel Strogoff",
+      "author_details": "Verne, Jules",
+      "series_details": "Voyages extraordinaires",
+      "source": "https://www.livredepoche.com/livre/michel-strogoff-9782253005865/"
+    },
+    {
+      "_id": "3370",
+      "isbn": "9782070395262",
+      "title": "Le livre de tous les Français",
+      "author_details": "Tissot, Olivier de",
+      "series_details": "",
+      "source": "https://bibliotheques-rocheauxfees.fr/index.php?id=42779&lvl=notice_display"
+    },
+    {
+      "_id": "3373",
+      "isbn": "9782215048077",
+      "title": "Grrr !",
+      "author_details": "Gausseron, Elisabeth",
+      "series_details": "",
+      "source": "https://www.decitre.fr/livres/grrr-5-histoires-de-dinosaures-9782215048077.html"
+    },
+    {
+      "_id": "3445",
+      "isbn": "9782362316784",
+      "title": "The Corpse Queen",
+      "author_details": "Herrman, Heather M.",
+      "series_details": "",
+      "source": "https://www.mollat.com/livres/2590878/heather-m-herrman-the-corpse-queen"
+    },
+    {
+      "_id": "3451",
+      "isbn": "9791026905585",
+      "title": "Code 612 : qui a tué le Petit Prince ?",
+      "author_details": "Bussi, Michel",
+      "series_details": "",
+      "source": "https://librairiegrandscaracteres.fr/produit/code-612-qui-a-tue-le-petit-prince/"
+    },
+    {
+      "_id": "3484",
+      "isbn": "9782253092704",
+      "title": "Un cri sous la glace",
+      "author_details": "Grebe, Camilla",
+      "series_details": "Les Enquêtes de Hanne Lagerlind-Schön (1)",
+      "source": "https://www.dolpo.fr/livre/camilla-grebe-un-cri-sous-la-glace"
     }
   ],
   "years": {
@@ -18722,6 +18818,14 @@
       "author_details": "Peel, John",
       "year": 1997,
       "source": "https://obnb.uk/a00368435-john-peel"
+    },
+    "3490": {
+      "_id": "3490",
+      "isbn": "9782253073697",
+      "title": "Petits secrets, grands mensonges",
+      "author_details": "Moriarty, Liane",
+      "year": 2014,
+      "source": "https://www.penguinrandomhouse.com/books/315150/big-little-lies-by-liane-moriarty/9780698138636/"
     }
   },
   "covers": {
@@ -24695,6 +24799,198 @@
       "sha256": "e6823a5890ec3e2b3e99214f622d3a363b19e6b224b1889d5559d89750e0dd10",
       "source_type": "bookcatalogue",
       "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "3056": {
+      "_id": "3056",
+      "isbn": "9782918857617",
+      "title": "Les trois mousquetaires",
+      "author_details": "Dumas, Alexandre|Russkey,",
+      "series_details": "",
+      "src": "book-covers/a3ae794589ca9bf644e461dfe3b03f59b1edbbfe2ed6aa26ad2b0e7c7a0d5001.jpg",
+      "width": 98,
+      "height": 137,
+      "sha256": "a3ae794589ca9bf644e461dfe3b03f59b1edbbfe2ed6aa26ad2b0e7c7a0d5001",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "3089": {
+      "_id": "3089",
+      "isbn": "9782010161766",
+      "title": "Le testament énigmatique",
+      "author_details": "Arden, William",
+      "series_details": "Les Trois Jeunes Détectives (22)",
+      "src": "book-covers/f24b72cfa8fd70f82c348013012a7256160ecb786c003a60cb82f6ea83711099.jpg",
+      "width": 197,
+      "height": 300,
+      "sha256": "f24b72cfa8fd70f82c348013012a7256160ecb786c003a60cb82f6ea83711099",
+      "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9782010161766",
+      "image_source": "https://pictures.abebooks.com/isbn/9782010161766-us._SL300_.jpg",
+      "source_type": "bookseller",
+      "cover_isbn": "9782010161766",
+      "alternate_edition": false,
+      "checked_on": "2026-12-11",
+      "identity_evidence": "ISBN exact 9782010161766 sur la fiche consultée ; visuel réel du titre « Le testament énigmatique » et de la collection/édition contrôlé individuellement sur planche et concordant. Image téléchargée sans transformation, dimensions 197×300."
+    },
+    "3113": {
+      "_id": "3113",
+      "isbn": "9782203311022",
+      "title": "Destination New York",
+      "author_details": "Hergé,",
+      "series_details": "Les Aventures de Jo, Zette et Jocko (2)",
+      "src": "book-covers/364416873957b16155cea53f10f4fe83c3cdffa25045178b5bc4b9bb6d4406fd.jpg",
+      "width": 98,
+      "height": 135,
+      "sha256": "364416873957b16155cea53f10f4fe83c3cdffa25045178b5bc4b9bb6d4406fd",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "3117": {
+      "_id": "3117",
+      "isbn": "2203011416",
+      "title": "Les aventures de Tintin - Les sept boules de cristal",
+      "author_details": "Hergé,",
+      "series_details": "Tintin (13)",
+      "src": "book-covers/64d451da90264f4a5439a169985b7e79399f7f4dc343630a25fe88b2393b123c.jpg",
+      "width": 421,
+      "height": 549,
+      "sha256": "64d451da90264f4a5439a169985b7e79399f7f4dc343630a25fe88b2393b123c",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "3149": {
+      "_id": "3149",
+      "title": "La sorcière de midi",
+      "author_details": "Honaker, Michel",
+      "isbn": "9782700229233",
+      "series_details": "",
+      "width": 550,
+      "height": 800,
+      "sha256": "37054230077b8d344309bcad3933105a6ced393dd43b7f3af116ee8ac188cc81",
+      "source": "https://www.eyrolles.com/Loisirs/Livre/la-sorciere-de-midi-9782700229233/",
+      "image_source": "https://servimg.eyrolles.com/static/media/9233/9782700229233_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2004,
+      "cover_isbn": "9782700229233",
+      "alternate_edition": false,
+      "src": "book-covers/37054230077b8d344309bcad3933105a6ced393dd43b7f3af116ee8ac188cc81.jpg",
+      "checked_on": "2026-11-28"
+    },
+    "3230": {
+      "_id": "3230",
+      "isbn": "9782755508529",
+      "title": "Bartleby, le scribe",
+      "author_details": "Melville, Herman",
+      "series_details": "",
+      "width": 980,
+      "height": 1400,
+      "sha256": "7d5e271d710fc8d67645de2811b8eb2d3f46f882d55606d29d561332fc4d38a6",
+      "source": "https://www.eyrolles.com/Audiovisuel/Livre/bartleby-9782755508529/",
+      "image_source": "https://servimg.eyrolles.com/static/media/8529/9782755508529_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2023,
+      "src": "book-covers/7d5e271d710fc8d67645de2811b8eb2d3f46f882d55606d29d561332fc4d38a6.jpg",
+      "checked_on": "2026-11-27"
+    },
+    "3300": {
+      "_id": "3300",
+      "isbn": "9782253005865",
+      "title": "Michel Strogoff",
+      "author_details": "Verne, Jules",
+      "series_details": "Voyages extraordinaires",
+      "src": "book-covers/799a311344f455d3c8689e89b1a362c5377197d3e4a1fbc9a45098f29a625353.jpg",
+      "width": 98,
+      "height": 158,
+      "sha256": "799a311344f455d3c8689e89b1a362c5377197d3e4a1fbc9a45098f29a625353",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "3370": {
+      "_id": "3370",
+      "isbn": "9782070395262",
+      "title": "Le livre de tous les Français",
+      "author_details": "Tissot, Olivier de",
+      "series_details": "",
+      "src": "book-covers/16b4772498277b95af4273f0bd709f84609ca81af20551bbb209e2fff4d0cf90.jpg",
+      "width": 98,
+      "height": 142,
+      "sha256": "16b4772498277b95af4273f0bd709f84609ca81af20551bbb209e2fff4d0cf90",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 30-11-2026",
+      "checked_on": "2026-12-02",
+      "backup_sha256": "375555b132d52ae1706cdcc1df1e0198e9cb482bd3e0dad21406919e497c848f",
+      "identity_evidence": "Fichier de couverture identifié par le book_uuid inchangé de l’exemplaire dans la sauvegarde ; couverture réelle contrôlée visuellement. Image générique commune exclue."
+    },
+    "3373": {
+      "_id": "3373",
+      "title": "Grrr !",
+      "author_details": "Gausseron, Elisabeth",
+      "isbn": "9782215048077",
+      "series_details": "",
+      "width": 1230,
+      "height": 1400,
+      "sha256": "6aade9dda46f25d52cee29898182248de5401823e58b41c5cd460c92e67af163",
+      "source": "https://www.eyrolles.com/BD-Jeunesse/Livre/grr-histoires-de-dinosaures-tatoos--9782215048077/",
+      "image_source": "https://servimg.eyrolles.com/static/media/8077/9782215048077_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2009,
+      "cover_isbn": "9782215048077",
+      "alternate_edition": false,
+      "src": "book-covers/6aade9dda46f25d52cee29898182248de5401823e58b41c5cd460c92e67af163.jpg",
+      "checked_on": "2026-11-28"
+    },
+    "3445": {
+      "_id": "3445",
+      "isbn": "9782362316784",
+      "title": "The Corpse Queen",
+      "author_details": "Herrman, Heather M.",
+      "series_details": "",
+      "width": 933,
+      "height": 1400,
+      "sha256": "8d17c1e5f1623905a98c5bd84c79ed420dc2b69f86c830d1fe8223ea8dc7662b",
+      "source": "https://www.eyrolles.com/Litterature/Livre/the-corpse-queen-9782362316784/",
+      "image_source": "https://servimg.eyrolles.com/static/media/6784/9782362316784_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2022,
+      "src": "book-covers/8d17c1e5f1623905a98c5bd84c79ed420dc2b69f86c830d1fe8223ea8dc7662b.jpg",
+      "checked_on": "2026-11-27"
+    },
+    "3451": {
+      "_id": "3451",
+      "isbn": "9791026905585",
+      "title": "Code 612 : qui a tué le Petit Prince ?",
+      "author_details": "Bussi, Michel",
+      "series_details": "",
+      "width": 910,
+      "height": 1400,
+      "sha256": "69dc782c30ee477aebdf8395d61f3fb934d499914b217d41c2e12a3a1437ae20",
+      "source": "https://www.eyrolles.com/Litterature/Livre/code-612-9791026905585/",
+      "image_source": "https://servimg.eyrolles.com/static/media/5585/9791026905585_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2022,
+      "src": "book-covers/69dc782c30ee477aebdf8395d61f3fb934d499914b217d41c2e12a3a1437ae20.jpg",
+      "checked_on": "2026-11-27"
+    },
+    "3484": {
+      "_id": "3484",
+      "isbn": "9782253092704",
+      "title": "Un cri sous la glace",
+      "author_details": "Grebe, Camilla",
+      "series_details": "Les Enquêtes de Hanne Lagerlind-Schön (1)",
+      "src": "book-covers/a3d71f09846ce32a5858b9e630240d0c2dce679f4b59e47b687b87b6a4e66837.jpg",
+      "width": 309,
+      "height": 500,
+      "sha256": "a3d71f09846ce32a5858b9e630240d0c2dce679f4b59e47b687b87b6a4e66837",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
     }
   },
   "rating_sources": {
@@ -29416,6 +29712,19 @@
         "site": "Ricochet (regrette toutefois un manque de profondeur)",
         "url": "https://ricochet-jeunes.org/livres/projet-adam",
         "kind": "📚 Revue spécialisée"
+      }
+    },
+    {
+      "_id": "3445",
+      "isbn": "9782362316784",
+      "title": "The Corpse Queen",
+      "author_details": "Herrman, Heather M.",
+      "previous_notes": "Rose, libraire Fnac : « Une pure réussite. »",
+      "notes": "Presse · Kirkus Reviews (traduit de l’anglais)\n« Si la fille de Poe racontait une histoire, ce pourrait être celle-ci. »",
+      "source": {
+        "site": "Kirkus Reviews (traduit de l’anglais)",
+        "url": "https://www.kirkusreviews.com/book-reviews/heather-m-herrman/the-corpse-queen/",
+        "kind": "Presse"
       }
     }
   ],
