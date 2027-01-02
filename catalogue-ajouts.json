@@ -30239,6 +30239,19 @@
         "site": "La Revue des livres pour enfants · A.L.J. (BnF)",
         "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_7324.pdf#page=9"
       }
+    },
+    {
+      "_id": "2248",
+      "title": "La revanche de Lili Prune",
+      "author_details": "Ponti, Claude",
+      "isbn": "9782211073448",
+      "previous_notes": "💬 Avis lecteur Critiques Libres (extrait)\n« C'est drôle et déjanté et ça donne envie de retrouver son âme d'enfant […] »",
+      "notes": "Presse · Le Monde des Livres\n« Comme toujours, Claude Ponti invente des histoires extraordinaires de poésie, et fait voyager petits et grands dans des univers chaudement colorés. »",
+      "source": {
+        "kind": "Presse",
+        "site": "Le Monde des Livres",
+        "url": "https://www.lemonde.fr/archives/article/2003/12/18/une-selection-d-albums-jeunesse-pour-noel_346503_1819218.html"
+      }
     }
   ],
   "recommendation_updates": [
@@ -48174,6 +48187,926 @@
         ],
         "checked_on": "2027-01-02"
       }
+    },
+    {
+      "_id": "2142",
+      "title": "L’incroyable Zanzibar",
+      "author_details": "Valckx, Catharina",
+      "isbn": "9782211089012",
+      "previous_rating": "5",
+      "rating": "3.68",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/en/book/show/43571418-zanzibar",
+        "votes": 62,
+        "original": "3.68/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          3,
+          24,
+          25,
+          10
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2248",
+      "title": "La revanche de Lili Prune",
+      "author_details": "Ponti, Claude",
+      "isbn": "9782211073448",
+      "previous_rating": "5",
+      "rating": "4.23",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/fr/book/show/10990142-la-revanche-de-lili-prune",
+        "votes": 30,
+        "original": "4.23/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          6,
+          11,
+          13
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2253",
+      "title": "Baobonbon",
+      "author_details": "Ichikawa, Satomi",
+      "isbn": "9782211064736",
+      "previous_rating": "5",
+      "rating": "4.13",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/48566749",
+        "votes": 15,
+        "original": "4.13/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          1,
+          8,
+          5
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2281",
+      "title": "Le tigre est libre ce soir",
+      "author_details": "Dominguez, Isabelle",
+      "isbn": "9782840987390",
+      "previous_rating": "5",
+      "rating": "3.89",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/fr/book/show/3491503-lou-hendrix---tome-1-le-tigre-est-libre-ce-soir",
+        "votes": 38,
+        "original": "3.89/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          3,
+          7,
+          11,
+          15
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2286",
+      "title": "L’assistant du vampire",
+      "author_details": "Shan, Darren",
+      "isbn": "9782266111058",
+      "previous_rating": "5",
+      "rating": "4.13",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/8214214-darren-shan-t02",
+        "votes": 48077,
+        "original": "4.13/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          304,
+          1754,
+          9142,
+          17010,
+          19867
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2343",
+      "title": "Cauchemar à la scierie",
+      "author_details": "Snicket, Lemony",
+      "isbn": "9782092524848",
+      "previous_rating": "5",
+      "rating": "3.86",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/40059114-cauchemar-la-scierie",
+        "votes": 190305,
+        "original": "3.86/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2218,
+          10761,
+          54747,
+          66275,
+          56304
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2345",
+      "title": "Ascenseur pour la peur",
+      "author_details": "Snicket, Lemony",
+      "isbn": "9782092524862",
+      "previous_rating": "5",
+      "rating": "4.06",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/37909470-ascenseur-pour-la-peur",
+        "votes": 164417,
+        "original": "4.06/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1360,
+          5727,
+          34983,
+          62181,
+          60166
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2419",
+      "title": "Stormbreaker : Alex Rider, quatorze ans, espion malgré lui",
+      "author_details": "Horowitz, Anthony",
+      "isbn": "9782012006973",
+      "previous_rating": "5",
+      "rating": "3.97",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/819967",
+        "votes": 111557,
+        "original": "3.97/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1534,
+          5611,
+          25224,
+          40966,
+          38222
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2448",
+      "title": "Oui-Oui et le Père Noël",
+      "author_details": "Blyton, Enid",
+      "isbn": "9782012233003",
+      "previous_rating": "5",
+      "rating": "4.05",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/55150841-oui-oui-et-le-p-re-no-l",
+        "votes": 139,
+        "original": "4.05/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          7,
+          31,
+          41,
+          58
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2522",
+      "title": "Un cheval de rêve",
+      "author_details": "Brisou-Pellen, Évelyne",
+      "isbn": "9782092506899",
+      "previous_rating": "5",
+      "rating": "4.20",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2954533",
+        "votes": 20,
+        "original": "4.20/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          4,
+          8,
+          8
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2524",
+      "title": "Un retour mouvementé",
+      "author_details": "Brooke, Lauren",
+      "isbn": "9782266128094",
+      "previous_rating": "5",
+      "rating": "4.12",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/40114168-un-retour-mouvement",
+        "votes": 1578,
+        "original": "4.12/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          9,
+          39,
+          360,
+          509,
+          661
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2549",
+      "title": "Le Quai des secrets",
+      "author_details": "Coppin, Brigitte",
+      "isbn": "9782081647978",
+      "previous_rating": "5",
+      "rating": "3.20",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/7068320-le-quai-des-secrets",
+        "votes": 10,
+        "original": "3.20/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          2,
+          4,
+          4,
+          0
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2660",
+      "title": "L’incroyable Zanzibar",
+      "author_details": "Valckx, Catharina",
+      "isbn": "9782211070072",
+      "previous_rating": "5",
+      "rating": "3.68",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/en/book/show/43571418-zanzibar",
+        "votes": 62,
+        "original": "3.68/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          3,
+          24,
+          25,
+          10
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2684",
+      "title": "J’ai rendez-vous avec Samuel",
+      "author_details": "Smadja, Brigitte",
+      "isbn": "9782211067560",
+      "previous_rating": "5",
+      "rating": "3.69",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/3830251",
+        "votes": 13,
+        "original": "3.69/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          5,
+          4,
+          3
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2719",
+      "title": "Nina, graine d’étoile",
+      "author_details": "Pol, Anne-Marie",
+      "isbn": "9782266097321",
+      "previous_rating": "5",
+      "rating": "3.68",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/209012385-nina-graine-d-toile",
+        "votes": 142,
+        "original": "3.68/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          7,
+          9,
+          48,
+          37,
+          41
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2791",
+      "title": "La longue marche des dindes",
+      "author_details": "Karr, Kathleen",
+      "isbn": "9782211050418",
+      "previous_rating": "5",
+      "rating": "4.04",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/3985294",
+        "votes": 3170,
+        "original": "4.04/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          70,
+          136,
+          582,
+          1192,
+          1190
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2792",
+      "title": "Le journal intime d’une chipie",
+      "author_details": "Kallok, Emma",
+      "isbn": "9782745901743",
+      "previous_rating": "5",
+      "rating": "3.53",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/793832",
+        "votes": 64,
+        "original": "3.53/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          11,
+          17,
+          15,
+          18
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2885",
+      "title": "Les larmes du dauphin",
+      "author_details": "Daniels, Lucy",
+      "isbn": "9782747004053",
+      "previous_rating": "5",
+      "rating": "3.79",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/53442881-les-larmes-du-dauphin",
+        "votes": 755,
+        "original": "3.79/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          11,
+          57,
+          255,
+          190,
+          242
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2896",
+      "title": "Opération koala !",
+      "author_details": "Daniels, Lucy",
+      "isbn": "9782070519064",
+      "previous_rating": "5",
+      "rating": "3.80",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2515596.Koalas_in_a_Crisis",
+        "votes": 162,
+        "original": "3.80/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          12,
+          55,
+          44,
+          50
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2941",
+      "title": "L’invasion des extraterrestres — Deuxième partie",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747036900",
+      "previous_rating": "5",
+      "rating": "3.58",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/66372339",
+        "votes": 640,
+        "original": "3.58/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          34,
+          71,
+          199,
+          165,
+          171
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2943",
+      "title": "L’école hantée",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747033091",
+      "previous_rating": "5",
+      "rating": "3.87",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/29906799",
+        "votes": 7549,
+        "original": "3.87/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          138,
+          578,
+          2038,
+          2168,
+          2627
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2944",
+      "title": "Danger, chat méchant !",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747033084",
+      "previous_rating": "5",
+      "rating": "3.76",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/44230814-danger-chat-mechant",
+        "votes": 2349,
+        "original": "3.76/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          70,
+          233,
+          667,
+          594,
+          785
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2947",
+      "title": "La bague maléfique",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747033145",
+      "previous_rating": "5",
+      "rating": "3.58",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/13010658-horrors-of-the-black-ring",
+        "votes": 784,
+        "original": "3.58/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          26,
+          100,
+          247,
+          213,
+          198
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2950",
+      "title": "Retour au parc de l’horreur",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747033152",
+      "previous_rating": "5",
+      "rating": "3.70",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/1553667",
+        "votes": 1292,
+        "original": "3.70/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          41,
+          151,
+          370,
+          326,
+          404
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2954",
+      "title": "Le jumeau diabolique",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747033107",
+      "previous_rating": "5",
+      "rating": "3.59",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/34457347",
+        "votes": 1500,
+        "original": "3.59/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          55,
+          173,
+          491,
+          398,
+          383
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2956",
+      "title": "Le château de Moustimiaou",
+      "author_details": "Stilton, Geronimo",
+      "isbn": "2226157891",
+      "previous_rating": "5",
+      "rating": "4.19",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/4481159",
+        "votes": 10059,
+        "original": "4.19/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          242,
+          490,
+          1715,
+          2297,
+          5315
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3003",
+      "title": "Le fantôme du miroir",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747004282",
+      "previous_rating": "5",
+      "rating": "3.63",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/43885546-le-fant-me-du-miroir",
+        "votes": 974,
+        "original": "3.63/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          37,
+          108,
+          317,
+          231,
+          281
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3009",
+      "title": "L’école hantée",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747002721",
+      "previous_rating": "5",
+      "rating": "3.87",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/29906799",
+        "votes": 7549,
+        "original": "3.87/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          138,
+          578,
+          2038,
+          2168,
+          2627
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3018",
+      "title": "Danger, chat méchant !",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782227738683",
+      "previous_rating": "5",
+      "rating": "3.76",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/44230814-danger-chat-mechant",
+        "votes": 2349,
+        "original": "3.76/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          70,
+          233,
+          667,
+          594,
+          785
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3028",
+      "title": "Au secours des kangourous",
+      "author_details": "Osborne, Mary Pope",
+      "isbn": "9782747018524",
+      "previous_rating": "5",
+      "rating": "3.94",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/58178477-au-secours-des-kangourous",
+        "votes": 9672,
+        "original": "3.94/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          170,
+          547,
+          2629,
+          2694,
+          3632
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3123",
+      "title": "Trolls de Troy",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "isbn": "9782877647120",
+      "previous_rating": "5",
+      "rating": "3.97",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/fr/book/show/2271133.Le_scalp_du_v_n_rable",
+        "votes": 251,
+        "original": "3.97/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          10,
+          55,
+          107,
+          76
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3128",
+      "title": "Avis de tempête",
+      "author_details": "Laudec, |Cauvin, Raoul",
+      "isbn": "9782800131023",
+      "previous_rating": "5",
+      "rating": "4.00",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/19350282-avis-de-temp-te",
+        "votes": 50,
+        "original": "4.00/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          2,
+          9,
+          22,
+          16
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3134",
+      "title": "Le Klondike",
+      "author_details": "Morris, |Léturgie, Jean|Yann,",
+      "isbn": "9782940012954",
+      "previous_rating": "5",
+      "rating": "3.79",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/69255754",
+        "votes": 383,
+        "original": "3.79/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          26,
+          114,
+          159,
+          84
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3341",
+      "title": "L’imagerie des métiers",
+      "author_details": "Beaumont, Emilie|Gaudin, Catherine",
+      "isbn": "9782215062264",
+      "previous_rating": "5",
+      "rating": "3.87",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/41800173",
+        "votes": 15,
+        "original": "3.87/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          4,
+          6,
+          4
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782070515325",
+      "title": "Georges le rouge-gorge",
+      "author_details": "Krings, Antoon",
+      "isbn": "9782070515325",
+      "previous_rating": "",
+      "rating": "4.00",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/229390004-georges-le-rouge-gorge",
+        "votes": 20,
+        "original": "4.00/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          5,
+          7,
+          7
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782215060543",
+      "title": "L’imagerie du poney et du cheval",
+      "author_details": "Beaumont, Émilie|Pimont, Marie-Renée|Reinig, Patricia",
+      "isbn": "9782215060543",
+      "previous_rating": "",
+      "rating": "3.43",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/fr/book/show/25499626-l-imagerie-du-poney-et-du-cheval",
+        "votes": 14,
+        "original": "3.43/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          2,
+          3,
+          6,
+          2
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782070594498",
+      "title": "Pat le mille-pattes",
+      "author_details": "Krings, Antoon",
+      "isbn": "9782070594498",
+      "previous_rating": "",
+      "rating": "4.11",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/52546047-pat-le-mille-pattes",
+        "votes": 18,
+        "original": "4.11/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          4,
+          5,
+          8
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782070594511",
+      "title": "Pascale la cigale",
+      "author_details": "Krings, Antoon",
+      "isbn": "9782070594511",
+      "previous_rating": "",
+      "rating": "4.17",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/64734654-pascale-la-cigale",
+        "votes": 12,
+        "original": "4.17/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          3,
+          4,
+          5
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782070594504",
+      "title": "Adèle la sauterelle",
+      "author_details": "Krings, Antoon",
+      "isbn": "9782070594504",
+      "previous_rating": "",
+      "rating": "4.05",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/4587389-ad-le-la-sauterelle",
+        "votes": 20,
+        "original": "4.05/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          3,
+          10,
+          6
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3068",
+      "title": "Fullmetal Alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "isbn": "9782351420195",
+      "previous_rating": "5",
+      "rating": "4.55",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/en/book/show/868.Fullmetal_Alchemist_Vol_3",
+        "votes": 23638,
+        "original": "4.55/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          102,
+          227,
+          1799,
+          5952,
+          15558
+        ],
+        "checked_on": "2027-01-02"
+      }
     }
   ],
   "summary_corrections": [
@@ -50520,6 +51453,32 @@
       "source": {
         "site": "Librairie Mollat",
         "url": "https://www.mollat.com/livres/1046347/paul-stewart-les-aventuriers-du-tres-tres-loin-vol-1-fergus-bonheur",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3123",
+      "title": "Trolls de Troy",
+      "author_details": "Arleston, Christophe|Mourier, Jean-Louis",
+      "isbn": "9782877647120",
+      "display_title": "Le Scalp du vénérable",
+      "display_series": "Trolls de Troy (2)",
+      "source": {
+        "site": "Catalogue du collège Félix Buhot",
+        "url": "https://applications.ac-normandie.fr/pmb/opac_clgFelixBuhot/index.php?id=129342&lvl=notice_display",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3018",
+      "title": "Danger, chat méchant !",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782227738683",
+      "display_title": "Danger, chat méchant !",
+      "display_series": "Chair de poule (45)",
+      "source": {
+        "site": "Decitre",
+        "url": "https://www.decitre.fr/livres/chair-de-poule-tome-45-danger-chat-mechant-9782227738683.html",
         "checked_on": "2027-01-02"
       }
     }
