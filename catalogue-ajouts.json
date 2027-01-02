@@ -25359,6 +25359,21 @@
       "source": "https://www.mollat.com/livres/463931/michel-rota-communiquer-avec-l-enfant-de-la-conception-a-l-adolescence",
       "image_source": "https://media.electre-ng.com/images/image-id/074549fbca8a9a37dfb0357afde1e97187567dace5850554d058f13462930c2b.webp",
       "checked_on": "2027-01-02"
+    },
+    "2357": {
+      "_id": "2357",
+      "title": "Le mystérieux cercle Bénédict et le périlleux voyage",
+      "author_details": "Stewart, Trenton Lee",
+      "isbn": "9782747034371",
+      "series_details": "Le Mystérieux Cercle Bénédict (2)",
+      "width": 400,
+      "height": 576,
+      "sha256": "4dad8970563add638476cfb5bd368a8043c648d1877f6c16fd4b8586fe62592b",
+      "src": "book-covers/4dad8970563add638476cfb5bd368a8043c648d1877f6c16fd4b8586fe62592b.jpg",
+      "source_type": "institution",
+      "source": "https://lecho.kremlinbicetre.fr/doc/SYRACUSE/321385",
+      "image_source": "https://covers.syracuse.cloud/Cover/VKREM/MONO/pWutEN9Y-vf-ey77_aactQ2/9782747034371/LARGE",
+      "checked_on": "2027-01-02"
     }
   },
   "rating_sources": {
@@ -30210,6 +30225,19 @@
         "site": "Elsa Gounot · Grands Livres Pour Petites Personnes",
         "url": "https://grandslivrespourpetitespersonnes.fr/2026/05/07/130-un-abri-pour-la-nuit-thibaut-rassat/",
         "kind": "Chronique littéraire"
+      }
+    },
+    {
+      "_id": "2678",
+      "title": "Fergus Bonheur",
+      "author_details": "Stewart, Paul",
+      "isbn": "9782745923202",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn livre adoré par ce lecteur malgré peu d’action, qu’il conseille aux amateurs des autres séries des auteurs.",
+      "notes": "Revue littéraire · La Revue des livres pour enfants (BnF)\n« Un récit bien rythmé, avec des rebondissements inattendus, dans un univers fantaisiste. »",
+      "source": {
+        "kind": "Revue littéraire",
+        "site": "La Revue des livres pour enfants · A.L.J. (BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_7324.pdf#page=9"
       }
     }
   ],
@@ -47525,6 +47553,627 @@
         ],
         "checked_on": "2027-01-02"
       }
+    },
+    {
+      "_id": "3340",
+      "title": "Plus malin",
+      "author_details": "Ramos, Mario",
+      "isbn": "9782211203890",
+      "previous_rating": "5",
+      "rating": "3.40",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/41041075-le-plus-malin",
+        "votes": 225,
+        "original": "3.40/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          7,
+          43,
+          67,
+          70,
+          38
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782330031701",
+      "title": "Adieu Chaussette",
+      "author_details": "Chaud, Benjamin",
+      "isbn": "9782330031701",
+      "previous_rating": "",
+      "rating": "3.34",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/13280352-adieu-chaussette",
+        "votes": 253,
+        "original": "3.34/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          17,
+          35,
+          95,
+          57,
+          49
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "109",
+      "title": "La dame aux élixirs",
+      "author_details": "Jay, Annie",
+      "isbn": "9782013229043",
+      "previous_rating": "5",
+      "rating": "4.10",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/45485120-complots-versailles---tome-2",
+        "votes": 136,
+        "original": "4.10/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          5,
+          21,
+          62,
+          47
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3019",
+      "title": "Expédition en Égypte",
+      "author_details": "Watson, Jude",
+      "isbn": "9782747032551",
+      "previous_rating": "5",
+      "rating": "3.93",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/32884466-exp-dition-en-egypte",
+        "votes": 48671,
+        "original": "3.93/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1272,
+          2820,
+          11801,
+          14993,
+          17785
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2339",
+      "title": "Une famille aux petits oignons",
+      "author_details": "Arrou-Vignod, Jean-Philippe",
+      "isbn": "9782070622658",
+      "previous_rating": "5",
+      "rating": "3.90",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/6536080-une-famille-aux-petits-oignons",
+        "votes": 287,
+        "original": "3.90/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          18,
+          75,
+          99,
+          92
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3012",
+      "title": "Fausse note à Venise",
+      "author_details": "Korman, Gordon",
+      "isbn": "9782747031998",
+      "previous_rating": "5",
+      "rating": "3.90",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/28378609-fausse-note-venise",
+        "votes": 55716,
+        "original": "3.90/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1361,
+          3320,
+          14000,
+          17745,
+          19290
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2929",
+      "title": "Mot de passe : Tiramisu",
+      "author_details": "Stilton, Geronimo",
+      "isbn": "9782226183514",
+      "previous_rating": "5",
+      "rating": "4.11",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/41152601-mot-de-passe",
+        "votes": 4403,
+        "original": "4.11/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          130,
+          256,
+          800,
+          1026,
+          2191
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2937",
+      "title": "Sang de monstre au petit déjeuner",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747028455",
+      "previous_rating": "5",
+      "rating": "3.68",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/13099731-chair-de-poule-horrorland",
+        "votes": 2870,
+        "original": "3.68/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          83,
+          305,
+          891,
+          771,
+          820
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2357",
+      "title": "Le mystérieux cercle Bénédict et le périlleux voyage",
+      "author_details": "Stewart, Trenton Lee",
+      "isbn": "9782747034371",
+      "previous_rating": "5",
+      "rating": "4.21",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/20526795-le-myst-rieux-cercle-benedict-et-le-p-rilleux-voyage",
+        "votes": 61588,
+        "original": "4.21/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          461,
+          1455,
+          9747,
+          23163,
+          26762
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2330",
+      "title": "Le mystérieux cercle Bénédict",
+      "author_details": "Stewart, Trenton Lee",
+      "isbn": "9782747034364",
+      "previous_rating": "5",
+      "rating": "4.20",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/34902560-myst-rieux-cercle-benedict-le---t1-le-myst-rieux-cercle-benedict-1",
+        "votes": 180891,
+        "original": "4.20/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1963,
+          6035,
+          28011,
+          62062,
+          82820
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2474",
+      "title": "365 pingouins",
+      "author_details": "Fromental, Jean-Luc|Jolivet, Joëlle",
+      "isbn": "9782350210483",
+      "previous_rating": "5",
+      "rating": "4.13",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/32596716",
+        "votes": 1180,
+        "original": "4.13/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          17,
+          49,
+          208,
+          394,
+          512
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782070554874",
+      "title": "Léon, le roi des abeilles",
+      "author_details": "Krings, Antoon",
+      "isbn": "9782070554874",
+      "previous_rating": "",
+      "rating": "3.91",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/94424600-l-on-roi-des-abeilles",
+        "votes": 11,
+        "original": "3.91/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          5,
+          2,
+          4
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2678",
+      "title": "Fergus Bonheur",
+      "author_details": "Stewart, Paul",
+      "isbn": "9782745923202",
+      "previous_rating": "5",
+      "rating": "3.90",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/31244915-fergus-bonheur",
+        "votes": 2434,
+        "original": "3.90/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          89,
+          141,
+          554,
+          786,
+          864
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782070537945",
+      "title": "Benjamin, le Père Noël du jardin",
+      "author_details": "Krings, Antoon",
+      "isbn": "9782070537945",
+      "previous_rating": "",
+      "rating": "4.18",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/42946135-benjamin-le-p-re-no-l-du-jardin",
+        "votes": 11,
+        "original": "4.18/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          4,
+          1,
+          6
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "65",
+      "title": "Ma meilleure amie et autres ennemies",
+      "author_details": "Wilkins, Catherine",
+      "isbn": "9782226254917",
+      "previous_rating": "5",
+      "rating": "3.91",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/16646468-my-best-friend-and-other-enemies",
+        "votes": 516,
+        "original": "3.91/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          12,
+          45,
+          116,
+          149,
+          194
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "651",
+      "title": "L’Enlèvement",
+      "author_details": "Grisham, John",
+      "isbn": "9782361070090",
+      "previous_rating": "5",
+      "rating": "3.83",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/9563990",
+        "votes": 23446,
+        "original": "3.83/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          387,
+          1601,
+          6417,
+          8254,
+          6787
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2953",
+      "title": "Le cri du masque hanté",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747028462",
+      "previous_rating": "5",
+      "rating": "3.86",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/6867008-the-scream-of-the-haunted-mask",
+        "votes": 2656,
+        "original": "3.86/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          51,
+          181,
+          742,
+          806,
+          876
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2314",
+      "title": "Airman",
+      "author_details": "Colfer, Eoin",
+      "isbn": "9782070619115",
+      "previous_rating": "5",
+      "rating": "4.15",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/6333622-airman",
+        "votes": 20947,
+        "original": "4.15/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          244,
+          756,
+          3603,
+          7273,
+          9071
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2801",
+      "title": "Comment faire bouillir un dragon",
+      "author_details": "Cowell, Cressida",
+      "isbn": "9782203011755",
+      "previous_rating": "5",
+      "rating": "4.23",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/15749002-how-to-twist-a-dragon-s-tale",
+        "votes": 13325,
+        "original": "4.23/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          57,
+          222,
+          2237,
+          4901,
+          5908
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2329",
+      "title": "Le supernaturaliste",
+      "author_details": "Colfer, Eoin",
+      "isbn": "9782070500550",
+      "previous_rating": "5",
+      "rating": "3.86",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/12218243-the-supernaturalist",
+        "votes": 29570,
+        "original": "3.86/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          341,
+          1885,
+          7952,
+          10800,
+          8592
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3069",
+      "title": "Fullmetal alchemist",
+      "author_details": "Arakawa, Hiromu",
+      "isbn": "9782351420416",
+      "previous_rating": "5",
+      "rating": "4.55",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/34328676",
+        "votes": 16659,
+        "original": "4.55/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          39,
+          124,
+          1223,
+          4531,
+          10742
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2955",
+      "title": "Le karaté, c’est pas pour les ratés !",
+      "author_details": "Stilton, Geronimo",
+      "isbn": "9782226174147",
+      "previous_rating": "5",
+      "rating": "4.20",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/8194275-the-karate-mouse",
+        "votes": 4210,
+        "original": "4.20/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          107,
+          187,
+          696,
+          1000,
+          2220
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "3346",
+      "title": "Mon voyage dans la préhistoire",
+      "author_details": "Kitamura, Satoshi",
+      "isbn": "9782070614233",
+      "previous_rating": "5",
+      "rating": "4.00",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2114962.Stone_Age_Boy",
+        "votes": 430,
+        "original": "4.00/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          6,
+          14,
+          93,
+          179,
+          138
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2626",
+      "title": "Le livre qu’il ne faut surtout, surtout, surtout pas lire !",
+      "author_details": "Laroche, Sophie",
+      "isbn": "9782917460023",
+      "previous_rating": "5",
+      "rating": "3.82",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/49761690",
+        "votes": 51,
+        "original": "3.82/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          4,
+          12,
+          20,
+          14
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2391",
+      "title": "Hunger Games : la trilogie",
+      "author_details": "Collins, Suzanne",
+      "isbn": "9782266233118",
+      "previous_rating": "5",
+      "rating": "4.50",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/28805134-the-hunger-games-trilogy",
+        "votes": 238890,
+        "original": "4.50/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1483,
+          3471,
+          19491,
+          64272,
+          150173
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2257",
+      "title": "Arc-en-ciel et le diamant bleu",
+      "author_details": "Pfister, Marcus",
+      "isbn": "9783314218712",
+      "previous_rating": "5",
+      "rating": "3.78",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/443050.Rainbow_Fish_Finds_His_Way",
+        "votes": 245,
+        "original": "3.78/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          14,
+          86,
+          68,
+          73
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2783",
+      "title": "La minispionne se jette à l’eau",
+      "author_details": "Marshall, Jill",
+      "isbn": "9782266179515",
+      "previous_rating": "5",
+      "rating": "3.81",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/25339350-spies-trouble",
+        "votes": 402,
+        "original": "3.81/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          9,
+          18,
+          129,
+          130,
+          116
+        ],
+        "checked_on": "2027-01-02"
+      }
     }
   ],
   "summary_corrections": [
@@ -49846,6 +50495,32 @@
       "source": {
         "site": "Librairie Mollat",
         "url": "https://www.mollat.com/livres/463931/michel-rota-communiquer-avec-l-enfant-de-la-conception-a-l-adolescence"
+      }
+    },
+    {
+      "_id": "2937",
+      "title": "Sang de monstre au petit déjeuner",
+      "author_details": "Stine, R. L.",
+      "isbn": "9782747028455",
+      "display_title": "Sang de monstre au petit déjeuner",
+      "display_series": "Horrorland (3)",
+      "source": {
+        "site": "Réseau des bibliothèques de Liège",
+        "url": "https://jeunesse.mabibli.be/node/14490280",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2678",
+      "title": "Fergus Bonheur",
+      "author_details": "Stewart, Paul",
+      "isbn": "9782745923202",
+      "display_title": "Fergus Bonheur",
+      "display_series": "Les aventuriers du très très loin (1)",
+      "source": {
+        "site": "Librairie Mollat",
+        "url": "https://www.mollat.com/livres/1046347/paul-stewart-les-aventuriers-du-tres-tres-loin-vol-1-fergus-bonheur",
+        "checked_on": "2027-01-02"
       }
     }
   ],
