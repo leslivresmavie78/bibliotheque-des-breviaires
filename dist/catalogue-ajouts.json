@@ -3202,6 +3202,38 @@
       "author_details": "Collins, Suzanne",
       "series_details": "Hunger Games",
       "source": "https://catalogue.bnf.fr/ark%3A/12148/cb43484064f"
+    },
+    {
+      "_id": "2155",
+      "isbn": "9782733865316",
+      "title": "Seule face aux dangers",
+      "author_details": "Desplat-Duc, Anne-Marie",
+      "series_details": "Dinosaurex (3)",
+      "source": "https://ricochet-jeunes.org/livres/dinosaurex-t-3-seule-face-au-danger"
+    },
+    {
+      "_id": "2332",
+      "isbn": "9782266277549",
+      "title": "La naissance de Franky",
+      "author_details": "Bebey, Kidi",
+      "series_details": "Franky (1)",
+      "source": "https://www.decitre.fr/livres/yo-soy-franky-tome-1-la-naissance-de-franky-9782266277549.html"
+    },
+    {
+      "_id": "2227",
+      "isbn": "9782211048897",
+      "title": "Blaise et le robinet",
+      "author_details": "Ponti, Claude",
+      "series_details": "Blaise",
+      "source": "https://www.ecoledesloisirs.fr/livre/blaise-et-le-robinet-9782211048897"
+    },
+    {
+      "_id": "2278",
+      "isbn": "2211073077",
+      "title": "Les Mellops fêtent Noël",
+      "author_details": "Ungerer, Tomi",
+      "series_details": "Les Mellops",
+      "source": "https://www.ecoledesloisirs.fr/livre/les-aventures-de-la-famille-mellops-9782211091374"
     }
   ],
   "years": {
@@ -10436,8 +10468,8 @@
       "isbn": "9782746507296",
       "title": "Le rat",
       "author_details": "Gravel, Elise",
-      "year": 2014,
-      "source": "https://catalogue.bnf.fr/ark:/12148/cb438060101"
+      "year": 2013,
+      "source": "https://www2.banq.qc.ca/ressources_en_ligne/bibliographie_quebec/refonte_2014/vm7700325912009794600.html"
     },
     "998": {
       "_id": "998",
@@ -18898,6 +18930,14 @@
       "author_details": "Moriarty, Liane",
       "year": 2014,
       "source": "https://www.penguinrandomhouse.com/books/315150/big-little-lies-by-liane-moriarty/9780698138636/"
+    },
+    "2227": {
+      "_id": "2227",
+      "isbn": "9782211048897",
+      "title": "Blaise et le robinet",
+      "author_details": "Ponti, Claude",
+      "year": 1994,
+      "source": "https://www.ecoledesloisirs.fr/sites/default/files/auteurs_pdf/livret_ponti_bd.pdf#page=47"
     }
   },
   "covers": {
@@ -25210,6 +25250,115 @@
       "sha256": "9c739f061d4354b48e9b70c4160c4f30e1381f143cd44216227a5f85ea468a8b",
       "source_type": "bookcatalogue",
       "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2155": {
+      "_id": "2155",
+      "isbn": "9782733865316",
+      "title": "Seule face aux dangers",
+      "author_details": "Desplat-Duc, Anne-Marie",
+      "series_details": "Dinosaurex (3)",
+      "width": 800,
+      "height": 1083,
+      "sha256": "2ea4f7c579527286013c58c7d0e746b77ea0055116c5530d6f6e942836801bdf",
+      "source": "https://www.eyrolles.com/Litterature/Livre/dinosaurex-tome-03-seule-face-au-danger-9782733865316/",
+      "image_source": "https://servimg.eyrolles.com/static/media/5316/9782733865316_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2019,
+      "cover_isbn": "9782733865316",
+      "alternate_edition": false,
+      "src": "book-covers/2ea4f7c579527286013c58c7d0e746b77ea0055116c5530d6f6e942836801bdf.jpg",
+      "checked_on": "2026-11-27"
+    },
+    "2332": {
+      "_id": "2332",
+      "isbn": "9782266277549",
+      "title": "La naissance de Franky",
+      "author_details": "Bebey, Kidi",
+      "series_details": "Franky (1)",
+      "src": "book-covers/19a1b3c8d969e35b37f47be8f19c11ef8bb5eb1a6a4b3bd8ec152ff2753a28d0.jpg",
+      "width": 600,
+      "height": 850,
+      "sha256": "19a1b3c8d969e35b37f47be8f19c11ef8bb5eb1a6a4b3bd8ec152ff2753a28d0",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/549/9782266277549_1_75.jpg",
+      "image_source": "https://images.epagine.fr/549/9782266277549_1_75.jpg",
+      "cover_isbn": "9782266277549",
+      "research_year": 2026,
+      "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "2227": {
+      "_id": "2227",
+      "isbn": "9782211048897",
+      "title": "Blaise et le robinet",
+      "author_details": "Ponti, Claude",
+      "series_details": "Blaise",
+      "src": "book-covers/7b3138e4e60daa96e6841846e169b6c0ff190ea7ebab5d5abd5ca6bd9c794a3d.jpg",
+      "width": 475,
+      "height": 373,
+      "sha256": "7b3138e4e60daa96e6841846e169b6c0ff190ea7ebab5d5abd5ca6bd9c794a3d",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "2186": {
+      "_id": "2186",
+      "isbn": "9782092553886",
+      "title": "Les hommes préhistoriques",
+      "author_details": "Joly, Dominique",
+      "series_details": "",
+      "width": 500,
+      "height": 500,
+      "sha256": "e2dcb8a0026c5cfa67771566234281fa856b74544060a71ab8f8b4a932970982",
+      "src": "book-covers/e2dcb8a0026c5cfa67771566234281fa856b74544060a71ab8f8b4a932970982.jpg",
+      "source_type": "institution",
+      "source": "https://bibliotheque-charvieu-chavagneux.fr/index.php/recherche-genre-et-support?adv_Search=1&id=10002&task=hit&view=Book",
+      "image_source": "https://bibliotheque-charvieu-chavagneux.fr/images/covers/LES-HOMMES-PREHISTORIQUES_JOLY-DOMINIQUE-9782092553886.jpg",
+      "checked_on": "2027-01-02"
+    },
+    "2236": {
+      "_id": "2236",
+      "isbn": "9782226032348",
+      "title": "Neige de printemps",
+      "author_details": "Lacamp, Ysabelle|Galliand, Jean-Marie",
+      "series_details": "",
+      "width": 280,
+      "height": 385,
+      "sha256": "5bc9c5c4f21bdde78662429bc5b188f222707c5fff8ebf72ffc08967626d52aa",
+      "src": "book-covers/5bc9c5c4f21bdde78662429bc5b188f222707c5fff8ebf72ffc08967626d52aa.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.ammareal.fr/livre/11228-neige-de-printemps",
+      "image_source": "https://static.ammareal.fr/covers/book/MjIyNjAzMjM0Nw/neige-de-printemps.webp",
+      "checked_on": "2027-01-02"
+    },
+    "2242": {
+      "_id": "2242",
+      "isbn": "9782841135837",
+      "title": "La princesse Isabeau et le chevalier inconnu",
+      "author_details": "Lautru, Samuel|Pillot, Frédéric",
+      "series_details": "",
+      "width": 280,
+      "height": 319,
+      "sha256": "e9fa8cb3466d2e3b248266c5f33f8ef20f173750a8231b18cce5f652ce40ae30",
+      "src": "book-covers/e9fa8cb3466d2e3b248266c5f33f8ef20f173750a8231b18cce5f652ce40ae30.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.ammareal.fr/livre/431439-la-princesse-isabeau-et-le-chevalier-inconnu",
+      "image_source": "https://static.ammareal.fr/covers/book/Mjg0MTEzNTgzNw/la-princesse-isabeau-et-le-chevalier-inconnu.webp",
+      "checked_on": "2027-01-02"
+    },
+    "2038": {
+      "_id": "2038",
+      "isbn": "9782708910805",
+      "title": "Communiquer avec l’enfant",
+      "author_details": "Rota, Michel",
+      "series_details": "",
+      "width": 400,
+      "height": 610,
+      "sha256": "4e18bdb7065d41789602494036badedc44f4a16ffaf73313825bfd60df1e6708",
+      "src": "book-covers/4e18bdb7065d41789602494036badedc44f4a16ffaf73313825bfd60df1e6708.jpg",
+      "source_type": "bookseller",
+      "source": "https://www.mollat.com/livres/463931/michel-rota-communiquer-avec-l-enfant-de-la-conception-a-l-adolescence",
+      "image_source": "https://media.electre-ng.com/images/image-id/074549fbca8a9a37dfb0357afde1e97187567dace5850554d058f13462930c2b.webp",
+      "checked_on": "2027-01-02"
     }
   },
   "rating_sources": {
@@ -29957,6 +30106,110 @@
         "site": "Chantal Thomas, Académie française",
         "url": "https://www.academie-francaise.fr/discours-de-reception-de-chantal-thomas",
         "kind": "Critique littéraire"
+      }
+    },
+    {
+      "_id": "390",
+      "isbn": "9782746507296",
+      "title": "Le rat",
+      "author_details": "Gravel, Elise",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nUne lectrice enthousiaste, qui trouve cet album jeunesse prenant et intéressant et apprécie beaucoup le travail de l’autrice.",
+      "notes": "Revue littéraire · La Revue des livres pour enfants (BnF, n° 279)\n« Le ton est franchement humoristique, voire décalé, et le graphisme, qui joue sur les couleurs et la typographie, dynamique et percutant. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (BnF, n° 279)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/critquebec.pdf#page=2",
+        "kind": "Revue littéraire"
+      }
+    },
+    {
+      "_id": "2024",
+      "isbn": "9782070558094",
+      "title": "Jules Supervielle, Choix de poèmes",
+      "author_details": "Supervielle, Jules",
+      "previous_notes": "📚 Avis de lecture Ricochet (synthèse)\nRicochet apprécie une poésie accessible et un recueil qui permet de découvrir une œuvre encore peu connue, entre enfance, voyages et nature.",
+      "notes": "Revue littéraire · Ricochet\n« Un recueil qui permet de se familiariser avec une œuvre poétique trop peu connue. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/livres/jules-supervielle-choix-de-poemes",
+        "kind": "Revue littéraire"
+      }
+    },
+    {
+      "_id": "2252",
+      "isbn": "9782748507751",
+      "title": "Le gardien de l’oubli",
+      "author_details": "Gisbert, Joan Manuel|Ruano Martín, Alfonso",
+      "previous_notes": "📰 Critique La Revue des livres pour enfants – BnF/CNLJ (synthèse)\nLa critique apprécie ce conte fantastique et symbolique sur la mémoire et l’oubli, dont les illustrations étranges et belles renforcent le pouvoir du texte.",
+      "notes": "Revue littéraire · La Revue des livres pour enfants (BnF)\n« Un beau conte fantastique et symbolique (…) sur la mémoire et l’oubli, à travers des scènes, des objets et des personnages à hauteur d’enfance. »",
+      "source": {
+        "site": "La Revue des livres pour enfants (BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_6419.pdf#page=7",
+        "kind": "Revue littéraire"
+      }
+    },
+    {
+      "_id": "2227",
+      "isbn": "9782211048897",
+      "title": "Blaise et le robinet",
+      "author_details": "Ponti, Claude",
+      "previous_notes": "💬 Avis lecteur Booknode (synthèse)\nCe lecteur aime pouvoir suivre chaque poussin et découvrir les détails des images. Il apprécie aussi la fin, poétique et pleine d’imagination.",
+      "notes": "Revue littéraire · La Revue des livres pour enfants (BnF)\n« Pas tristes les mésaventures de Blaise confronté au problème d’une robinetterie en délire »",
+      "source": {
+        "site": "La Revue des livres pour enfants (BnF)",
+        "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_3591.pdf#page=2",
+        "kind": "Revue littéraire"
+      }
+    },
+    {
+      "_id": "2382",
+      "isbn": "9782259205573",
+      "title": "Les fantômes de Century",
+      "author_details": "Singleton, Sarah",
+      "previous_notes": "💬 Avis lecteur Fnac (synthèse)\nUn bon roman pour ce lecteur, marqué par son atmosphère oppressante et la maturité de l’héroïne, même s’il ne le classe pas parmi ses favoris.",
+      "notes": "Revue littéraire · Les Notes\n« l’histoire insolite est habilement construite. »",
+      "source": {
+        "site": "Les Notes",
+        "url": "https://www.les-notes.fr/analyse/les-fantomes-de-century/",
+        "kind": "Revue littéraire"
+      }
+    },
+    {
+      "_id": "2386",
+      "isbn": "9782732434469",
+      "title": "Le collège, guide de survie",
+      "author_details": "Jaoui, Sylvaine",
+      "previous_notes": "📖 Avis de lecture Ricochet (synthèse)\nRicochet apprécie les conseils pratiques et l’humour de ce guide, qui cherche à dédramatiser les situations rencontrées au collège.",
+      "notes": "Revue littéraire · Ricochet\n« Il tente de répondre, de manière pratique, à toutes les questions que se posent les nouveaux arrivants. »",
+      "source": {
+        "site": "Ricochet",
+        "url": "https://www.ricochet-jeunes.org/node/386254",
+        "kind": "Revue littéraire"
+      }
+    },
+    {
+      "_id": "public-9791037516152",
+      "isbn": "9791037516152",
+      "title": "J’ai un message pour toi",
+      "author_details": "Beaulieu, Baptiste|Leng, Qin",
+      "previous_notes": "",
+      "notes": "Revue littéraire · Opalivres\n« Un livre à lire avec l’enfant, à donner à lire aux enfants, à lire en tant qu’adulte. »",
+      "source": {
+        "site": "Opalivres",
+        "url": "https://www.opalivres.fr/la-collection/selections-du-mois/jai-un-message-pour-toi/",
+        "kind": "Revue littéraire"
+      }
+    },
+    {
+      "_id": "public-9782379623516",
+      "isbn": "9782379623516",
+      "title": "Un abri pour la nuit",
+      "author_details": "Rassat, Thibaut",
+      "previous_notes": "",
+      "notes": "Chronique littéraire · Elsa Gounot · Grands Livres Pour Petites Personnes\n« Thibaut Rassat parvient avec brio à nous emmener avec eux sur un chemin fait de sensations et de découvertes. »",
+      "source": {
+        "site": "Elsa Gounot · Grands Livres Pour Petites Personnes",
+        "url": "https://grandslivrespourpetitespersonnes.fr/2026/05/07/130-un-abri-pour-la-nuit-thibaut-rassat/",
+        "kind": "Chronique littéraire"
       }
     }
   ],
@@ -46306,6 +46559,512 @@
         ],
         "checked_on": "2026-12-31"
       }
+    },
+    {
+      "_id": "1465",
+      "isbn": "9782363608383",
+      "title": "Jacaranda",
+      "author_details": "Faye, Gaël",
+      "previous_rating": "5",
+      "rating": "4.82",
+      "source": {
+        "site": "Fnac",
+        "url": "https://www.fnac.com/a20567041/Gael-Faye-Jacaranda",
+        "votes": 163,
+        "original": "4.82/5",
+        "scope": "Édition brochée, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          0,
+          3,
+          23,
+          137
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1714",
+      "isbn": "9782226461100",
+      "title": "Le parfum des poires anciennes",
+      "author_details": "Arenz, Ewald",
+      "previous_rating": "5",
+      "rating": "4.14",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/44436572.Alte_Sorten",
+        "votes": 28709,
+        "original": "4.14/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          265,
+          1088,
+          4693,
+          10855,
+          11808
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1237",
+      "isbn": "9782283023488",
+      "title": "L’annonce",
+      "author_details": "Lafon, Marie-Hélène",
+      "previous_rating": "5",
+      "rating": "3.52",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/fr/book/show/11845006-l-annonce",
+        "votes": 244,
+        "original": "3.52/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          9,
+          27,
+          75,
+          95,
+          38
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "88",
+      "isbn": "9782266351157",
+      "title": "La ballerine de Kiev",
+      "author_details": "Perez, Stéphanie",
+      "previous_rating": "5",
+      "rating": "4.24",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/216161033-la-ballerine-de-kiev",
+        "votes": 463,
+        "original": "4.24/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          3,
+          8,
+          68,
+          182,
+          202
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1135",
+      "isbn": "9782384820054",
+      "title": "Et, refleurir",
+      "author_details": "Kiyémis,",
+      "previous_rating": "5",
+      "rating": "4.33",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/204265754-et-refleurir",
+        "votes": 109,
+        "original": "4.33/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          0,
+          3,
+          10,
+          44,
+          52
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1498",
+      "isbn": "9782073025708",
+      "title": "Bientôt les vivants",
+      "author_details": "Damerdji, Amina",
+      "previous_rating": "5",
+      "rating": "3.65",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/190116754-bient-t-les-vivants",
+        "votes": 77,
+        "original": "3.65/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          1,
+          7,
+          23,
+          33,
+          13
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "222",
+      "isbn": "9782080263179",
+      "title": "L’île aux arbres disparus",
+      "author_details": "Shafak, Elif",
+      "previous_rating": "5",
+      "rating": "4.14",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/61223186-the-island-of-missing-trees",
+        "votes": 195021,
+        "original": "4.14/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          1476,
+          6085,
+          33380,
+          77239,
+          76841
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1589",
+      "isbn": "9782889275793",
+      "title": "Les billes du Pachinko",
+      "author_details": "Dusapin, Elisa Shua",
+      "previous_rating": "5",
+      "rating": "3.58",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://goodreads.com/book/show/61994591.Pachinko_Parlor",
+        "votes": 10700,
+        "original": "3.58/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          109,
+          749,
+          4010,
+          4522,
+          1310
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "812",
+      "isbn": "9782848761947",
+      "title": "J’ai réussi à rester en vie",
+      "author_details": "Oates, Joyce Carol",
+      "previous_rating": "5",
+      "rating": "3.76",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/10586872-a-widow-s-story",
+        "votes": 4303,
+        "original": "3.76/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          161,
+          361,
+          1017,
+          1569,
+          1195
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1112",
+      "isbn": "9782848930732",
+      "title": "Nocturnes",
+      "author_details": "Ishiguro, Kazuo",
+      "previous_rating": "5",
+      "rating": "3.51",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/6634086-nocturnes",
+        "votes": 34259,
+        "original": "3.51/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          551,
+          3401,
+          13130,
+          12344,
+          4833
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1198",
+      "isbn": "9782264051615",
+      "title": "Attentat à la mangue",
+      "author_details": "Hanif, Mohammed",
+      "previous_rating": "5",
+      "rating": "3.77",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/139355686-a-case-of-exploding-mangoes",
+        "votes": 12761,
+        "original": "3.77/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          276,
+          891,
+          3385,
+          5192,
+          3017
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782226510808",
+      "isbn": "9782226510808",
+      "title": "La Femme effacée",
+      "author_details": "Bonnec, Sidonie",
+      "previous_rating": "",
+      "rating": "3.59",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/258395021-la-femme-effac-e",
+        "votes": 90,
+        "original": "3.59/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          2,
+          11,
+          26,
+          34,
+          17
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "79",
+      "isbn": "9782702452769",
+      "title": "34 m2",
+      "author_details": "Mey, Louise",
+      "previous_rating": "5",
+      "rating": "3.79",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/223296599-34-m",
+        "votes": 209,
+        "original": "3.79/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          5,
+          10,
+          54,
+          95,
+          45
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "90",
+      "isbn": "9782385295202",
+      "title": "Au train où va la vie",
+      "author_details": "Kafka, Cynthia",
+      "previous_rating": "5",
+      "rating": "4.23",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://goodreads.com/book/show/244723508",
+        "votes": 356,
+        "original": "4.23/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          1,
+          5,
+          55,
+          145,
+          150
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "92",
+      "isbn": "9782290417423",
+      "title": "Journal d’un libraire qui ne croyait plus aux histoires",
+      "author_details": "Lecathelinais, Kevin",
+      "previous_rating": "5",
+      "rating": "3.97",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/236231478-journal-d-un-libraire-qui-ne-croyait-plus-aux-histoires",
+        "votes": 159,
+        "original": "3.97/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          1,
+          5,
+          36,
+          72,
+          45
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1482",
+      "isbn": "9782266188326",
+      "title": "Ma voix pour la liberté",
+      "author_details": "Drolma, Chöying|Debril, Laurence",
+      "previous_rating": "5",
+      "rating": "3.92",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/29437828-singing-for-freedom",
+        "votes": 506,
+        "original": "3.92/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          9,
+          30,
+          120,
+          178,
+          169
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1780",
+      "isbn": "9782246824992",
+      "title": "La tour, ou, Un chien à Chinatown",
+      "author_details": "Bui, Doan",
+      "previous_rating": "5",
+      "rating": "3.79",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/183352346-la-tour",
+        "votes": 123,
+        "original": "3.79/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          1,
+          9,
+          33,
+          52,
+          28
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1117",
+      "isbn": "9782246758419",
+      "title": "La femme et l’ours",
+      "author_details": "Jaenada, Philippe",
+      "previous_rating": "5",
+      "rating": "3.09",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/12835497-la-femme-et-l-ours",
+        "votes": 43,
+        "original": "3.09/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          3,
+          9,
+          16,
+          11,
+          4
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1151",
+      "isbn": "9782253157007",
+      "title": "Assez parlé d’amour",
+      "author_details": "Le Tellier, Hervé",
+      "previous_rating": "5",
+      "rating": "3.42",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/33652884-assez-parl-d-amour",
+        "votes": 1342,
+        "original": "3.42/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          44,
+          165,
+          505,
+          440,
+          188
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "237",
+      "isbn": "9782081219113",
+      "title": "Le cri des pierres",
+      "author_details": "Sinoué, Gilbert",
+      "previous_rating": "5",
+      "rating": "4.12",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/9413215-le-cri-des-pierres",
+        "votes": 225,
+        "original": "4.12/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          3,
+          4,
+          39,
+          96,
+          83
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "393",
+      "isbn": "9782330174507",
+      "title": "Les Fantômes de la nuit : Des chauves-souris et des hommes",
+      "author_details": "Tillon, Laurent",
+      "previous_rating": "5",
+      "rating": "4.52",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/79015523-les-fant-mes-de-la-nuit",
+        "votes": 33,
+        "original": "4.52/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          0,
+          0,
+          2,
+          12,
+          19
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782073139900",
+      "isbn": "9782073139900",
+      "title": "Un si beau couple",
+      "author_details": "Wolfe, Leslie",
+      "previous_rating": "",
+      "rating": "4.05",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://goodreads.com/book/show/220578806",
+        "votes": 20332,
+        "original": "4.05/5",
+        "scope": "Œuvre, éditions confondues ; instantané public indexé",
+        "distribution": [
+          228,
+          856,
+          4014,
+          7849,
+          7385
+        ],
+        "checked_on": "2027-01-02"
+      }
     }
   ],
   "summary_corrections": [
@@ -48615,6 +49374,18 @@
       "source": {
         "site": "Google Books · notice Gallimard ISBN exact",
         "url": "https://books.google.com/books/about/Celui_qui_n_avait_jamais_vu_la_mer.html?hl=en&id=KplDGwAACAAJ&output=html_text"
+      }
+    },
+    {
+      "_id": "2038",
+      "isbn": "9782708910805",
+      "title": "Communiquer avec l’enfant",
+      "author_details": "Rota, Michel",
+      "display_title": "Communiquer avec l’enfant",
+      "physical_genre": "Guide de psychologie pour adultes | Langage verbal • Langage non verbal • Comportements paradoxaux • Dialogue à l’adolescence",
+      "source": {
+        "site": "Librairie Mollat",
+        "url": "https://www.mollat.com/livres/463931/michel-rota-communiquer-avec-l-enfant-de-la-conception-a-l-adolescence"
       }
     }
   ],
