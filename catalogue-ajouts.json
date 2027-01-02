@@ -3130,6 +3130,78 @@
       "author_details": "Grebe, Camilla",
       "series_details": "Les Enquêtes de Hanne Lagerlind-Schön (1)",
       "source": "https://www.dolpo.fr/livre/camilla-grebe-un-cri-sous-la-glace"
+    },
+    {
+      "_id": "1483",
+      "isbn": "9782246264514",
+      "title": "Catherine Courage",
+      "author_details": "Duquesne, Jacques",
+      "series_details": "Maria Vandamme (3)",
+      "source": "https://www.hachette.fr/livre/catherine-courage-9782246264521/"
+    },
+    {
+      "_id": "1839",
+      "isbn": "9782365699174",
+      "title": "Almah",
+      "author_details": "Bardon, Catherine",
+      "series_details": "Les Déracinés",
+      "source": "https://www.bm-auxerre.fr/index.php/notices/almah"
+    },
+    {
+      "_id": "2168",
+      "isbn": "9782017236863",
+      "title": "Au secours des dinosaures",
+      "author_details": "Studios, Universal",
+      "series_details": "Jurassic World : la colo du crétacé (18)",
+      "source": "https://www.bibliothequerose.com/livre/jurassic-world-la-colo-du-cretace-18-au-secours-des-dinosaures-9782017236863/"
+    },
+    {
+      "_id": "2514",
+      "isbn": "9782081624948",
+      "title": "L’étalon sauvage",
+      "author_details": "Farley, Terri",
+      "series_details": "Cheval fantôme (1)",
+      "source": "https://www.mollat.com/livres/1036431/terri-farley-cheval-fantome-vol-1-l-etalon-sauvage"
+    },
+    {
+      "_id": "2877",
+      "isbn": "9782404006116",
+      "title": "La Prairie",
+      "author_details": "Cooper, James Fenimore",
+      "series_details": "Bas-de-cuir",
+      "source": "https://www.editionsdurocher.fr/product/87160/la-prairie/"
+    },
+    {
+      "_id": "2923",
+      "isbn": "9782014648836",
+      "title": "Jusqu’au bout du rêve...",
+      "author_details": "Company, Walt Disney",
+      "series_details": "Violetta, saison 1 intégrale (1)",
+      "source": "https://www.livreshebdo.fr/livres/violetta-saison-1-lintegrale-volume-1-jusquau-bout-du-reve-hachette-jeunesse-collection"
+    },
+    {
+      "_id": "3116",
+      "isbn": "2203001119",
+      "title": "Le trésor de Rackham le Rouge",
+      "author_details": "Hergé,",
+      "series_details": "Tintin (12)",
+      "source": "https://boutique.tintin.com/fr/10066-albums-12-le-tresor-de-rackham-le-rouge-71101-p"
+    },
+    {
+      "_id": "3227",
+      "isbn": "9782070178407",
+      "title": "Celle qui fuit et celle qui reste",
+      "author_details": "Ferrante, Elena",
+      "series_details": "L’amie prodigieuse (3)",
+      "source": "https://www.gallimard.fr/catalogue/celle-qui-fuit-et-celle-qui-reste/9782070178407"
+    },
+    {
+      "_id": "2391",
+      "isbn": "9782266233118",
+      "title": "Hunger Games : la trilogie",
+      "author_details": "Collins, Suzanne",
+      "series_details": "Hunger Games",
+      "source": "https://catalogue.bnf.fr/ark%3A/12148/cb43484064f"
     }
   ],
   "years": {
@@ -19474,13 +19546,13 @@
       "title": "Objectif Contes : Il était une fois… Mantes-la-Jolie",
       "author_details": "Régien, Éléonore|Raoul, Yannick",
       "series_details": "",
-      "width": 360,
-      "height": 570,
-      "src": "book-covers/bd9f4b092d7901c713fcb749e41ebefa5d7d447b0ce8af5a7afb6eb59d0f09c5.jpg",
-      "sha256": "bd9f4b092d7901c713fcb749e41ebefa5d7d447b0ce8af5a7afb6eb59d0f09c5",
+      "width": 334,
+      "height": 500,
+      "src": "book-covers/627ab74671412cfce1e5f2a8f06bfa7c4871baa56697db1bb1632904d10d0265.jpg",
+      "sha256": "627ab74671412cfce1e5f2a8f06bfa7c4871baa56697db1bb1632904d10d0265",
       "source_type": "reader",
-      "source": "https://www.foyles.co.uk/book/objectif-contes/l-onore-r-gien/9782959325731",
-      "image_source": "https://biblio-breviaires.github.io/book-covers/bd9f4b092d7901c713fcb749e41ebefa5d7d447b0ce8af5a7afb6eb59d0f09c5.jpg"
+      "source": "https://www.waterstones.com/book/objectif-contes/eleonore-regien/yannick-raoul/9782959325731",
+      "image_source": "https://cdn.waterstones.com/bookjackets/large/9782/9593/9782959325731.jpg"
     },
     "3568": {
       "_id": "3568",
@@ -19684,13 +19756,13 @@
       "title": "Les Animals : La vie sauvage des animals",
       "author_details": "Baron, Christoff",
       "series_details": "Les Animals (1)",
-      "width": 315,
-      "height": 445,
-      "src": "book-covers/d8c814f8288e41cba0b39991f2a251cbe716c0ad63f4638ffd04e2591c8867c8.jpg",
-      "sha256": "d8c814f8288e41cba0b39991f2a251cbe716c0ad63f4638ffd04e2591c8867c8",
+      "width": 555,
+      "height": 784,
+      "src": "book-covers/e49ee255f89b89070992565255c6ea6a2e578e467415d2f4d2ee50a3842ed744.jpg",
+      "sha256": "e49ee255f89b89070992565255c6ea6a2e578e467415d2f4d2ee50a3842ed744",
+      "source_type": "reader",
       "source": "https://www.bdzoom.com/139053/interviews/%C2%AB-les-animals-%C2%BB-tel-quen-francais-interview-christoff-baron/",
-      "image_source": "https://www.bdzoom.com/wp-content/uploads/2019/02/Couverture-La-Vie-sauvage-des-animals-555x784.jpg",
-      "source_type": "reader"
+      "image_source": "https://www.bdzoom.com/wp-content/uploads/2019/02/Couverture-La-Vie-sauvage-des-animals-555x784.jpg"
     },
     "3583": {
       "_id": "3583",
@@ -24991,6 +25063,153 @@
       "sha256": "a3d71f09846ce32a5858b9e630240d0c2dce679f4b59e47b687b87b6a4e66837",
       "source_type": "bookcatalogue",
       "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "1483": {
+      "_id": "1483",
+      "isbn": "9782246264514",
+      "title": "Catherine Courage",
+      "author_details": "Duquesne, Jacques",
+      "series_details": "Maria Vandamme (3)",
+      "src": "book-covers/b04e20e5b347d002d272c906d259d73d61dcdeeef380f7fbd3a5759a96cd396a.jpg",
+      "width": 98,
+      "height": 155,
+      "sha256": "b04e20e5b347d002d272c906d259d73d61dcdeeef380f7fbd3a5759a96cd396a",
+      "checked_on": "2026-12-06",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 05-12-2026",
+      "backup_sha256": "7034548cc40774d7efda0ed8edd538a19bafe1c9cc6c26b0140898b4a31454ea",
+      "identity_evidence": "Même UUID, ISBN, titre, auteur et série dans la sauvegarde ; couverture contrôlée visuellement."
+    },
+    "1839": {
+      "_id": "1839",
+      "isbn": "9782365699174",
+      "title": "Almah",
+      "author_details": "Bardon, Catherine",
+      "series_details": "Les Déracinés",
+      "width": 400,
+      "height": 643,
+      "sha256": "f3487dbcbf1e98aae4b1651e240ef12919a8869fe30e330ad9e139dc7f85bca8",
+      "source": "https://www.eyrolles.com/Litterature/Livre/almah-la-jeunesse-viennoise-des-deracines-9782365699174/",
+      "image_source": "https://servimg.eyrolles.com/static/media/9174/9782365699174_internet_h1400.jpg",
+      "src": "book-covers/f3487dbcbf1e98aae4b1651e240ef12919a8869fe30e330ad9e139dc7f85bca8.jpg",
+      "source_type": "bookseller",
+      "checked_on": "2026-11-27",
+      "research_year": 2024
+    },
+    "2168": {
+      "_id": "2168",
+      "isbn": "9782017236863",
+      "title": "Au secours des dinosaures",
+      "author_details": "Studios, Universal",
+      "series_details": "Jurassic World : la colo du crétacé (18)",
+      "width": 981,
+      "height": 1400,
+      "sha256": "eac31060a7a6dd16c4792f57d467e6138b2d512d791bbeb7199ed3597d083fc1",
+      "source": "https://www.eyrolles.com/BD-Jeunesse/Livre/jurassic-world-la-colo-du-cretace-18-au-secours-des-dinosaures-9782017236863/",
+      "image_source": "https://servimg.eyrolles.com/static/media/6863/9782017236863_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2023,
+      "src": "book-covers/eac31060a7a6dd16c4792f57d467e6138b2d512d791bbeb7199ed3597d083fc1.jpg",
+      "checked_on": "2026-11-27"
+    },
+    "2514": {
+      "_id": "2514",
+      "title": "L’étalon sauvage",
+      "author_details": "Farley, Terri",
+      "isbn": "9782081624948",
+      "series_details": "Cheval fantôme (1)",
+      "width": 738,
+      "height": 1051,
+      "sha256": "901928ea4b88845a69106be7b469a608e216d396e5019070b870f27fb65d17d9",
+      "source": "https://www.eyrolles.com/Litterature/Livre/cheval-fantome-tome-1-l-etalon-sauvage-9782081238688/",
+      "image_source": "https://servimg.eyrolles.com/static/media/8688/9782081238688_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2004,
+      "cover_isbn": "9782081238688",
+      "alternate_edition": true,
+      "src": "book-covers/901928ea4b88845a69106be7b469a608e216d396e5019070b870f27fb65d17d9.jpg",
+      "checked_on": "2026-11-28",
+      "edition_note": "Autre édition du même ouvrage autorisée par Titia ; titre, auteur et tome contrôlés avant publication. ISBN du catalogue conservé."
+    },
+    "2877": {
+      "_id": "2877",
+      "isbn": "9782404006116",
+      "title": "La Prairie",
+      "author_details": "Cooper, James Fenimore",
+      "series_details": "Bas-de-cuir",
+      "width": 933,
+      "height": 1400,
+      "sha256": "c5214fcd97160c131f8aa6be3c7773fe2dca98dec2c211142c255bf9012e17b4",
+      "source": "https://www.eyrolles.com/Litterature/Livre/la-prairie-9782351786291/",
+      "image_source": "https://servimg.eyrolles.com/static/media/6291/9782351786291_internet_h1400.jpg",
+      "source_type": "bookseller",
+      "research_year": 2019,
+      "cover_isbn": "9782351786291",
+      "alternate_edition": true,
+      "src": "book-covers/c5214fcd97160c131f8aa6be3c7773fe2dca98dec2c211142c255bf9012e17b4.jpg",
+      "checked_on": "2026-11-27"
+    },
+    "2923": {
+      "_id": "2923",
+      "isbn": "9782014648836",
+      "title": "Jusqu’au bout du rêve...",
+      "author_details": "Company, Walt Disney",
+      "series_details": "Violetta, saison 1 intégrale (1)",
+      "src": "book-covers/fea86cdcdc82c15e26ad6c84bbea1fe74feb0e0a47e1ec13bb530c3df670b96f.jpg",
+      "width": 922,
+      "height": 1203,
+      "sha256": "fea86cdcdc82c15e26ad6c84bbea1fe74feb0e0a47e1ec13bb530c3df670b96f",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/836/9782014648836_1_75.jpg",
+      "image_source": "https://images.epagine.fr/836/9782014648836_1_75.jpg",
+      "cover_isbn": "9782014648836",
+      "research_year": 2026,
+      "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "3116": {
+      "_id": "3116",
+      "isbn": "2203001119",
+      "title": "Le trésor de Rackham le Rouge",
+      "author_details": "Hergé,",
+      "series_details": "Tintin (12)",
+      "src": "book-covers/3e3517780ed0cc28f30963ca5ada357e51ff2139821f1c7e911fc3acb460a375.jpg",
+      "width": 370,
+      "height": 500,
+      "sha256": "3e3517780ed0cc28f30963ca5ada357e51ff2139821f1c7e911fc3acb460a375",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
+    },
+    "3227": {
+      "_id": "3227",
+      "isbn": "9782070178407",
+      "title": "Celle qui fuit et celle qui reste",
+      "author_details": "Ferrante, Elena",
+      "series_details": "L’amie prodigieuse (3)",
+      "src": "book-covers/36dabfe69b63867fe503c1076ddbd6c9570d788cbf3de3956663bca4d93d040d.jpg",
+      "width": 600,
+      "height": 862,
+      "sha256": "36dabfe69b63867fe503c1076ddbd6c9570d788cbf3de3956663bca4d93d040d",
+      "checked_on": "2026-12-06",
+      "source_type": "bookseller",
+      "source": "https://images.epagine.fr/407/9782070178407_1_75.jpg",
+      "image_source": "https://images.epagine.fr/407/9782070178407_1_75.jpg",
+      "cover_isbn": "9782070178407",
+      "research_year": 2026,
+      "identity_evidence": "Image distribuée par ePagine pour cet ISBN ; titre et tome rapprochés visuellement de la fiche."
+    },
+    "2391": {
+      "_id": "2391",
+      "isbn": "9782266233118",
+      "title": "Hunger Games : la trilogie",
+      "author_details": "Collins, Suzanne",
+      "series_details": "Hunger Games",
+      "src": "book-covers/9c739f061d4354b48e9b70c4160c4f30e1381f143cd44216227a5f85ea468a8b.jpg",
+      "width": 300,
+      "height": 500,
+      "sha256": "9c739f061d4354b48e9b70c4160c4f30e1381f143cd44216227a5f85ea468a8b",
+      "source_type": "bookcatalogue",
+      "source": "Sauvegarde Book Catalogue du 27-11-2026"
     }
   },
   "rating_sources": {
@@ -29725,6 +29944,19 @@
         "site": "Kirkus Reviews (traduit de l’anglais)",
         "url": "https://www.kirkusreviews.com/book-reviews/heather-m-herrman/the-corpse-queen/",
         "kind": "Presse"
+      }
+    },
+    {
+      "_id": "872",
+      "isbn": "OCLC:55546773",
+      "title": "Le vagabond qui passe sous une ombre trouée",
+      "author_details": "Ormesson, Jean d'",
+      "previous_notes": "💬 Avis lecteur CritiquesLibres (synthèse)\nUn mélange de roman et d’essai, avec une tonalité jugée pétillante, drôle et enlevée.",
+      "notes": "Critique littéraire · Chantal Thomas, Académie française\n« cette forme littéraire singulière, qui mêle réflexion et récit, essai et rêverie, érudition et épopée, factualité et imagination, autobiographie et roman »",
+      "source": {
+        "site": "Chantal Thomas, Académie française",
+        "url": "https://www.academie-francaise.fr/discours-de-reception-de-chantal-thomas",
+        "kind": "Critique littéraire"
       }
     }
   ],
