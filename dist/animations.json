@@ -11,9 +11,16 @@
     {
       "month": "2027-01",
       "date": "2027-01-16",
-      "title": "Rentrée littéraire",
+      "title": "Rentrée littéraire et galette des rois",
       "permanence_theme": true,
-      "detail": "Venez découvrir nos derniers achats et trouver votre prochaine lecture !"
+      "detail": "Une part offerte sur réservation : bibliotheque.breviaires@gmail.com. Les livres vous seront aussi présentés tout au long du mois sur WhatsApp.",
+      "start_time": "10:00",
+      "end_time": "12:00"
+    },
+    {
+      "month": "2027-01",
+      "date": "2027-01-23",
+      "title": "Atelier d’écriture"
     },
     {
       "month": "2027-01",
@@ -29,7 +36,6 @@
       "title": "Nuit de la lecture",
       "start_time": "19:00",
       "end_time": "21:00",
-      "detail": "Animation en cours de préparation. On vous en dit plus très vite !",
       "hosts": [
         "Mélanie",
         "Lénia",
@@ -47,10 +53,9 @@
     {
       "month": "2027-01",
       "date": "2027-01-30",
-      "title": "Animation en cours de préparation",
+      "title": "Animation « Cher moi du futur… »",
       "start_time": "15:00",
-      "end_time": "17:00",
-      "detail": "On vous en dit plus très vite !"
+      "end_time": "17:00"
     },
     {
       "month": "2027-02",

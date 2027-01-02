@@ -1,6 +1,26 @@
 {
   "publications": [
     {
+      "id": "programme-janvier-2027-01-02",
+      "type": "vie",
+      "label": "Vie de la bibliothèque",
+      "title": "JANVIER 2027 : LE PROGRAMME DE LA BIBLIO",
+      "summary": "Expositions, rentrée littéraire et galette des rois, Nuit de la lecture et ateliers d’écriture : découvrez le programme de janvier !",
+      "starts_at": "2027-01-02T00:00:00+01:00",
+      "ends_at": "2027-01-31T00:00:00+01:00",
+      "period": "Communication du 2 janvier 2027",
+      "body": "TOUTE L’ÉQUIPE DE LA BIBLIO VOUS SOUHAITE UNE TRÈS BELLE ANNÉE !\n\n📌 LE PROGRAMME DU MOIS :\n• Commençons par tester nos connaissances sur la lecture et ses bienfaits ! https://biblio-breviaires.github.io/#quiz-litteraire\n\n• Du 2 au 30 : exposition « Intelligence artificielle, droits devant ! » de Cartooning for Peace.\n\n• Samedi 16, 10 h–12 h : rentrée littéraire et galette des rois. Une part offerte sur réservation : bibliotheque.breviaires@gmail.com.\nLes livres vous seront aussi présentés tout au long du mois sur WhatsApp.\n\n• Samedi 23 : atelier d’écriture, inauguration de l’exposition dès 18 h et Nuit de la lecture de 19 h à 21 h.\n\n• Dimanche 24, 14 h–17 h : exposition « L’enfance » à la salle des fêtes. Entrée libre.\n\n• Samedi 30, 15 h–17 h : animation « Cher moi du futur… ».\n\nÀ très vite à la biblio !\n\n🌳 Les Mille-Feuilles\nCatalogue, permanences et club de lecture :\nhttps://biblio-breviaires.github.io/",
+      "books": [],
+      "images": [
+        {
+          "src": "./archive-wa-20270102-programme-janvier.webp",
+          "alt": "Affiche de la Bibliothèque des Bréviaires : programme de janvier 2027, expositions, rentrée littéraire et galette des rois le 16, atelier scolaire le 21, écriture et Nuit de la lecture le 23, exposition L’enfance le 24, animation Cher(e) Moi 2028 le 30.",
+          "width": 1086,
+          "height": 1536
+        }
+      ]
+    },
+    {
       "id": "zoom-histoires-courtes-noel-2026-12-16",
       "type": "theme",
       "label": "Sélection",

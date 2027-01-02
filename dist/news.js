@@ -106,7 +106,7 @@ async function initNews() {
         paragraph.append(document.createTextNode(value.slice(start, match.index)));
         const internal = new URL(url).hostname === 'biblio-breviaires.github.io';
         const destination = new URL(url);
-        const label = internal ? (destination.hash.startsWith('#livre=') ? 'Voir la fiche du livre' : 'Voir les livres dans notre catalogue') : externalLinkLabel(url);
+        const label = internal ? (destination.hash.startsWith('#livre=') ? 'Voir la fiche du livre' : destination.hash === '#quiz-litteraire' ? 'Jouer au quiz sur la lecture' : 'Voir les livres dans notre catalogue') : externalLinkLabel(url);
         const link = node('a', '', label);
         if (internal) {
           link.href = destination.search ? './'+destination.search+destination.hash : destination.hash || '#catalogue';
@@ -158,7 +158,7 @@ async function initNews() {
     if (Array.isArray(publication.images) && publication.images.length) {
       const gallery = node('div', 'news-archive-images');
       for (const visual of publication.images) {
-        if (!/^\.\/archive-wa-[a-zA-Z0-9-]+\.jpg$/.test(visual.src) || !visual.alt) continue;
+        if (!/^\.\/archive-wa-[a-zA-Z0-9-]+\.(?:jpg|webp)$/.test(visual.src) || !visual.alt) continue;
         const link = node('a', 'news-archive-image'); link.href = visual.src;
         link.target = '_blank'; link.rel = 'noopener noreferrer';
         link.setAttribute('aria-label', `Agrandir : ${visual.alt} (nouvel onglet)`);
