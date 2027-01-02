@@ -18954,6 +18954,22 @@
       "isbn": "9782010188459",
       "year": 1991,
       "source": "https://bpl.bibliocommons.com/v2/record/S75C2497091"
+    },
+    "2557": {
+      "_id": "2557",
+      "title": "À bout de course",
+      "author_details": "Dixon, Franklin W.",
+      "isbn": "9782747024822",
+      "year": 2005,
+      "source": "https://www.simonandschuster.com/books/Running-on-Fumes/Franklin-W-Dixon/Hardy-Boys-%28All-New%29-Undercover-Brothers/9781416900030"
+    },
+    "2166": {
+      "_id": "2166",
+      "title": "L’amour est dans la plaine",
+      "author_details": "Ferrier, Bertrand",
+      "isbn": "9782012009653",
+      "year": 2005,
+      "source": "https://www.decitre.fr/livres/les-nouvelles-aventures-de-lucky-luke-tome-1-un-papa-pour-les-dalton-9782012009653.html"
     }
   },
   "covers": {
@@ -30280,6 +30296,19 @@
         "kind": "Revue littéraire",
         "site": "La Revue des livres pour enfants (BnF), n°185",
         "url": "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/PUBLICATION_4149.pdf#page=8"
+      }
+    },
+    {
+      "_id": "2640",
+      "title": "Compte les étoiles",
+      "author_details": "Lowry, Lois",
+      "isbn": "9782211034364",
+      "previous_notes": "💬 Avis lecteur Fnac\n« C'est une très belle histoire d'amitié pendant la seconde guerre mondiale . »",
+      "notes": "Coup de cœur · Escales en littérature de jeunesse (CNLJ – BnF)\n« Deux petites filles mêlées à la tourmente vont apprendre le prix du courage et de l’amitié. Un récit chargé d’émotion et d’une lecture aisée. »",
+      "source": {
+        "kind": "Revue littéraire",
+        "site": "Escales en littérature de jeunesse (CNLJ – BnF)",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb354795640"
       }
     }
   ],
@@ -49964,6 +49993,581 @@
         ],
         "checked_on": "2027-01-02"
       }
+    },
+    {
+      "_id": "2707",
+      "title": "Histoires à la courte paille",
+      "author_details": "Rodari, Gianni",
+      "isbn": "9782010139208",
+      "previous_rating": "5",
+      "rating": "3.88",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/33037657",
+        "votes": 558,
+        "original": "3.88/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          16,
+          45,
+          115,
+          197,
+          185
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2586",
+      "title": "Les contes de la Saint-Glinglin",
+      "author_details": "Escarpit, Robert",
+      "isbn": "9782010144288",
+      "previous_rating": "5",
+      "rating": "3.75",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/54907042",
+        "votes": 52,
+        "original": "3.75/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          1,
+          21,
+          12,
+          16
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2860",
+      "title": "Le téléphérique de la peur",
+      "author_details": "Kellett, Robert",
+      "isbn": "2081619539",
+      "previous_rating": "5",
+      "rating": "3.42",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/2424667.Le_t_l_ph_rique_de_la_peur",
+        "votes": 12,
+        "original": "3.42/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          1,
+          5,
+          2,
+          3
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2706",
+      "title": "Histoires au téléphone",
+      "author_details": "Rodari, Gianni",
+      "isbn": "9782013214186",
+      "previous_rating": "5",
+      "rating": "4.26",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/70985061-histoires-au-telephone",
+        "votes": 4914,
+        "original": "4.26/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          68,
+          138,
+          699,
+          1546,
+          2463
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2959",
+      "title": "Chanter à tout prix",
+      "author_details": "Company, Walt Disney",
+      "isbn": "9782012044005",
+      "previous_rating": "5",
+      "rating": "3.42",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/33039136-chanter-tout-prix",
+        "votes": 79,
+        "original": "3.42/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          17,
+          22,
+          18,
+          19
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2590",
+      "title": "Flamme, cheval sauvage",
+      "author_details": "Farley, Walter",
+      "isbn": "9782010194207",
+      "previous_rating": "5",
+      "rating": "4.13",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/139793824-flamme-cheval-sauvage",
+        "votes": 9494,
+        "original": "4.13/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          88,
+          300,
+          1973,
+          3031,
+          4102
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2435",
+      "title": "Un train passe",
+      "author_details": "Crews, Donald",
+      "isbn": "9782211083195",
+      "previous_rating": "5",
+      "rating": "4.06",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/12942634-un-train-passe",
+        "votes": 17113,
+        "original": "4.06/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          310,
+          1009,
+          3544,
+          4715,
+          7535
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1571",
+      "title": "Fantastique Histoire d’amour",
+      "author_details": "Divry, Sophie",
+      "isbn": "9782021538090",
+      "previous_rating": "5",
+      "rating": "3.50",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/200636089-fantastique-histoire-d-amour",
+        "votes": 483,
+        "original": "3.50/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          10,
+          59,
+          162,
+          183,
+          69
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "1785",
+      "title": "La Dame du jeu d’échecs",
+      "author_details": "Charlier, Philippe",
+      "isbn": "9782259320146",
+      "previous_rating": "5",
+      "rating": "3.81",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/218690638-la-dame-du-jeu-d-checs-dernier-livre-de-philippe-charlier-une-fresque",
+        "votes": 16,
+        "original": "3.81/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          1,
+          5,
+          6,
+          4
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "960",
+      "title": "J’emporterai le feu",
+      "author_details": "Slimani, Leïla",
+      "isbn": "9791026908067",
+      "previous_rating": "5",
+      "rating": "4.28",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/216564181-j-emporterai-le-feu",
+        "votes": 5134,
+        "original": "4.28/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          13,
+          68,
+          593,
+          2249,
+          2211
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2535",
+      "title": "L’année du mistouflon",
+      "author_details": "Chapouton, Anne-Marie",
+      "isbn": "9782081617490",
+      "previous_rating": "5",
+      "rating": "3.76",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/13188295-l-ann-e-du-mistouflon",
+        "votes": 25,
+        "original": "3.76/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          3,
+          6,
+          10,
+          6
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2697",
+      "title": "Jean qui grogne et Jean qui rit",
+      "author_details": "Ségur, Sophie de",
+      "isbn": "9782070522644",
+      "previous_rating": "5",
+      "rating": "3.65",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/27121657-jean-qui-grogne-et-jean-qui-rit",
+        "votes": 297,
+        "original": "3.65/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          6,
+          27,
+          94,
+          108,
+          62
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2781",
+      "title": "Le pays des 36 000 volontés",
+      "author_details": "Maurois, André",
+      "isbn": "9782013213486",
+      "previous_rating": "5",
+      "rating": "4.30",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/11999193",
+        "votes": 63,
+        "original": "4.30/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          0,
+          2,
+          13,
+          12,
+          36
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2612",
+      "title": "L’Homme aux œufs",
+      "author_details": "Howker, Janni",
+      "isbn": "9782070563975",
+      "previous_rating": "0",
+      "rating": "3.49",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/555045",
+        "votes": 118,
+        "original": "3.49/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          17,
+          41,
+          37,
+          21
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2635",
+      "title": "Les frères Cœur-de-Lion",
+      "author_details": "Lindgren, Astrid",
+      "isbn": "9782013226769",
+      "previous_rating": "5",
+      "rating": "4.35",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/152130858-the-brothers-lionheart-by-lindgren-astrid",
+        "votes": 44870,
+        "original": "4.35/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          489,
+          1199,
+          5141,
+          13470,
+          24571
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2620",
+      "title": "Les mémoires de papa Moumine",
+      "author_details": "Jansson, Tove",
+      "isbn": "9782253037316",
+      "previous_rating": "5",
+      "rating": "4.14",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/8245993-muminpappans-memoarer",
+        "votes": 11652,
+        "original": "4.14/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          63,
+          321,
+          2125,
+          4514,
+          4629
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782401054868",
+      "title": "Iphigénie",
+      "author_details": "Racine, Jean",
+      "isbn": "9782401054868",
+      "previous_rating": "",
+      "rating": "3.58",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/6239959-iphig-nie",
+        "votes": 1736,
+        "original": "3.58/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          46,
+          181,
+          560,
+          623,
+          326
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2698",
+      "title": "Le mauvais génie",
+      "author_details": "Ségur, Sophie de",
+      "isbn": "9782010182976",
+      "previous_rating": "5",
+      "rating": "3.67",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/4606751",
+        "votes": 162,
+        "original": "3.67/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          13,
+          57,
+          55,
+          35
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2699",
+      "title": "François le Bossu",
+      "author_details": "Ségur, Sophie de",
+      "isbn": "9782010182907",
+      "previous_rating": "5",
+      "rating": "3.86",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/69516729",
+        "votes": 330,
+        "original": "3.86/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          3,
+          26,
+          87,
+          112,
+          102
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2559",
+      "title": "Le grand méchant Balèze",
+      "author_details": "Fährmann, Willi",
+      "isbn": "9782013215121",
+      "previous_rating": "5",
+      "rating": "3.77",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/3718526",
+        "votes": 140,
+        "original": "3.77/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          2,
+          10,
+          44,
+          46,
+          38
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2873",
+      "title": "Bulle ou la voix de l’océan",
+      "author_details": "Fallet, René",
+      "isbn": "OCLC:300060314",
+      "previous_rating": "5",
+      "rating": "3.62",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/7491195-bulle-ou-la-voix-de-l-oc-an",
+        "votes": 68,
+        "original": "3.62/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          4,
+          7,
+          17,
+          23,
+          17
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2557",
+      "title": "À bout de course",
+      "author_details": "Dixon, Franklin W.",
+      "isbn": "9782747024822",
+      "previous_rating": "5",
+      "rating": "3.91",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/148928545-running-on-fumes",
+        "votes": 578,
+        "original": "3.91/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          9,
+          37,
+          153,
+          179,
+          200
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2862",
+      "title": "Le mystère de l’œil de rubis",
+      "author_details": "Quine, Caroline",
+      "isbn": "OCLC:1010992711",
+      "previous_rating": "0",
+      "rating": "3.73",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/133545.The_Winking_Ruby_Mystery",
+        "votes": 119,
+        "original": "3.73/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1,
+          3,
+          50,
+          38,
+          27
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "public-9782702190784",
+      "title": "Le Vent de Norrberga",
+      "author_details": "Grebe, Camilla|Pärson, Carl-David",
+      "isbn": "9782702190784",
+      "previous_rating": "",
+      "rating": "3.23",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/170203097-l-naren",
+        "votes": 909,
+        "original": "3.23/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          44,
+          158,
+          356,
+          249,
+          102
+        ],
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2015",
+      "title": "Cyrano de Bergerac",
+      "author_details": "Rostand, Edmond",
+      "isbn": "9782211073141",
+      "previous_rating": "5",
+      "rating": "4.06",
+      "source": {
+        "site": "Goodreads",
+        "url": "https://www.goodreads.com/book/show/71437646-cyrano-de-bergerac",
+        "votes": 93283,
+        "original": "4.06/5",
+        "scope": "Œuvre exacte, toutes éditions confondues, moyenne recalculée des étoiles",
+        "distribution": [
+          1475,
+          4347,
+          18513,
+          31349,
+          37599
+        ],
+        "checked_on": "2027-01-02"
+      }
     }
   ],
   "summary_corrections": [
@@ -52403,6 +53007,45 @@
         "url": "https://bibliotheques.fokal.org/pyepoudre/opac_css/index.php?id=622&lvl=coll_see",
         "checked_on": "2027-01-02"
       }
+    },
+    {
+      "_id": "2557",
+      "title": "À bout de course",
+      "author_details": "Dixon, Franklin W.",
+      "isbn": "9782747024822",
+      "display_title": "À bout de course",
+      "display_series": "Frank et Joe (2)",
+      "source": {
+        "site": "Fnac · ISBN exact",
+        "url": "https://www.fnac.com/a2234662/Franklin-W-Dixon-A-bout-de-course-frank-et-joe-n2",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2990",
+      "title": "Un vœu dangereux",
+      "author_details": "Kalengula, Catherine",
+      "isbn": "9782011614773",
+      "display_title": "Un vœu dangereux",
+      "display_series": "Descendants : génération méchants (2)",
+      "source": {
+        "site": "Librairie Mollat · ISBN exact",
+        "url": "https://www.mollat.com/livres/1024114/walt-disney-company-descendants-generation-mechants-vol-2-un-voeu-dangereux",
+        "checked_on": "2027-01-02"
+      }
+    },
+    {
+      "_id": "2166",
+      "title": "L’amour est dans la plaine",
+      "author_details": "Ferrier, Bertrand",
+      "isbn": "9782012009653",
+      "display_title": "Un papa pour les Dalton",
+      "display_series": "Les Nouvelles Aventures de Lucky Luke (1)",
+      "source": {
+        "site": "Decitre · ISBN exact, couverture existante vérifiée",
+        "url": "https://www.decitre.fr/livres/les-nouvelles-aventures-de-lucky-luke-tome-1-un-papa-pour-les-dalton-9782012009653.html",
+        "checked_on": "2027-01-02"
+      }
     }
   ],
   "withdrawals": [
@@ -53452,6 +54095,18 @@
       "source": {
         "site": "Chasse-aux-livres · même roman, autre édition",
         "url": "https://www.chasse-aux-livres.fr/prix/2010155688/michel-chez-les-gardians-georges-bayard-9782010155680"
+      }
+    },
+    {
+      "_id": "2620",
+      "title": "Les mémoires de papa Moumine",
+      "author_details": "Jansson, Tove",
+      "isbn": "9782253037316",
+      "previous_genre": "Roman jeunesse fantastique | Souvenirs de jeunesse • Écriture de mémoires • Famille Moumine • Transmission",
+      "age": "À partir de 9 ans (conseil de lecture)",
+      "source": {
+        "site": "Fnac · même roman, édition Nathan 2006",
+        "url": "https://www.fnac.com/a1785708/Moomin-Moumine-Le-Troll-Tome-3-Memoires-de-papa-moumine-Tove-Jansson"
       }
     }
   ]
