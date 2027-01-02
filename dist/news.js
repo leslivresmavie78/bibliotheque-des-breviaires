@@ -291,7 +291,7 @@ async function initNews() {
       const fmt=t=>{const [h,m]=t.split(':');return Number(h)+' h'+(m==='00'?'':' '+m)};
       $('home-opening-date').textContent=d.charAt(0).toUpperCase()+d.slice(1);
       $('home-opening-time').textContent=fmt(slot.start)+' – '+fmt(slot.end);
-      $('home-opening-hosts').textContent=slot.volunteers?.length?'Venez rencontrer '+new Intl.ListFormat('fr-FR').format(slot.volunteers)+'.':'';
+      $('home-opening-hosts').textContent=slot.volunteers?.length?'De permanence : '+new Intl.ListFormat('fr-FR').format(slot.volunteers)+'.':'';
     } catch { $('home-opening-date').textContent='Consultez le calendrier des ouvertures.';$('home-opening-time').textContent='';$('home-opening-hosts').textContent=''; }
   }
   renderNextOpening();
